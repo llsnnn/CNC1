@@ -1,0 +1,449 @@
+
+D:\CNC1>setlocal
+
+D:\CNC1>call "D:\VisualStudio\VC\Auxiliary\Build\vcvarsall.bat" x64 
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.15
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+Preset CMake variables:
+
+  BO_ENABLE_CUDA:BOOL="TRUE"
+  BUILD_TESTING:BOOL="TRUE"
+  CMAKE_BUILD_TYPE="Release"
+  CMAKE_CUDA_ARCHITECTURES="86"
+  CMAKE_EXPORT_COMPILE_COMMANDS:BOOL="TRUE"
+
+Preset environment variables:
+
+  VSLANG="1033"
+
+-- The CXX compiler identification is MSVC 19.44.35217.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: D:/VisualStudio/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- The CUDA compiler identification is NVIDIA 12.6.77 with host compiler MSVC 19.44.35217.0
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: D:/NVIDIA GPU Computing Toolkit/bin/nvcc.exe - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Found CUDAToolkit: D:/NVIDIA GPU Computing Toolkit/include (found suitable version "12.6.77", minimum required is "12.6")
+-- Configuring done (21.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/CNC1/.codex/native-hpc/build/cuda-release
+[1/7] Building CXX object CMakeFiles\bo_stock.dir\src\stock.cpp.obj
+[2/7] Building CXX object CMakeFiles\bo_replay.dir\cli\replay.cpp.obj
+[3/7] Building CUDA object CMakeFiles\bo_stock.dir\cuda\resident_stock.cu.obj
+FAILED: CMakeFiles/bo_stock.dir/cuda/resident_stock.cu.obj 
+"D:\NVIDIA GPU Computing Toolkit\bin\nvcc.exe" -forward-unknown-to-host-compiler -DBO_ENABLE_CUDA -ID:\CNC1\native\include -ID:\CNC1\native\src -isystem "D:\NVIDIA GPU Computing Toolkit\include" -D_WINDOWS -Xcompiler=" /EHsc" -Xcompiler="-O2 -Ob2" -DNDEBUG -std=c++20 "--generate-code=arch=compute_86,code=[compute_86,sm_86]" -Xcompiler=-MD --fmad=false -MD -MT CMakeFiles\bo_stock.dir\cuda\resident_stock.cu.obj -MF CMakeFiles\bo_stock.dir\cuda\resident_stock.cu.obj.d -x cu -c D:\CNC1\native\cuda\resident_stock.cu -o CMakeFiles\bo_stock.dir\cuda\resident_stock.cu.obj -Xcompiler=-FdCMakeFiles\bo_stock.dir\bo_stock.pdb,-FS
+D:\CNC1\native\cuda\resident_stock.cu(1): warning C4819: ���ļ����������ڵ�ǰ����ҳ(936)�б�ʾ���ַ����뽫���ļ�����Ϊ Unicode ��ʽ�Է�ֹ���ݶ�ʧ
+D:/CNC1/native/include\bo/stock.hpp(1): warning C4819: ���ļ����������ڵ�ǰ����ҳ(936)�б�ʾ���ַ����뽫���ļ�����Ϊ Unicode ��ʽ�Է�ֹ���ݶ�ʧ
+D:\CNC1\native\cuda\resident_stock.cu(1): warning C4819: ���ļ����������ڵ�ǰ����ҳ(936)�б�ʾ���ַ����뽫���ļ�����Ϊ Unicode ��ʽ�Է�ֹ���ݶ�ʧ
+D:/CNC1/native/include\bo/stock.hpp(1): warning C4819: ���ļ����������ڵ�ǰ����ҳ(936)�б�ʾ���ַ����뽫���ļ�����Ϊ Unicode ��ʽ�Է�ֹ���ݶ�ʧ
+D:\CNC1\native\cuda\resident_stock.cu(143): error: identifier "work" is undefined
+          const int word = (lower_z + work / row_words) * plane_words + lower_y_word + work % row_words;
+                                      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(145): error: a continue statement may only be used within a loop
+          if (!bits) continue;
+                     ^
+
+D:\CNC1\native\cuda\resident_stock.cu(155): error: identifier "contains" is undefined
+              cut = contains(pose.values, dx, dy, dz);
+                    ^
+
+D:\CNC1\native\cuda\resident_stock.cu(192): error: name followed by "::" must be a class or namespace name
+  struct CudaStock::Device {
+         ^
+
+D:\CNC1\native\cuda\resident_stock.cu(194): error: identifier "Grid" is undefined
+      Grid grid;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(197): error: identifier "Chunk" is undefined
+      Chunk grid_chunks;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(198): error: identifier "Chunk" is undefined
+      std::vector<Chunk> directory;
+                  ^
+
+D:\CNC1\native\cuda\resident_stock.cu(200): error: identifier "Stream" is undefined
+      Stream stream;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(201): error: identifier "Event" is undefined
+      Event done;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(202): error: DeviceBuffer is not a template
+      DeviceBuffer<uint3> device_chunks;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(203): error: DeviceBuffer is not a template
+      DeviceBuffer<unsigned> current;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(204): error: DeviceBuffer is not a template
+      DeviceBuffer<KernelPose> poses;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(204): error: identifier "KernelPose" is undefined
+      DeviceBuffer<KernelPose> poses;
+                   ^
+
+D:\CNC1\native\cuda\resident_stock.cu(205): error: DeviceBuffer is not a template
+      DeviceBuffer<Pair> pairs;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(205): error: identifier "Pair" is undefined
+      DeviceBuffer<Pair> pairs;
+                   ^
+
+D:\CNC1\native\cuda\resident_stock.cu(206): error: DeviceBuffer is not a template
+      DeviceBuffer<unsigned> candidates;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(207): error: DeviceBuffer is not a template
+      DeviceBuffer<unsigned> staged;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(208): error: DeviceBuffer is not a template
+      DeviceBuffer<unsigned> compacted;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(209): error: DeviceBuffer is not a template
+      DeviceBuffer<Counters> counters;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(209): error: identifier "Counters" is undefined
+      DeviceBuffer<Counters> counters;
+                   ^
+
+D:\CNC1\native\cuda\resident_stock.cu(214): error: identifier "Grid" is undefined
+      explicit Device(Grid grid, std::span<const Chunk> chunks, std::span<const unsigned> base)
+                      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(214): error: explicit type is missing ("int" assumed)
+      explicit Device(Grid grid, std::span<const Chunk> chunks, std::span<const unsigned> base)
+                                           ^
+
+D:\CNC1\native\cuda\resident_stock.cu(214): error: expected a ">"
+      explicit Device(Grid grid, std::span<const Chunk> chunks, std::span<const unsigned> base)
+                                                 ^
+
+D:\CNC1\native\cuda\resident_stock.cu(214): error: explicit type is missing ("int" assumed)
+      explicit Device(Grid grid, std::span<const Chunk> chunks, std::span<const unsigned> base)
+               ^
+
+D:\CNC1\native\cuda\resident_stock.cu(214): error: "explicit" is not allowed
+      explicit Device(Grid grid, std::span<const Chunk> chunks, std::span<const unsigned> base)
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(215): error: expected a ";"
+          : index(select_device()), grid(grid), words(grid.side * grid.side * grid.side / lanes), total_words(base.size()),
+          ^
+
+D:\CNC1\native\cuda\resident_stock.cu(259): warning #12-D: parsing restarts here after previous syntax error
+  };
+  ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+D:\CNC1\native\cuda\resident_stock.cu(263): error: identifier "select_device" is undefined
+      cuda_check(cudaGetDeviceProperties_v2(&properties, select_device()), "cudaGetDeviceProperties");
+                                                         ^
+
+D:\CNC1\native\cuda\resident_stock.cu(263): error: identifier "cuda_check" is undefined
+      cuda_check(cudaGetDeviceProperties_v2(&properties, select_device()), "cudaGetDeviceProperties");
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(267): error: name followed by "::" must be a class or namespace name
+  CudaStock::CudaStock(Grid grid, std::span<const Chunk> chunks, std::span<const std::uint32_t> base)
+  ^
+
+D:\CNC1\native\cuda\resident_stock.cu(267): error: identifier "Grid" is undefined
+  CudaStock::CudaStock(Grid grid, std::span<const Chunk> chunks, std::span<const std::uint32_t> base)
+                       ^
+
+D:\CNC1\native\cuda\resident_stock.cu(267): error: explicit type is missing ("int" assumed)
+  CudaStock::CudaStock(Grid grid, std::span<const Chunk> chunks, std::span<const std::uint32_t> base)
+                                            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(267): error: expected a ">"
+  CudaStock::CudaStock(Grid grid, std::span<const Chunk> chunks, std::span<const std::uint32_t> base)
+                                                  ^
+
+D:\CNC1\native\cuda\resident_stock.cu(267): error: explicit type is missing ("int" assumed)
+  CudaStock::CudaStock(Grid grid, std::span<const Chunk> chunks, std::span<const std::uint32_t> base)
+  ^
+
+D:\CNC1\native\cuda\resident_stock.cu(268): error: expected a "{"
+      : device_(std::make_unique<Device>(grid, chunks, base)) {}
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(268): warning #940-D: missing return statement at end of non-void function "CudaStock"
+      : device_(std::make_unique<Device>(grid, chunks, base)) {}
+                                                               ^
+
+D:\CNC1\native\cuda\resident_stock.cu(270): error: name followed by "::" must be a class or namespace name
+  CudaStock::~CudaStock() = default;
+  ^
+
+D:\CNC1\native\cuda\resident_stock.cu(270): error: "= default" can only appear on default constructors, copy/move constructors, copy/move assignment operators, and destructors
+  CudaStock::~CudaStock() = default;
+                            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(272): error: name followed by "::" must be a class or namespace name
+  CudaPrepared CudaStock::prepare(std::span<const Pose> poses) {
+               ^
+
+D:\CNC1\native\cuda\resident_stock.cu(272): error: identifier "CudaPrepared" is undefined
+  CudaPrepared CudaStock::prepare(std::span<const Pose> poses) {
+  ^
+
+D:\CNC1\native\cuda\resident_stock.cu(272): error: explicit type is missing ("int" assumed)
+  CudaPrepared CudaStock::prepare(std::span<const Pose> poses) {
+                                            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(272): error: expected a ">"
+  CudaPrepared CudaStock::prepare(std::span<const Pose> poses) {
+                                                  ^
+
+D:\CNC1\native\cuda\resident_stock.cu(273): error: identifier "device_" is undefined
+      auto& device = *device_;
+                      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(277): error: identifier "KernelPose" is undefined
+      std::vector<KernelPose> kernel_poses;
+                  ^
+
+D:\CNC1\native\cuda\resident_stock.cu(278): error: identifier "Pair" is undefined
+      std::vector<Pair> pairs;
+                  ^
+
+D:\CNC1\native\cuda\resident_stock.cu(285): error: identifier "KernelPose" is undefined
+          KernelPose kernel_pose{};
+          ^
+
+D:\CNC1\native\cuda\resident_stock.cu(286): error: identifier "pose" is undefined
+          std::ranges::copy(pose.values, kernel_pose.values);
+                            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(286): error: no instance of overloaded function "std::ranges::_Copy_fn::operator()" matches the argument list
+            argument types are: (<error-type>, <error-type>)
+            object type is: const std::ranges::_Copy_fn
+          std::ranges::copy(pose.values, kernel_pose.values);
+          ^
+D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xutility(5015): note #3327-D: candidate function template "std::ranges::_Copy_fn::operator()(_Rng &&, _Out) const" failed deduction
+           constexpr copy_result<borrowed_iterator_t<_Rng>, _Out> operator()(
+                                                                  ^
+D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xutility(5000): note #3322-D: number of parameters of function template "std::ranges::_Copy_fn::operator()(_It, _Se, _Out) const" does not match the call
+           constexpr copy_result<_It, _Out> operator()(
+                                            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(287): error: no instance of overloaded function "std::ranges::_Copy_fn::operator()" matches the argument list
+            argument types are: (<error-type>, <error-type>)
+            object type is: const std::ranges::_Copy_fn
+          std::ranges::copy(pose.lower, kernel_pose.lower);
+          ^
+D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xutility(5015): note #3327-D: candidate function template "std::ranges::_Copy_fn::operator()(_Rng &&, _Out) const" failed deduction
+           constexpr copy_result<borrowed_iterator_t<_Rng>, _Out> operator()(
+                                                                  ^
+D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xutility(5000): note #3322-D: number of parameters of function template "std::ranges::_Copy_fn::operator()(_It, _Se, _Out) const" does not match the call
+           constexpr copy_result<_It, _Out> operator()(
+                                            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(288): error: no instance of overloaded function "std::ranges::_Copy_fn::operator()" matches the argument list
+            argument types are: (<error-type>, <error-type>)
+            object type is: const std::ranges::_Copy_fn
+          std::ranges::copy(pose.upper, kernel_pose.upper);
+          ^
+D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xutility(5015): note #3327-D: candidate function template "std::ranges::_Copy_fn::operator()(_Rng &&, _Out) const" failed deduction
+           constexpr copy_result<borrowed_iterator_t<_Rng>, _Out> operator()(
+                                                                  ^
+D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xutility(5000): note #3322-D: number of parameters of function template "std::ranges::_Copy_fn::operator()(_It, _Se, _Out) const" does not match the call
+           constexpr copy_result<_It, _Out> operator()(
+                                            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(297): error: no instance of overloaded function "std::vector<_Ty, _Alloc>::push_back [with _Ty=<error-type>, _Alloc=std::allocator<<error-type>>]" matches the argument list
+            argument types are: ({...})
+            object type is: std::vector<<error-type>, std::allocator<<error-type>>>
+                      pairs.push_back({pose_index, slot->second});
+                            ^
+D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vector(936): note #3326-D: function "std::vector<_Ty, _Alloc>::push_back(_Ty &&) [with _Ty=<error-type>, _Alloc=std::allocator<<error-type>>]" does not match because argument #1 does not match parameter
+      constexpr void push_back(_Ty&& _Val) {
+                     ^
+D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vector(932): note #3326-D: function "std::vector<_Ty, _Alloc>::push_back(const _Ty &) [with _Ty=<error-type>, _Alloc=std::allocator<<error-type>>]" does not match because argument #1 does not match parameter
+      constexpr void push_back(const _Ty& _Val) { 
+                     ^
+
+D:\CNC1\native\cuda\resident_stock.cu(303): error: expected a declaration
+      if (pairs.empty()) {
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(307): warning #12-D: parsing restarts here after previous syntax error
+      if (pairs.size() > std::numeric_limits<int>::max()) throw std::length_error("CUDA pair launch exceeds grid size");
+                                                                                                                       ^
+
+D:\CNC1\native\cuda\resident_stock.cu(308): error: identifier "candidates" is undefined
+      const auto word_count = candidates.size() * device.words;
+                              ^
+
+D:\CNC1\native\cuda\resident_stock.cu(308): error: identifier "device" is undefined
+      const auto word_count = candidates.size() * device.words;
+                                                  ^
+
+D:\CNC1\native\cuda\resident_stock.cu(311): error: this declaration has no storage class or type specifier
+      device.poses.reserve(kernel_poses.size());
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(311): error: expected a ";"
+      device.poses.reserve(kernel_poses.size());
+            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(312): error: this declaration has no storage class or type specifier
+      device.pairs.reserve(pairs.size());
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(312): error: variable "device" has already been defined (previous definition at line 311)
+      device.pairs.reserve(pairs.size());
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(312): error: expected a ";"
+      device.pairs.reserve(pairs.size());
+            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(313): error: this declaration has no storage class or type specifier
+      device.candidates.reserve(candidates.size());
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(313): error: variable "device" has already been defined (previous definition at line 311)
+      device.candidates.reserve(candidates.size());
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(313): error: expected a ";"
+      device.candidates.reserve(candidates.size());
+            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(314): error: this declaration has no storage class or type specifier
+      device.staged.reserve(word_count);
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(314): error: variable "device" has already been defined (previous definition at line 311)
+      device.staged.reserve(word_count);
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(314): error: expected a ";"
+      device.staged.reserve(word_count);
+            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(315): error: this declaration has no storage class or type specifier
+      device.compacted.reserve(candidates.size() * stride);
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(315): error: variable "device" has already been defined (previous definition at line 311)
+      device.compacted.reserve(candidates.size() * stride);
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(315): error: expected a ";"
+      device.compacted.reserve(candidates.size() * stride);
+            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(316): error: identifier "Counters" is undefined
+      Counters counters{};
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(317): error: expected a declaration
+      try {
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(338): warning #12-D: parsing restarts here after previous syntax error
+      if (counters.rows > candidates.size()) throw std::runtime_error("CUDA compacted row count is invalid");
+                                                                                                            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(339): error: identifier "Words" is undefined
+      Words compacted(static_cast<std::size_t>(counters.rows) * stride);
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(340): error: expected a declaration
+      if (!compacted.empty()) {
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(351): warning #12-D: parsing restarts here after previous syntax error
+      std::iota(rows.begin(), rows.end(), std::size_t{0});
+                                                         ^
+
+D:\CNC1\native\cuda\resident_stock.cu(352): error: this declaration has no storage class or type specifier
+      std::ranges::sort(rows, {}, [&](std::size_t row) { return compacted[row * stride]; });
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(352): error: variable "std::ranges::sort" has already been defined (previous definition at line 8630 of D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\algorithm)
+      std::ranges::sort(rows, {}, [&](std::size_t row) { return compacted[row * stride]; });
+                   ^
+
+D:\CNC1\native\cuda\resident_stock.cu(352): error: identifier "rows" is undefined
+      std::ranges::sort(rows, {}, [&](std::size_t row) { return compacted[row * stride]; });
+                        ^
+
+D:\CNC1\native\cuda\resident_stock.cu(352): error: too many initializer values
+      std::ranges::sort(rows, {}, [&](std::size_t row) { return compacted[row * stride]; });
+                              ^
+
+D:\CNC1\native\cuda\resident_stock.cu(353): error: identifier "Words" is undefined
+      Words records;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(354): error: this declaration has no storage class or type specifier
+      records.reserve(static_cast<std::size_t>(counters.rows) * (device.words + 3));
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(354): error: variable "records" has already been defined (previous definition at line 353)
+      records.reserve(static_cast<std::size_t>(counters.rows) * (device.words + 3));
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(354): error: expected a ";"
+      records.reserve(static_cast<std::size_t>(counters.rows) * (device.words + 3));
+             ^
+
+D:\CNC1\native\cuda\resident_stock.cu(355): error: expected a declaration
+      for (const auto row : rows) {
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(362): warning #12-D: parsing restarts here after previous syntax error
+      device.pending_chunks = counters.rows == 0 ? 0 : static_cast<unsigned>(candidates.size());
+                                                                                               ^
+
+D:\CNC1\native\cuda\resident_stock.cu(363): error: this declaration has no storage class or type specifier
+      device.pending = true;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(363): error: variable "device" has already been defined (previous definition at line 311)
+      device.pending = true;
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(363): error: expected a ";"
+      device.pending = true;
+            ^
+
+D:\CNC1\native\cuda\resident_stock.cu(364): error: expected a declaration
+      return {std::move(records), counters.removed};
+      ^
+
+D:\CNC1\native\cuda\resident_stock.cu(365): error: expected a declaration
+  }
+  ^
+
+
+
+84 errors detected in the compilation of "D:/CNC1/native/cuda/resident_stock.cu".
+
+resident_stock.cu
+
+[4/7] Building CXX object CMakeFiles\bo_stock_test.dir\tests\stock_test.cpp.obj
+ninja: build stopped: subcommand failed.
+EXIT 4

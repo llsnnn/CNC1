@@ -1,0 +1,654 @@
+{
+  "date": "2026-11-23T11:39:23.651Z",
+  "executor": "Codex",
+  "url": "http://127.0.0.1:8914/",
+  "sourceLine": 953,
+  "block": "G0 X51.200000 Y56.020000 Z1.200000 A90.000000 C0.000000",
+  "workspaceSha256": "8c0e2ddfcf307e8b15305e7a74d090e990f23a1c379278a923390e12873f0b80",
+  "prefixSha256": "213612e7b9c5caaa59c5bb2f8a8c2b75a2ab48e28fd5efc4b931367e835601ad",
+  "sourceLines": 560117,
+  "scope": "原工作区前 953 行，末尾追加 M30 仅封闭独立样例。各档全尺寸毛坯、原刀表、相同装夹和机床状态。仅验证仿真几何。",
+  "backend": "CPU 去料与碰撞；Edge 无头模式，软件 WebGL；耗时为本次单次实测。",
+  "runs": [
+    {
+      "resolution": 2,
+      "loaded": {
+        "loaded": true,
+        "restored": false,
+        "persisted": true,
+        "modelId": "dmg75-sinumerik-5x",
+        "modelError": "",
+        "issue": null,
+        "ready": true,
+        "resolution": 2,
+        "stock": [
+          220,
+          200,
+          190
+        ],
+        "voxels": 1045000
+      },
+      "loadWallMs": 2906,
+      "replay": {
+        "frames": 172,
+        "wallMs": 1805.7999999970198,
+        "timings": {
+          "calls": 934,
+          "sampledPoses": 8284,
+          "sweepMs": 485.19999999552965,
+          "longestMs": 26.5,
+          "lastMs": 22.80000000447035
+        },
+        "alarm": "第 953 行体素碰撞筛查发现刀具shank与剩余毛坯的接触候选（2 mm 分辨率），工件坐标 49.00, 99.00, -3.00 mm",
+        "collision": {
+          "sourceLine": 953,
+          "segmentIndex": 932,
+          "status": "collision",
+          "method": "sampled-pose-sweep",
+          "target": "stock",
+          "fraction": 0.9786223277909739,
+          "sampleIndex": 412,
+          "sampleCount": 421,
+          "voxelResolutionMm": 2,
+          "contact": {
+            "component": "shank",
+            "voxel": [
+              79,
+              99,
+              93
+            ],
+            "positionMm": [
+              49,
+              99,
+              -3
+            ],
+            "axialMm": 34.13007125890742,
+            "radialMm": 3.2963541116022665,
+            "componentRadiusMm": 2.7,
+            "componentAxialRangeMm": [
+              35,
+              87.61904761904762
+            ],
+            "centerToComponentDistanceMm": 1.0547105010399052,
+            "voxelSupportMm": 1.5470985482053004,
+            "clearanceAfterVoxelBoundMm": -0.4923880471653952
+          },
+          "reason": null
+        },
+        "material": {
+          "shape": "box",
+          "sweepOnly": false,
+          "voxelMode": true,
+          "voxelResolutionMm": 2,
+          "voxelChunkSize": 16,
+          "stockFitsPath": true,
+          "removedVoxels": 68,
+          "removedVolumeMm3": 544,
+          "displayedRemovedVoxels": 68,
+          "displayedRemovedVolumeMm3": 544,
+          "displayedProgress": 0.9978586723768736,
+          "meshPending": 0,
+          "dirtyChunks": 0,
+          "cutSegments": 13,
+          "cutSamples": 52,
+          "materialVoxels": 1044932,
+          "cutProgress": 0.9978586723768736,
+          "targetProgress": 0.9978586723768736,
+          "cutWorkMs": 0,
+          "meshWorkMs": 0,
+          "gpuAvailable": false,
+          "gpuError": null,
+          "gpuDevice": null,
+          "gpuPending": false,
+          "gpuBatches": 0,
+          "gpuMilliseconds": 0,
+          "pendingSegments": 0
+        },
+        "segment": {
+          "from": [
+            0,
+            0,
+            280
+          ],
+          "to": [
+            51.19999999999999,
+            -51.19999999999999,
+            -133.98
+          ],
+          "rotaryFrom": {
+            "A": 90,
+            "B": 0,
+            "C": 0
+          },
+          "rotaryTo": {
+            "A": 90,
+            "B": 0,
+            "C": 0
+          },
+          "workSegment": {
+            "start": [
+              0,
+              470,
+              -49.99999999999997
+            ],
+            "end": [
+              51.2,
+              56.02,
+              1.2
+            ],
+            "stockHeight": 190,
+            "vectorInterpolation": false
+          },
+          "rapid": true
+        },
+        "endpoint": {
+          "status": "collision",
+          "contacts": [
+            {
+              "component": "shank",
+              "voxel": [
+                79,
+                95,
+                94
+              ],
+              "positionMm": [
+                49,
+                91,
+                -1
+              ],
+              "axialMm": 34.980000000000054,
+              "radialMm": 3.1112698372208003,
+              "componentRadiusMm": 2.7,
+              "componentAxialRangeMm": [
+                35,
+                87.61904761904762
+              ],
+              "centerToComponentDistanceMm": 0.41175584878374377,
+              "voxelSupportMm": 1.4611167840594599,
+              "clearanceAfterVoxelBoundMm": -1.049360935275716
+            }
+          ],
+          "witness": [
+            51.2,
+            95,
+            -0.5
+          ],
+          "cellOccupied": true,
+          "axialMm": 38.980000000000054,
+          "radialMm": 1.7000000000000246,
+          "insideShankByMm": 0.9999999999999756
+        },
+        "geometry": {
+          "number": 5,
+          "table": {
+            "name": "倒角刀-D6",
+            "shape": "flat",
+            "radius": 3,
+            "cornerRadius": 0,
+            "ballRadius": 0,
+            "length": 0,
+            "physicalLength": 0,
+            "lengthWear": 0,
+            "radiusWear": 0,
+            "cuttingLength": 35,
+            "cuttingEnabled": false
+          },
+          "components": [
+            {
+              "role": "shank",
+              "lower": 35,
+              "upper": 87.61904761904762,
+              "radius": 2.7
+            },
+            {
+              "role": "holder",
+              "lower": 86.66666666666666,
+              "upper": 94.28571428571428,
+              "radius": 4.5
+            },
+            {
+              "role": "holder",
+              "lower": 94.28571428571428,
+              "upper": 151.42857142857142,
+              "radius": 12.857142857142856
+            },
+            {
+              "role": "holder",
+              "lower": 151.42857142857142,
+              "upper": 159.04761904761904,
+              "radius": 18.57142857142857
+            }
+          ]
+        },
+        "points": 935
+      }
+    },
+    {
+      "resolution": 1,
+      "loaded": {
+        "loaded": true,
+        "restored": false,
+        "persisted": true,
+        "modelId": "dmg75-sinumerik-5x",
+        "modelError": "",
+        "issue": null,
+        "ready": true,
+        "resolution": 1,
+        "stock": [
+          220,
+          200,
+          190
+        ],
+        "voxels": 8360000
+      },
+      "loadWallMs": 953,
+      "replay": {
+        "frames": 172,
+        "wallMs": 9980.20000000298,
+        "timings": {
+          "calls": 934,
+          "sampledPoses": 15287,
+          "sweepMs": 5366.999999992549,
+          "longestMs": 700.6999999955297,
+          "lastMs": 129.60000000149012
+        },
+        "alarm": "第 953 行体素碰撞筛查发现刀具shank与剩余毛坯的接触候选（1 mm 分辨率），工件坐标 48.50, 99.50, -2.50 mm",
+        "collision": {
+          "sourceLine": 953,
+          "segmentIndex": 932,
+          "status": "collision",
+          "method": "sampled-pose-sweep",
+          "target": "stock",
+          "fraction": 0.9785969084423306,
+          "sampleIndex": 823,
+          "sampleCount": 841,
+          "voxelResolutionMm": 1,
+          "contact": {
+            "component": "shank",
+            "voxel": [
+              158,
+              199,
+              187
+            ],
+            "positionMm": [
+              48.5,
+              99.5,
+              -2.5
+            ],
+            "axialMm": 34.61954815695611,
+            "radialMm": 3.058593307809259,
+            "componentRadiusMm": 2.7,
+            "componentAxialRangeMm": [
+              35,
+              87.61904761904762
+            ],
+            "centerToComponentDistanceMm": 0.5228123614463234,
+            "voxelSupportMm": 0.8357118282535072,
+            "clearanceAfterVoxelBoundMm": -0.31289946680718383
+          },
+          "reason": null
+        },
+        "material": {
+          "shape": "box",
+          "sweepOnly": false,
+          "voxelMode": true,
+          "voxelResolutionMm": 1,
+          "voxelChunkSize": 16,
+          "stockFitsPath": true,
+          "removedVoxels": 469,
+          "removedVolumeMm3": 469,
+          "displayedRemovedVoxels": 469,
+          "displayedRemovedVolumeMm3": 469,
+          "displayedProgress": 0.9978586723768736,
+          "meshPending": 0,
+          "dirtyChunks": 0,
+          "cutSegments": 13,
+          "cutSamples": 90,
+          "materialVoxels": 8359531,
+          "cutProgress": 0.9978586723768736,
+          "targetProgress": 0.9978586723768736,
+          "cutWorkMs": 0,
+          "meshWorkMs": 0,
+          "gpuAvailable": false,
+          "gpuError": null,
+          "gpuDevice": null,
+          "gpuPending": false,
+          "gpuBatches": 0,
+          "gpuMilliseconds": 0,
+          "pendingSegments": 0
+        },
+        "segment": {
+          "from": [
+            0,
+            0,
+            280
+          ],
+          "to": [
+            51.19999999999999,
+            -51.19999999999999,
+            -133.98
+          ],
+          "rotaryFrom": {
+            "A": 90,
+            "B": 0,
+            "C": 0
+          },
+          "rotaryTo": {
+            "A": 90,
+            "B": 0,
+            "C": 0
+          },
+          "workSegment": {
+            "start": [
+              0,
+              470,
+              -49.99999999999997
+            ],
+            "end": [
+              51.2,
+              56.02,
+              1.2
+            ],
+            "stockHeight": 190,
+            "vectorInterpolation": false
+          },
+          "rapid": true
+        },
+        "endpoint": {
+          "status": "collision",
+          "contacts": [
+            {
+              "component": "shank",
+              "voxel": [
+                159,
+                190,
+                188
+              ],
+              "positionMm": [
+                49.5,
+                90.5,
+                -1.5
+              ],
+              "axialMm": 34.48000000000005,
+              "radialMm": 3.1906112267087767,
+              "componentRadiusMm": 2.7,
+              "componentAxialRangeMm": [
+                35,
+                87.61904761904762
+              ],
+              "centerToComponentDistanceMm": 0.7149121454924667,
+              "voxelSupportMm": 0.836868915397156,
+              "clearanceAfterVoxelBoundMm": -0.12195676990468929
+            }
+          ],
+          "witness": [
+            51.2,
+            95,
+            -0.5
+          ],
+          "cellOccupied": true,
+          "axialMm": 38.980000000000054,
+          "radialMm": 1.7000000000000244,
+          "insideShankByMm": 0.9999999999999758
+        },
+        "geometry": {
+          "number": 5,
+          "table": {
+            "name": "倒角刀-D6",
+            "shape": "flat",
+            "radius": 3,
+            "cornerRadius": 0,
+            "ballRadius": 0,
+            "length": 0,
+            "physicalLength": 0,
+            "lengthWear": 0,
+            "radiusWear": 0,
+            "cuttingLength": 35,
+            "cuttingEnabled": false
+          },
+          "components": [
+            {
+              "role": "shank",
+              "lower": 35,
+              "upper": 87.61904761904762,
+              "radius": 2.7
+            },
+            {
+              "role": "holder",
+              "lower": 86.66666666666666,
+              "upper": 94.28571428571428,
+              "radius": 4.5
+            },
+            {
+              "role": "holder",
+              "lower": 94.28571428571428,
+              "upper": 151.42857142857142,
+              "radius": 12.857142857142856
+            },
+            {
+              "role": "holder",
+              "lower": 151.42857142857142,
+              "upper": 159.04761904761904,
+              "radius": 18.57142857142857
+            }
+          ]
+        },
+        "points": 935
+      }
+    },
+    {
+      "resolution": 0.5,
+      "loaded": {
+        "loaded": true,
+        "restored": false,
+        "persisted": true,
+        "modelId": "dmg75-sinumerik-5x",
+        "modelError": "",
+        "issue": null,
+        "ready": true,
+        "resolution": 0.5,
+        "stock": [
+          220,
+          200,
+          190
+        ],
+        "voxels": 66880000
+      },
+      "loadWallMs": 3493,
+      "replay": {
+        "frames": 172,
+        "wallMs": 4256.30000000447,
+        "timings": {
+          "calls": 934,
+          "sampledPoses": 29064,
+          "sweepMs": 1165.8000000044703,
+          "longestMs": 89.20000000298023,
+          "lastMs": 89.20000000298023
+        },
+        "alarm": "第 953 行体素碰撞筛查发现刀具shank与剩余毛坯的接触候选（0.5 mm 分辨率），工件坐标 49.25, 99.75, -2.75 mm",
+        "collision": {
+          "sourceLine": 953,
+          "segmentIndex": 932,
+          "status": "collision",
+          "method": "sampled-pose-sweep",
+          "target": "stock",
+          "fraction": 0.9785969084423306,
+          "sampleIndex": 1646,
+          "sampleCount": 1682,
+          "voxelResolutionMm": 0.5,
+          "contact": {
+            "component": "shank",
+            "voxel": [
+              318,
+              399,
+              374
+            ],
+            "positionMm": [
+              49.25,
+              99.75,
+              -2.75
+            ],
+            "axialMm": 34.869548156956114,
+            "radialMm": 2.9792333427122126,
+            "componentRadiusMm": 2.7,
+            "componentAxialRangeMm": [
+              35,
+              87.61904761904762
+            ],
+            "centerToComponentDistanceMm": 0.3082027628620201,
+            "voxelSupportMm": 0.3877482301458086,
+            "clearanceAfterVoxelBoundMm": -0.07954546728378853
+          },
+          "reason": null
+        },
+        "material": {
+          "shape": "box",
+          "sweepOnly": false,
+          "voxelMode": true,
+          "voxelResolutionMm": 0.5,
+          "voxelChunkSize": 16,
+          "stockFitsPath": true,
+          "removedVoxels": 3534,
+          "removedVolumeMm3": 441.75,
+          "displayedRemovedVoxels": 3534,
+          "displayedRemovedVolumeMm3": 441.75,
+          "displayedProgress": 0.9978586723768736,
+          "meshPending": 0,
+          "dirtyChunks": 0,
+          "cutSegments": 13,
+          "cutSamples": 158,
+          "materialVoxels": 66876466,
+          "cutProgress": 0.9978586723768736,
+          "targetProgress": 0.9978586723768736,
+          "cutWorkMs": 0,
+          "meshWorkMs": 0,
+          "gpuAvailable": false,
+          "gpuError": null,
+          "gpuDevice": null,
+          "gpuPending": false,
+          "gpuBatches": 0,
+          "gpuMilliseconds": 0,
+          "pendingSegments": 0
+        },
+        "segment": {
+          "from": [
+            0,
+            0,
+            280
+          ],
+          "to": [
+            51.19999999999999,
+            -51.19999999999999,
+            -133.98
+          ],
+          "rotaryFrom": {
+            "A": 90,
+            "B": 0,
+            "C": 0
+          },
+          "rotaryTo": {
+            "A": 90,
+            "B": 0,
+            "C": 0
+          },
+          "workSegment": {
+            "start": [
+              0,
+              470,
+              -49.99999999999997
+            ],
+            "end": [
+              51.2,
+              56.02,
+              1.2
+            ],
+            "stockHeight": 190,
+            "vectorInterpolation": false
+          },
+          "rapid": true
+        },
+        "endpoint": {
+          "status": "collision",
+          "contacts": [
+            {
+              "component": "shank",
+              "voxel": [
+                321,
+                382,
+                376
+              ],
+              "positionMm": [
+                50.75,
+                91.25,
+                -1.75
+              ],
+              "axialMm": 35.23000000000005,
+              "radialMm": 2.9841246622753492,
+              "componentRadiusMm": 2.7,
+              "componentAxialRangeMm": [
+                35,
+                87.61904761904762
+              ],
+              "centerToComponentDistanceMm": 0.28412466227534905,
+              "voxelSupportMm": 0.28484064715710805,
+              "clearanceAfterVoxelBoundMm": -0.000715984881759002
+            }
+          ],
+          "witness": [
+            51.2,
+            95,
+            -0.5
+          ],
+          "cellOccupied": true,
+          "axialMm": 38.980000000000054,
+          "radialMm": 1.7000000000000202,
+          "insideShankByMm": 0.99999999999998
+        },
+        "geometry": {
+          "number": 5,
+          "table": {
+            "name": "倒角刀-D6",
+            "shape": "flat",
+            "radius": 3,
+            "cornerRadius": 0,
+            "ballRadius": 0,
+            "length": 0,
+            "physicalLength": 0,
+            "lengthWear": 0,
+            "radiusWear": 0,
+            "cuttingLength": 35,
+            "cuttingEnabled": false
+          },
+          "components": [
+            {
+              "role": "shank",
+              "lower": 35,
+              "upper": 87.61904761904762,
+              "radius": 2.7
+            },
+            {
+              "role": "holder",
+              "lower": 86.66666666666666,
+              "upper": 94.28571428571428,
+              "radius": 4.5
+            },
+            {
+              "role": "holder",
+              "lower": 94.28571428571428,
+              "upper": 151.42857142857142,
+              "radius": 12.857142857142856
+            },
+            {
+              "role": "holder",
+              "lower": 151.42857142857142,
+              "upper": 159.04761904761904,
+              "radius": 18.57142857142857
+            }
+          ]
+        },
+        "points": 935
+      }
+    }
+  ],
+  "passed": true
+}

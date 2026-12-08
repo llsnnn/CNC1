@@ -1,0 +1,786 @@
+
+D:\CNC1>setlocal
+
+D:\CNC1>call "D:\VisualStudio\VC\Auxiliary\Build\vcvarsall.bat" x64 
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.15
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+Preset CMake variables:
+
+  BO_BUILD_PYTHON:BOOL="TRUE"
+  BUILD_TESTING:BOOL="TRUE"
+  CMAKE_BUILD_TYPE="Release"
+  CMAKE_EXPORT_COMPILE_COMMANDS:BOOL="TRUE"
+  pybind11_DIR="D:/CNC1/native/../.codex/native-hpc/deps/pybind11/pybind11/share/cmake/pybind11"
+
+Preset environment variables:
+
+  VSLANG="1033"
+
+-- The CXX compiler identification is MSVC 19.44.35217.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: D:/VisualStudio/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Python: E:/Python3/python.exe (found suitable version "3.10.11", minimum required is "3.10") found components: Interpreter Development.Module
+-- Performing Test HAS_MSVC_GL_LTCG
+-- Performing Test HAS_MSVC_GL_LTCG - Success
+-- Found pybind11: D:/CNC1/.codex/native-hpc/deps/pybind11/pybind11/include (found version "2.13.6")
+-- Configuring done (4.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/CNC1/.codex/native-hpc/build/python-release
+[1/8] Building CXX object CMakeFiles\bo_stock.dir\src\stock.cpp.obj
+注意: 包含文件:  D:\CNC1\native\include\bo/stock.hpp
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\array
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\yvals_core.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\sal.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\concurrencysal.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vadefs.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xkeycheck.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xutility
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\yvals.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\crtdbg.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_new_debug.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_new.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\crtdefs.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\use_ansi.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_iter_core.hpp
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\utility
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\initializer_list
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstddef
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stddef.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xtr1common
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\type_traits
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstdint
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\stdint.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstring
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\string.h
+注意: 包含文件:          C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_memory.h
+注意: 包含文件:           C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_memcpy_s.h
+注意: 包含文件:            C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\errno.h
+注意: 包含文件:            D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_string.h
+注意: 包含文件:          C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstring.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\compare
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\concepts
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\climits
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\limits.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstdlib
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\math.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_math.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stdlib.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_malloc.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_search.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstdlib.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cwchar
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstdio
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stdio.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstdio.h
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_stdio_config.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\wchar.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wconio.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wctype.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wdirect.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wio.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_share.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wprocess.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wtime.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\sys/stat.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\sys/types.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\intrin.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\intrin0.inl.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\setjmp.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\immintrin.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\wmmintrin.h
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\nmmintrin.h
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\smmintrin.h
+注意: 包含文件:            D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\tmmintrin.h
+注意: 包含文件:             D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\pmmintrin.h
+注意: 包含文件:              D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\emmintrin.h
+注意: 包含文件:               D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xmmintrin.h
+注意: 包含文件:                D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\mmintrin.h
+注意: 包含文件:                C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\malloc.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\zmmintrin.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ammintrin.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\memory
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\exception
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_exception.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\eh.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_terminate.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\iosfwd
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\typeinfo
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_typeinfo.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xmemory
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\limits
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cfloat
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\float.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\intrin0.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\new
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xatomic.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\tuple
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\atomic
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xatomic_wait.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xthreads.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_threads_core.hpp
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xtimec.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ctime
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\time.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\span
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\string
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xstring
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_sanitizer_annotate_container.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_string_view.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xpolymorphic_allocator.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cctype
+注意: 包含文件:     C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\ctype.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vector
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_bit_utils.hpp
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\algorithm
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_heap_algorithms.hpp
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_minmax.hpp
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\bit
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cmath
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\map
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xtree
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xnode_handle.h
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\mutex
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_chrono.hpp
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ratio
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\system_error
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_system_error_abi.hpp
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cerrno
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\stdexcept
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xcall_once.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xerrc.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\thread
+注意: 包含文件:    C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\process.h
+注意: 包含文件:     C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_startup.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\math.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_startup.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\stop_token
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\optional
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xsmf_control.h
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\set
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\sstream
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\istream
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ios
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocnum
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\iterator
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\streambuf
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xiosbase
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\share.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocale
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xfacet
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocinfo
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_xlocinfo_types.hpp
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\clocale
+注意: 包含文件:            C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\locale.h
+[2/8] Linking CXX static library bo_stock.lib
+[3/8] Building CXX object CMakeFiles\bo_replay.dir\cli\replay.cpp.obj
+注意: 包含文件:  D:\CNC1\native\include\bo/stock.hpp
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\array
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\yvals_core.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\sal.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\concurrencysal.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vadefs.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xkeycheck.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xutility
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\yvals.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\crtdbg.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_new_debug.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_new.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\crtdefs.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\use_ansi.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_iter_core.hpp
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\utility
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\initializer_list
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstddef
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stddef.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xtr1common
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\type_traits
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstdint
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\stdint.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstring
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\string.h
+注意: 包含文件:          C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_memory.h
+注意: 包含文件:           C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_memcpy_s.h
+注意: 包含文件:            C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\errno.h
+注意: 包含文件:            D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_string.h
+注意: 包含文件:          C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstring.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\compare
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\concepts
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\climits
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\limits.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstdlib
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\math.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_math.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stdlib.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_malloc.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_search.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstdlib.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cwchar
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstdio
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stdio.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstdio.h
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_stdio_config.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\wchar.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wconio.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wctype.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wdirect.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wio.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_share.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wprocess.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wtime.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\sys/stat.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\sys/types.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\intrin.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\intrin0.inl.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\setjmp.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\immintrin.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\wmmintrin.h
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\nmmintrin.h
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\smmintrin.h
+注意: 包含文件:            D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\tmmintrin.h
+注意: 包含文件:             D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\pmmintrin.h
+注意: 包含文件:              D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\emmintrin.h
+注意: 包含文件:               D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xmmintrin.h
+注意: 包含文件:                D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\mmintrin.h
+注意: 包含文件:                C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\malloc.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\zmmintrin.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ammintrin.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\memory
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\exception
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_exception.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\eh.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_terminate.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\iosfwd
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\typeinfo
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_typeinfo.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xmemory
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\limits
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cfloat
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\float.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\intrin0.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\new
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xatomic.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\tuple
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\atomic
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xatomic_wait.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xthreads.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_threads_core.hpp
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xtimec.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ctime
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\time.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\span
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\string
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xstring
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_sanitizer_annotate_container.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_string_view.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xpolymorphic_allocator.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cctype
+注意: 包含文件:     C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\ctype.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vector
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_bit_utils.hpp
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\algorithm
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_heap_algorithms.hpp
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_minmax.hpp
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\chrono
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_chrono.hpp
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ratio
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\system_error
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_system_error_abi.hpp
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cerrno
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\stdexcept
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xcall_once.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xerrc.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xfilesystem_abi.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_tzdb.hpp
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cmath
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\format
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_format_ucd_tables.hpp
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_formatter.hpp
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_print.hpp
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_ranges_tuple_formatter.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\bit
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\iterator
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocale
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xfacet
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocinfo
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_xlocinfo_types.hpp
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\clocale
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\locale.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\charconv
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xbit_ops.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xcharconv.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xcharconv_ryu.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xcharconv_ryu_tables.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xcharconv_tables.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\locale
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocbuf
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\streambuf
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xiosbase
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\share.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocmes
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocmon
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocnum
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xloctime
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\forward_list
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\iomanip
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\istream
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ios
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\optional
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xsmf_control.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\sstream
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\filesystem
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\fstream
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_filebuf.hpp
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\iostream
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ostream
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\map
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xtree
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xnode_handle.h
+[4/8] Building CXX object CMakeFiles\bo_stock_test.dir\tests\stock_test.cpp.obj
+注意: 包含文件:  D:\CNC1\native\include\bo/stock.hpp
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\array
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\yvals_core.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\sal.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\concurrencysal.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vadefs.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xkeycheck.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xutility
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\yvals.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\crtdbg.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_new_debug.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_new.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\crtdefs.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\use_ansi.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_iter_core.hpp
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\utility
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\initializer_list
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstddef
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stddef.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xtr1common
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\type_traits
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstdint
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\stdint.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstring
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\string.h
+注意: 包含文件:          C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_memory.h
+注意: 包含文件:           C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_memcpy_s.h
+注意: 包含文件:            C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\errno.h
+注意: 包含文件:            D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_string.h
+注意: 包含文件:          C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstring.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\compare
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\concepts
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\climits
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\limits.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstdlib
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\math.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_math.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stdlib.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_malloc.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_search.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstdlib.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cwchar
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstdio
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stdio.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstdio.h
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_stdio_config.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\wchar.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wconio.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wctype.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wdirect.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wio.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_share.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wprocess.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wtime.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\sys/stat.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\sys/types.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\intrin.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\intrin0.inl.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\setjmp.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\immintrin.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\wmmintrin.h
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\nmmintrin.h
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\smmintrin.h
+注意: 包含文件:            D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\tmmintrin.h
+注意: 包含文件:             D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\pmmintrin.h
+注意: 包含文件:              D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\emmintrin.h
+注意: 包含文件:               D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xmmintrin.h
+注意: 包含文件:                D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\mmintrin.h
+注意: 包含文件:                C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\malloc.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\zmmintrin.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ammintrin.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\memory
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\exception
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_exception.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\eh.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_terminate.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\iosfwd
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\typeinfo
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_typeinfo.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xmemory
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\limits
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cfloat
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\float.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\intrin0.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\new
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xatomic.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\tuple
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\atomic
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xatomic_wait.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xthreads.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_threads_core.hpp
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xtimec.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ctime
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\time.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\span
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\string
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xstring
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_sanitizer_annotate_container.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_string_view.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xpolymorphic_allocator.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cctype
+注意: 包含文件:     C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\ctype.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vector
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_bit_utils.hpp
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\algorithm
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_heap_algorithms.hpp
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_minmax.hpp
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\bit
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\iostream
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\istream
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ios
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocnum
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cmath
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\iterator
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\streambuf
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xiosbase
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\share.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\system_error
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_system_error_abi.hpp
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cerrno
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\stdexcept
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xcall_once.h
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xerrc.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocale
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xfacet
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocinfo
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_xlocinfo_types.hpp
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\clocale
+注意: 包含文件:            C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\locale.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ostream
+注意: 包含文件:  D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\string_view
+[5/8] Linking CXX executable bo_replay.exe
+[6/8] Linking CXX executable bo_stock_test.exe
+[7/8] Building CXX object CMakeFiles\bo_native_hpc.dir\bindings\pybind.cpp.obj
+注意: 包含文件:  D:\CNC1\native\include\bo/stock.hpp
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\array
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\yvals_core.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\sal.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\concurrencysal.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vadefs.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xkeycheck.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xutility
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\yvals.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\crtdbg.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_new_debug.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_new.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\crtdefs.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\use_ansi.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_iter_core.hpp
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\utility
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\initializer_list
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstddef
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stddef.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xtr1common
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\type_traits
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstdint
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\stdint.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstring
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\string.h
+注意: 包含文件:          C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_memory.h
+注意: 包含文件:           C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_memcpy_s.h
+注意: 包含文件:            C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\errno.h
+注意: 包含文件:            D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_string.h
+注意: 包含文件:          C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstring.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\compare
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\concepts
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\climits
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\limits.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstdlib
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\math.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_math.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stdlib.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_malloc.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_search.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstdlib.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cwchar
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cstdio
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\stdio.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wstdio.h
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_stdio_config.h
+注意: 包含文件:      C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\wchar.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wconio.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wctype.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wdirect.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wio.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_share.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wprocess.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_wtime.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\sys/stat.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\sys/types.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\intrin.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\intrin0.inl.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\setjmp.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\immintrin.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\wmmintrin.h
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\nmmintrin.h
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\smmintrin.h
+注意: 包含文件:            D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\tmmintrin.h
+注意: 包含文件:             D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\pmmintrin.h
+注意: 包含文件:              D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\emmintrin.h
+注意: 包含文件:               D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xmmintrin.h
+注意: 包含文件:                D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\mmintrin.h
+注意: 包含文件:                C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\malloc.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\zmmintrin.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ammintrin.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\memory
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\exception
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_exception.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\eh.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_terminate.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\iosfwd
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\typeinfo
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_typeinfo.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xmemory
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\limits
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cfloat
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\float.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\intrin0.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\new
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xatomic.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\tuple
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\atomic
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xatomic_wait.h
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xthreads.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_threads_core.hpp
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xtimec.h
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ctime
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\time.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\span
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\string
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xstring
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_sanitizer_annotate_container.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_string_view.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xpolymorphic_allocator.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cctype
+注意: 包含文件:     C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\ctype.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vector
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_bit_utils.hpp
+注意: 包含文件:  D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11/pybind11.h
+注意: 包含文件:   D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\detail/class.h
+注意: 包含文件:    D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11/attr.h
+注意: 包含文件:     D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\detail/common.h
+注意: 包含文件:      E:\Python3\include\Python.h
+注意: 包含文件:       E:\Python3\include\patchlevel.h
+注意: 包含文件:       E:\Python3\include\pyconfig.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\io.h
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_io.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared\basetsd.h
+注意: 包含文件:       E:\Python3\include\pymacconfig.h
+注意: 包含文件:       C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\assert.h
+注意: 包含文件:       E:\Python3\include\pyport.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\inttypes.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\math.h
+注意: 包含文件:        E:\Python3\include\exports.h
+注意: 包含文件:       E:\Python3\include\pymacro.h
+注意: 包含文件:       E:\Python3\include\pymath.h
+注意: 包含文件:       E:\Python3\include\pymem.h
+注意: 包含文件:        E:\Python3\include\cpython/pymem.h
+注意: 包含文件:       E:\Python3\include\object.h
+注意: 包含文件:        E:\Python3\include\cpython/object.h
+注意: 包含文件:       E:\Python3\include\objimpl.h
+注意: 包含文件:        E:\Python3\include\cpython/objimpl.h
+注意: 包含文件:       E:\Python3\include\typeslots.h
+注意: 包含文件:       E:\Python3\include\pyhash.h
+注意: 包含文件:       E:\Python3\include\cpython/pydebug.h
+注意: 包含文件:       E:\Python3\include\bytearrayobject.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\stdarg.h
+注意: 包含文件:        E:\Python3\include\cpython/bytearrayobject.h
+注意: 包含文件:       E:\Python3\include\bytesobject.h
+注意: 包含文件:        E:\Python3\include\cpython/bytesobject.h
+注意: 包含文件:       E:\Python3\include\unicodeobject.h
+注意: 包含文件:        E:\Python3\include\cpython/unicodeobject.h
+注意: 包含文件:       E:\Python3\include\longobject.h
+注意: 包含文件:       E:\Python3\include\longintrepr.h
+注意: 包含文件:       E:\Python3\include\boolobject.h
+注意: 包含文件:       E:\Python3\include\floatobject.h
+注意: 包含文件:       E:\Python3\include\complexobject.h
+注意: 包含文件:       E:\Python3\include\rangeobject.h
+注意: 包含文件:       E:\Python3\include\memoryobject.h
+注意: 包含文件:       E:\Python3\include\tupleobject.h
+注意: 包含文件:        E:\Python3\include\cpython/tupleobject.h
+注意: 包含文件:       E:\Python3\include\listobject.h
+注意: 包含文件:        E:\Python3\include\cpython/listobject.h
+注意: 包含文件:       E:\Python3\include\dictobject.h
+注意: 包含文件:        E:\Python3\include\cpython/dictobject.h
+注意: 包含文件:       E:\Python3\include\cpython/odictobject.h
+注意: 包含文件:       E:\Python3\include\enumobject.h
+注意: 包含文件:       E:\Python3\include\setobject.h
+注意: 包含文件:       E:\Python3\include\methodobject.h
+注意: 包含文件:        E:\Python3\include\cpython/methodobject.h
+注意: 包含文件:       E:\Python3\include\moduleobject.h
+注意: 包含文件:       E:\Python3\include\funcobject.h
+注意: 包含文件:       E:\Python3\include\classobject.h
+注意: 包含文件:       E:\Python3\include\fileobject.h
+注意: 包含文件:        E:\Python3\include\cpython/fileobject.h
+注意: 包含文件:       E:\Python3\include\pycapsule.h
+注意: 包含文件:       E:\Python3\include\code.h
+注意: 包含文件:        E:\Python3\include\cpython/code.h
+注意: 包含文件:       E:\Python3\include\pyframe.h
+注意: 包含文件:       E:\Python3\include\traceback.h
+注意: 包含文件:        E:\Python3\include\cpython/traceback.h
+注意: 包含文件:       E:\Python3\include\sliceobject.h
+注意: 包含文件:       E:\Python3\include\cellobject.h
+注意: 包含文件:       E:\Python3\include\iterobject.h
+注意: 包含文件:       E:\Python3\include\cpython/initconfig.h
+注意: 包含文件:       E:\Python3\include\genobject.h
+注意: 包含文件:        E:\Python3\include\pystate.h
+注意: 包含文件:         E:\Python3\include\cpython/pystate.h
+注意: 包含文件:        E:\Python3\include\abstract.h
+注意: 包含文件:         E:\Python3\include\cpython/abstract.h
+注意: 包含文件:       E:\Python3\include\descrobject.h
+注意: 包含文件:       E:\Python3\include\genericaliasobject.h
+注意: 包含文件:       E:\Python3\include\warnings.h
+注意: 包含文件:       E:\Python3\include\weakrefobject.h
+注意: 包含文件:       E:\Python3\include\structseq.h
+注意: 包含文件:       E:\Python3\include\namespaceobject.h
+注意: 包含文件:       E:\Python3\include\cpython/picklebufobject.h
+注意: 包含文件:       E:\Python3\include\cpython/pytime.h
+注意: 包含文件:       E:\Python3\include\codecs.h
+注意: 包含文件:       E:\Python3\include\pyerrors.h
+注意: 包含文件:        E:\Python3\include\cpython/pyerrors.h
+注意: 包含文件:       E:\Python3\include\pythread.h
+注意: 包含文件:       E:\Python3\include\context.h
+注意: 包含文件:       E:\Python3\include\modsupport.h
+注意: 包含文件:       E:\Python3\include\compile.h
+注意: 包含文件:        E:\Python3\include\cpython/compile.h
+注意: 包含文件:       E:\Python3\include\pythonrun.h
+注意: 包含文件:        E:\Python3\include\cpython/pythonrun.h
+注意: 包含文件:       E:\Python3\include\pylifecycle.h
+注意: 包含文件:        E:\Python3\include\cpython/pylifecycle.h
+注意: 包含文件:       E:\Python3\include\ceval.h
+注意: 包含文件:        E:\Python3\include\cpython/ceval.h
+注意: 包含文件:       E:\Python3\include\sysmodule.h
+注意: 包含文件:        E:\Python3\include\cpython/sysmodule.h
+注意: 包含文件:       E:\Python3\include\osmodule.h
+注意: 包含文件:       E:\Python3\include\intrcheck.h
+注意: 包含文件:       E:\Python3\include\import.h
+注意: 包含文件:        E:\Python3\include\cpython/import.h
+注意: 包含文件:       E:\Python3\include\bltinmodule.h
+注意: 包含文件:       E:\Python3\include\eval.h
+注意: 包含文件:       E:\Python3\include\cpython/pyctype.h
+注意: 包含文件:       E:\Python3\include\pystrtod.h
+注意: 包含文件:       E:\Python3\include\pystrcmp.h
+注意: 包含文件:       E:\Python3\include\fileutils.h
+注意: 包含文件:        E:\Python3\include\cpython/fileutils.h
+注意: 包含文件:       E:\Python3\include\cpython/pyfpe.h
+注意: 包含文件:       E:\Python3\include\tracemalloc.h
+注意: 包含文件:      E:\Python3\include\frameobject.h
+注意: 包含文件:       E:\Python3\include\cpython/frameobject.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\forward_list
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\stdexcept
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\typeindex
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\unordered_map
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xhash
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cmath
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\list
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xbit_ops.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xnode_handle.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\unordered_set
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\version
+注意: 包含文件:     D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\cast.h
+注意: 包含文件:      D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\detail/descr.h
+注意: 包含文件:      D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\detail/type_caster_base.h
+注意: 包含文件:       D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11/pytypes.h
+注意: 包含文件:        D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\buffer_info.h
+注意: 包含文件:        C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\assert.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\iterator
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\optional
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xsmf_control.h
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\string_view
+注意: 包含文件:       D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\detail\cpp_conduit.h
+注意: 包含文件:        D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\detail\internals.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\mutex
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_chrono.hpp
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ratio
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\system_error
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_system_error_abi.hpp
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cerrno
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xcall_once.h
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xerrc.h
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\thread
+注意: 包含文件:           C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\process.h
+注意: 包含文件:            C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\corecrt_startup.h
+注意: 包含文件:             C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\math.h
+注意: 包含文件:             D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\vcruntime_startup.h
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\stop_token
+注意: 包含文件:       D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\detail\typeid.h
+注意: 包含文件:       D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\detail\value_and_holder.h
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\functional
+注意: 包含文件:    D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11/options.h
+注意: 包含文件:    D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\detail\exception_translation.h
+注意: 包含文件:   D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\detail/init.h
+注意: 包含文件:   D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\gil.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cassert
+注意: 包含文件:     C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\assert.h
+注意: 包含文件:   D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\gil_safe_call_once.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\cassert
+注意: 包含文件:     C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\assert.h
+注意: 包含文件:   D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11\typing.h
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\algorithm
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_heap_algorithms.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_minmax.hpp
+注意: 包含文件:  D:\CNC1\.codex\native-hpc\deps\pybind11\pybind11\include\pybind11/stl.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\deque
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\map
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xtree
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ostream
+注意: 包含文件:    D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp
+注意: 包含文件:     D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\ios
+注意: 包含文件:      D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocnum
+注意: 包含文件:       D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\streambuf
+注意: 包含文件:        D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xiosbase
+注意: 包含文件:         C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\share.h
+注意: 包含文件:         D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocale
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xfacet
+注意: 包含文件:          D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\xlocinfo
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\__msvc_xlocinfo_types.hpp
+注意: 包含文件:           D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\clocale
+注意: 包含文件:            C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt\locale.h
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\set
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\valarray
+注意: 包含文件:   D:\VisualStudio\VC\Tools\MSVC\14.44.35207\include\variant
+[8/8] Linking CXX shared module bo_native_hpc.cp310-win_amd64.pyd
+Test project D:/CNC1/.codex/native-hpc/build/python-release
+    Start 1: stock_transactions
+1/1 Test #1: stock_transactions ...............   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.02 sec
+EXIT 0

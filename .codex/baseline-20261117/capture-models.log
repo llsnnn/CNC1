@@ -1,0 +1,3 @@
+ReferenceError: page is not defined
+    at signature (D:\CNC1\.codex\baseline-20261117\capture-models.cjs:5:30)
+    at D:\CNC1\.codex\baseline-20261117\capture-models.cjs:17:28

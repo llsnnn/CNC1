@@ -1,0 +1,54 @@
+[
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\app.js",
+    "Hash": "FA99A89340C1C758722152053E70F3A79A4F618FE72E2A094E59776B7576B830"
+  },
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\cad-interference.js",
+    "Hash": "F3FF2E2E5941B1BCFD20CB89879F315B729889F9BC4B5005A69BB28DEBCCEA37"
+  },
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\custom-stock.js",
+    "Hash": "3D257AA03646D0E1D694C16684DDD3AB1F66DF296A160967308103E9B6A5EFFA"
+  },
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\desktop.py",
+    "Hash": "F10610AE7763236E858EE560C5F4911A794D9DC4F8F58AF4015A1C6156A7E48D"
+  },
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\fixture-collision.js",
+    "Hash": "49B9385ACD5E98AEE5F0593CA0157CFA4E73727232572A3F84B49E3FAA51F7DD"
+  },
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\impeller-stock.js",
+    "Hash": "5E77337AE6E44A03BC2B19C487F392C5F5C1C0C16B36038DC519952998BB2708"
+  },
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\nc.js",
+    "Hash": "9059AD832842D7C7CE955874E5E211D3946C789C3B7EE84384EEFF3D9F436D0C"
+  },
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\scene.js",
+    "Hash": "49CF3EE7C5CC98E9FA23E8931671378026CC42CB61957916F4C3C6D7BD26C211"
+  },
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\sinumerik-capabilities.js",
+    "Hash": "3EA5F213AFD82D883334E21A9C61ADCAB00310C99E2FFCD1402EFA00A3A0EA04"
+  },
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\sinumerik-syntax.js",
+    "Hash": "4CB5997A59D5B05CA8A24828579E2293EC29C8431B4784B283D7A446D7110D55"
+  },
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\sinumerik.js",
+    "Hash": "C2F87371A7B62D12194C6DB06F0E69D5970F087FADF18723AD5094AF148878EA"
+  },
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\sparse-voxel.js",
+    "Hash": "6C5DADFCC50E0A0ABD234E1C00C57C5998E54A1684E9CA8BD46A61B896793F10"
+  },
+  {
+    "Path": "D:\\CNC1\\.codex\\resume-stl-baseline\\turn-collision.js",
+    "Hash": "7829D68DC13C8DF746D9E810CD0FE2C42310CCEEAC3FBB37D465620F13224E04"
+  }
+]

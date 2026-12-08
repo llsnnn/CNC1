@@ -1,0 +1,9 @@
+{"capabilities": {"backend": "native-cpu", "schemaVersion": 1, "cpu": true, "cuda": true, "device": "NVIDIA GeForce RTX 3070 Laptop GPU"}}
+{"backend": "native-cpu", "chunkSide": 16, "initialVoxels": 2, "removed": 1, "remaining": 1, "recordBytes": 524, "dirtyChunks": 8, "confirmedVersion": 1, "crossThreadPrepareRestore": true, "status": "passed"}
+{"backend": "native-cuda", "chunkSide": 16, "initialVoxels": 2, "removed": 1, "remaining": 1, "recordBytes": 524, "dirtyChunks": 8, "confirmedVersion": 1, "crossThreadPrepareRestore": true, "status": "passed"}
+{"backend": "native-cpu", "chunkSide": 16, "initialVoxels": 9, "removed": 8, "remaining": 1, "recordBytes": 4192, "dirtyChunks": 8, "confirmedVersion": 1, "crossThreadPrepareRestore": true, "status": "passed"}
+{"backend": "native-cuda", "chunkSide": 16, "initialVoxels": 9, "removed": 8, "remaining": 1, "recordBytes": 4192, "dirtyChunks": 8, "confirmedVersion": 1, "crossThreadPrepareRestore": true, "status": "passed"}
+{"backend": "native-cpu", "chunkSide": 32, "initialVoxels": 2, "removed": 1, "remaining": 1, "recordBytes": 4108, "dirtyChunks": 8, "confirmedVersion": 1, "crossThreadPrepareRestore": true, "status": "passed"}
+{"backend": "native-cuda", "chunkSide": 32, "initialVoxels": 2, "removed": 1, "remaining": 1, "recordBytes": 4108, "dirtyChunks": 8, "confirmedVersion": 1, "crossThreadPrepareRestore": true, "status": "passed"}
+{"backend": "native-cpu", "chunkSide": 32, "initialVoxels": 9, "removed": 8, "remaining": 1, "recordBytes": 32864, "dirtyChunks": 8, "confirmedVersion": 1, "crossThreadPrepareRestore": true, "status": "passed"}
+{"backend": "native-cuda", "chunkSide": 32, "initialVoxels": 9, "removed": 8, "remaining": 1, "recordBytes": 32864, "dirtyChunks": 8, "confirmedVersion": 1, "crossThreadPrepareRestore": true, "status": "passed"}

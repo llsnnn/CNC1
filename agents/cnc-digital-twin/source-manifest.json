@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-07",
+  "author": "Codex",
+  "root": "D:\\CNC1",
+  "status": "源码静态审计快照；不表示本轮运行或物理验证通过",
+  "files": [
+    {
+      "path": "启动界面.cmd",
+      "bytes": 79,
+      "sha256": "e47a75eb35fc173b36d5775d2a4332daeb72f5f547502f4fad2e84a7f5020704"
+    },
+    {
+      "path": "app.js",
+      "bytes": 219145,
+      "sha256": "457e0855117e578adda36d7a4b9a99136322235f5f4d7c178a4d9a9aa87e308f"
+    },
+    {
+      "path": "cad-interference.js",
+      "bytes": 4547,
+      "sha256": "f3ff2e2e5941b1bcfd20cb89879f315b729889f9bc4b5005a69bb28debccea37"
+    },
+    {
+      "path": "custom-stock.js",
+      "bytes": 7110,
+      "sha256": "3d257aa03646d0e1d694c16684ddd3ab1f66df296a160967308103e9b6a5effa"
+    },
+    {
+      "path": "desktop.py",
+      "bytes": 8875,
+      "sha256": "68c93c56ebd6606864344da18057957098cda2a252b720c30daf7a8599e43dea"
+    },
+    {
+      "path": "dmg75-kinematics.js",
+      "bytes": 8755,
+      "sha256": "06491dd0086501327ec585391ecffc5e0b716901f4cb11af1f9104f274ce3491"
+    },
+    {
+      "path": "dmg75-model.js",
+      "bytes": 14077,
+      "sha256": "9da4e03ad64235268b87e6fefc525b4ebfa510e24d3d8458b0ccba52c7c9ba73"
+    },
+    {
+      "path": "fixture-collision.js",
+      "bytes": 6042,
+      "sha256": "a2340a1924ea53c03c2ae38b5ff3a61ecd82d975de9ca28db030596976e7b731"
+    },
+    {
+      "path": "haas-model.js",
+      "bytes": 16161,
+      "sha256": "455007474321118f438465317d5caa387c85a3f139a61f1906ebde66749070f5"
+    },
+    {
+      "path": "impeller-stock.js",
+      "bytes": 3194,
+      "sha256": "66c80cc98b3a429444744c86f345b7d214b44ae67a6ad1266cbfc6dc09b51de4"
+    },
+    {
+      "path": "index.html",
+      "bytes": 12893,
+      "sha256": "44bc4f12445b3a9fc97b2b7b3e05b04f5d74a7e4ee7ef8c26d86621741dfc1ff"
+    },
+    {
+      "path": "kinematics.js",
+      "bytes": 4158,
+      "sha256": "007c56e7a46cd439947a405c7d44de3ad3794a534a384357ed8c78eaea40e3a6"
+    },
+    {
+      "path": "machine-configurations.js",
+      "bytes": 9166,
+      "sha256": "a1634bddd4cf521188a8e4eb1dddeb47a788b9785fd8553661543c6b8e8e6cf3"
+    },
+    {
+      "path": "machine-models.js",
+      "bytes": 13185,
+      "sha256": "235e0ea985f9d753a863efb034e6cb21f06063f24f404904a9c36994da71eda6"
+    },
+    {
+      "path": "mill-cutter.js",
+      "bytes": 4363,
+      "sha256": "74b527f8ae10fae38df9984f1a9fb95cdf010ca25845a4f83ba3ee28b92d8f77"
+    },
+    {
+      "path": "nc-encoding.js",
+      "bytes": 1045,
+      "sha256": "b48e77b3b6a131f334eb9d6a8f96f7b10703c73122fd79589ed8bbdeb9d94207"
+    },
+    {
+      "path": "nc.js",
+      "bytes": 59226,
+      "sha256": "f32173bfa1f33e1e55490c5a0878bb551b2683d2179a2eb0de147846a789557b"
+    },
+    {
+      "path": "operate-data.js",
+      "bytes": 5376,
+      "sha256": "f41b3fded98a18cfa20598bd65ce00d0403868249acb09bafb4e520aa1bdd65f"
+    },
+    {
+      "path": "operate-keys.js",
+      "bytes": 5858,
+      "sha256": "36e80155255e43bf3e3ba9be22e9b54e32bde675b8bc30766f62ef2b19a5b0dc"
+    },
+    {
+      "path": "operate-machine.js",
+      "bytes": 6416,
+      "sha256": "624116945c559fd2914b34021af2846474f032f8ad56a6870a4ad2acf689f3cf"
+    },
+    {
+      "path": "operate-panel.js",
+      "bytes": 30207,
+      "sha256": "d026ea042fe64158093ce19b177143709ce0823a7f510ff85679f13d62128195"
+    },
+    {
+      "path": "operate.css",
+      "bytes": 18832,
+      "sha256": "49b145353383ab45ded63489e500bd9dc986b846332c1148dcc1815f63a45aa6"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 1634,
+      "sha256": "1f6ab072d9a103cc08c75b61c2b608a590a7864cfcdc47378501043ce329db4b"
+    },
+    {
+      "path": "package.json",
+      "bytes": 290,
+      "sha256": "44b9f8437484f4850adb0c3345a2a7f6af69c6943096f20934833d814faff558"
+    },
+    {
+      "path": "program.js",
+      "bytes": 711,
+      "sha256": "2ae4d618e326d04a16069c2be5efe18a1307a4cdef3faa816ce16c3f569e7778"
+    },
+    {
+      "path": "requirements-cuda.txt",
+      "bytes": 106,
+      "sha256": "80344936df846fab1d0d35f9596f5adf46b010b5b080a3eef91616ba91363e56"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 16,
+      "sha256": "385e039f43c455549f3e79039a7b68169284eac3f18a35e0db4fa5ebdec01e44"
+    },
+    {
+      "path": "scene.js",
+      "bytes": 142436,
+      "sha256": "5821e4123be710b4350ebd969b8f19c8e3e638702afffab8119bf534bdff2a32"
+    },
+    {
+      "path": "sinumerik-capabilities.js",
+      "bytes": 6638,
+      "sha256": "2b2f820c0a4616e77905c33246b81acfc0b9503a429b96c39a532a2132ba9c60"
+    },
+    {
+      "path": "sinumerik-cycles.js",
+      "bytes": 10974,
+      "sha256": "27e9fde0444b1c4cc3c876dae907b545a61fdb78133735ffbfd23056d064a4bd"
+    },
+    {
+      "path": "sinumerik-syntax.js",
+      "bytes": 15224,
+      "sha256": "2b0bb96555cf216e1e1ad4911fff8a4d4c3f69133559aa26637569ee1df1bf3b"
+    },
+    {
+      "path": "sinumerik.js",
+      "bytes": 56211,
+      "sha256": "12f672a163469076dec5d4f5b338835029b1f3fc64ad4dae9f74f9e6d301915a"
+    },
+    {
+      "path": "sparse-voxel.js",
+      "bytes": 49319,
+      "sha256": "b1f66909e6d348af61bfd83998b86c6c678fba3b1648706fb99442ee57adc4f1"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 79223,
+      "sha256": "a16e3a2476e21422fb96cd4b5d5149f9d0baf64131b8dabe1ec0a0ae46ffcaec"
+    },
+    {
+      "path": "tool-collision.js",
+      "bytes": 9335,
+      "sha256": "b622ea2a2b7c19740c5ed62ab6b1bc3ae852c3d9ea95715126fbcc60712fa908"
+    },
+    {
+      "path": "turn-collision.js",
+      "bytes": 3019,
+      "sha256": "7829d68dc13c8df746d9e810cd0fe2c42310cceeac3fbb37d465620f13224e04"
+    },
+    {
+      "path": "voxel_gpu.py",
+      "bytes": 5881,
+      "sha256": "3cca4331db1f5c391cc71bf30166afaa5c2df8563ac0ec158fb7ea33a217cf5f"
+    },
+    {
+      "path": "voxel_sweep.cu",
+      "bytes": 2962,
+      "sha256": "34ee7073b6f35c4ad72dde2c3f36b25929df1b7930e7ab36b12208ffb21fc424"
+    },
+    {
+      "path": "voxel-gpu.js",
+      "bytes": 4456,
+      "sha256": "6e33791d4a257dcac102e18394ba0aa0d05e363400a07e0744a797aaa424a7b6"
+    },
+    {
+      "path": "assets/machines/haas/config.json",
+      "bytes": 93574,
+      "sha256": "e3b6e8b118c288c7e0fe95a2f1165f2a2a4e0669c29739ce5af5dfb634232906"
+    },
+    {
+      "path": "assets/machines/haas/kinematics.json",
+      "bytes": 2843,
+      "sha256": "52dcb8081d47b9fa2dc2ca8b5f81868c7c4492937368e0b8c737ed85184240dd"
+    },
+    {
+      "path": "assets/machines/dmg75/assembly.json",
+      "bytes": 52111,
+      "sha256": "ff1f1edd5bf1cfb1ae81e95838ffecc7053ebd998316d049bbf73e8903440038"
+    },
+    {
+      "path": "assets/machines/dmg75/kinematics.json",
+      "bytes": 1981,
+      "sha256": "ca0fcc7db4776b322408f35be04293ae44a329bb28e829fa2ef002b2db5a65d8"
+    }
+  ],
+  "symbols": [
+    {
+      "path": "app.js",
+      "symbol": "compile",
+      "line": 408
+    },
+    {
+      "path": "app.js",
+      "symbol": "sinumerikOptions",
+      "line": 383
+    },
+    {
+      "path": "app.js",
+      "symbol": "applyExecutionState",
+      "line": 498
+    },
+    {
+      "path": "app.js",
+      "symbol": "inspectExecutionSegmentCollision",
+      "line": 552
+    },
+    {
+      "path": "app.js",
+      "symbol": "prepareLongSiemensProgram",
+      "line": 718
+    },
+    {
+      "path": "app.js",
+      "symbol": "updateCoordinates",
+      "line": 1218
+    },
+    {
+      "path": "app.js",
+      "symbol": "animate",
+      "line": 3215
+    },
+    {
+      "path": "app.js",
+      "symbol": "applyFile",
+      "line": 3041
+    },
+    {
+      "path": "app.js",
+      "symbol": "loadSystem",
+      "line": 1885
+    },
+    {
+      "path": "app.js",
+      "symbol": "switchMachineModel",
+      "line": 184
+    },
+    {
+      "path": "app.js",
+      "symbol": "exportWorkspace",
+      "line": 2895
+    },
+    {
+      "path": "app.js",
+      "symbol": "applyWorkspace",
+      "line": 2946
+    },
+    {
+      "path": "app.js",
+      "symbol": "restoreWorkspaceCheckpoint",
+      "line": 2823
+    },
+    {
+      "path": "scene.js",
+      "symbol": "MachineScene",
+      "line": 44
+    },
+    {
+      "path": "scene.js",
+      "symbol": "makeStock",
+      "line": 858
+    },
+    {
+      "path": "scene.js",
+      "symbol": "setPosition",
+      "line": 1694
+    },
+    {
+      "path": "scene.js",
+      "symbol": "setPath",
+      "line": 2514
+    },
+    {
+      "path": "scene.js",
+      "symbol": "voxelSegments",
+      "line": 1945
+    },
+    {
+      "path": "scene.js",
+      "symbol": "queueVoxelGpuBatch",
+      "line": 1991
+    },
+    {
+      "path": "scene.js",
+      "symbol": "cancelVoxelGpuBatch",
+      "line": 1983
+    },
+    {
+      "path": "scene.js",
+      "symbol": "updateMaterialRemoval",
+      "line": 2055
+    },
+    {
+      "path": "scene.js",
+      "symbol": "inspectMaterialRemoval",
+      "line": 2171
+    },
+    {
+      "path": "scene.js",
+      "symbol": "flushMaterialRemoval",
+      "line": 2113
+    },
+    {
+      "path": "scene.js",
+      "symbol": "flushMaterialDisplay",
+      "line": 2122
+    },
+    {
+      "path": "scene.js",
+      "symbol": "exportMaterialState",
+      "line": 2128
+    },
+    {
+      "path": "scene.js",
+      "symbol": "preflightMaterialState",
+      "line": 2134
+    },
+    {
+      "path": "scene.js",
+      "symbol": "restoreMaterialState",
+      "line": 2141
+    },
+    {
+      "path": "scene.js",
+      "symbol": "inspectNonCuttingToolSweep",
+      "line": 2402
+    },
+    {
+      "path": "scene.js",
+      "symbol": "inspectTurningToolSweep",
+      "line": 2229
+    },
+    {
+      "path": "sparse-voxel.js",
+      "symbol": "SparseVoxelStock",
+      "line": 208
+    },
+    {
+      "path": "sparse-voxel.js",
+      "symbol": "cutSegment",
+      "line": 703
+    },
+    {
+      "path": "sparse-voxel.js",
+      "symbol": "visitSegmentSamples",
+      "line": 673
+    },
+    {
+      "path": "sparse-voxel.js",
+      "symbol": "applyRemovalMasks",
+      "line": 712
+    },
+    {
+      "path": "sparse-voxel.js",
+      "symbol": "exportState",
+      "line": 258
+    },
+    {
+      "path": "sparse-voxel.js",
+      "symbol": "validateState",
+      "line": 290
+    },
+    {
+      "path": "sparse-voxel.js",
+      "symbol": "importState",
+      "line": 379
+    },
+    {
+      "path": "sparse-voxel.js",
+      "symbol": "stats",
+      "line": 1001
+    },
+    {
+      "path": "voxel-gpu.js",
+      "symbol": "probeVoxelGpu",
+      "line": 19
+    },
+    {
+      "path": "voxel-gpu.js",
+      "symbol": "prepareVoxelGpuBatch",
+      "line": 29
+    },
+    {
+      "path": "voxel-gpu.js",
+      "symbol": "cutVoxelGpu",
+      "line": 75
+    },
+    {
+      "path": "voxel_gpu.py",
+      "symbol": "cuda_status",
+      "line": 43
+    },
+    {
+      "path": "voxel_gpu.py",
+      "symbol": "cuda_cut",
+      "line": 53
+    },
+    {
+      "path": "nc.js",
+      "symbol": "interpretProgram",
+      "line": 238
+    },
+    {
+      "path": "nc.js",
+      "symbol": "defaultControllerData",
+      "line": 11
+    },
+    {
+      "path": "sinumerik.js",
+      "symbol": "interpretSinumerik",
+      "line": 875
+    },
+    {
+      "path": "sinumerik.js",
+      "symbol": "interpretSinumerikAsync",
+      "line": 883
+    },
+    {
+      "path": "dmg75-kinematics.js",
+      "symbol": "DMG75_SIMULATION_KINEMATICS",
+      "line": 148
+    },
+    {
+      "path": "dmg75-kinematics.js",
+      "symbol": "interpolateDmg75Pose",
+      "line": 119
+    },
+    {
+      "path": "dmg75-kinematics.js",
+      "symbol": "dmg75MotionFraction",
+      "line": 113
+    },
+    {
+      "path": "cad-interference.js",
+      "symbol": "inspectCadPairs",
+      "line": 67
+    },
+    {
+      "path": "machine-models.js",
+      "symbol": "getMachineModel",
+      "line": 195
+    },
+    {
+      "path": "machine-models.js",
+      "symbol": "getMachineKinematics",
+      "line": 199
+    },
+    {
+      "path": "fixture-collision.js",
+      "symbol": "inspectLinearFixtureSweep",
+      "line": 57
+    },
+    {
+      "path": "mill-cutter.js",
+      "symbol": "resolveMillCutter",
+      "line": 25
+    },
+    {
+      "path": "mill-cutter.js",
+      "symbol": "resolveMillAssembly",
+      "line": 8
+    },
+    {
+      "path": "desktop.py",
+      "symbol": "QuietHandler",
+      "line": 27
+    },
+    {
+      "path": "desktop.py",
+      "symbol": "StudioWindow",
+      "line": 105
+    },
+    {
+      "path": "desktop.py",
+      "symbol": "main",
+      "line": 168
+    }
+  ]
+}

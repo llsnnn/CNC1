@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-25T16:00:38.084Z",
+  "executor": "Codex",
+  "pass": true,
+  "root": "D:/CNC1",
+  "node": {
+    "tests": 254,
+    "passed": 249,
+    "failed": 0,
+    "skipped": 5
+  },
+  "ui": {
+    "passed": 23,
+    "failed": 0
+  },
+  "guidance": 20,
+  "layouts": [
+    {
+      "viewport": 1500,
+      "panelWidth": 684,
+      "scrollWidth": 684,
+      "drawerLeft": 16,
+      "drawerRight": 726
+    },
+    {
+      "viewport": 460,
+      "panelWidth": 418,
+      "scrollWidth": 418,
+      "drawerLeft": 8,
+      "drawerRight": 452
+    },
+    {
+      "viewport": 390,
+      "panelWidth": 348,
+      "scrollWidth": 348,
+      "drawerLeft": 8,
+      "drawerRight": 382
+    }
+  ],
+  "qt": {
+    "keys": 60,
+    "dials": 3,
+    "typed": "G90",
+    "webGL": true
+  },
+  "material": {
+    "p": [
+      6,
+      0,
+      -2
+    ],
+    "r": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "tool": 1,
+    "removedVoxels": 2224,
+    "removedVolumeMm3": 278,
+    "displayedRemovedVoxels": 2224,
+    "materialVoxels": 2877776
+  },
+  "limits": [
+    "按840D sl手册核对控制语义，按用户照片参考操作区布局",
+    "具体DMU75 OEM PLC、电气回路及实体键位未认证",
+    "旋钮范围与虚拟手轮是明确标记的仿真设置"
+  ]
+}

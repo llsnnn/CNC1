@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-18",
+  "executor": "Codex",
+  "location": [
+    "sinumerik.js",
+    "dmg75-kinematics.js",
+    "scene.js",
+    "app.js",
+    "assets/machines/dmg75/kinematics.json",
+    "assets/machines/dmg75/",
+    "TOOL-CHANGE-6.cnc"
+  ],
+  "state": "SINUMERIK parser/profile 与 DMG75 显示模型已接入；CAD 台面、毛坯和路径使用共同姿态矩阵；六刀样例已有六个 M6 事件。",
+  "similar_patterns": [
+    "现有 machine-models.js 系统/模型注册",
+    "scene.js 的 M6 换刀状态机和 Haas 刀库 CAD 分度",
+    "program.js 与 NC parser 共用 points/blocks/events 回放契约"
+  ],
+  "stack": ["原生 ES modules", "Three.js", "Node built-in test", "Playwright"],
+  "tests": ["node --test tests/*.test.mjs", "node tests/sinumerik-five-axis.cjs", "node tests/machine-models.cjs"],
+  "observations": [
+    "SINUMERIK 轨迹刀轴向量已改为复用 dmg75-kinematics.js，避免解析器与场景对 C 轴使用不同方向约定。",
+    "当前 CAD 有 21 个重复显示槽位；这只能证明模型显示数量，不能证明 DMG MORI 厂家刀库容量。",
+    "SinuTrain Workbench 子目录反编译得到托管 UI 与 mixed-mode 包装证据，没有证明提取到了 840D sl 仿真内核。",
+    "本环境未提供 sequential-thinking、shrimp-task-manager、code-index MCP 工具；以本地结构化记录、rg、Node 和 Playwright 降级。"
+  ],
+  "unknowns": [
+    {"priority": "high", "question": "DMG75 实机 A/C datum、正方向、轴心/枢轴和行程是否与当前显示约定一致？", "status": "厂家资料缺失，保留 provisional 标记"},
+    {"priority": "high", "question": "840D sl 的 TRAORI/CYCLE800、TCP/RTCP 与五轴插补数值是否正确？", "status": "当前未实现；遇到相关指令明确诊断"},
+    {"priority": "medium", "question": "实体几何是否与真实 DMU 75 monoBLOCK 对应？", "status": "STEP 文件内部标识多为 DMU65，需进一步确认来源与装配"}
+  ],
+  "sufficiency": {
+    "previewInterface": true,
+    "displayLinkage": true,
+    "unitTests": true,
+    "browserVerification": true,
+    "manufacturerKinematics": false,
+    "siemensSimulationKernel": false
+  }
+}

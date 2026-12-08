@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-19T12:39:14.656642+00:00",
+  "qtVersion": "6.11.2",
+  "chromiumVersion": "140.0.7339.225",
+  "secureContext": true,
+  "webGL2": true,
+  "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "webGPU": true,
+  "defaultAdapter": false,
+  "highPerformanceAdapter": false
+}

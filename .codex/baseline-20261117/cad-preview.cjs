@@ -1,0 +1,44 @@
+// 日期：2026-11-17；执行者：Codex。检查 STEP 分实体 GLB 的实际方向和颜色。
+const { chromium } = require(process.env.BO_PLAYWRIGHT || 'C:/Users/51302/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const path = require('node:path');
+const fs = require('node:fs');
+(async () => {
+  const browser = await chromium.launch({ channel: 'msedge', headless: true, args: ['--enable-unsafe-swiftshader', '--use-angle=swiftshader'] });
+  const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+  page.on('pageerror', error => console.error('PAGE', error.message));
+  await page.goto(process.env.BO_CNC_URL || 'http://127.0.0.1:8766/');
+  await page.waitForFunction(() => window.studio?.state.loaded);
+  const result = await page.evaluate(async ({ids,view}) => {
+    const THREE = await import('./node_modules/three/build/three.module.js');
+    const { GLTFLoader } = await import('./node_modules/three/examples/jsm/loaders/GLTFLoader.js');
+    document.querySelector('.studio').style.display = 'none';
+    document.body.style.cssText = 'margin:0;background:#e8ecee;overflow:hidden';
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(innerWidth, innerHeight);
+    renderer.setClearColor(0xe8ecee, 1);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    document.body.append(renderer.domElement);
+    const scene = new THREE.Scene(); scene.background = new THREE.Color(0xe8ecee);
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x697781, 2));
+    const key = new THREE.DirectionalLight(0xffffff, 2.3); key.position.set(-1, 2, 2); scene.add(key);
+    const camera = new THREE.PerspectiveCamera(35, innerWidth / innerHeight, .1, 10000);
+    const gltf = await new GLTFLoader().loadAsync('./assets/machines/haas/haas-machine-test.glb');
+    const selected = ids ? new Set(ids.split(',').map(id=>'entity-'+id.padStart(3,'0'))) : null;
+    if(selected) for(const node of gltf.scene.children) node.visible=selected.has(node.name);
+    const nodes=gltf.scene.children.map(o=>{const b=new THREE.Box3().setFromObject(o);return {name:o.name,visible:o.visible,children:o.children.length,rawBounds:b.min.toArray().concat(b.max.toArray())};});
+    const box = new THREE.Box3().setFromObject(gltf.scene), center=box.getCenter(new THREE.Vector3()), size=box.getSize(new THREE.Vector3());
+    const scale=1700/size.y;
+    gltf.scene.scale.setScalar(scale); gltf.scene.position.copy(center).multiplyScalar(-scale); scene.add(gltf.scene);
+    const views={iso:[2600,1500,3300],front:[0,500,4300],rear:[0,500,-4300],top:[0,4300,0.01]};
+    camera.position.fromArray(views[view]||views.iso); camera.lookAt(0,0,0);
+    renderer.render(scene,camera);
+    return {rawBounds:box.min.toArray().concat(box.max.toArray()),nodes};
+  },{ids:process.env.CAD_IDS,view:process.env.CAD_VIEW});
+  await page.waitForTimeout(400);
+  const suffix=(process.env.CAD_IDS||'all').replaceAll(',','-')+'-'+(process.env.CAD_VIEW||'iso');
+  const output = path.resolve(__dirname, 'cad-entities-'+suffix+'.png');
+  await page.screenshot({ path: output });
+  fs.writeFileSync(path.resolve(__dirname,'cad-entities-'+suffix+'.json'),JSON.stringify(result,null,2));
+  console.log(JSON.stringify({screenshot:output,rawBounds:result.rawBounds,nodes:result.nodes.length}));
+  await browser.close();
+})().catch(error => { console.error(error); process.exitCode = 1; });

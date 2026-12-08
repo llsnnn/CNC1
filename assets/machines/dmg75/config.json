@@ -1,0 +1,7654 @@
+{
+  "schemaVersion": 1,
+  "modelId": "dmg75-sinumerik-5x",
+  "displayName": "DMG MORI DMU 75 monoBLOCK（五轴）",
+  "machineModelEvidence": "离线 STEP/AP214 装配转换；型号和运动学以项目配置与资产证据为准。",
+  "compatibleSystems": [
+    "five-axis"
+  ],
+  "geometry": {
+    "file": "dmg75.glb",
+    "sha256": "b83c01f38c0b7ec0fbe9e0818166e213520cd32efc327101374a5d2dc56d4b4f",
+    "units": "mm",
+    "nodeCount": 129,
+    "globalCoordinatesRetained": true,
+    "assemblyTransformAppliedByExporter": false
+  },
+  "source": {
+    "file": "德玛吉-DMU-75mono五轴模型.stp",
+    "format": "STEP AP214",
+    "sha256": "348000abc88074f031f18c7f7b76e5409c560b5dcec3fd756805893746fdfe50",
+    "lengthUnit": "mm (STEP SI_UNIT .MILLI. METRE)",
+    "importSystemEvidence": "STEP header and local asset manifest; no external conversion service.",
+    "productName": "DMG MORI DMU 75 monoBLOCK（五轴）",
+    "topLevelProductCount": 1,
+    "assemblyOccurrences": null,
+    "sourcePartNamesAvailable": false
+  },
+  "coordinateSystem": {
+    "axesCad": {
+      "x": [
+        1,
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0,
+        -1
+      ],
+      "z": [
+        0,
+        1,
+        0
+      ]
+    },
+    "cadAxisInterpretation": {
+      "x": "横跨工作台宽度；由 table 实体的 X 范围支持。",
+      "y": "竖直；工作台顶面平面法向为 CAD +Y。",
+      "z": "机床前后深度；门/台面/主轴相对位置支持该映射。"
+    },
+    "machineVectorFormula": "[X,Y,Z]machine=[X,-Z,Y]cad",
+    "sceneFormulaWithModelScale": "scene=(2.1*X, 28+stockDepth*2.1+2.1*Z, -2.1*Y); CAD geometry root translation must align the chosen table point once.",
+    "translationAndWorkOffsets": "未编码进 GLB；适配层需单次校准。"
+  },
+  "calibration": {
+    "tableSurfaceOriginCadMm": [
+      2446.9,
+      775.734359,
+      -519.073
+    ],
+    "tableSurfaceEvidence": "entity-002 顶面由多个法向 CAD +Y 的平行槽台面组成，顶面 Y=775.734 mm，X/Z 中心取顶面边界范围中心；几何中心不等于厂商工件零点。",
+    "spindleAxisCandidate": {
+      "entity": "entity-010",
+      "axisOriginCadMm": [
+        2416.195980208405,
+        2202.1800000000003,
+        -740.6766110912208
+      ],
+      "axisDirectionCad": [
+        0,
+        -1,
+        0
+      ],
+      "axisProjectionToTableTopCadMm": [
+        2416.195980208405,
+        775.734358546496,
+        -740.6766110912208
+      ],
+      "evidence": "entity-010 内有半径约211.325 mm、轴向平行 CAD -Y 的圆柱面。圆柱面表明头箱内有竖直轴线，但大尺寸表面属于壳体/头箱轮廓，非独立转子。",
+      "nosePlaneCadMm": null,
+      "status": "axis candidate only; spindle nose datum is not separately identifiable"
+    },
+    "geometricSpindleInterfaceCadMm": [
+      2416.195980208405,
+      1186.18,
+      -740.6766110912208
+    ],
+    "geometricSpindleInterfaceEvidence": "entity-010 的竖直圆柱轴线与底水平平面 Y=1186.18 mm 的交点。此为显示挂接参考，非厂商锥孔量规线或量测鼻端。",
+    "status": "geometric display anchors established; machine zero, taper gauge line and axis travel unverified"
+  },
+  "groups": {
+    "tableCandidates": [
+      "entity-002"
+    ],
+    "spindleHousingCandidates": [
+      "entity-010"
+    ],
+    "pairedDoorCandidates": [
+      "entity-003",
+      "entity-004"
+    ],
+    "rotor": [],
+    "demoToolOrStock": [],
+    "doorTravelMm": null,
+    "doorCandidatesWithHandles": [
+      {
+        "nodes": [
+          "entity-003",
+          "entity-006"
+        ],
+        "outwardDirectionCad": [
+          -1,
+          0,
+          0
+        ]
+      },
+      {
+        "nodes": [
+          "entity-004",
+          "entity-007"
+        ],
+        "outwardDirectionCad": [
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "shellCandidates": [
+      "entity-034",
+      "entity-035"
+    ],
+    "baseBodyCandidates": [
+      "entity-001",
+      "entity-005"
+    ],
+    "columnCandidates": [
+      "entity-036"
+    ],
+    "motionGroupsVerified": false
+  },
+  "displayEnvelopeMm": {
+    "boundsCadMm": [
+      -1425.0000001001727,
+      -547.0000001,
+      -1220.0000001,
+      1035.0000001,
+      2477.946790543072,
+      1835.0001364238374
+    ],
+    "dimensionsMm": [
+      2460.0000002001725,
+      3024.946790643072,
+      3055.0001365238377
+    ],
+    "meaning": "CAD 静态外包围盒，不是机床行程、软限位或工作空间。"
+  },
+  "triangulation": {
+    "linearDeflectionMm": 0.8,
+    "angularDeflectionRad": 0.35,
+    "angularDeflectionDegrees": 20.05352282957881,
+    "mergeFacesWithinEntity": true
+  },
+  "kernelValidation": {
+    "engine": "Open Cascade via cadquery-ocp 7.9.3.1.1",
+    "solidCount": 129,
+    "validSolidCount": 128,
+    "invalidEntityIds": [
+      "entity-064"
+    ],
+    "warning": "NX CNC.log 与 OCP 的实体有效性校验结论不同；保留原始实体，不做自动修复。GLB 网格导出需逐节点检查。"
+  },
+  "entities": [
+    {
+      "id": "entity-001",
+      "sourceName": null,
+      "boundsCadMm": [
+        -915.0,
+        -547.0,
+        -1215.0,
+        1019.9971791785063,
+        1025.0,
+        1634.978791911
+      ],
+      "dimensionsMm": [
+        1934.9971791785063,
+        1572.0,
+        2849.978791911
+      ],
+      "volumeMm3": 682097798.2053127,
+      "faceCount": 489,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -915.0,
+        -547.0000001,
+        -1215.0000001,
+        1020.0000001,
+        1025.0000001000235,
+        1635.0000001
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-002",
+      "sourceName": null,
+      "boundsCadMm": [
+        -22.5,
+        0.0,
+        0.0,
+        22.5,
+        40.0,
+        1620.0
+      ],
+      "dimensionsMm": [
+        45.0,
+        40.0,
+        1620.0
+      ],
+      "volumeMm3": 2503021.7011032915,
+      "faceCount": 22,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        547.4999999999995,
+        927.9999999999999,
+        -1207.5,
+        592.5000000000005,
+        968.0,
+        412.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-003",
+      "sourceName": null,
+      "boundsCadMm": [
+        -22.5,
+        0.0,
+        0.0,
+        22.5,
+        40.0,
+        1620.0
+      ],
+      "dimensionsMm": [
+        45.0,
+        40.0,
+        1620.0
+      ],
+      "volumeMm3": 2503021.7011032924,
+      "faceCount": 22,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -379.5000000000005,
+        927.9999999999999,
+        -1207.5,
+        -334.4999999999995,
+        968.0,
+        412.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-004",
+      "sourceName": null,
+      "boundsCadMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "dimensionsMm": [
+        120.0,
+        50.0,
+        172.5
+      ],
+      "volumeMm3": 736531.875,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -417.0,
+        938.0,
+        -865.25,
+        -297.0,
+        988.0,
+        -692.75
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-005",
+      "sourceName": null,
+      "boundsCadMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "dimensionsMm": [
+        120.0,
+        50.0,
+        172.5
+      ],
+      "volumeMm3": 736531.875,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        510.0,
+        938.0,
+        -865.25,
+        630.0,
+        988.0,
+        -692.75
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-006",
+      "sourceName": null,
+      "boundsCadMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "dimensionsMm": [
+        120.0,
+        50.0,
+        172.5
+      ],
+      "volumeMm3": 736531.875,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -417.0,
+        938.0,
+        -115.25,
+        -297.0,
+        988.0,
+        57.25
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-007",
+      "sourceName": null,
+      "boundsCadMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "dimensionsMm": [
+        120.0,
+        50.0,
+        172.5
+      ],
+      "volumeMm3": 736531.875,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        510.0,
+        938.0,
+        -115.25,
+        630.0,
+        988.0,
+        57.25
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-008",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -135.0,
+        0.0,
+        120.0,
+        0.0,
+        8.100000000000023
+      ],
+      "dimensionsMm": [
+        120.0,
+        135.0,
+        8.100000000000023
+      ],
+      "volumeMm3": 130761.15316950463,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        510.0,
+        988.0,
+        -846.5,
+        630.0,
+        996.1,
+        -711.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-009",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -135.0,
+        0.0,
+        120.0,
+        0.0,
+        8.100000000000023
+      ],
+      "dimensionsMm": [
+        120.0,
+        135.0,
+        8.100000000000023
+      ],
+      "volumeMm3": 130761.15316950461,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -417.0,
+        988.0,
+        -846.5,
+        -296.9999999999999,
+        996.1,
+        -711.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-010",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -135.0,
+        0.0,
+        120.0,
+        0.0,
+        8.100000000000023
+      ],
+      "dimensionsMm": [
+        120.0,
+        135.0,
+        8.100000000000023
+      ],
+      "volumeMm3": 130761.15316950463,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        510.0,
+        988.0,
+        -96.5,
+        630.0,
+        996.1,
+        38.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-011",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -135.0,
+        0.0,
+        120.0,
+        0.0,
+        8.100000000000023
+      ],
+      "dimensionsMm": [
+        120.0,
+        135.0,
+        8.100000000000023
+      ],
+      "volumeMm3": 130761.15316950461,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -417.0,
+        988.0,
+        -96.5,
+        -296.9999999999999,
+        996.1,
+        38.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-012",
+      "sourceName": null,
+      "boundsCadMm": [
+        -761.5,
+        -379.5,
+        -307.5,
+        761.5,
+        575.0,
+        661.8202773597787
+      ],
+      "dimensionsMm": [
+        1523.0,
+        954.5,
+        969.3202773597787
+      ],
+      "volumeMm3": 104460034.15324868,
+      "faceCount": 158,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -655.0,
+        903.5999999999999,
+        -856.5000000000001,
+        868.0,
+        1858.1,
+        113.00000010000001
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-013",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -133.0,
+        0.0,
+        32.0,
+        0.0,
+        5.100000000000023
+      ],
+      "dimensionsMm": [
+        32.0,
+        133.0,
+        5.100000000000023
+      ],
+      "volumeMm3": 20502.036286186383,
+      "faceCount": 14,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        504.9,
+        964.1,
+        -851.5,
+        510.0,
+        996.1,
+        -718.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-014",
+      "sourceName": null,
+      "boundsCadMm": [
+        -22.5,
+        0.0,
+        0.0,
+        22.5,
+        40.0,
+        1535.0
+      ],
+      "dimensionsMm": [
+        45.0,
+        40.0,
+        1535.0
+      ],
+      "volumeMm3": 2371690.315551577,
+      "faceCount": 22,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -661.0,
+        1791.5999999999995,
+        50.99999999999993,
+        874.0,
+        1836.6000000000004,
+        91.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-015",
+      "sourceName": null,
+      "boundsCadMm": [
+        -22.5,
+        0.0,
+        0.0,
+        22.5,
+        40.0,
+        1535.0
+      ],
+      "dimensionsMm": [
+        45.0,
+        40.0,
+        1535.0
+      ],
+      "volumeMm3": 2371690.3155515776,
+      "faceCount": 22,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -661.0,
+        1036.5999999999995,
+        50.99999999999993,
+        874.0,
+        1081.6000000000004,
+        91.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-016",
+      "sourceName": null,
+      "boundsCadMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "dimensionsMm": [
+        120.0,
+        50.0,
+        172.5
+      ],
+      "volumeMm3": 736531.875,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        348.75,
+        1754.1,
+        61.0,
+        521.25,
+        1874.1,
+        111.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-017",
+      "sourceName": null,
+      "boundsCadMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "dimensionsMm": [
+        120.0,
+        50.0,
+        172.5
+      ],
+      "volumeMm3": 736531.875,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        348.75,
+        999.0999999999999,
+        61.0,
+        521.25,
+        1119.1,
+        111.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-018",
+      "sourceName": null,
+      "boundsCadMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "dimensionsMm": [
+        120.0,
+        50.0,
+        172.5
+      ],
+      "volumeMm3": 736531.875,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -224.25,
+        1754.1,
+        61.0,
+        -51.75,
+        1874.1,
+        111.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-019",
+      "sourceName": null,
+      "boundsCadMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "dimensionsMm": [
+        120.0,
+        50.0,
+        172.5
+      ],
+      "volumeMm3": 736531.875,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -224.25,
+        999.0999999999999,
+        61.0,
+        -51.75,
+        1119.1,
+        111.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-020",
+      "sourceName": null,
+      "boundsCadMm": [
+        -297.5,
+        -445.0,
+        -36.0,
+        410.5,
+        467.5,
+        812.4006478253982
+      ],
+      "dimensionsMm": [
+        708.0,
+        912.5,
+        848.4006478253982
+      ],
+      "volumeMm3": 240399495.4420571,
+      "faceCount": 181,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -205.50000000000065,
+        995.5999999999785,
+        80.0,
+        502.50000000001046,
+        1908.1,
+        928.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-021",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -133.0,
+        0.0,
+        32.0,
+        0.0,
+        5.100000000000023
+      ],
+      "dimensionsMm": [
+        32.0,
+        133.0,
+        5.100000000000023
+      ],
+      "volumeMm3": 20502.036286186245,
+      "faceCount": 14,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        369.5,
+        1119.0,
+        79.0,
+        502.5,
+        1124.1,
+        111.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-022",
+      "sourceName": null,
+      "boundsCadMm": [
+        -163.0,
+        -610.0,
+        -130.0,
+        163.0,
+        540.5,
+        140.0
+      ],
+      "dimensionsMm": [
+        326.0,
+        1150.5,
+        270.0
+      ],
+      "volumeMm3": 29472252.04131467,
+      "faceCount": 128,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.21404114365577698,
+        0.21404114365577698,
+        0.21404114365577698
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -148.00000000000077,
+        428.5999999999999,
+        895.0,
+        178.00000000000074,
+        1579.1,
+        1165.0000000000036
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-023",
+      "sourceName": null,
+      "boundsCadMm": [
+        -22.5,
+        0.0,
+        0.0,
+        22.5,
+        40.0,
+        1152.5
+      ],
+      "dimensionsMm": [
+        45.0,
+        40.0,
+        1152.5
+      ],
+      "volumeMm3": 1780699.0805688547,
+      "faceCount": 22,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        124.9999999999995,
+        428.5999999999999,
+        880.0,
+        170.00000000000048,
+        1581.1,
+        920.0000000000001
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-024",
+      "sourceName": null,
+      "boundsCadMm": [
+        -22.5,
+        0.0,
+        0.0,
+        22.5,
+        40.0,
+        1152.5
+      ],
+      "dimensionsMm": [
+        45.0,
+        40.0,
+        1152.5
+      ],
+      "volumeMm3": 1780699.0805688547,
+      "faceCount": 22,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -120.00000000000051,
+        428.5999999999999,
+        880.0,
+        -74.99999999999949,
+        1581.1,
+        920.0000000000001
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-025",
+      "sourceName": null,
+      "boundsCadMm": [
+        -43.0,
+        -30.0,
+        -86.25,
+        43.0,
+        30.0,
+        86.25
+      ],
+      "dimensionsMm": [
+        86.0,
+        60.0,
+        172.5
+      ],
+      "volumeMm3": 657225.0000000001,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -140.5,
+        1001.8499999999999,
+        850.0,
+        -54.5,
+        1174.35,
+        910.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-026",
+      "sourceName": null,
+      "boundsCadMm": [
+        -43.0,
+        -30.0,
+        -86.25,
+        43.0,
+        30.0,
+        86.25
+      ],
+      "dimensionsMm": [
+        86.0,
+        60.0,
+        172.5
+      ],
+      "volumeMm3": 657225.0000000001,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        104.5,
+        1001.8499999999999,
+        850.0,
+        190.5,
+        1174.35,
+        910.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-027",
+      "sourceName": null,
+      "boundsCadMm": [
+        -43.0,
+        -30.0,
+        -86.25,
+        43.0,
+        30.0,
+        86.25
+      ],
+      "dimensionsMm": [
+        86.0,
+        60.0,
+        172.5
+      ],
+      "volumeMm3": 657225.0000000001,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -140.5,
+        1401.85,
+        850.0,
+        -54.5,
+        1574.35,
+        910.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-028",
+      "sourceName": null,
+      "boundsCadMm": [
+        -43.0,
+        -30.0,
+        -86.25,
+        43.0,
+        30.0,
+        86.25
+      ],
+      "dimensionsMm": [
+        86.0,
+        60.0,
+        172.5
+      ],
+      "volumeMm3": 657225.0000000001,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        104.5,
+        1401.85,
+        850.0,
+        190.5,
+        1574.35,
+        910.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-029",
+      "sourceName": null,
+      "boundsCadMm": [
+        -165.0,
+        -625.0,
+        -255.84826586988652,
+        165.0,
+        0.0,
+        0.0
+      ],
+      "dimensionsMm": [
+        330.0,
+        625.0,
+        255.84826586988652
+      ],
+      "volumeMm3": 1040171.5418882603,
+      "faceCount": 20,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.8307706117630005,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -150.0000000000005,
+        428.5999999999999,
+        921.0,
+        180.0,
+        1053.6,
+        1177.2005365357002
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-030",
+      "sourceName": null,
+      "boundsCadMm": [
+        -116.34789872276966,
+        -108.0,
+        -135.0,
+        116.34789872276966,
+        116.5,
+        -12.800000000000011
+      ],
+      "dimensionsMm": [
+        232.6957974455393,
+        224.5,
+        122.19999999999999
+      ],
+      "volumeMm3": 2005233.2449762705,
+      "faceCount": 13,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.7453441023826599,
+        0.8878815174102783,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -101.50000000000003,
+        322.8999999999999,
+        917.0,
+        131.50000000000003,
+        445.0999999999999,
+        1141.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-031",
+      "sourceName": null,
+      "boundsCadMm": [
+        -60.0,
+        -60.0,
+        -135.0,
+        60.0,
+        60.0,
+        1.7053025658242404e-13
+      ],
+      "dimensionsMm": [
+        120.0,
+        120.0,
+        135.00000000000017
+      ],
+      "volumeMm3": 1108859.7500500395,
+      "faceCount": 34,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.7453441023826599,
+        0.8878815174102783,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -45.0,
+        310.0999999999984,
+        965.0,
+        75.0,
+        445.0999999999999,
+        1085.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-032",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -55.0,
+        0.0,
+        26.0,
+        0.0,
+        329.0
+      ],
+      "dimensionsMm": [
+        26.0,
+        55.0,
+        329.0
+      ],
+      "volumeMm3": 360100.56478942116,
+      "faceCount": 27,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.05087608844041824,
+        0.05087608844041824,
+        0.05087608844041824
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -149.5,
+        402.59999989999943,
+        1121.4999998999895,
+        179.5,
+        428.60000009999993,
+        1176.5000001
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-033",
+      "sourceName": null,
+      "boundsCadMm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        20.0
+      ],
+      "dimensionsMm": [
+        5.0,
+        5.0,
+        20.0
+      ],
+      "volumeMm3": 303.51650064372217,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        1.0,
+        0.31854677200317383,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        142.0,
+        386.5999999999999,
+        1146.0,
+        147.0,
+        406.5999999999999,
+        1151.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-034",
+      "sourceName": null,
+      "boundsCadMm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        20.0
+      ],
+      "dimensionsMm": [
+        5.0,
+        5.0,
+        20.0
+      ],
+      "volumeMm3": 303.516500643722,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        1.0,
+        0.31854677200317383,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        125.0,
+        386.5999999999999,
+        1146.0,
+        130.0,
+        406.5999999999999,
+        1151.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-035",
+      "sourceName": null,
+      "boundsCadMm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        20.0
+      ],
+      "dimensionsMm": [
+        5.0,
+        5.0,
+        20.0
+      ],
+      "volumeMm3": 303.51650064372177,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        1.0,
+        0.31854677200317383,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        108.0,
+        386.5999999999999,
+        1146.0,
+        113.0,
+        406.5999999999999,
+        1151.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-036",
+      "sourceName": null,
+      "boundsCadMm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        20.0
+      ],
+      "dimensionsMm": [
+        5.0,
+        5.0,
+        20.0
+      ],
+      "volumeMm3": 303.51650064372177,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        1.0,
+        0.31854677200317383,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        91.0,
+        386.5999999999999,
+        1146.0,
+        96.0,
+        406.5999999999999,
+        1151.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-037",
+      "sourceName": null,
+      "boundsCadMm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        20.0
+      ],
+      "dimensionsMm": [
+        5.0,
+        5.0,
+        20.0
+      ],
+      "volumeMm3": 303.51650064372177,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        1.0,
+        0.31854677200317383,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        74.0,
+        386.5999999999999,
+        1146.0,
+        79.0,
+        406.5999999999999,
+        1151.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-038",
+      "sourceName": null,
+      "boundsCadMm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        20.0
+      ],
+      "dimensionsMm": [
+        5.0,
+        5.0,
+        20.0
+      ],
+      "volumeMm3": 303.51650064372205,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        1.0,
+        0.31854677200317383,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        57.0,
+        386.5999999999999,
+        1146.0,
+        62.0,
+        406.5999999999999,
+        1151.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-039",
+      "sourceName": null,
+      "boundsCadMm": [
+        -7.375194286396436e-06,
+        -8.615937956642938,
+        -3.0,
+        24.000714267490025,
+        3.0,
+        3.0
+      ],
+      "dimensionsMm": [
+        24.00072164268431,
+        11.615937956642938,
+        6.0
+      ],
+      "volumeMm3": 373.79546779307447,
+      "faceCount": 18,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        1.0,
+        0.31854677200317383,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -109.5000001,
+        382.16791269910686,
+        1140.8840620433564,
+        -103.4999999,
+        406.1686343417912,
+        1152.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-040",
+      "sourceName": null,
+      "boundsCadMm": [
+        -7.375194286396436e-06,
+        -8.615937956642938,
+        -3.0,
+        24.000714267490025,
+        3.0,
+        3.0
+      ],
+      "dimensionsMm": [
+        24.00072164268431,
+        11.615937956642938,
+        6.0
+      ],
+      "volumeMm3": 373.79546779307447,
+      "faceCount": 18,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        1.0,
+        0.31854677200317383,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -92.5000001,
+        382.16791269910686,
+        1140.8840620433564,
+        -86.4999999,
+        406.1686343417912,
+        1152.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-041",
+      "sourceName": null,
+      "boundsCadMm": [
+        -7.375194286396436e-06,
+        -8.615937956642938,
+        -3.0,
+        24.000714267490025,
+        3.0,
+        3.0
+      ],
+      "dimensionsMm": [
+        24.00072164268431,
+        11.615937956642938,
+        6.0
+      ],
+      "volumeMm3": 373.79546779307447,
+      "faceCount": 18,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        1.0,
+        0.31854677200317383,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -75.5000001,
+        382.16791269910686,
+        1140.8840620433564,
+        -69.4999999,
+        406.1686343417912,
+        1152.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-042",
+      "sourceName": null,
+      "boundsCadMm": [
+        -7.375194286396436e-06,
+        -8.615937956642938,
+        -3.0,
+        24.000714267490025,
+        3.0,
+        3.0
+      ],
+      "dimensionsMm": [
+        24.00072164268431,
+        11.615937956642938,
+        6.0
+      ],
+      "volumeMm3": 373.7954677930741,
+      "faceCount": 18,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        1.0,
+        0.31854677200317383,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -58.5000001,
+        382.16791269910686,
+        1140.8840620433564,
+        -52.4999999,
+        406.1686343417912,
+        1152.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-043",
+      "sourceName": null,
+      "boundsCadMm": [
+        -7.375194286396436e-06,
+        -8.615937956642938,
+        -3.0,
+        24.000714267490025,
+        3.0,
+        3.0
+      ],
+      "dimensionsMm": [
+        24.00072164268431,
+        11.615937956642938,
+        6.0
+      ],
+      "volumeMm3": 373.7954677930741,
+      "faceCount": 18,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        1.0,
+        0.31854677200317383,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -41.5000001,
+        382.16791269910686,
+        1140.8840620433564,
+        -35.4999999,
+        406.1686343417912,
+        1152.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-044",
+      "sourceName": null,
+      "boundsCadMm": [
+        -7.375194286396436e-06,
+        -8.615937956642938,
+        -3.0,
+        24.000714267490025,
+        3.0,
+        3.0
+      ],
+      "dimensionsMm": [
+        24.00072164268431,
+        11.615937956642938,
+        6.0
+      ],
+      "volumeMm3": 373.79546779307424,
+      "faceCount": 18,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        1.0,
+        0.31854677200317383,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -24.5000001,
+        382.16791269910686,
+        1140.8840620433564,
+        -18.4999999,
+        406.1686343417912,
+        1152.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-045",
+      "sourceName": null,
+      "boundsCadMm": [
+        -282.0,
+        -267.0,
+        -5.0,
+        428.0,
+        163.0,
+        392.5
+      ],
+      "dimensionsMm": [
+        710.0,
+        430.0,
+        397.5
+      ],
+      "volumeMm3": 59429423.096680515,
+      "faceCount": 161,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -999.5,
+        -6.899999999999977,
+        673.0,
+        -602.0,
+        423.10000000000093,
+        1383.0000001
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-046",
+      "sourceName": null,
+      "boundsCadMm": [
+        -174.74947997637014,
+        -4.866694780503167e-08,
+        -174.95204284349995,
+        174.96608110980014,
+        55.799999999999955,
+        174.78311518505802
+      ],
+      "dimensionsMm": [
+        349.7155610861703,
+        55.8000000486669,
+        349.735158028558
+      ],
+      "volumeMm3": 2133196.9349336126,
+      "faceCount": 27,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -667.8000000486669,
+        85.1,
+        780.0,
+        -611.9999999,
+        423.1000000000447,
+        1130.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-047",
+      "sourceName": null,
+      "boundsCadMm": [
+        -830.9999993446,
+        -480.0,
+        -255.0,
+        550.0,
+        142.4999999914,
+        395.0
+      ],
+      "dimensionsMm": [
+        1380.9999993446,
+        622.4999999914,
+        650.0
+      ],
+      "volumeMm3": 176952015.167092,
+      "faceCount": 319,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -830.9999993446194,
+        -219.9000001000467,
+        699.9999999,
+        550.0000001000317,
+        402.59999999140024,
+        1350.0000001
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-048",
+      "sourceName": null,
+      "boundsCadMm": [
+        -325.0,
+        -163.1,
+        -325.0,
+        325.0,
+        5.684341886080802e-14,
+        325.0
+      ],
+      "dimensionsMm": [
+        650.0,
+        163.10000000000005,
+        650.0
+      ],
+      "volumeMm3": 24520809.258217853,
+      "faceCount": 112,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -310.0,
+        27.0,
+        700.0,
+        340.0,
+        190.10000000000005,
+        1350.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-049",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -133.0,
+        0.0,
+        32.0,
+        0.0,
+        5.100000000000023
+      ],
+      "dimensionsMm": [
+        32.0,
+        133.0,
+        5.100000000000023
+      ],
+      "volumeMm3": 20502.036286186387,
+      "faceCount": 14,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -795.0,
+        -7.0,
+        735.0,
+        -662.0,
+        25.0,
+        740.1
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-050",
+      "sourceName": null,
+      "boundsCadMm": [
+        -112.0,
+        0.0,
+        0.0,
+        0.0,
+        98.0,
+        8.1
+      ],
+      "dimensionsMm": [
+        112.0,
+        98.0,
+        8.1
+      ],
+      "volumeMm3": 88905.59999999999,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -738.0,
+        -15.0,
+        776.0,
+        -626.0,
+        -6.9,
+        874.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-051",
+      "sourceName": null,
+      "boundsCadMm": [
+        -112.0,
+        0.0,
+        0.0,
+        0.0,
+        98.0,
+        8.1
+      ],
+      "dimensionsMm": [
+        112.0,
+        98.0,
+        8.1
+      ],
+      "volumeMm3": 88905.59999999999,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -738.0,
+        -15.0,
+        1169.0,
+        -626.0,
+        -6.9,
+        1267.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-052",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -133.0,
+        0.0,
+        32.0,
+        0.0,
+        5.100000000000023
+      ],
+      "dimensionsMm": [
+        32.0,
+        133.0,
+        5.100000000000023
+      ],
+      "volumeMm3": 20502.036286186387,
+      "faceCount": 14,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        582.0,
+        -7.0,
+        750.0,
+        715.0,
+        25.0,
+        755.1
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-053",
+      "sourceName": null,
+      "boundsCadMm": [
+        -112.0,
+        0.0,
+        0.0,
+        0.0,
+        98.0,
+        8.1
+      ],
+      "dimensionsMm": [
+        112.0,
+        98.0,
+        8.1
+      ],
+      "volumeMm3": 88905.59999999999,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        589.0,
+        -15.0,
+        1116.0,
+        701.0,
+        -6.9,
+        1214.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-054",
+      "sourceName": null,
+      "boundsCadMm": [
+        -112.0,
+        0.0,
+        0.0,
+        0.0,
+        98.0,
+        8.1
+      ],
+      "dimensionsMm": [
+        112.0,
+        98.0,
+        8.1
+      ],
+      "volumeMm3": 88905.59999999999,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        589.0,
+        -15.0,
+        796.0,
+        701.0,
+        -6.9,
+        894.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-055",
+      "sourceName": null,
+      "boundsCadMm": [
+        -60.0,
+        -267.0,
+        -200.0,
+        100.0,
+        119.92689924229137,
+        275.0
+      ],
+      "dimensionsMm": [
+        160.0,
+        386.92689924229137,
+        475.0
+      ],
+      "volumeMm3": 12507163.492790945,
+      "faceCount": 42,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        565.0,
+        -6.899999999999977,
+        755.0,
+        725.0,
+        380.1,
+        1230.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-056",
+      "sourceName": null,
+      "boundsCadMm": [
+        -267.5,
+        -100.0,
+        -100.0,
+        0.0,
+        100.0,
+        100.0
+      ],
+      "dimensionsMm": [
+        267.5,
+        200.0,
+        200.0
+      ],
+      "volumeMm3": 3512436.0164201944,
+      "faceCount": 40,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        516.0,
+        160.10000000000002,
+        855.0,
+        783.5,
+        360.1,
+        1055.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-057",
+      "sourceName": null,
+      "boundsCadMm": [
+        -47.75,
+        -2.842170943040401e-14,
+        -47.75,
+        47.75,
+        35.0,
+        47.75
+      ],
+      "dimensionsMm": [
+        95.5,
+        35.00000000000003,
+        95.5
+      ],
+      "volumeMm3": 199809.93237706323,
+      "faceCount": 14,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -32.75,
+        155.04999999999998,
+        977.25,
+        62.75,
+        190.05,
+        1072.75
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-058",
+      "sourceName": null,
+      "boundsCadMm": [
+        -751.2230769231,
+        903.0,
+        445.0,
+        978.5142857143,
+        2148.0,
+        528.8909676119
+      ],
+      "dimensionsMm": [
+        1729.7373626374,
+        1245.0,
+        83.89096761190001
+      ],
+      "volumeMm3": 66470807.4137398,
+      "faceCount": 78,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -751.2230769231,
+        903.0,
+        445.0,
+        978.5142857143,
+        2148.0,
+        528.8909676119
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-059",
+      "sourceName": null,
+      "boundsCadMm": [
+        -131.0,
+        0.0,
+        -79.5,
+        135.0,
+        110.9998,
+        0.0
+      ],
+      "dimensionsMm": [
+        266.0,
+        110.9998,
+        79.5
+      ],
+      "volumeMm3": 530113.1748636393,
+      "faceCount": 45,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -392.0,
+        9.099999999999994,
+        626.5,
+        -126.0,
+        120.09979999999999,
+        706.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-060",
+      "sourceName": null,
+      "boundsCadMm": [
+        -249.07299954349992,
+        -231.51700000000005,
+        -2.5579538487363607e-13,
+        253.07499999999996,
+        233.48799999999983,
+        65.53173777033999
+      ],
+      "dimensionsMm": [
+        502.14799954349985,
+        465.0049999999999,
+        65.53173777034024
+      ],
+      "volumeMm3": 2179761.261573061,
+      "faceCount": 226,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -571.2958828234699,
+        -219.7565601227656,
+        725.9878110796047,
+        -74.28238484665299,
+        -114.20798088677944,
+        1191.002718744482
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-061",
+      "sourceName": null,
+      "boundsCadMm": [
+        -313.5,
+        12.0,
+        -2.0,
+        313.5,
+        1106.2292937510001,
+        710.0
+      ],
+      "dimensionsMm": [
+        627.0,
+        1094.2292937510001,
+        712.0
+      ],
+      "volumeMm3": 3815270.952202646,
+      "faceCount": 32,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -165.0,
+        990.1,
+        166.0,
+        462.0,
+        2084.3292937510146,
+        878.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-062",
+      "sourceName": null,
+      "boundsCadMm": [
+        -313.0,
+        -6.0,
+        -36.0,
+        313.0,
+        35.04720477077001,
+        710.0
+      ],
+      "dimensionsMm": [
+        626.0,
+        41.04720477077001,
+        746.0
+      ],
+      "volumeMm3": 917192.882834991,
+      "faceCount": 44,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -164.5,
+        972.1,
+        166.0,
+        461.5,
+        1013.14720477077,
+        912.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-063",
+      "sourceName": null,
+      "boundsCadMm": [
+        -179.9999947022,
+        -145.7939189003439,
+        380.0880421559,
+        -167.4999921821,
+        173.0,
+        1549.2825888329996
+      ],
+      "dimensionsMm": [
+        12.500002520100026,
+        318.7939189003439,
+        1169.1945466770997
+      ],
+      "volumeMm3": 1520777.7372136298,
+      "faceCount": 84,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -165.00008290107507,
+        968.1711170459871,
+        852.0000006430001,
+        -152.49999208229195,
+        2137.3656639283145,
+        1170.793919877426
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-064",
+      "sourceName": null,
+      "boundsCadMm": [
+        166.02499012029998,
+        -167.36481828420006,
+        380.3949198173,
+        446.8787825873844,
+        171.99391466639997,
+        1556.6015644769998
+      ],
+      "dimensionsMm": [
+        280.8537924670844,
+        339.35873295060003,
+        1176.2066446596998
+      ],
+      "volumeMm3": 1852066.6822856064,
+      "faceCount": 249,
+      "validAccordingToOpenCascade": false,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 148,
+      "sourceBrepBoundsCadMm": [
+        181.02499001953632,
+        968.4764275142612,
+        853.0060859909356,
+        461.88033184913695,
+        2144.687065899899,
+        1192.5522313058364
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-065",
+      "sourceName": null,
+      "boundsCadMm": [
+        397.1892079644,
+        -110.10924016219997,
+        421.60188620450003,
+        446.8798172751,
+        173.0,
+        1534.2412199939997
+      ],
+      "dimensionsMm": [
+        49.69060931069998,
+        283.10924016219997,
+        1112.6393337894997
+      ],
+      "volumeMm3": 1271347.3664139675,
+      "faceCount": 76,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.019382450729608536,
+        0.027320848777890205,
+        0.039546288549900055
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        412.1890348969425,
+        1009.6849611001143,
+        852.0000007430001,
+        461.87981737436166,
+        2122.324295089612,
+        1135.1094023667777
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-066",
+      "sourceName": null,
+      "boundsCadMm": [
+        -174.0000201541,
+        144.0,
+        1380.064124432,
+        440.7673832738,
+        154.00103946640002,
+        1558.2249176990001
+      ],
+      "dimensionsMm": [
+        614.7674034279,
+        10.001039466400016,
+        178.16079326700014
+      ],
+      "volumeMm3": 279421.9374959102,
+      "faceCount": 61,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -159.00002093253087,
+        1968.147199427611,
+        870.9989612765596,
+        455.76740355765855,
+        2146.307992794448,
+        881.0000008430029
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-067",
+      "sourceName": null,
+      "boundsCadMm": [
+        -5.0,
+        0.0,
+        -7.5,
+        30.0,
+        1000.0000000000002,
+        0.0
+      ],
+      "dimensionsMm": [
+        35.0,
+        1000.0000000000002,
+        7.5
+      ],
+      "volumeMm3": 46283.185307179556,
+      "faceCount": 22,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -160.99999466350235,
+        1038.0830749953147,
+        893.0000007430001,
+        -153.49999466301796,
+        2038.0830749953184,
+        928.0000007430001
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-068",
+      "sourceName": null,
+      "boundsCadMm": [
+        -179.9999946628,
+        -71.32029878749995,
+        1533.495064201,
+        179.9999944799,
+        152.00005132620004,
+        1563.4040692559995
+      ],
+      "dimensionsMm": [
+        359.9999891427,
+        223.3203501137,
+        29.909005054999398
+      ],
+      "volumeMm3": 341322.4727299847,
+      "faceCount": 122,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -165.00009766534706,
+        2121.578139095881,
+        872.9999493167321,
+        195.00007533692744,
+        2151.4972337775334,
+        1096.320299630505
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-069",
+      "sourceName": null,
+      "boundsCadMm": [
+        -116.2081280965,
+        -209.76432271134877,
+        370.51386960080004,
+        116.20812822980001,
+        -168.98314616420794,
+        1192.955202721
+      ],
+      "dimensionsMm": [
+        232.41625632630002,
+        40.78117654714083,
+        822.4413331201999
+      ],
+      "volumeMm3": 1108962.1868477957,
+      "faceCount": 604,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -101.20812819672561,
+        958.5968682116064,
+        1193.970915548228,
+        131.2081283295935,
+        1781.0382778164,
+        1234.7648821418184
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-070",
+      "sourceName": null,
+      "boundsCadMm": [
+        -179.9999946659,
+        -209.8709265657617,
+        353.90184861910006,
+        179.9999959584,
+        -56.31984214501995,
+        1556.903715183
+      ],
+      "dimensionsMm": [
+        359.99999062430004,
+        153.55108442074174,
+        1203.0018665639
+      ],
+      "volumeMm3": 1785298.363955826,
+      "faceCount": 245,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 132,
+      "sourceBrepBoundsCadMm": [
+        -165.00009939917086,
+        941.9849175767797,
+        1081.3194312970234,
+        195.00009939578084,
+        2477.946790543072,
+        1234.874242717248
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-071",
+      "sourceName": null,
+      "boundsCadMm": [
+        -801.0,
+        -134.75,
+        -6.134761391132,
+        1035.0,
+        2227.0,
+        1612.355399652
+      ],
+      "dimensionsMm": [
+        1836.0,
+        2361.75,
+        1618.490161043132
+      ],
+      "volumeMm3": 17489894.6581008,
+      "faceCount": 359,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.9559730291366577,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -801.0000000000202,
+        -134.75000000000045,
+        -6.134761491133907,
+        1035.0000001,
+        2227.0000001,
+        1612.3553996522312
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-072",
+      "sourceName": null,
+      "boundsCadMm": [
+        -71.27408329030004,
+        -368.678,
+        -97.5,
+        -10.642500000000041,
+        517.0,
+        87.0630335983899
+      ],
+      "dimensionsMm": [
+        60.6315832903,
+        885.678,
+        184.5630335983899
+      ],
+      "volumeMm3": 160713.9757800909,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.8307706117630005,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -644.6315832903,
+        28.322000000000003,
+        1383.936,
+        -584.0,
+        914.0,
+        1568.4990335983975
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-073",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        0.0,
+        -370.0,
+        2.0,
+        530.0,
+        370.0
+      ],
+      "dimensionsMm": [
+        2.0,
+        530.0,
+        740.0
+      ],
+      "volumeMm3": 784400.0,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.8307706117630005,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -594.0,
+        409.0,
+        655.0,
+        -592.0,
+        939.0,
+        1395.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-074",
+      "sourceName": null,
+      "boundsCadMm": [
+        -8.91025403784397,
+        -507.0,
+        0.0,
+        0.0,
+        5.684341886080802e-14,
+        21.0
+      ],
+      "dimensionsMm": [
+        8.91025403784397,
+        507.00000000000006,
+        21.0
+      ],
+      "volumeMm3": 6470.129840681933,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.6038273572921753,
+        0.6038273572921753,
+        0.6038273572921753
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -592.410254037844,
+        406.99999999999994,
+        1378.5059999999996,
+        -583.5,
+        914.0,
+        1399.506
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-075",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -507.0,
+        0.0,
+        3.0,
+        0.0,
+        16.0
+      ],
+      "dimensionsMm": [
+        3.0,
+        507.0,
+        16.0
+      ],
+      "volumeMm3": 24336.0,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.7453441023826599,
+        0.8878815174102783,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -583.5,
+        407.0,
+        1383.506,
+        -580.5,
+        914.0,
+        1399.506
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-076",
+      "sourceName": null,
+      "boundsCadMm": [
+        -8.91025403784397,
+        -507.0,
+        0.0,
+        0.0,
+        5.684341886080802e-14,
+        21.0
+      ],
+      "dimensionsMm": [
+        8.91025403784397,
+        507.00000000000006,
+        21.0
+      ],
+      "volumeMm3": 6470.1298406819315,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.6038273572921753,
+        0.6038273572921753,
+        0.6038273572921753
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -592.410254037844,
+        407.0,
+        650.506,
+        -583.5,
+        914.0,
+        671.5060000000005
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-077",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -507.0,
+        0.0,
+        3.0,
+        0.0,
+        16.0
+      ],
+      "dimensionsMm": [
+        3.0,
+        507.0,
+        16.0
+      ],
+      "volumeMm3": 24336.0,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.7453441023826599,
+        0.8878815174102783,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -583.5,
+        407.0,
+        650.5052448223,
+        -580.5,
+        914.0,
+        666.5052448223
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-078",
+      "sourceName": null,
+      "boundsCadMm": [
+        811.3184929356,
+        0.0,
+        465.5244920242001,
+        983.3740783011,
+        874.7085087773,
+        665.4768996514999
+      ],
+      "dimensionsMm": [
+        172.05558536549995,
+        874.7085087773,
+        199.95240762729986
+      ],
+      "volumeMm3": 310612.5328879736,
+      "faceCount": 17,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.9559730291366577,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        801.3184928356001,
+        879.9999999,
+        1070.5244919242118,
+        973.3740784011,
+        1754.7085088773001,
+        1270.4768997515057
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-079",
+      "sourceName": null,
+      "boundsCadMm": [
+        -135.0,
+        -30.0,
+        -100.0,
+        1696.0,
+        1290.0,
+        0.0
+      ],
+      "dimensionsMm": [
+        1831.0,
+        1320.0,
+        100.0
+      ],
+      "volumeMm3": 24509800.66758036,
+      "faceCount": 25,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.9559730291366577,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -798.0,
+        883.0,
+        422.0,
+        1033.0,
+        2203.000000000121,
+        522.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-080",
+      "sourceName": null,
+      "boundsCadMm": [
+        -911.5,
+        0.0,
+        -67.0,
+        911.5,
+        63.0,
+        0.0
+      ],
+      "dimensionsMm": [
+        1823.0,
+        63.0,
+        67.0
+      ],
+      "volumeMm3": 980526.8861019614,
+      "faceCount": 27,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.8307706117630005,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -792.5,
+        883.0,
+        455.0,
+        1030.5,
+        946.0,
+        522.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-081",
+      "sourceName": null,
+      "boundsCadMm": [
+        820.3074016607,
+        -21.0,
+        536.0,
+        1035.0,
+        740.0,
+        1150.967069634
+      ],
+      "dimensionsMm": [
+        214.69259833930005,
+        761.0,
+        614.9670696339999
+      ],
+      "volumeMm3": 1138615.302951889,
+      "faceCount": 37,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        820.3074015605831,
+        -21.000000100000005,
+        535.9999999,
+        1035.0000001,
+        740.0000001,
+        1150.967069734
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-082",
+      "sourceName": null,
+      "boundsCadMm": [
+        -917.0,
+        -32.0,
+        0.0,
+        894.0,
+        2321.0,
+        184.81267082110003
+      ],
+      "dimensionsMm": [
+        1811.0,
+        2353.0,
+        184.81267082110003
+      ],
+      "volumeMm3": 7448313.483570303,
+      "faceCount": 139,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.019382450729608536,
+        0.027320848777890205,
+        0.039546288549900055
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -917.0,
+        -148.0,
+        -1220.0,
+        894.000000000022,
+        2205.0,
+        -1035.1873291788763
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-083",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -4.001428534986985,
+        -29.415642097359978,
+        604.0,
+        399.29999999999995,
+        2.0
+      ],
+      "dimensionsMm": [
+        604.0,
+        403.30142853498694,
+        31.415642097359978
+      ],
+      "volumeMm3": 683264.8323240262,
+      "faceCount": 18,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.019382450729608536,
+        0.027320848777890205,
+        0.039546288549900055
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -222.0,
+        749.9963588141115,
+        -1220.0,
+        382.0,
+        1153.2977873491,
+        -1188.5843579026384
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-084",
+      "sourceName": null,
+      "boundsCadMm": [
+        -60.0,
+        0.0,
+        -623.0,
+        30.0,
+        1796.0,
+        0.0
+      ],
+      "dimensionsMm": [
+        90.0,
+        1796.0,
+        623.0
+      ],
+      "volumeMm3": 2807195.621733644,
+      "faceCount": 23,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.019382450729608536,
+        0.027320848777890205,
+        0.039546288549900055
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        842.0,
+        409.0,
+        -1220.0,
+        932.0,
+        2205.0,
+        -597.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-085",
+      "sourceName": null,
+      "boundsCadMm": [
+        -60.0,
+        0.0,
+        -699.0,
+        30.0,
+        1796.0,
+        0.0
+      ],
+      "dimensionsMm": [
+        90.0,
+        1796.0,
+        699.0
+      ],
+      "volumeMm3": 3085186.407390722,
+      "faceCount": 25,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.019382450729608536,
+        0.027320848777890205,
+        0.039546288549900055
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        841.9999999,
+        409.0,
+        -588.8840405966,
+        932.0000001,
+        2205.0000001,
+        110.11595960340006
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-086",
+      "sourceName": null,
+      "boundsCadMm": [
+        -2.0,
+        0.0,
+        -374.0,
+        17.0,
+        505.0,
+        15.0
+      ],
+      "dimensionsMm": [
+        19.0,
+        505.0,
+        389.0
+      ],
+      "volumeMm3": 363119.4732710404,
+      "faceCount": 23,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.8307706117630005,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -602.0,
+        -91.0,
+        581.0,
+        -583.0,
+        414.0,
+        970.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-087",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -472.0,
+        0.0,
+        2.0,
+        33.0,
+        465.9999999999999
+      ],
+      "dimensionsMm": [
+        2.0,
+        505.0,
+        465.9999999999999
+      ],
+      "volumeMm3": 391804.2346108778,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.8307706117630005,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -600.0,
+        -91.0,
+        955.0059999999999,
+        -598.0,
+        414.0,
+        1421.0059999999999
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-088",
+      "sourceName": null,
+      "boundsCadMm": [
+        467.0,
+        0.0,
+        -274.2960060903,
+        1364.369031347,
+        980.917299109,
+        -6.0
+      ],
+      "dimensionsMm": [
+        897.3690313469999,
+        980.917299109,
+        268.2960060903
+      ],
+      "volumeMm3": 1872308.050175268,
+      "faceCount": 33,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.8307706117630005,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -795.3690313469999,
+        -100.0,
+        381.0,
+        102.0,
+        880.917299109,
+        649.2960060903546
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-089",
+      "sourceName": null,
+      "boundsCadMm": [
+        -438.5231959916,
+        0.0,
+        -358.7419434746,
+        486.0,
+        979.0,
+        -8.0
+      ],
+      "dimensionsMm": [
+        924.5231959916,
+        979.0,
+        350.7419434746
+      ],
+      "volumeMm3": 1540018.748674579,
+      "faceCount": 41,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.8307706117630005,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        83.0,
+        -100.0,
+        383.0,
+        1007.5231959916,
+        879.0,
+        733.7419434746637
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-090",
+      "sourceName": null,
+      "boundsCadMm": [
+        -212.0,
+        -595.0,
+        -235.0,
+        260.1419434700001,
+        400.9715907471,
+        618.6069064915
+      ],
+      "dimensionsMm": [
+        472.1419434700001,
+        995.9715907471,
+        853.6069064915
+      ],
+      "volumeMm3": 1415641.4165720588,
+      "faceCount": 38,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.8307706117630005,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        557.9999999,
+        -95.0000001,
+        521.9999999,
+        1030.1419435700002,
+        900.9715908471144,
+        1375.6069065915099
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-091",
+      "sourceName": null,
+      "boundsCadMm": [
+        -806.0,
+        -47.0,
+        -823.0,
+        -10.0,
+        37.315407331569986,
+        0.0
+      ],
+      "dimensionsMm": [
+        796.0,
+        84.31540733156999,
+        823.0
+      ],
+      "volumeMm3": 613304.8266370989,
+      "faceCount": 28,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.10224173218011856,
+        0.10224173218011856,
+        0.13286831974983215
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1408.0,
+        449.0,
+        660.0,
+        -611.9999999999999,
+        533.31540733157,
+        1483.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-092",
+      "sourceName": null,
+      "boundsCadMm": [
+        -94.48781830381995,
+        -17.30000000024006,
+        -33.42798361812993,
+        185.51218169620006,
+        -11.599999999999,
+        26.57201638187007
+      ],
+      "dimensionsMm": [
+        280.00000000002,
+        5.700000000241062,
+        60.0
+      ],
+      "volumeMm3": 26268.749286450075,
+      "faceCount": 57,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1295.0000001,
+        2017.99999990013,
+        1479.2999998999771,
+        -1014.99999989998,
+        2078.00000010013,
+        1485.0000001013982
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-093",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        0.0,
+        -6.0,
+        312.0,
+        1369.0,
+        0.0
+      ],
+      "dimensionsMm": [
+        312.0,
+        1369.0,
+        6.0
+      ],
+      "volumeMm3": 2365873.686277781,
+      "faceCount": 19,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.08865558356046677,
+        0.520995557308197,
+        0.8307698965072632
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1320.0000001,
+        375.9999999,
+        1478.9999999,
+        -1008.0,
+        1745.0000001,
+        1485.0000001
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-094",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        0.0,
+        -776.0,
+        6.0,
+        1369.0,
+        -21.202323575510036
+      ],
+      "dimensionsMm": [
+        6.0,
+        1369.0,
+        754.79767642449
+      ],
+      "volumeMm3": 6151213.989037723,
+      "faceCount": 16,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.08865558356046677,
+        0.520995557308197,
+        0.8307698965072632
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1425.0,
+        376.0,
+        673.0,
+        -1419.0,
+        1745.0,
+        1427.7976764244995
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-095",
+      "sourceName": null,
+      "boundsCadMm": [
+        -416.0,
+        -1368.0,
+        -24.234129622720047,
+        -309.55952744549995,
+        1.0,
+        36.0
+      ],
+      "dimensionsMm": [
+        106.44047255450005,
+        1369.0,
+        60.23412962272005
+      ],
+      "volumeMm3": 969438.3086279854,
+      "faceCount": 12,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.6038273572921753,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1425.0000001001727,
+        375.9999999,
+        1424.7658702772717,
+        -1318.5595273455117,
+        1745.0000001,
+        1485.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-096",
+      "sourceName": null,
+      "boundsCadMm": [
+        -578.0,
+        -10.0,
+        -740.0,
+        8.0,
+        52.0,
+        18.0
+      ],
+      "dimensionsMm": [
+        586.0,
+        62.0,
+        758.0
+      ],
+      "volumeMm3": 1128817.739462822,
+      "faceCount": 36,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.019382450729608536,
+        0.027320848777890205,
+        0.039546288549900055
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1183.5,
+        418.0,
+        653.0,
+        -597.5,
+        480.0,
+        1411.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-097",
+      "sourceName": null,
+      "boundsCadMm": [
+        -316.0,
+        48.0,
+        -2.7284841053187847e-12,
+        502.0,
+        2321.0,
+        2705.0
+      ],
+      "dimensionsMm": [
+        818.0,
+        2273.0,
+        2705.0000000000027
+      ],
+      "volumeMm3": 10967177.73917615,
+      "faceCount": 256,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.019382450729608536,
+        0.027320848777890205,
+        0.039546288549900055
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1425.0000001,
+        -68.0,
+        -1220.0000001,
+        -607.0,
+        2205.0000001000003,
+        1485.0000001
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-098",
+      "sourceName": null,
+      "boundsCadMm": [
+        500.0,
+        1844.0,
+        2286.0,
+        502.0,
+        2144.0,
+        2621.0
+      ],
+      "dimensionsMm": [
+        2.0,
+        300.0,
+        335.0
+      ],
+      "volumeMm3": 201000.0,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.019382450729608536,
+        0.027320848777890205,
+        0.039546288549900055
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1425.0,
+        1728.0,
+        -1136.0,
+        -1423.0,
+        2028.0,
+        -801.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-099",
+      "sourceName": null,
+      "boundsCadMm": [
+        472.0,
+        -344.0,
+        62.0,
+        502.0,
+        420.0,
+        847.0
+      ],
+      "dimensionsMm": [
+        30.0,
+        764.0,
+        785.0
+      ],
+      "volumeMm3": 1508987.0361286965,
+      "faceCount": 22,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.019382450729608536,
+        0.027320848777890205,
+        0.039546288549900055
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1425.0,
+        -460.0,
+        638.0,
+        -1395.0,
+        304.0,
+        1423.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-100",
+      "sourceName": null,
+      "boundsCadMm": [
+        -316.0,
+        -426.0,
+        25.0,
+        502.0,
+        76.0,
+        112.0
+      ],
+      "dimensionsMm": [
+        818.0,
+        502.0,
+        87.0
+      ],
+      "volumeMm3": 952421.4556648618,
+      "faceCount": 37,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.03310476616024971,
+        0.6038273572921753,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1425.0,
+        -542.0000000000003,
+        1373.0,
+        -607.0,
+        -40.0,
+        1460.0000000000089
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-101",
+      "sourceName": null,
+      "boundsCadMm": [
+        -919.9248654518,
+        -719.0598856898,
+        955.1984700322998,
+        -842.7646258654,
+        706.0005970415,
+        1097.60093295
+      ],
+      "dimensionsMm": [
+        77.16023958639994,
+        1425.0604827313,
+        142.40246291770018
+      ],
+      "volumeMm3": 899967.7445132365,
+      "faceCount": 36,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -662.453423937125,
+        366.5395171691999,
+        1643.8028440989515,
+        -520.8644502626065,
+        1791.6000001005,
+        1722.501885714512
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-102",
+      "sourceName": null,
+      "boundsCadMm": [
+        18.652135250810034,
+        -585.9717350683,
+        1668.9042818810003,
+        313.7492859884002,
+        649.4780786361,
+        1686.7374657938128
+      ],
+      "dimensionsMm": [
+        295.09715073759014,
+        1235.4498137044,
+        17.8331839128125
+      ],
+      "volumeMm3": 1091006.1684781113,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        513.799252723258,
+        499.6276677906962,
+        1556.4952914431124,
+        764.7079904615972,
+        1735.0774816991275,
+        1716.4069053120318
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-103",
+      "sourceName": null,
+      "boundsCadMm": [
+        -866.7744406337998,
+        32.155915408460004,
+        870.2323393195998,
+        553.7346222480999,
+        468.9035185391,
+        1264.4659187230704
+      ],
+      "dimensionsMm": [
+        1420.5090628818998,
+        436.74760313063996,
+        394.2335794034707
+      ],
+      "volumeMm3": 2007333.9430950957,
+      "faceCount": 18,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -662.4544082643082,
+        98.59940170087735,
+        1543.1948719817074,
+        780.8273146029768,
+        535.3470061901336,
+        1835.0001364238374
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-104",
+      "sourceName": null,
+      "boundsCadMm": [
+        -651.0574790254001,
+        -42.506631118350015,
+        -1110.1525513750003,
+        -519.3794759456003,
+        -10.0,
+        -1037.1508985770001
+      ],
+      "dimensionsMm": [
+        131.67800307979974,
+        32.506631118350015,
+        73.00165279800012
+      ],
+      "volumeMm3": 8940.195739778497,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -661.1266631073984,
+        349.0927717406499,
+        1642.1080181301365,
+        -529.4532591124049,
+        381.59940305899994,
+        1715.1182585079157
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-105",
+      "sourceName": null,
+      "boundsCadMm": [
+        598.3825289462,
+        -605.4884320903,
+        954.0602339398,
+        766.7757625374,
+        -538.1204676559,
+        1070.0534328020003
+      ],
+      "dimensionsMm": [
+        168.3932335912001,
+        67.36796443439994,
+        115.9931988622003
+      ],
+      "volumeMm3": 12392.070850324351,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        587.166638314524,
+        480.11097076869993,
+        1559.9304438645565,
+        755.6914760746232,
+        547.4789354030999,
+        1675.732354355055
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-106",
+      "sourceName": null,
+      "boundsCadMm": [
+        -16.801895756064937,
+        -28.36164533509009,
+        -385.5030425076,
+        16.80189575606505,
+        50.06026329880001,
+        568.4969574924
+      ],
+      "dimensionsMm": [
+        33.60379151212999,
+        78.4219086338901,
+        954.0
+      ],
+      "volumeMm3": 92147.51509058719,
+      "faceCount": 258,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -670.9779727456591,
+        445.49695739239996,
+        1665.8472279012183,
+        -606.4993293793211,
+        1399.4969575924001,
+        1746.9100642621495
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-107",
+      "sourceName": null,
+      "boundsCadMm": [
+        -550.1772620336,
+        0.0,
+        1035.0619289190001,
+        621.3142049537001,
+        1500.0,
+        1215.8263526816445
+      ],
+      "dimensionsMm": [
+        1171.4914669873,
+        1500.0,
+        180.76442376264436
+      ],
+      "volumeMm3": 21905113.757314596,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.18137837946414948,
+        0.16502301394939423,
+        0.20852960646152496
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -560.1640133353322,
+        327.5,
+        1640.0544148237043,
+        611.326975495901,
+        1827.5,
+        1821.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-108",
+      "sourceName": null,
+      "boundsCadMm": [
+        -522.7069929798,
+        56.65311037371998,
+        1063.2633247420001,
+        600.6666954444003,
+        1516.1,
+        1225.7965165167432
+      ],
+      "dimensionsMm": [
+        1123.3736884242003,
+        1459.44688962628,
+        162.53319177474305
+      ],
+      "volumeMm3": 333062.0264421312,
+      "faceCount": 62,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -532.6934802306589,
+        352.15311027371996,
+        1668.2560026137298,
+        590.6797156339738,
+        1811.6000001,
+        1830.8001058663692
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-109",
+      "sourceName": null,
+      "boundsCadMm": [
+        -663.0711419370001,
+        -2410.2069904098644,
+        2250.7294721050002,
+        936.0341583672882,
+        -1905.13750651,
+        2764.5573529430003
+      ],
+      "dimensionsMm": [
+        1599.1053003042884,
+        505.0694838998643,
+        513.827880838
+      ],
+      "volumeMm3": 2288860.3279344756,
+      "faceCount": 242,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.9559730291366577,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -663.0716764543304,
+        1741.177883129699,
+        1329.6913645021043,
+        936.0380801318369,
+        2255.0083483263475,
+        1834.7733634727808
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-110",
+      "sourceName": null,
+      "boundsCadMm": [
+        765.7191388227001,
+        -2135.3120181119994,
+        2230.729601718001,
+        931.9017407083003,
+        -1908.116298662,
+        2255.7296272890003
+      ],
+      "dimensionsMm": [
+        166.1826018856002,
+        227.1957194499994,
+        25.00002557099924
+      ],
+      "volumeMm3": 30744.570572224475,
+      "faceCount": 14,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.9559730291366577,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        765.7194721259476,
+        1721.1780561450826,
+        1332.6704973234582,
+        931.9021325361513,
+        1746.1792925344773,
+        1559.866329912426
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-111",
+      "sourceName": null,
+      "boundsCadMm": [
+        -663.0708645647002,
+        -2410.21567481665,
+        2250.7293364300003,
+        777.9597819945999,
+        -2133.5582995789996,
+        2631.33305709851
+      ],
+      "dimensionsMm": [
+        1441.0306465593,
+        276.6573752376503,
+        380.6037206685096
+      ],
+      "volumeMm3": 1044131.2828067502,
+      "faceCount": 173,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -663.0713969813094,
+        1741.1774620859012,
+        1558.1125885005433,
+        777.960126972952,
+        2121.7807197624024,
+        1834.7725869762091
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-112",
+      "sourceName": null,
+      "boundsCadMm": [
+        667.7453799798001,
+        -2183.236243626,
+        2230.7645232800005,
+        778.6472988360002,
+        -2131.312908419,
+        2270.6946570680007
+      ],
+      "dimensionsMm": [
+        110.90191885620015,
+        51.92333520700004,
+        39.93013378800015
+      ],
+      "volumeMm3": 5884.262136538626,
+      "faceCount": 38,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        667.7456786931065,
+        1721.212694499323,
+        1555.8671701628557,
+        778.6476576365957,
+        1761.1430877688192,
+        1607.7906228029472
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-113",
+      "sourceName": null,
+      "boundsCadMm": [
+        637.6631682241,
+        -2190.4435231379994,
+        1033.928968531,
+        834.2774846026,
+        -2093.313854978999,
+        2244.7316958390006
+      ],
+      "dimensionsMm": [
+        196.6143163785,
+        97.12966815900018,
+        1210.8027273080006
+      ],
+      "volumeMm3": 815449.9968120999,
+      "faceCount": 58,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        637.6635259182164,
+        524.3771796315302,
+        1517.8627720376405,
+        834.2805560241037,
+        1735.1795869876826,
+        1614.9977844798473
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-114",
+      "sourceName": null,
+      "boundsCadMm": [
+        757.5381020494001,
+        -2141.357409325,
+        1064.6213320630002,
+        936.1189053549259,
+        -1905.1375065449997,
+        2244.72977999
+      ],
+      "dimensionsMm": [
+        178.58080330552582,
+        236.2199027800002,
+        1180.108447927
+      ],
+      "volumeMm3": 1450344.8251084643,
+      "faceCount": 79,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.9559730291366577,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        757.5384606122062,
+        555.0701074252872,
+        1329.686457257272,
+        936.1219216106942,
+        1735.1793115959483,
+        1565.9129375300674
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-115",
+      "sourceName": null,
+      "boundsCadMm": [
+        822.7581969433002,
+        -2095.6109302760005,
+        1051.7870893180002,
+        931.9017407083002,
+        -1908.1162986619997,
+        1103.2270051080002
+      ],
+      "dimensionsMm": [
+        109.143543765,
+        187.4946316140008,
+        51.439915789999986
+      ],
+      "volumeMm3": 24694.570000637636,
+      "faceCount": 16,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.9559730291366577,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        822.7612886255641,
+        542.2358559392286,
+        1332.6651948894394,
+        931.9047856597973,
+        593.6766819173597,
+        1520.159917751933
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-116",
+      "sourceName": null,
+      "boundsCadMm": [
+        -663.0711642029004,
+        -2410.19227870011,
+        339.55497326110003,
+        936.1672857751004,
+        -1905.1375065099996,
+        1083.8788317059552
+      ],
+      "dimensionsMm": [
+        1599.2384499780007,
+        505.05477219011027,
+        744.3238584448552
+      ],
+      "volumeMm3": 2100918.2204441633,
+      "faceCount": 478,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.9559730291366577,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -663.0667863798047,
+        -170.00004741932506,
+        1329.6843800647828,
+        936.1718021338402,
+        574.3285234048417,
+        1834.764010631565
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-117",
+      "sourceName": null,
+      "boundsCadMm": [
+        -663.0705159500001,
+        -2410.0366687570804,
+        499.0142191600397,
+        855.1834771772002,
+        -2078.6020709003965,
+        1059.648135647
+      ],
+      "dimensionsMm": [
+        1518.2539931272004,
+        331.4345978566839,
+        560.6339164869602
+      ],
+      "volumeMm3": 1380711.8058638463,
+      "faceCount": 182,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -663.0661687619635,
+        -10.540766114920848,
+        1503.1180166828951,
+        855.3303350593334,
+        550.0968954694436,
+        1834.7618972392431
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-118",
+      "sourceName": null,
+      "boundsCadMm": [
+        726.3122706080003,
+        -2140.548544108,
+        1014.7369288110001,
+        835.2508967794003,
+        -2091.219367922,
+        1079.0925852340001
+      ],
+      "dimensionsMm": [
+        108.93862617139996,
+        49.32917618600004,
+        64.35565642300003
+      ],
+      "volumeMm3": 5846.326118524538,
+      "faceCount": 40,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        726.3153671913943,
+        505.185319527261,
+        1515.7682594878381,
+        835.2539818738642,
+        569.5413481033629,
+        1565.0974253938323
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-119",
+      "sourceName": null,
+      "boundsCadMm": [
+        -642.8890488077002,
+        -2404.371266792,
+        520.9344859831406,
+        -33.34796907324001,
+        -2204.3485296910003,
+        579.8228004352
+      ],
+      "dimensionsMm": [
+        609.5410797344601,
+        200.02273710099962,
+        58.888314452059376
+      ],
+      "volumeMm3": 118201.55504308245,
+      "faceCount": 9,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.5647116303443909,
+        0.6239604949951172,
+        0.7304608821868896
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -642.8852897284088,
+        11.379432519509121,
+        1628.8943266769065,
+        -33.34375040930935,
+        70.2682719529621,
+        1828.9194632111673
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-120",
+      "sourceName": null,
+      "boundsCadMm": [
+        -661.9345041106,
+        -170.0,
+        -69.92591048036263,
+        861.6481489087,
+        2255.0,
+        1169.9912309259003
+      ],
+      "dimensionsMm": [
+        1523.5826530192999,
+        2425.0,
+        1239.917141406263
+      ],
+      "volumeMm3": 12973851.741688438,
+      "faceCount": 186,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.9559730291366577,
+        1.0,
+        1.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -671.9345041106036,
+        -170.0000001,
+        535.0,
+        851.6481490087,
+        2255.0000001,
+        1775.0000001
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-121",
+      "sourceName": null,
+      "boundsCadMm": [
+        -122.15099999999995,
+        0.0,
+        0.0,
+        46.764342378879974,
+        449.998,
+        1330.0
+      ],
+      "dimensionsMm": [
+        168.91534237887993,
+        449.998,
+        1330.0
+      ],
+      "volumeMm3": 1542325.51587921,
+      "faceCount": 29,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.019382450729608536,
+        0.027320848777890205,
+        0.039546288549900055
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        763.0846576211201,
+        -10.998000000004666,
+        -1220.0,
+        932.0,
+        439.0,
+        110.0
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-122",
+      "sourceName": null,
+      "boundsCadMm": [
+        -0.0006437878687393095,
+        -18.231368365720073,
+        -3.5782936059119947,
+        250.01508928039993,
+        18.230079069090152,
+        5.135369840153089
+      ],
+      "dimensionsMm": [
+        250.01573306826867,
+        36.461447434810225,
+        8.713663446065084
+      ],
+      "volumeMm3": 21666.610999084314,
+      "faceCount": 224,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.38132551312446594,
+        0.4072398841381073,
+        0.4620771110057831
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1280.0078469038688,
+        2029.7692627704023,
+        1478.399985227752,
+        -1029.9921136355495,
+        2066.2307477809713,
+        1487.1142895984426
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-123",
+      "sourceName": null,
+      "boundsCadMm": [
+        9.211424473984607,
+        -15.295115893113689,
+        1.5739655012027924,
+        240.79893530759978,
+        15.3022384904707,
+        5.158398108292431
+      ],
+      "dimensionsMm": [
+        231.58751083361517,
+        30.59735438358439,
+        3.5844326070896386
+      ],
+      "volumeMm3": 21886.713489467653,
+      "faceCount": 130,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.18137837946414948,
+        0.16502301394939423,
+        0.20852960646152496
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1270.796042222169,
+        2032.7052693109572,
+        1483.5508255242155,
+        -1039.2079492041037,
+        2063.3034400208044,
+        1487.1367038953929
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-124",
+      "sourceName": null,
+      "boundsCadMm": [
+        -899.4832661579,
+        0.0,
+        729.9792875982,
+        -566.374021181,
+        2425.0,
+        1035.801826493
+      ],
+      "dimensionsMm": [
+        333.10924497689996,
+        2425.0,
+        305.8225388947999
+      ],
+      "volumeMm3": 3145969.539174657,
+      "faceCount": 77,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.8713661432266235,
+        0.8713661432266235,
+        0.8713661432266235
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -909.4832661579426,
+        -170.00000000002498,
+        1334.9792875981968,
+        -576.3740211809519,
+        2255.000000000002,
+        1640.801826493
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-125",
+      "sourceName": null,
+      "boundsCadMm": [
+        -919.9248654517999,
+        655.4675971388999,
+        955.1984700322998,
+        242.35028017560012,
+        987.0005970414998,
+        1686.8220141605398
+      ],
+      "dimensionsMm": [
+        1162.2751456274,
+        331.53299990259984,
+        731.6235441282399
+      ],
+      "volumeMm3": 1633453.543875786,
+      "faceCount": 467,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -662.4534239390831,
+        1741.0669999979004,
+        1599.8803780454512,
+        707.902861752931,
+        2072.6000018517057,
+        1835.000000100054
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-126",
+      "sourceName": null,
+      "boundsCadMm": [
+        1037.150898577,
+        682.0,
+        -651.0574790254002,
+        1110.270234207,
+        712.0,
+        -519.1286798514
+      ],
+      "dimensionsMm": [
+        73.11933563000002,
+        30.0,
+        131.92879917400023
+      ],
+      "volumeMm3": 8954.84536243559,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -661.125679793854,
+        1782.6000000005,
+        1642.1082229183232,
+        -529.2014511574072,
+        1812.6000000005,
+        1715.2360943488532
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-127",
+      "sourceName": null,
+      "boundsCadMm": [
+        1061.33233643,
+        -15.000000000000227,
+        1234.55877555,
+        1249.6986072480001,
+        15.000000000000227,
+        1325.8752879800002
+      ],
+      "dimensionsMm": [
+        188.3662708180002,
+        30.000000000000455,
+        91.3165124300001
+      ],
+      "volumeMm3": 12481.80941118381,
+      "faceCount": 6,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        -1043.4685054416818,
+        1726.0670003994608,
+        -219.7337266155096,
+        -915.6531748240504,
+        1756.0670004141332,
+        -53.48363293877219
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-128",
+      "sourceName": null,
+      "boundsCadMm": [
+        -2.0,
+        -248.5,
+        -478.5,
+        2.0,
+        -56.5,
+        43.5
+      ],
+      "dimensionsMm": [
+        4.0,
+        192.0,
+        522.0
+      ],
+      "volumeMm3": 172075.49141577358,
+      "faceCount": 21,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        558.0,
+        251.5,
+        738.5,
+        562.0,
+        443.5,
+        1260.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    },
+    {
+      "id": "entity-129",
+      "sourceName": null,
+      "boundsCadMm": [
+        0.0,
+        -360.0,
+        -305.5,
+        2.0,
+        0.0,
+        216.5
+      ],
+      "dimensionsMm": [
+        2.0,
+        360.0,
+        522.0
+      ],
+      "volumeMm3": 345587.1263013521,
+      "faceCount": 10,
+      "validAccordingToOpenCascade": true,
+      "primaryColorLinearRgb": null,
+      "faceColors": [],
+      "meshingStatusFlags": 128,
+      "sourceBrepBoundsCadMm": [
+        558.0,
+        -98.5,
+        738.5,
+        560.0,
+        261.5,
+        1260.5
+      ],
+      "boundsMeaning": "实际显示网格的边界；另保留 BRep 原曲面保守边界，曲面修剪域可使保守边界过宽。"
+    }
+  ],
+  "inventory": [
+    {
+      "path": "100E_PLATTE_FUEHRUNG_GROSS.prt",
+      "bytes": 89039,
+      "extension": ".prt",
+      "sha256": "f2283e20b2b5ca723cd1ee5dc2cbabfcb1fe55e99b783ca4c84e51729b7e1675"
+    },
+    {
+      "path": "100E_PLATTE_FUEHRUNG_KLEIN.prt",
+      "bytes": 91327,
+      "extension": ".prt",
+      "sha256": "678b32f6374a22b89664e64a53d5aae62f3a342158ab6685a22f95fbcd3049f6"
+    },
+    {
+      "path": "10204611_ROHR_GEBOGEN.prt",
+      "bytes": 105147,
+      "extension": ".prt",
+      "sha256": "d243ffc1f59292803fde7b7a692eb932d3d097b66c69aa7c180d0b09c6d74b63"
+    },
+    {
+      "path": "10219132.prt",
+      "bytes": 79901,
+      "extension": ".prt",
+      "sha256": "cf8a6b9a46ad67513444d7f44118dc7028f4845c3d69ddd8f1cf4c480dbbe859"
+    },
+    {
+      "path": "10220528_ZENTRIERBUCHSE.prt",
+      "bytes": 93785,
+      "extension": ".prt",
+      "sha256": "26b847139090eab323333b78b238489380183caccf8a927993c289ca2fa865cc"
+    },
+    {
+      "path": "10233339_DUESE.prt",
+      "bytes": 88243,
+      "extension": ".prt",
+      "sha256": "20470313639d30c698a111e13ed79dc5a736bfa1eb87883a48ddcb4c8be3446c"
+    },
+    {
+      "path": "2625986_X-SCHLITTEN_DMU65.prt",
+      "bytes": 296366,
+      "extension": ".prt",
+      "sha256": "30a72d1a3aa652fe84128275cf26262061f7a04dda363dc29a428f6aeb85a354"
+    },
+    {
+      "path": "2626300_SPISTO.prt",
+      "bytes": 237568,
+      "extension": ".prt",
+      "sha256": "83e17994ef9baecfdf651536863602f285607e003783b67f18fd006ba2fa1534"
+    },
+    {
+      "path": "2630644_VERKLEIDUNG_SPISTO.prt",
+      "bytes": 98136,
+      "extension": ".prt",
+      "sha256": "5d3616a349bb489a88633c97860c24378a2897dc8b3ecbc7be1e9f231f823310"
+    },
+    {
+      "path": "2637086_WAGEN_45_DUMMY.prt",
+      "bytes": 88263,
+      "extension": ".prt",
+      "sha256": "a35cf60d2ab1d32aabc88732ef6a40a569046d309639f96baa24a38d1a27b439"
+    },
+    {
+      "path": "2637088_SCHIENE_1625.prt",
+      "bytes": 100100,
+      "extension": ".prt",
+      "sha256": "052fd048b157c37cb1e5dfdda8df9d60a69bfbfc46f713218235d9f84de38745"
+    },
+    {
+      "path": "2637089_SCHIENE_1152-5.prt",
+      "bytes": 100121,
+      "extension": ".prt",
+      "sha256": "8beeb6f10a9bd8044c8a33eb160ff64c408bae0248cdda0d665cd2346f7ac617"
+    },
+    {
+      "path": "2637089_WAGEN_45-D_DUMMY.prt",
+      "bytes": 83983,
+      "extension": ".prt",
+      "sha256": "15ef1da35fcfedc1b69fb51625e46d4177fcfc23fd2d6d021f55a171b2219c7d"
+    },
+    {
+      "path": "2641417_SW0001.prt",
+      "bytes": 162841,
+      "extension": ".prt",
+      "sha256": "fc0c0cbc481732317f15418989e3e70625a0ed6c7c5183719c79bcbde3f102ef"
+    },
+    {
+      "path": "2642834.prt",
+      "bytes": 96266,
+      "extension": ".prt",
+      "sha256": "56cc45e2b711d2f47b858c16c375fe933ae96437703db7943b2bb9f4780b735a"
+    },
+    {
+      "path": "2643132.prt",
+      "bytes": 115499,
+      "extension": ".prt",
+      "sha256": "e06322a8ef276ae448b4c53b950e6cfdf89bd9dfd1b890bbc4bcc5edb7813cce"
+    },
+    {
+      "path": "2643133.prt",
+      "bytes": 87109,
+      "extension": ".prt",
+      "sha256": "e1c21b471130d35872ce8c9cc5b27aac38e3723366d20a9c72b7c76e38a1fd67"
+    },
+    {
+      "path": "2643134.prt",
+      "bytes": 101329,
+      "extension": ".prt",
+      "sha256": "c71734925049ada09aea47a976ba31503d97f2b1a901478ab7ae281286c710b6"
+    },
+    {
+      "path": "2643134_ASM.prt",
+      "bytes": 66118,
+      "extension": ".prt",
+      "sha256": "a96ac563ff201dd48e270e6fe66cdeaa85d45288b0f9e9a9a0c01e18f1fe88a8"
+    },
+    {
+      "path": "2649294_V2A-PROFIL.prt",
+      "bytes": 99919,
+      "extension": ".prt",
+      "sha256": "8229b68cebd08cabca77332b02626310ae5df751294c12456dfc6a3a071219ee"
+    },
+    {
+      "path": "2661298_STAENDER_DMU65.prt",
+      "bytes": 737759,
+      "extension": ".prt",
+      "sha256": "8e3970035a533a4fdd8cb4dc1dd08a7c86bd3857e4cd528b26ef9df80f4150a6"
+    },
+    {
+      "path": "2661346_Y-SCHLITTEN_DMU65.prt",
+      "bytes": 259043,
+      "extension": ".prt",
+      "sha256": "1183e165719b33783aab0ee93f860af05e86c9f9d8ec24e9c7442c5aa2210222"
+    },
+    {
+      "path": "2663410.prt",
+      "bytes": 125730,
+      "extension": ".prt",
+      "sha256": "61092aab529fff83f06186600db2b3dc5bcbc37727eb80cba146bdf225678202"
+    },
+    {
+      "path": "2673368.prt",
+      "bytes": 126275,
+      "extension": ".prt",
+      "sha256": "95366d046f79bb08a88cd40451efe9fa6f10a690640b6185c88b16495b494f60"
+    },
+    {
+      "path": "2673368_ASM.prt",
+      "bytes": 66118,
+      "extension": ".prt",
+      "sha256": "ec16f6402a1486c172f176cdd9643279aea98f34ef4f58fdb300e0d24fff9066"
+    },
+    {
+      "path": "2673369.prt",
+      "bytes": 112142,
+      "extension": ".prt",
+      "sha256": "b4a431659b69dfd4c005b550378724bcea205a61df288718452a3cbe07feba16"
+    },
+    {
+      "path": "2673369_ASM.prt",
+      "bytes": 66117,
+      "extension": ".prt",
+      "sha256": "dd66ef66c6b9577b80b90f2de2fb743b5799f92d4060330a90b536e47853ca2b"
+    },
+    {
+      "path": "2673370_VERHAUBUNG_X-SCHLITTEN_ASM.prt",
+      "bytes": 74726,
+      "extension": ".prt",
+      "sha256": "f2951f8f5f90180cc61d1258e8e13bcd1f86c2952888a8263c93173b64c831af"
+    },
+    {
+      "path": "2684463_FEDERBLECH.prt",
+      "bytes": 85925,
+      "extension": ".prt",
+      "sha256": "025da625016de475c01ee276c8ab960e400c313f392b7142057f8eae3d4f22e6"
+    },
+    {
+      "path": "2684464_LEISTE.prt",
+      "bytes": 79997,
+      "extension": ".prt",
+      "sha256": "d5f7fd9a9d118634e4f34392f95c8f94d8d0cd3e65a175280a4356a1c92c716c"
+    },
+    {
+      "path": "2697112_SCHLITTEN_X_ASM.prt",
+      "bytes": 75750,
+      "extension": ".prt",
+      "sha256": "be39f3e6f4af62a928db5ea834113f7d38c7ed4112efdd014fd8104f9169dc40"
+    },
+    {
+      "path": "2697112_SCHLITTEN_Y_ASM.prt",
+      "bytes": 78792,
+      "extension": ".prt",
+      "sha256": "2b1e4b91339a40e025b9d70cb3a5298b1905ee94cefacb9012ce9b08a2a1efc1"
+    },
+    {
+      "path": "2697112_SCHLITTEN_Z_ASM.prt",
+      "bytes": 66237,
+      "extension": ".prt",
+      "sha256": "e1e9d435731a1d1d028a88f0cda42333ba9f242fd8fd5be96874e12b07730268"
+    },
+    {
+      "path": "2737664.prt",
+      "bytes": 125301,
+      "extension": ".prt",
+      "sha256": "4553d47fbe116ea642340eed8565652b92e7cf8e9284c4a4f7137f48b04ab12c"
+    },
+    {
+      "path": "2752716_DUMMY.prt",
+      "bytes": 135133,
+      "extension": ".prt",
+      "sha256": "b70b77c0fcdcf24ce9de9fa5344431acce56dffe8b98135ef3f536c10137cd7d"
+    },
+    {
+      "path": "2767170.prt",
+      "bytes": 123716,
+      "extension": ".prt",
+      "sha256": "68d2f59cdfd40a528cac0e1aa421fe08459f07313573f26c40d0cc0de760500f"
+    },
+    {
+      "path": "2884947.prt",
+      "bytes": 98982,
+      "extension": ".prt",
+      "sha256": "9c5c973063735e0f4d5153061c965cab67edeab155d36584b7cf1af36e33ad4b"
+    },
+    {
+      "path": "2884949.prt",
+      "bytes": 86286,
+      "extension": ".prt",
+      "sha256": "66a5fc456087673d44e71347e650f3f5f3a62dbd474d4e4d74f8cc2cced2a76a"
+    },
+    {
+      "path": "2889163.prt",
+      "bytes": 124550,
+      "extension": ".prt",
+      "sha256": "8fab52f3b1f0bc4509433066b01038385513efec2f612314a98d4f62d7b9f7f6"
+    },
+    {
+      "path": "2889163_ASM.prt",
+      "bytes": 66116,
+      "extension": ".prt",
+      "sha256": "ed755c5234d1ca0f54b853da9079a79c6bb7583cbea8ee68eb277922f89b934b"
+    },
+    {
+      "path": "2889167_ASM.prt",
+      "bytes": 66118,
+      "extension": ".prt",
+      "sha256": "19b2a677f6080b29c3642252052afa2a248c3789fa17b73bd2e780f5a1eac1e9"
+    },
+    {
+      "path": "2889167_UNTERTEIL_RAHMEN_VERHAU.prt",
+      "bytes": 107429,
+      "extension": ".prt",
+      "sha256": "74cceb41510efa4b0f4af38c7d0562b8f803a0e6a50927ca10b0ee704237ad82"
+    },
+    {
+      "path": "2893167_SCHIENE_X-ACHSE.prt",
+      "bytes": 100127,
+      "extension": ".prt",
+      "sha256": "144f6d11bad734ad1f6a9a1cdca6ae90ea33d92f35d5d8916233340a3e937979"
+    },
+    {
+      "path": "2913388_GRIFF_905MM_ASM.prt",
+      "bytes": 74808,
+      "extension": ".prt",
+      "sha256": "3e9265f0dbe5755675c2515017327e292506999f4f27b89bf1cfdd0433da6234"
+    },
+    {
+      "path": "2921363.prt",
+      "bytes": 286500,
+      "extension": ".prt",
+      "sha256": "819684a97b17f580d5abce026f917a4633b03083c833421236a7722cc9574d8a"
+    },
+    {
+      "path": "2923586_HYDROPROFIL.prt",
+      "bytes": 867733,
+      "extension": ".prt",
+      "sha256": "c6807aa13de80a164c0409190c2b457611cf1d341352e46b712bccccf1d4c779"
+    },
+    {
+      "path": "2924345_ASM.prt",
+      "bytes": 76580,
+      "extension": ".prt",
+      "sha256": "99de4bbac0d6203a54acbe40c532a81b237a97456c6f667e31f29acc5f4752e2"
+    },
+    {
+      "path": "2924345_LINSE_G2.prt",
+      "bytes": 648178,
+      "extension": ".prt",
+      "sha256": "f17d78ff8b9dee45b5c7e2ded20685da30c953aedec05943d56c4a0e3e3929ea"
+    },
+    {
+      "path": "2924345_RAHMEN_G2.prt",
+      "bytes": 913441,
+      "extension": ".prt",
+      "sha256": "e5546d68dc1b7ebcad3cb6062c538a982b91bb61cd36a6c9a60d5b6b78a9db95"
+    },
+    {
+      "path": "2927927.prt",
+      "bytes": 213850,
+      "extension": ".prt",
+      "sha256": "3d954d4cccfacacdd2c3b77e880aa70d055c09ba2aaa23825b55e670ab139edb"
+    },
+    {
+      "path": "2955895_DUMMY.prt",
+      "bytes": 555846,
+      "extension": ".prt",
+      "sha256": "0ab0119c31fa4e6d5d0cbec975cde959ac18215b0bce12b37ecbd27ad4bc1e6a"
+    },
+    {
+      "path": "2962626_ASM.prt",
+      "bytes": 75952,
+      "extension": ".prt",
+      "sha256": "294e38e6e9386a6f105e06c0dbdbcdb3e16d751dd618095ea0169876d2f74ec3"
+    },
+    {
+      "path": "2962628.prt",
+      "bytes": 128677,
+      "extension": ".prt",
+      "sha256": "f098c06c4c866cc2cc929c78f2b76c34c1b3997df5836fec94cdd91359601db9"
+    },
+    {
+      "path": "2962628_ASM.prt",
+      "bytes": 66118,
+      "extension": ".prt",
+      "sha256": "c1297bd7379b32daf426bfbdd319cb34826d8753bb556e8905163b44f701d798"
+    },
+    {
+      "path": "2971443_DUMMY_01.prt",
+      "bytes": 100662,
+      "extension": ".prt",
+      "sha256": "c55df3769dc6044fceef12505c4e0495cb4c6f1aaeb31ef86158d1fc46129f36"
+    },
+    {
+      "path": "2971443_DUMMY_02.prt",
+      "bytes": 116970,
+      "extension": ".prt",
+      "sha256": "07a4502283790067901ca73aa5ef2b5b539b40ed902de774996c3f05945efc11"
+    },
+    {
+      "path": "2975807.prt",
+      "bytes": 511110,
+      "extension": ".prt",
+      "sha256": "45d6fdc2dc18a0caaffed5bc193f53909364a37bf199b1df34ba332e1813146c"
+    },
+    {
+      "path": "2979680_ASM.prt",
+      "bytes": 79301,
+      "extension": ".prt",
+      "sha256": "31bd899472e3050274a78587ff903b62c67331eae4fe2f0e16fbf6ca0689e9b7"
+    },
+    {
+      "path": "2979680_BLENDE_UNTEN.prt",
+      "bytes": 124447,
+      "extension": ".prt",
+      "sha256": "a75062556675dbefa6b6ca17c1024cb62b99052abc2572a44adf71a8e89c1a1e"
+    },
+    {
+      "path": "2979680_UEBERLAPPUNG_UNT_LI.prt",
+      "bytes": 83370,
+      "extension": ".prt",
+      "sha256": "075b2999c7f505cf9e15050393065efa90420326cf51c4d5e1dd09045490c9c2"
+    },
+    {
+      "path": "2979680_UEBERLAPPUNG_UNT_RE.prt",
+      "bytes": 86110,
+      "extension": ".prt",
+      "sha256": "24a36821b7ca155979b25ed93ad551754eb8a96ab57d1a8804e79ae365450754"
+    },
+    {
+      "path": "2979681.prt",
+      "bytes": 93971,
+      "extension": ".prt",
+      "sha256": "9f9e77fde845cc4387afd011fc83542d5a5cc8f344e9e40d133c83caa9a11f59"
+    },
+    {
+      "path": "2979682.prt",
+      "bytes": 153145,
+      "extension": ".prt",
+      "sha256": "12c56fb28c3f109c819d77965567e36f0ef3d2c9b1901b1909b6c3ddc2e9c667"
+    },
+    {
+      "path": "2979789.prt",
+      "bytes": 81832,
+      "extension": ".prt",
+      "sha256": "2f54a9be35a421b56fa3397a411a839fcc5d24e7553a3e6899bedb268704c3d5"
+    },
+    {
+      "path": "2979913_2924856_GUMMI.prt",
+      "bytes": 265064,
+      "extension": ".prt",
+      "sha256": "1cbd1fadd71f306d13f0c04bb702be3a68dc230079784c0e746d411d11352701"
+    },
+    {
+      "path": "2981237.prt",
+      "bytes": 106268,
+      "extension": ".prt",
+      "sha256": "fe1db63cc851f1e63da0668f0ebf37526b27f4e8e46857cb5f9f3421135d73aa"
+    },
+    {
+      "path": "2981237_ASM.prt",
+      "bytes": 66118,
+      "extension": ".prt",
+      "sha256": "84f8fbd9d7925549be89893b0d13d1de4c29371a6c33aaef1801e07bf1f5c7e1"
+    },
+    {
+      "path": "2981240.prt",
+      "bytes": 103137,
+      "extension": ".prt",
+      "sha256": "8e273ea37d614ce1677eda65bde7541f08ed1bdeca07f5f0f737ec1f79c39601"
+    },
+    {
+      "path": "2981240_ASM.prt",
+      "bytes": 66118,
+      "extension": ".prt",
+      "sha256": "55eea7c7997e485a195db4c43f4b562e5c6cac33eb01f615e35793c3e2115096"
+    },
+    {
+      "path": "2981430_ASM.prt",
+      "bytes": 66118,
+      "extension": ".prt",
+      "sha256": "8626cebbef6dd88a3cb770bb6b688afe9b448266f24e6480f2947ef24564eda4"
+    },
+    {
+      "path": "2981430_HALTER_LIGHT_2.prt",
+      "bytes": 178615,
+      "extension": ".prt",
+      "sha256": "b0c3833be494afe07eaae0ffc6e99e0a5b2671932a5431a944c62fb5f1beb064"
+    },
+    {
+      "path": "2981773.prt",
+      "bytes": 98579,
+      "extension": ".prt",
+      "sha256": "e4887b6fe9f3ea3d565b8e501520bf40caa8d71c790f7da4260644ba1e5ef0f1"
+    },
+    {
+      "path": "2981850_ASM.prt",
+      "bytes": 89283,
+      "extension": ".prt",
+      "sha256": "02f9058806bc624cd861a1803adeb3961e4521a9dcc799be7a6b7e5fe3b0b990"
+    },
+    {
+      "path": "2981857_ASM.prt",
+      "bytes": 80151,
+      "extension": ".prt",
+      "sha256": "1bb6718f4bcb05e00c13c6d7a0a472af84c3d59a4132ebde14103d8c7f5fbd1b"
+    },
+    {
+      "path": "2981860_ASM.prt",
+      "bytes": 76528,
+      "extension": ".prt",
+      "sha256": "a4693bdbc2c78a15a79c7b130989ebb3974bdb9cf7e83ba63d526cd0957e7955"
+    },
+    {
+      "path": "2981861_ASM.prt",
+      "bytes": 82241,
+      "extension": ".prt",
+      "sha256": "d70b7f3f1b92119b380ef0609a14240048de6c2167b8b4d7b5ab25d968be22ca"
+    },
+    {
+      "path": "2981861_EMBLEMRUECKEN.prt",
+      "bytes": 104381,
+      "extension": ".prt",
+      "sha256": "250b02c4eaa6d201cce33a757c145302943afd761536f832a1a7b9a5471d7b86"
+    },
+    {
+      "path": "2981872.prt",
+      "bytes": 150186,
+      "extension": ".prt",
+      "sha256": "b8ad21ef633b61792729ed831dc1fde76172a0ec88cba403ce6874da8310106d"
+    },
+    {
+      "path": "2981880_1.prt",
+      "bytes": 766093,
+      "extension": ".prt",
+      "sha256": "c1f9a0d4ca10cd170f4f54302732edeab4dab169e7eb95405e23774c4e8fe6b1"
+    },
+    {
+      "path": "2981880_2.prt",
+      "bytes": 104427,
+      "extension": ".prt",
+      "sha256": "661797be4c381ddd15613fd460d7b0d54a8074aafec8f3065e03956bb25a8f0e"
+    },
+    {
+      "path": "2981880_ASM.prt",
+      "bytes": 76538,
+      "extension": ".prt",
+      "sha256": "0ea1bbd9b381aa527bf99cfea93285e3885c929dc1409d4900d6f5957133a84d"
+    },
+    {
+      "path": "2981881.prt",
+      "bytes": 678357,
+      "extension": ".prt",
+      "sha256": "357becd38b5ac9fee1421b1494a8321f06617de7a00ec57ec48774c8b04e7824"
+    },
+    {
+      "path": "2981883.prt",
+      "bytes": 252729,
+      "extension": ".prt",
+      "sha256": "43dbf7c91661fce08479f8e4eaaf93b6a3ae16695d99efd88fcf1805109e2aa4"
+    },
+    {
+      "path": "2981885.prt",
+      "bytes": 242770,
+      "extension": ".prt",
+      "sha256": "4fe8ef8f697430ba8973926a0c75ed923f3f316b1d9dede9810f47391757135b"
+    },
+    {
+      "path": "2981887_1.prt",
+      "bytes": 1222290,
+      "extension": ".prt",
+      "sha256": "8ea4acbe48be7bba016ae4a6bf8a1a10ce73ecf6db4cc353204a1392df0e0466"
+    },
+    {
+      "path": "2981887_2.prt",
+      "bytes": 106880,
+      "extension": ".prt",
+      "sha256": "932b9d44b2f77fc6754c59f46bddcbf63698c2b13aca8a50bb5655ccbf2efa7c"
+    },
+    {
+      "path": "2981889.prt",
+      "bytes": 767486,
+      "extension": ".prt",
+      "sha256": "10f797c2f5f4358249b2a9a66075ca70278329e85e74551e02ece63c2eaad173"
+    },
+    {
+      "path": "2981890.prt",
+      "bytes": 167385,
+      "extension": ".prt",
+      "sha256": "176b1f10535c060f1b580849654d8faa5101ffb27dfff9650939aab3dfea57e9"
+    },
+    {
+      "path": "2982211.prt",
+      "bytes": 108227,
+      "extension": ".prt",
+      "sha256": "98a1e10fd3720f7ef3ea3193e7f936f3bb3146c1dd794d4c6bdcbffa2b3e2630"
+    },
+    {
+      "path": "2982211_ASM.prt",
+      "bytes": 66118,
+      "extension": ".prt",
+      "sha256": "480280ccf65e03fac24f1d4b258e42e72ad661d6b15be965f0795d1447ad639f"
+    },
+    {
+      "path": "2986730_DECKEL_ASM.prt",
+      "bytes": 66186,
+      "extension": ".prt",
+      "sha256": "07fb9f18b700398cbe6a31f0a26433b8d458d433ac0565dacfb4dd0390b40339"
+    },
+    {
+      "path": "2986730_DECKEL_RECHTS.prt",
+      "bytes": 125684,
+      "extension": ".prt",
+      "sha256": "035c74a5fde9a4f82e12834a37b59aaf7c77a42fae05358be461a3d77737b420"
+    },
+    {
+      "path": "2986731.prt",
+      "bytes": 96521,
+      "extension": ".prt",
+      "sha256": "43ebd9158d7c12815ebe0b7d1658604a88894a6e95284a2255da65558cb04b1c"
+    },
+    {
+      "path": "2994432_01_VM_DUMMY_ASM.prt",
+      "bytes": 66238,
+      "extension": ".prt",
+      "sha256": "443f4f6dab523aff54fedb369937633dde768a151d084c59347319d4635c9f49"
+    },
+    {
+      "path": "2994432_DMU65_HEAD_WHITE_ASM.prt",
+      "bytes": 66288,
+      "extension": ".prt",
+      "sha256": "01f6b2c08c8db941dfcecb635a2a2bfaf6c072a21b0aaba0891b21a7fc8508be"
+    },
+    {
+      "path": "2994432_DMU_65_HEAD_G2_PART06.prt",
+      "bytes": 369018,
+      "extension": ".prt",
+      "sha256": "32178ad1837bf5351c841582c3903fd30f29ae9650a76888308416a78ce49d74"
+    },
+    {
+      "path": "2994432_DMU_65_HEAD_KMPL_PART1.prt",
+      "bytes": 1247045,
+      "extension": ".prt",
+      "sha256": "4fc1a277363cf4942fbca79d7c8f7fee306c54ed324e17875663a72bef16007b"
+    },
+    {
+      "path": "2994432_FASE_NEU.prt",
+      "bytes": 869029,
+      "extension": ".prt",
+      "sha256": "1003a37f68dd86121f616ced869d1cf7d5b814fa71dbe6028d1d445cff56b522"
+    },
+    {
+      "path": "2994432_HEAD_PAR.prt",
+      "bytes": 226679,
+      "extension": ".prt",
+      "sha256": "aad85502ee857f4ebc05d6f8c670a46fdc46f5c2fe7debafedf7f1e08accbd3c"
+    },
+    {
+      "path": "2994432_HEAD_PART4.prt",
+      "bytes": 185123,
+      "extension": ".prt",
+      "sha256": "9a1b7c0cbe5abd3d346e57e3d78e0c0d838cf853e661ef4a91d7b33bdf602fd8"
+    },
+    {
+      "path": "2994432_HEAD_PART5.prt",
+      "bytes": 248509,
+      "extension": ".prt",
+      "sha256": "7ef5324b2cc6b9206a67e6e5588212fa6e3bf199bb05e463d5d171fd42f114c5"
+    },
+    {
+      "path": "2994432_PLASTIKHAUBE_ASM.prt",
+      "bytes": 88844,
+      "extension": ".prt",
+      "sha256": "d0f1e1bb238771ddf59c89bea5619285f5977e4c4b9f0f79fb5d3d71d23e5c26"
+    },
+    {
+      "path": "29944432_DMU65_HEAD_INL.prt",
+      "bytes": 1939259,
+      "extension": ".prt",
+      "sha256": "30dc1cb74cb29328f7d56330bdc1a414f72a5fab8229d57456cc7106188502a1"
+    },
+    {
+      "path": "2999631.prt",
+      "bytes": 1010088,
+      "extension": ".prt",
+      "sha256": "b5da8d23c134017f3d1adc7e3089e36191bab9390cc72546a28a4924fb432818"
+    },
+    {
+      "path": "2999631_ASM.prt",
+      "bytes": 78993,
+      "extension": ".prt",
+      "sha256": "4789113be689e107bdd6dab50a5f4f24758ac87067fef7beeac233dd092d56f2"
+    },
+    {
+      "path": "2999631_UEBERLAPPUNG_LI.prt",
+      "bytes": 80787,
+      "extension": ".prt",
+      "sha256": "6468db28818ce0eac4d03b899af06ad3db8a116840fb3bfa8347e33c857abfef"
+    },
+    {
+      "path": "2999631_UEBERLAPPUNG_RE.prt",
+      "bytes": 80770,
+      "extension": ".prt",
+      "sha256": "a46b7f095450259331c0be2acdceb76c9c203c661193737a9c9ede173e1b204f"
+    },
+    {
+      "path": "3006045.prt",
+      "bytes": 118286,
+      "extension": ".prt",
+      "sha256": "56962539b8c84cc0bc8ac5d7735a42187b03afd409cb3303aa586dedcd06cbca"
+    },
+    {
+      "path": "3006045_ASM.prt",
+      "bytes": 66116,
+      "extension": ".prt",
+      "sha256": "139d1c6224130411f998048462f50a07c60e7e7b4b78b78aa4d2ea76ad0b0155"
+    },
+    {
+      "path": "3019956.prt",
+      "bytes": 119333,
+      "extension": ".prt",
+      "sha256": "6211953ce0e8b7124959ca33e5d00623e2153d596f9e1e8692805b6890125ed7"
+    },
+    {
+      "path": "3019956_ASM.prt",
+      "bytes": 74659,
+      "extension": ".prt",
+      "sha256": "af687100a2cce933ad2ab8ce3d336999bf06cbdfcff9f77a54a8a21471fb6764"
+    },
+    {
+      "path": "3040114_ASM.prt",
+      "bytes": 81399,
+      "extension": ".prt",
+      "sha256": "01d9705407e6200edd478cb62e6e0d4d887786f7b799d63889c5eb7829d43acb"
+    },
+    {
+      "path": "3040179_SCHEIBE_POLY_KPL_ASM.prt",
+      "bytes": 77453,
+      "extension": ".prt",
+      "sha256": "401a71a93f1dbd639fc78fe723f1020a4998386c2f30a4993fb4f1358ab07baf"
+    },
+    {
+      "path": "3040182_ASM.prt",
+      "bytes": 74811,
+      "extension": ".prt",
+      "sha256": "62dc6e9c40784c950d4e216217d24a1ad876c7e85fb0b35b8ad1e7fb22641706"
+    },
+    {
+      "path": "3042344.prt",
+      "bytes": 118892,
+      "extension": ".prt",
+      "sha256": "299af2190a7a8edccc69459aa42304267bb6125d26a509745b2dad38d57f745f"
+    },
+    {
+      "path": "3042345_ASM.prt",
+      "bytes": 82369,
+      "extension": ".prt",
+      "sha256": "d6b1a6b8f8451b2ae3289c3be250a949b5ad8b89e5b4f99abbbef821925bb96f"
+    },
+    {
+      "path": "3421161_ASM.prt",
+      "bytes": 191368,
+      "extension": ".prt",
+      "sha256": "9e3271fe0c00d4a553d116f82c8fd1d52553daa3c066dd62deb06e2c31f599af"
+    },
+    {
+      "path": "3422871_ASM.prt",
+      "bytes": 66118,
+      "extension": ".prt",
+      "sha256": "a55c851550b42691611a41ce40fab73b67a85ba997f748ab6dc037ce6c21c96e"
+    },
+    {
+      "path": "3422871_WZW_KLAPPE.prt",
+      "bytes": 79994,
+      "extension": ".prt",
+      "sha256": "81b76a6d675bdcbfe876d0648eeb3a56a24f9bb2e38000a6e333429498befdf3"
+    },
+    {
+      "path": "3422872_ASM.prt",
+      "bytes": 66117,
+      "extension": ".prt",
+      "sha256": "d15dc19a4854522ad5cb1f327420430278179062f1400198269a99e03ea1bf93"
+    },
+    {
+      "path": "3422872_TUERE_RUND.prt",
+      "bytes": 332282,
+      "extension": ".prt",
+      "sha256": "56b05fa533bc4a7e88be2fc0984efdcb98e938bff3d549e2af38289a15961ade"
+    },
+    {
+      "path": "3422873_ASM.prt",
+      "bytes": 78991,
+      "extension": ".prt",
+      "sha256": "5a1b17a4ed2f36d311cf3292cb2988a63cf8b5ad4e93b3bf8ffcd62da8fc4f8b"
+    },
+    {
+      "path": "3422874.prt",
+      "bytes": 543380,
+      "extension": ".prt",
+      "sha256": "54608ae4e60e2b128b0e9658d5312484fedf3466aa357d4da8923766035be275"
+    },
+    {
+      "path": "3422874_ASM.prt",
+      "bytes": 73107,
+      "extension": ".prt",
+      "sha256": "85a08b0387fde56438c1a4f61ebd1646289cf8bc901071bf34b37ea23d5aa7f8"
+    },
+    {
+      "path": "3422874_RAHMEN.prt",
+      "bytes": 103532,
+      "extension": ".prt",
+      "sha256": "9b858cdc2b292dbbacac5abb093faf0bd328920d9911a125766bca0f94a2a761"
+    },
+    {
+      "path": "3422874_RAHMEN_ASM.prt",
+      "bytes": 66187,
+      "extension": ".prt",
+      "sha256": "d16300310afb7ef9668fc70eaa52c8e3f2cc38371fa07e3e3be04ecd3b449cc8"
+    },
+    {
+      "path": "3422874_VERKL_VORN.prt",
+      "bytes": 85054,
+      "extension": ".prt",
+      "sha256": "3b0c09b413fb4ffff6bc49eb836ef796a824513d86299fc456200074fa7c42ee"
+    },
+    {
+      "path": "3422875_ASM.prt",
+      "bytes": 72830,
+      "extension": ".prt",
+      "sha256": "968849808d4bc14e975ed58eee2cd12fbd137f3e1ae5aa8c179799f171c33c4b"
+    },
+    {
+      "path": "3422877_ASM.prt",
+      "bytes": 72833,
+      "extension": ".prt",
+      "sha256": "f46b5122d2842d2d4e5ba43efcb39c10e0b287961769ed1cc184c6bd606a4ba5"
+    },
+    {
+      "path": "3422879.prt",
+      "bytes": 251133,
+      "extension": ".prt",
+      "sha256": "b29a60bb34ab2b0c7879090e7dc4f27ebbfcb3d4b90509f40724c8d20a2c2519"
+    },
+    {
+      "path": "3422879_ASM.prt",
+      "bytes": 66118,
+      "extension": ".prt",
+      "sha256": "731bdfd876418cfe59f7e071f8167a3edf34e2e2e53dbf7d8c68b314edd06d7a"
+    },
+    {
+      "path": "3422880_ASM.prt",
+      "bytes": 72834,
+      "extension": ".prt",
+      "sha256": "17f969e7289f89335c40f8f870a8ed6d54c58e14f0cc9e95adc5771d2709bfbb"
+    },
+    {
+      "path": "3422881_ASM.prt",
+      "bytes": 109215,
+      "extension": ".prt",
+      "sha256": "5ec2ad3823561dbc9b65349f1dd1192bf4430bd6524788ae7af2b7e5ccee7cb2"
+    },
+    {
+      "path": "3422882_ASM.prt",
+      "bytes": 85910,
+      "extension": ".prt",
+      "sha256": "e0ea0b42b09c737cb8f37c6e0c786e7b80b9501120574ef3e87cc231e159934c"
+    },
+    {
+      "path": "3422883_ASM.prt",
+      "bytes": 78710,
+      "extension": ".prt",
+      "sha256": "13e2f64eac7d8564ff438ab1e8ae8f37c57a02f22a4d4a181ffd6b7d3cef86bd"
+    },
+    {
+      "path": "3422884.prt",
+      "bytes": 405553,
+      "extension": ".prt",
+      "sha256": "421b4896c953ecd29055555cc8508f551c8ee8033ed0c7ddc34b81e6e2f2d1b1"
+    },
+    {
+      "path": "3422884_ASM.prt",
+      "bytes": 76908,
+      "extension": ".prt",
+      "sha256": "955d2a0177eefb4b4c844f83e48d42aa7a6b936af9805ffb27fa49a8b187e977"
+    },
+    {
+      "path": "3422884_EINLEGEWANNE_WZW.prt",
+      "bytes": 108383,
+      "extension": ".prt",
+      "sha256": "bf87b3375676af0bbcc177c6cfd4259bf6814b73917d1124b7c335781c61588b"
+    },
+    {
+      "path": "3422885.prt",
+      "bytes": 89755,
+      "extension": ".prt",
+      "sha256": "6efe7296a9df34d56e2207ea1730469b08367c928ec6c4b2f3b89f3cb57a325d"
+    },
+    {
+      "path": "3422886_ASM.prt",
+      "bytes": 77443,
+      "extension": ".prt",
+      "sha256": "8da038a322a29cf91d92ea3d02ecc6839a9ac212e423e2b8542fdf4703591f1e"
+    },
+    {
+      "path": "3423361.prt",
+      "bytes": 98682,
+      "extension": ".prt",
+      "sha256": "6779295e7a08ea53b33f20fb0363e2cbe30e05bef37448c2035d2b7bf7470867"
+    },
+    {
+      "path": "3423363.prt",
+      "bytes": 94082,
+      "extension": ".prt",
+      "sha256": "5a9d7fb64c7ad7d5427144b73a79f52f782bbb89b06d5e74918a5b9250aed7ca"
+    },
+    {
+      "path": "3448647.prt",
+      "bytes": 285277,
+      "extension": ".prt",
+      "sha256": "9f466335076444ae5d9b6644ae2fa079d1d18d404ca5c1cd854d53e02e323ab1"
+    },
+    {
+      "path": "3595117_001_ASM.prt",
+      "bytes": 93867,
+      "extension": ".prt",
+      "sha256": "c58be8226938caaf3baf49c17478dd5f0c7d2fdf6af29731d0d02823de19e4c6"
+    },
+    {
+      "path": "德玛吉-DMU-75mono五轴模型.log",
+      "bytes": 82036,
+      "extension": ".log"
+    },
+    {
+      "path": "德玛吉-DMU-75mono五轴模型.stp",
+      "bytes": 42051591,
+      "extension": ".stp",
+      "sha256": "348000abc88074f031f18c7f7b76e5409c560b5dcec3fd756805893746fdfe50"
+    },
+    {
+      "path": "德玛吉-DMU-75mono五轴模型_stp.prt",
+      "bytes": 251830,
+      "extension": ".prt",
+      "sha256": "45cdbb3b8efd9e85f8b9e07c12b0ec2c2d7db7784b6ba50df6a416cc29a1b4cb"
+    }
+  ],
+  "conversion": {
+    "tool": "Open Cascade STEPCAFControl_Reader + RWGltf_CafWriter",
+    "toolLicense": "cadquery-ocp binding distribution: Apache-2.0; underlying OCCT: LGPL-2.1 with OCCT exception; transitive VTK distribution: BSD.",
+    "command": "python tools/cad_converter/convert_step.py <input.step> <output-dir>",
+    "triangleMeshes": [
+      {
+        "id": "entity-001",
+        "mesh": 0,
+        "primitiveCount": 1,
+        "triangleCount": 6794,
+        "boundsGlbMm": [
+          -915.0,
+          -547.0,
+          -1215.0,
+          1019.9971791785063,
+          1025.0,
+          1634.978791911
+        ],
+        "occtTriangulationBoundsErrorMm": 0.0,
+        "triangulatedFaceCount": 489,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-002",
+        "mesh": 1,
+        "primitiveCount": 1,
+        "triangleCount": 140,
+        "boundsGlbMm": [
+          -22.5,
+          0.0,
+          0.0,
+          22.5,
+          40.0,
+          1620.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1207.5,
+        "triangulatedFaceCount": 22,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-003",
+        "mesh": 2,
+        "primitiveCount": 1,
+        "triangleCount": 140,
+        "boundsGlbMm": [
+          -22.5,
+          0.0,
+          0.0,
+          22.5,
+          40.0,
+          1620.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1207.5,
+        "triangulatedFaceCount": 22,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-004",
+        "mesh": 3,
+        "primitiveCount": 1,
+        "triangleCount": 36,
+        "boundsGlbMm": [
+          -60.0,
+          -50.0,
+          -86.25,
+          60.0,
+          0.0,
+          86.25
+        ],
+        "occtTriangulationBoundsErrorMm": 988.0,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-005",
+        "mesh": 4,
+        "primitiveCount": 1,
+        "triangleCount": 36,
+        "boundsGlbMm": [
+          -60.0,
+          -50.0,
+          -86.25,
+          60.0,
+          0.0,
+          86.25
+        ],
+        "occtTriangulationBoundsErrorMm": 988.0,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-006",
+        "mesh": 5,
+        "primitiveCount": 1,
+        "triangleCount": 36,
+        "boundsGlbMm": [
+          -60.0,
+          -50.0,
+          -86.25,
+          60.0,
+          0.0,
+          86.25
+        ],
+        "occtTriangulationBoundsErrorMm": 988.0,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-007",
+        "mesh": 6,
+        "primitiveCount": 1,
+        "triangleCount": 36,
+        "boundsGlbMm": [
+          -60.0,
+          -50.0,
+          -86.25,
+          60.0,
+          0.0,
+          86.25
+        ],
+        "occtTriangulationBoundsErrorMm": 988.0,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-008",
+        "mesh": 7,
+        "primitiveCount": 1,
+        "triangleCount": 328,
+        "boundsGlbMm": [
+          0.0,
+          -135.0,
+          0.0,
+          120.0,
+          0.0,
+          8.100000000000023
+        ],
+        "occtTriangulationBoundsErrorMm": 1123.0,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-009",
+        "mesh": 8,
+        "primitiveCount": 1,
+        "triangleCount": 328,
+        "boundsGlbMm": [
+          0.0,
+          -135.0,
+          0.0,
+          120.0,
+          0.0,
+          8.100000000000023
+        ],
+        "occtTriangulationBoundsErrorMm": 1123.0,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-010",
+        "mesh": 9,
+        "primitiveCount": 1,
+        "triangleCount": 328,
+        "boundsGlbMm": [
+          0.0,
+          -135.0,
+          0.0,
+          120.0,
+          0.0,
+          8.100000000000023
+        ],
+        "occtTriangulationBoundsErrorMm": 1123.0,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-011",
+        "mesh": 10,
+        "primitiveCount": 1,
+        "triangleCount": 328,
+        "boundsGlbMm": [
+          0.0,
+          -135.0,
+          0.0,
+          120.0,
+          0.0,
+          8.100000000000023
+        ],
+        "occtTriangulationBoundsErrorMm": 1123.0,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-012",
+        "mesh": 11,
+        "primitiveCount": 1,
+        "triangleCount": 902,
+        "boundsGlbMm": [
+          -761.5,
+          -379.5,
+          -307.5,
+          761.5,
+          575.0,
+          661.8202773597787
+        ],
+        "occtTriangulationBoundsErrorMm": 1283.1,
+        "triangulatedFaceCount": 158,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-013",
+        "mesh": 12,
+        "primitiveCount": 1,
+        "triangleCount": 240,
+        "boundsGlbMm": [
+          0.0,
+          -133.0,
+          0.0,
+          32.0,
+          0.0,
+          5.100000000000023
+        ],
+        "occtTriangulationBoundsErrorMm": 1097.1,
+        "triangulatedFaceCount": 14,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-014",
+        "mesh": 13,
+        "primitiveCount": 1,
+        "triangleCount": 140,
+        "boundsGlbMm": [
+          -22.5,
+          0.0,
+          0.0,
+          22.5,
+          40.0,
+          1535.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1796.6,
+        "triangulatedFaceCount": 22,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-015",
+        "mesh": 14,
+        "primitiveCount": 1,
+        "triangleCount": 140,
+        "boundsGlbMm": [
+          -22.5,
+          0.0,
+          0.0,
+          22.5,
+          40.0,
+          1535.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1444.0,
+        "triangulatedFaceCount": 22,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-016",
+        "mesh": 15,
+        "primitiveCount": 1,
+        "triangleCount": 36,
+        "boundsGlbMm": [
+          -60.0,
+          -50.0,
+          -86.25,
+          60.0,
+          0.0,
+          86.25
+        ],
+        "occtTriangulationBoundsErrorMm": 1874.1,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-017",
+        "mesh": 16,
+        "primitiveCount": 1,
+        "triangleCount": 36,
+        "boundsGlbMm": [
+          -60.0,
+          -50.0,
+          -86.25,
+          60.0,
+          0.0,
+          86.25
+        ],
+        "occtTriangulationBoundsErrorMm": 1119.1,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-018",
+        "mesh": 17,
+        "primitiveCount": 1,
+        "triangleCount": 36,
+        "boundsGlbMm": [
+          -60.0,
+          -50.0,
+          -86.25,
+          60.0,
+          0.0,
+          86.25
+        ],
+        "occtTriangulationBoundsErrorMm": 1874.1,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-019",
+        "mesh": 18,
+        "primitiveCount": 1,
+        "triangleCount": 36,
+        "boundsGlbMm": [
+          -60.0,
+          -50.0,
+          -86.25,
+          60.0,
+          0.0,
+          86.25
+        ],
+        "occtTriangulationBoundsErrorMm": 1119.1,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-020",
+        "mesh": 19,
+        "primitiveCount": 1,
+        "triangleCount": 3610,
+        "boundsGlbMm": [
+          -297.5,
+          -445.0,
+          -36.0,
+          410.5,
+          467.5,
+          812.4006478253982
+        ],
+        "occtTriangulationBoundsErrorMm": 1440.6,
+        "triangulatedFaceCount": 181,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-021",
+        "mesh": 20,
+        "primitiveCount": 1,
+        "triangleCount": 240,
+        "boundsGlbMm": [
+          0.0,
+          -133.0,
+          0.0,
+          32.0,
+          0.0,
+          5.100000000000023
+        ],
+        "occtTriangulationBoundsErrorMm": 1252.0,
+        "triangulatedFaceCount": 14,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-022",
+        "mesh": 21,
+        "primitiveCount": 1,
+        "triangleCount": 3364,
+        "boundsGlbMm": [
+          -163.0,
+          -610.0,
+          -130.0,
+          163.0,
+          540.5,
+          140.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1038.6,
+        "triangulatedFaceCount": 128,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-023",
+        "mesh": 22,
+        "primitiveCount": 1,
+        "triangleCount": 140,
+        "boundsGlbMm": [
+          -22.5,
+          0.0,
+          0.0,
+          22.5,
+          40.0,
+          1152.5
+        ],
+        "occtTriangulationBoundsErrorMm": 1541.1,
+        "triangulatedFaceCount": 22,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-024",
+        "mesh": 23,
+        "primitiveCount": 1,
+        "triangleCount": 140,
+        "boundsGlbMm": [
+          -22.5,
+          0.0,
+          0.0,
+          22.5,
+          40.0,
+          1152.5
+        ],
+        "occtTriangulationBoundsErrorMm": 1541.1,
+        "triangulatedFaceCount": 22,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-025",
+        "mesh": 24,
+        "primitiveCount": 1,
+        "triangleCount": 28,
+        "boundsGlbMm": [
+          -43.0,
+          -30.0,
+          -86.25,
+          43.0,
+          30.0,
+          86.25
+        ],
+        "occtTriangulationBoundsErrorMm": 1144.35,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-026",
+        "mesh": 25,
+        "primitiveCount": 1,
+        "triangleCount": 28,
+        "boundsGlbMm": [
+          -43.0,
+          -30.0,
+          -86.25,
+          43.0,
+          30.0,
+          86.25
+        ],
+        "occtTriangulationBoundsErrorMm": 1144.35,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-027",
+        "mesh": 26,
+        "primitiveCount": 1,
+        "triangleCount": 28,
+        "boundsGlbMm": [
+          -43.0,
+          -30.0,
+          -86.25,
+          43.0,
+          30.0,
+          86.25
+        ],
+        "occtTriangulationBoundsErrorMm": 1544.35,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-028",
+        "mesh": 27,
+        "primitiveCount": 1,
+        "triangleCount": 28,
+        "boundsGlbMm": [
+          -43.0,
+          -30.0,
+          -86.25,
+          43.0,
+          30.0,
+          86.25
+        ],
+        "occtTriangulationBoundsErrorMm": 1544.35,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-029",
+        "mesh": 28,
+        "primitiveCount": 1,
+        "triangleCount": 164,
+        "boundsGlbMm": [
+          -165.0,
+          -625.0,
+          -255.84826586988652,
+          165.0,
+          0.0,
+          0.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1176.8482658698865,
+        "triangulatedFaceCount": 20,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-030",
+        "mesh": 29,
+        "primitiveCount": 1,
+        "triangleCount": 1528,
+        "boundsGlbMm": [
+          -116.34789872276966,
+          -108.0,
+          -135.0,
+          116.34789872276966,
+          116.5,
+          -12.800000000000011
+        ],
+        "occtTriangulationBoundsErrorMm": 1154.3,
+        "triangulatedFaceCount": 13,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-031",
+        "mesh": 30,
+        "primitiveCount": 1,
+        "triangleCount": 1576,
+        "boundsGlbMm": [
+          -60.0,
+          -60.0,
+          -135.0,
+          60.0,
+          60.0,
+          1.7053025658242404e-13
+        ],
+        "occtTriangulationBoundsErrorMm": 1100.0,
+        "triangulatedFaceCount": 34,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-032",
+        "mesh": 31,
+        "primitiveCount": 1,
+        "triangleCount": 940,
+        "boundsGlbMm": [
+          0.0,
+          -55.0,
+          0.0,
+          26.0,
+          0.0,
+          329.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1121.5,
+        "triangulatedFaceCount": 27,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-033",
+        "mesh": 32,
+        "primitiveCount": 1,
+        "triangleCount": 464,
+        "boundsGlbMm": [
+          -2.5,
+          -2.5,
+          0.0,
+          2.5,
+          2.5,
+          20.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1146.0,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-034",
+        "mesh": 33,
+        "primitiveCount": 1,
+        "triangleCount": 464,
+        "boundsGlbMm": [
+          -2.5,
+          -2.5,
+          0.0,
+          2.5,
+          2.5,
+          20.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1146.0,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-035",
+        "mesh": 34,
+        "primitiveCount": 1,
+        "triangleCount": 464,
+        "boundsGlbMm": [
+          -2.5,
+          -2.5,
+          0.0,
+          2.5,
+          2.5,
+          20.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1146.0,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-036",
+        "mesh": 35,
+        "primitiveCount": 1,
+        "triangleCount": 464,
+        "boundsGlbMm": [
+          -2.5,
+          -2.5,
+          0.0,
+          2.5,
+          2.5,
+          20.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1146.0,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-037",
+        "mesh": 36,
+        "primitiveCount": 1,
+        "triangleCount": 464,
+        "boundsGlbMm": [
+          -2.5,
+          -2.5,
+          0.0,
+          2.5,
+          2.5,
+          20.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1146.0,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-038",
+        "mesh": 37,
+        "primitiveCount": 1,
+        "triangleCount": 464,
+        "boundsGlbMm": [
+          -2.5,
+          -2.5,
+          0.0,
+          2.5,
+          2.5,
+          20.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1146.0,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-039",
+        "mesh": 38,
+        "primitiveCount": 1,
+        "triangleCount": 1328,
+        "boundsGlbMm": [
+          -7.375194286396436e-06,
+          -8.615937956642938,
+          -3.0,
+          24.000714267490025,
+          3.0,
+          3.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1149.5,
+        "triangulatedFaceCount": 18,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-040",
+        "mesh": 39,
+        "primitiveCount": 1,
+        "triangleCount": 1328,
+        "boundsGlbMm": [
+          -7.375194286396436e-06,
+          -8.615937956642938,
+          -3.0,
+          24.000714267490025,
+          3.0,
+          3.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1149.5,
+        "triangulatedFaceCount": 18,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-041",
+        "mesh": 40,
+        "primitiveCount": 1,
+        "triangleCount": 1328,
+        "boundsGlbMm": [
+          -7.375194286396436e-06,
+          -8.615937956642938,
+          -3.0,
+          24.000714267490025,
+          3.0,
+          3.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1149.5,
+        "triangulatedFaceCount": 18,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-042",
+        "mesh": 41,
+        "primitiveCount": 1,
+        "triangleCount": 1328,
+        "boundsGlbMm": [
+          -7.375194286396436e-06,
+          -8.615937956642938,
+          -3.0,
+          24.000714267490025,
+          3.0,
+          3.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1149.5,
+        "triangulatedFaceCount": 18,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-043",
+        "mesh": 42,
+        "primitiveCount": 1,
+        "triangleCount": 1328,
+        "boundsGlbMm": [
+          -7.375194286396436e-06,
+          -8.615937956642938,
+          -3.0,
+          24.000714267490025,
+          3.0,
+          3.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1149.5,
+        "triangulatedFaceCount": 18,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-044",
+        "mesh": 43,
+        "primitiveCount": 1,
+        "triangleCount": 1328,
+        "boundsGlbMm": [
+          -7.375194286396436e-06,
+          -8.615937956642938,
+          -3.0,
+          24.000714267490025,
+          3.0,
+          3.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1149.5,
+        "triangulatedFaceCount": 18,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-045",
+        "mesh": 44,
+        "primitiveCount": 1,
+        "triangleCount": 3380,
+        "boundsGlbMm": [
+          -282.0,
+          -267.0,
+          -5.0,
+          428.0,
+          163.0,
+          392.5
+        ],
+        "occtTriangulationBoundsErrorMm": 1030.0,
+        "triangulatedFaceCount": 161,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-046",
+        "mesh": 45,
+        "primitiveCount": 1,
+        "triangleCount": 3224,
+        "boundsGlbMm": [
+          -174.74947997637014,
+          -4.866694780503167e-08,
+          -174.95204284349995,
+          174.96608110980014,
+          55.799999999999955,
+          174.78311518505802
+        ],
+        "occtTriangulationBoundsErrorMm": 955.2943886553986,
+        "triangulatedFaceCount": 27,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-047",
+        "mesh": 46,
+        "primitiveCount": 1,
+        "triangleCount": 9816,
+        "boundsGlbMm": [
+          -830.9999993446,
+          -480.0,
+          -255.0,
+          550.0,
+          142.4999999914,
+          395.0
+        ],
+        "occtTriangulationBoundsErrorMm": 955.0,
+        "triangulatedFaceCount": 319,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-048",
+        "mesh": 47,
+        "primitiveCount": 1,
+        "triangleCount": 2752,
+        "boundsGlbMm": [
+          -325.0,
+          -163.1,
+          -325.0,
+          325.0,
+          5.684341886080802e-14,
+          325.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1025.0,
+        "triangulatedFaceCount": 112,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-049",
+        "mesh": 48,
+        "primitiveCount": 1,
+        "triangleCount": 240,
+        "boundsGlbMm": [
+          0.0,
+          -133.0,
+          0.0,
+          32.0,
+          0.0,
+          5.100000000000023
+        ],
+        "occtTriangulationBoundsErrorMm": 795.0,
+        "triangulatedFaceCount": 14,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-050",
+        "mesh": 49,
+        "primitiveCount": 1,
+        "triangleCount": 12,
+        "boundsGlbMm": [
+          -112.0,
+          0.0,
+          0.0,
+          0.0,
+          98.0,
+          8.1
+        ],
+        "occtTriangulationBoundsErrorMm": 865.9,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-051",
+        "mesh": 50,
+        "primitiveCount": 1,
+        "triangleCount": 12,
+        "boundsGlbMm": [
+          -112.0,
+          0.0,
+          0.0,
+          0.0,
+          98.0,
+          8.1
+        ],
+        "occtTriangulationBoundsErrorMm": 1258.9,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-052",
+        "mesh": 51,
+        "primitiveCount": 1,
+        "triangleCount": 240,
+        "boundsGlbMm": [
+          0.0,
+          -133.0,
+          0.0,
+          32.0,
+          0.0,
+          5.100000000000023
+        ],
+        "occtTriangulationBoundsErrorMm": 750.0,
+        "triangulatedFaceCount": 14,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-053",
+        "mesh": 52,
+        "primitiveCount": 1,
+        "triangleCount": 12,
+        "boundsGlbMm": [
+          -112.0,
+          0.0,
+          0.0,
+          0.0,
+          98.0,
+          8.1
+        ],
+        "occtTriangulationBoundsErrorMm": 1205.9,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-054",
+        "mesh": 53,
+        "primitiveCount": 1,
+        "triangleCount": 12,
+        "boundsGlbMm": [
+          -112.0,
+          0.0,
+          0.0,
+          0.0,
+          98.0,
+          8.1
+        ],
+        "occtTriangulationBoundsErrorMm": 885.9,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-055",
+        "mesh": 54,
+        "primitiveCount": 1,
+        "triangleCount": 1132,
+        "boundsGlbMm": [
+          -60.0,
+          -267.0,
+          -200.0,
+          100.0,
+          119.92689924229137,
+          275.0
+        ],
+        "occtTriangulationBoundsErrorMm": 955.0,
+        "triangulatedFaceCount": 42,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-056",
+        "mesh": 55,
+        "primitiveCount": 1,
+        "triangleCount": 1580,
+        "boundsGlbMm": [
+          -267.5,
+          -100.0,
+          -100.0,
+          0.0,
+          100.0,
+          100.0
+        ],
+        "occtTriangulationBoundsErrorMm": 955.0,
+        "triangulatedFaceCount": 40,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-057",
+        "mesh": 56,
+        "primitiveCount": 1,
+        "triangleCount": 572,
+        "boundsGlbMm": [
+          -47.75,
+          -2.842170943040401e-14,
+          -47.75,
+          47.75,
+          35.0,
+          47.75
+        ],
+        "occtTriangulationBoundsErrorMm": 1025.0,
+        "triangulatedFaceCount": 14,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-058",
+        "mesh": 57,
+        "primitiveCount": 1,
+        "triangleCount": 324,
+        "boundsGlbMm": [
+          -751.2230769231,
+          903.0,
+          445.0,
+          978.5142857143,
+          2148.0,
+          528.8909676119
+        ],
+        "occtTriangulationBoundsErrorMm": 0.0,
+        "triangulatedFaceCount": 78,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-059",
+        "mesh": 58,
+        "primitiveCount": 1,
+        "triangleCount": 1124,
+        "boundsGlbMm": [
+          -131.0,
+          0.0,
+          -79.5,
+          135.0,
+          110.9998,
+          0.0
+        ],
+        "occtTriangulationBoundsErrorMm": 706.0,
+        "triangulatedFaceCount": 45,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-060",
+        "mesh": 59,
+        "primitiveCount": 1,
+        "triangleCount": 6206,
+        "boundsGlbMm": [
+          -249.07299954349992,
+          -231.51700000000005,
+          -2.5579538487363607e-13,
+          253.07499999999996,
+          233.48799999999983,
+          65.53173777033999
+        ],
+        "occtTriangulationBoundsErrorMm": 1125.4709565934772,
+        "triangulatedFaceCount": 226,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-061",
+        "mesh": 60,
+        "primitiveCount": 1,
+        "triangleCount": 176,
+        "boundsGlbMm": [
+          -313.5,
+          12.0,
+          -2.0,
+          313.5,
+          1106.2292937510001,
+          710.0
+        ],
+        "occtTriangulationBoundsErrorMm": 978.1,
+        "triangulatedFaceCount": 32,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-062",
+        "mesh": 61,
+        "primitiveCount": 1,
+        "triangleCount": 154,
+        "boundsGlbMm": [
+          -313.0,
+          -6.0,
+          -36.0,
+          313.0,
+          35.04720477077001,
+          710.0
+        ],
+        "occtTriangulationBoundsErrorMm": 978.1,
+        "triangulatedFaceCount": 44,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-063",
+        "mesh": 62,
+        "primitiveCount": 1,
+        "triangleCount": 1816,
+        "boundsGlbMm": [
+          -179.9999947022,
+          -145.7939189003439,
+          380.0880421559,
+          -167.4999921821,
+          173.0,
+          1549.2825888329996
+        ],
+        "occtTriangulationBoundsErrorMm": 1964.3656638283146,
+        "triangulatedFaceCount": 84,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-064",
+        "mesh": 63,
+        "primitiveCount": 1,
+        "triangleCount": 7117,
+        "boundsGlbMm": [
+          166.02499012029998,
+          -167.36481828420006,
+          380.3949198173,
+          446.8787825873844,
+          171.99391466639997,
+          1556.6015644769998
+        ],
+        "occtTriangulationBoundsErrorMm": 1972.690724806088,
+        "triangulatedFaceCount": 246,
+        "missingTriangulatedFaceCount": 3
+      },
+      {
+        "id": "entity-065",
+        "mesh": 64,
+        "primitiveCount": 1,
+        "triangleCount": 1132,
+        "boundsGlbMm": [
+          397.1892079644,
+          -110.10924016219997,
+          421.60188620450003,
+          446.8798172751,
+          173.0,
+          1534.2412199939997
+        ],
+        "occtTriangulationBoundsErrorMm": 1949.324294989612,
+        "triangulatedFaceCount": 76,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-066",
+        "mesh": 65,
+        "primitiveCount": 1,
+        "triangleCount": 614,
+        "boundsGlbMm": [
+          -174.0000201541,
+          144.0,
+          1380.064124432,
+          440.7673832738,
+          154.00103946640002,
+          1558.2249176990001
+        ],
+        "occtTriangulationBoundsErrorMm": 1992.3069532280483,
+        "triangulatedFaceCount": 61,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-067",
+        "mesh": 66,
+        "primitiveCount": 1,
+        "triangleCount": 332,
+        "boundsGlbMm": [
+          -5.0,
+          0.0,
+          -7.5,
+          30.0,
+          1000.0000000000002,
+          0.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1038.0830749953182,
+        "triangulatedFaceCount": 22,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-068",
+        "mesh": 67,
+        "primitiveCount": 1,
+        "triangleCount": 2576,
+        "boundsGlbMm": [
+          -179.9999946628,
+          -71.32029878749995,
+          1533.495064201,
+          179.9999944799,
+          152.00005132620004,
+          1563.4040692559995
+        ],
+        "occtTriangulationBoundsErrorMm": 2192.898437983813,
+        "triangulatedFaceCount": 122,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-069",
+        "mesh": 68,
+        "primitiveCount": 1,
+        "triangleCount": 21224,
+        "boundsGlbMm": [
+          -116.2081280965,
+          -209.76432271134877,
+          370.51386960080004,
+          116.20812822980001,
+          -168.98314616420794,
+          1192.955202721
+        ],
+        "occtTriangulationBoundsErrorMm": 1950.021423880608,
+        "triangulatedFaceCount": 604,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-070",
+        "mesh": 69,
+        "primitiveCount": 1,
+        "triangleCount": 19219,
+        "boundsGlbMm": [
+          -179.9999946659,
+          -209.8709265657617,
+          353.90184861910006,
+          179.9999959584,
+          -56.31984214501995,
+          1556.903715183
+        ],
+        "occtTriangulationBoundsErrorMm": 2201.3066323234198,
+        "triangulatedFaceCount": 244,
+        "missingTriangulatedFaceCount": 1
+      },
+      {
+        "id": "entity-071",
+        "mesh": 70,
+        "primitiveCount": 1,
+        "triangleCount": 2438,
+        "boundsGlbMm": [
+          -801.0,
+          -134.75,
+          -6.134761391132,
+          1035.0,
+          2227.0,
+          1612.355399652
+        ],
+        "occtTriangulationBoundsErrorMm": 0.0,
+        "triangulatedFaceCount": 359,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-072",
+        "mesh": 71,
+        "primitiveCount": 1,
+        "triangleCount": 28,
+        "boundsGlbMm": [
+          -71.27408329030004,
+          -368.678,
+          -97.5,
+          -10.642500000000041,
+          517.0,
+          87.0630335983899
+        ],
+        "occtTriangulationBoundsErrorMm": 1481.436,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-073",
+        "mesh": 72,
+        "primitiveCount": 1,
+        "triangleCount": 12,
+        "boundsGlbMm": [
+          0.0,
+          0.0,
+          -370.0,
+          2.0,
+          530.0,
+          370.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1025.0,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-074",
+        "mesh": 73,
+        "primitiveCount": 1,
+        "triangleCount": 68,
+        "boundsGlbMm": [
+          -8.91025403784397,
+          -507.0,
+          0.0,
+          0.0,
+          5.684341886080802e-14,
+          21.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1378.506,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-075",
+        "mesh": 74,
+        "primitiveCount": 1,
+        "triangleCount": 12,
+        "boundsGlbMm": [
+          0.0,
+          -507.0,
+          0.0,
+          3.0,
+          0.0,
+          16.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1383.506,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-076",
+        "mesh": 75,
+        "primitiveCount": 1,
+        "triangleCount": 68,
+        "boundsGlbMm": [
+          -8.91025403784397,
+          -507.0,
+          0.0,
+          0.0,
+          5.684341886080802e-14,
+          21.0
+        ],
+        "occtTriangulationBoundsErrorMm": 914.0,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-077",
+        "mesh": 76,
+        "primitiveCount": 1,
+        "triangleCount": 12,
+        "boundsGlbMm": [
+          0.0,
+          -507.0,
+          0.0,
+          3.0,
+          0.0,
+          16.0
+        ],
+        "occtTriangulationBoundsErrorMm": 914.0,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-078",
+        "mesh": 77,
+        "primitiveCount": 1,
+        "triangleCount": 80,
+        "boundsGlbMm": [
+          811.3184929356,
+          0.0,
+          465.5244920242001,
+          983.3740783011,
+          874.7085087773,
+          665.4768996514999
+        ],
+        "occtTriangulationBoundsErrorMm": 880.0,
+        "triangulatedFaceCount": 17,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-079",
+        "mesh": 78,
+        "primitiveCount": 1,
+        "triangleCount": 108,
+        "boundsGlbMm": [
+          -135.0,
+          -30.0,
+          -100.0,
+          1696.0,
+          1290.0,
+          0.0
+        ],
+        "occtTriangulationBoundsErrorMm": 913.0,
+        "triangulatedFaceCount": 25,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-080",
+        "mesh": 79,
+        "primitiveCount": 1,
+        "triangleCount": 376,
+        "boundsGlbMm": [
+          -911.5,
+          0.0,
+          -67.0,
+          911.5,
+          63.0,
+          0.0
+        ],
+        "occtTriangulationBoundsErrorMm": 883.0,
+        "triangulatedFaceCount": 27,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-081",
+        "mesh": 80,
+        "primitiveCount": 1,
+        "triangleCount": 386,
+        "boundsGlbMm": [
+          820.3074016607,
+          -21.0,
+          536.0,
+          1035.0,
+          740.0,
+          1150.967069634
+        ],
+        "occtTriangulationBoundsErrorMm": 0.0,
+        "triangulatedFaceCount": 37,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-082",
+        "mesh": 81,
+        "primitiveCount": 1,
+        "triangleCount": 1280,
+        "boundsGlbMm": [
+          -917.0,
+          -32.0,
+          0.0,
+          894.0,
+          2321.0,
+          184.81267082110003
+        ],
+        "occtTriangulationBoundsErrorMm": 1220.0,
+        "triangulatedFaceCount": 139,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-083",
+        "mesh": 82,
+        "primitiveCount": 1,
+        "triangleCount": 60,
+        "boundsGlbMm": [
+          0.0,
+          -4.001428534986985,
+          -29.415642097359978,
+          604.0,
+          399.29999999999995,
+          2.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1190.58435790264,
+        "triangulatedFaceCount": 18,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-084",
+        "mesh": 83,
+        "primitiveCount": 1,
+        "triangleCount": 126,
+        "boundsGlbMm": [
+          -60.0,
+          0.0,
+          -623.0,
+          30.0,
+          1796.0,
+          0.0
+        ],
+        "occtTriangulationBoundsErrorMm": 902.0,
+        "triangulatedFaceCount": 23,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-085",
+        "mesh": 84,
+        "primitiveCount": 1,
+        "triangleCount": 138,
+        "boundsGlbMm": [
+          -60.0,
+          0.0,
+          -699.0,
+          30.0,
+          1796.0,
+          0.0
+        ],
+        "occtTriangulationBoundsErrorMm": 902.0,
+        "triangulatedFaceCount": 25,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-086",
+        "mesh": 85,
+        "primitiveCount": 1,
+        "triangleCount": 158,
+        "boundsGlbMm": [
+          -2.0,
+          0.0,
+          -374.0,
+          17.0,
+          505.0,
+          15.0
+        ],
+        "occtTriangulationBoundsErrorMm": 955.0,
+        "triangulatedFaceCount": 23,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-087",
+        "mesh": 86,
+        "primitiveCount": 1,
+        "triangleCount": 108,
+        "boundsGlbMm": [
+          0.0,
+          -472.0,
+          0.0,
+          2.0,
+          33.0,
+          465.9999999999999
+        ],
+        "occtTriangulationBoundsErrorMm": 955.006,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-088",
+        "mesh": 87,
+        "primitiveCount": 1,
+        "triangleCount": 256,
+        "boundsGlbMm": [
+          467.0,
+          0.0,
+          -274.2960060903,
+          1364.369031347,
+          980.917299109,
+          -6.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1262.369031347,
+        "triangulatedFaceCount": 33,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-089",
+        "mesh": 88,
+        "primitiveCount": 1,
+        "triangleCount": 280,
+        "boundsGlbMm": [
+          -438.5231959916,
+          0.0,
+          -358.7419434746,
+          486.0,
+          979.0,
+          -8.0
+        ],
+        "occtTriangulationBoundsErrorMm": 741.7419434746,
+        "triangulatedFaceCount": 41,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-090",
+        "mesh": 89,
+        "primitiveCount": 1,
+        "triangleCount": 468,
+        "boundsGlbMm": [
+          -212.0,
+          -595.0,
+          -235.0,
+          260.1419434700001,
+          400.9715907471,
+          618.6069064915
+        ],
+        "occtTriangulationBoundsErrorMm": 770.0,
+        "triangulatedFaceCount": 38,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-091",
+        "mesh": 90,
+        "primitiveCount": 1,
+        "triangleCount": 98,
+        "boundsGlbMm": [
+          -806.0,
+          -47.0,
+          -823.0,
+          -10.0,
+          37.315407331569986,
+          0.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1483.0,
+        "triangulatedFaceCount": 28,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-092",
+        "mesh": 91,
+        "primitiveCount": 1,
+        "triangleCount": 2804,
+        "boundsGlbMm": [
+          -94.48781830381995,
+          -17.30000000024006,
+          -33.42798361812993,
+          185.51218169620006,
+          -11.599999999999,
+          26.57201638187007
+        ],
+        "occtTriangulationBoundsErrorMm": 2089.600000000129,
+        "triangulatedFaceCount": 57,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-093",
+        "mesh": 92,
+        "primitiveCount": 1,
+        "triangleCount": 232,
+        "boundsGlbMm": [
+          0.0,
+          0.0,
+          -6.0,
+          312.0,
+          1369.0,
+          0.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1485.0,
+        "triangulatedFaceCount": 19,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-094",
+        "mesh": 93,
+        "primitiveCount": 1,
+        "triangleCount": 188,
+        "boundsGlbMm": [
+          0.0,
+          0.0,
+          -776.0,
+          6.0,
+          1369.0,
+          -21.202323575510036
+        ],
+        "occtTriangulationBoundsErrorMm": 1449.0,
+        "triangulatedFaceCount": 16,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-095",
+        "mesh": 94,
+        "primitiveCount": 1,
+        "triangleCount": 42,
+        "boundsGlbMm": [
+          -416.0,
+          -1368.0,
+          -24.234129622720047,
+          -309.55952744549995,
+          1.0,
+          36.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1744.0,
+        "triangulatedFaceCount": 12,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-096",
+        "mesh": 95,
+        "primitiveCount": 1,
+        "triangleCount": 550,
+        "boundsGlbMm": [
+          -578.0,
+          -10.0,
+          -740.0,
+          8.0,
+          52.0,
+          18.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1393.0,
+        "triangulatedFaceCount": 36,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-097",
+        "mesh": 96,
+        "primitiveCount": 1,
+        "triangleCount": 3818,
+        "boundsGlbMm": [
+          -316.0,
+          48.0,
+          -2.7284841053187847e-12,
+          502.0,
+          2321.0,
+          2705.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1219.9999999999973,
+        "triangulatedFaceCount": 256,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-098",
+        "mesh": 97,
+        "primitiveCount": 1,
+        "triangleCount": 12,
+        "boundsGlbMm": [
+          500.0,
+          1844.0,
+          2286.0,
+          502.0,
+          2144.0,
+          2621.0
+        ],
+        "occtTriangulationBoundsErrorMm": 3422.0,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-099",
+        "mesh": 98,
+        "primitiveCount": 1,
+        "triangleCount": 68,
+        "boundsGlbMm": [
+          472.0,
+          -344.0,
+          62.0,
+          502.0,
+          420.0,
+          847.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1897.0,
+        "triangulatedFaceCount": 22,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-100",
+        "mesh": 99,
+        "primitiveCount": 1,
+        "triangleCount": 156,
+        "boundsGlbMm": [
+          -316.0,
+          -426.0,
+          25.0,
+          502.0,
+          76.0,
+          112.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1348.0,
+        "triangulatedFaceCount": 37,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-101",
+        "mesh": 100,
+        "primitiveCount": 1,
+        "triangleCount": 574,
+        "boundsGlbMm": [
+          -919.9248654518,
+          -719.0598856898,
+          955.1984700322998,
+          -842.7646258654,
+          706.0005970415,
+          1097.60093295
+        ],
+        "occtTriangulationBoundsErrorMm": 1085.599402959,
+        "triangulatedFaceCount": 36,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-102",
+        "mesh": 101,
+        "primitiveCount": 1,
+        "triangleCount": 108,
+        "boundsGlbMm": [
+          18.652135250810034,
+          -585.9717350683,
+          1668.9042818810003,
+          313.7492859884002,
+          649.4780786361,
+          1686.7374657938128
+        ],
+        "occtTriangulationBoundsErrorMm": 1085.599402959,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-103",
+        "mesh": 102,
+        "primitiveCount": 1,
+        "triangleCount": 742,
+        "boundsGlbMm": [
+          -866.7744406337998,
+          32.155915408460004,
+          870.2323393195998,
+          553.7346222480999,
+          468.9035185391,
+          1264.4659187230704
+        ],
+        "occtTriangulationBoundsErrorMm": 672.9625327621222,
+        "triangulatedFaceCount": 18,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-104",
+        "mesh": 103,
+        "primitiveCount": 1,
+        "triangleCount": 28,
+        "boundsGlbMm": [
+          -651.0574790254001,
+          -42.506631118350015,
+          -1110.1525513750003,
+          -519.3794759456003,
+          -10.0,
+          -1037.1508985770001
+        ],
+        "occtTriangulationBoundsErrorMm": 2752.269156984916,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-105",
+        "mesh": 104,
+        "primitiveCount": 1,
+        "triangleCount": 42,
+        "boundsGlbMm": [
+          598.3825289462,
+          -605.4884320903,
+          954.0602339398,
+          766.7757625374,
+          -538.1204676559,
+          1070.0534328020003
+        ],
+        "occtTriangulationBoundsErrorMm": 1085.599402959,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-106",
+        "mesh": 105,
+        "primitiveCount": 1,
+        "triangleCount": 8660,
+        "boundsGlbMm": [
+          -16.801895756064937,
+          -28.36164533509009,
+          -385.5030425076,
+          16.80189575606505,
+          50.06026329880001,
+          568.4969574924
+        ],
+        "occtTriangulationBoundsErrorMm": 2051.352510035981,
+        "triangulatedFaceCount": 258,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-107",
+        "mesh": 106,
+        "primitiveCount": 1,
+        "triangleCount": 164,
+        "boundsGlbMm": [
+          -550.1772620336,
+          0.0,
+          1035.0619289190001,
+          621.3142049537001,
+          1500.0,
+          1215.8263526816445
+        ],
+        "occtTriangulationBoundsErrorMm": 605.0002509682231,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-108",
+        "mesh": 107,
+        "primitiveCount": 1,
+        "triangleCount": 6724,
+        "boundsGlbMm": [
+          -522.7069929798,
+          56.65311037371998,
+          1063.2633247420001,
+          600.6666954444003,
+          1516.1,
+          1225.7965165167432
+        ],
+        "occtTriangulationBoundsErrorMm": 605.0000356121182,
+        "triangulatedFaceCount": 62,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-109",
+        "mesh": 108,
+        "primitiveCount": 1,
+        "triangleCount": 7854,
+        "boundsGlbMm": [
+          -663.0711419370001,
+          -2410.2069904098644,
+          2250.7294721050002,
+          936.0341583672882,
+          -1905.13750651,
+          2764.5573529430003
+        ],
+        "occtTriangulationBoundsErrorMm": 4160.142993436615,
+        "triangulatedFaceCount": 242,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-110",
+        "mesh": 109,
+        "primitiveCount": 1,
+        "triangleCount": 184,
+        "boundsGlbMm": [
+          765.7191388227001,
+          -2135.3120181119994,
+          2230.729601718001,
+          931.9017407083003,
+          -1908.116298662,
+          2255.7296272890003
+        ],
+        "occtTriangulationBoundsErrorMm": 3856.4900743577336,
+        "triangulatedFaceCount": 14,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-111",
+        "mesh": 110,
+        "primitiveCount": 1,
+        "triangleCount": 13070,
+        "boundsGlbMm": [
+          -663.0708645647002,
+          -2410.21567481665,
+          2250.7293364300003,
+          777.9597819945999,
+          -2133.5582995789996,
+          2631.33305709851
+        ],
+        "occtTriangulationBoundsErrorMm": 4255.338863047654,
+        "triangulatedFaceCount": 173,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-112",
+        "mesh": 111,
+        "primitiveCount": 1,
+        "triangleCount": 584,
+        "boundsGlbMm": [
+          667.7453799798001,
+          -2183.236243626,
+          2230.7645232800005,
+          778.6472988360002,
+          -2131.312908419,
+          2270.6946570680007
+        ],
+        "occtTriangulationBoundsErrorMm": 3904.4489382253237,
+        "triangulatedFaceCount": 38,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-113",
+        "mesh": 112,
+        "primitiveCount": 1,
+        "triangleCount": 2240,
+        "boundsGlbMm": [
+          637.6631682241,
+          -2190.4435231379994,
+          1033.928968531,
+          834.2774846026,
+          -2093.313854978999,
+          2244.7316958390006
+        ],
+        "occtTriangulationBoundsErrorMm": 3828.493441866682,
+        "triangulatedFaceCount": 58,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-114",
+        "mesh": 113,
+        "primitiveCount": 1,
+        "triangleCount": 854,
+        "boundsGlbMm": [
+          757.5381020494001,
+          -2141.357409325,
+          1064.6213320630002,
+          936.1189053549259,
+          -1905.1375065449997,
+          2244.72977999
+        ],
+        "occtTriangulationBoundsErrorMm": 3640.316818039511,
+        "triangulatedFaceCount": 79,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-115",
+        "mesh": 114,
+        "primitiveCount": 1,
+        "triangleCount": 112,
+        "boundsGlbMm": [
+          822.7581969433002,
+          -2095.6109302760005,
+          1051.7870893180002,
+          931.9017407083002,
+          -1908.1162986619997,
+          1103.2270051080002
+        ],
+        "occtTriangulationBoundsErrorMm": 2637.84678631569,
+        "triangulatedFaceCount": 16,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-116",
+        "mesh": 115,
+        "primitiveCount": 1,
+        "triangleCount": 10060,
+        "boundsGlbMm": [
+          -663.0711642029004,
+          -2410.19227870011,
+          339.55497326110003,
+          936.1672857751004,
+          -1905.1375065099996,
+          1083.8788317059552
+        ],
+        "occtTriangulationBoundsErrorMm": 2479.4660298105223,
+        "triangulatedFaceCount": 478,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-117",
+        "mesh": 116,
+        "primitiveCount": 1,
+        "triangleCount": 16792,
+        "boundsGlbMm": [
+          -663.0705159500001,
+          -2410.0366687570804,
+          499.0142191600397,
+          855.1834771772002,
+          -2078.6020709003965,
+          1059.648135647
+        ],
+        "occtTriangulationBoundsErrorMm": 2628.6989662698397,
+        "triangulatedFaceCount": 182,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-118",
+        "mesh": 117,
+        "primitiveCount": 1,
+        "triangleCount": 652,
+        "boundsGlbMm": [
+          726.3122706080003,
+          -2140.548544108,
+          1014.7369288110001,
+          835.2508967794003,
+          -2091.219367922,
+          1079.0925852340001
+        ],
+        "occtTriangulationBoundsErrorMm": 2660.760715925363,
+        "triangulatedFaceCount": 40,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-119",
+        "mesh": 118,
+        "primitiveCount": 1,
+        "triangleCount": 268,
+        "boundsGlbMm": [
+          -642.8890488077002,
+          -2404.371266792,
+          520.9344859831406,
+          -33.34796907324001,
+          -2204.3485296910003,
+          579.8228004352
+        ],
+        "occtTriangulationBoundsErrorMm": 2415.750711711389,
+        "triangulatedFaceCount": 9,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-120",
+        "mesh": 119,
+        "primitiveCount": 1,
+        "triangleCount": 2524,
+        "boundsGlbMm": [
+          -661.9345041106,
+          -170.0,
+          -69.92591048036263,
+          861.6481489087,
+          2255.0,
+          1169.9912309259003
+        ],
+        "occtTriangulationBoundsErrorMm": 605.0,
+        "triangulatedFaceCount": 186,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-121",
+        "mesh": 120,
+        "primitiveCount": 1,
+        "triangleCount": 100,
+        "boundsGlbMm": [
+          -122.15099999999995,
+          0.0,
+          0.0,
+          46.764342378879974,
+          449.998,
+          1330.0
+        ],
+        "occtTriangulationBoundsErrorMm": 1220.0,
+        "triangulatedFaceCount": 29,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-122",
+        "mesh": 121,
+        "primitiveCount": 1,
+        "triangleCount": 14564,
+        "boundsGlbMm": [
+          -0.0006437878687393095,
+          -18.231368365720073,
+          -3.5782936059119947,
+          250.01508928039993,
+          18.230079069090152,
+          5.135369840153089
+        ],
+        "occtTriangulationBoundsErrorMm": 2048.000649924,
+        "triangulatedFaceCount": 224,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-123",
+        "mesh": 122,
+        "primitiveCount": 1,
+        "triangleCount": 13984,
+        "boundsGlbMm": [
+          9.211424473984607,
+          -15.295115893113689,
+          1.5739655012027924,
+          240.79893530759978,
+          15.3022384904707,
+          5.158398108292431
+        ],
+        "occtTriangulationBoundsErrorMm": 2048.000649924,
+        "triangulatedFaceCount": 130,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-124",
+        "mesh": 123,
+        "primitiveCount": 1,
+        "triangleCount": 824,
+        "boundsGlbMm": [
+          -899.4832661579,
+          0.0,
+          729.9792875982,
+          -566.374021181,
+          2425.0,
+          1035.801826493
+        ],
+        "occtTriangulationBoundsErrorMm": 605.0,
+        "triangulatedFaceCount": 77,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-125",
+        "mesh": 124,
+        "primitiveCount": 1,
+        "triangleCount": 3578,
+        "boundsGlbMm": [
+          -919.9248654517999,
+          655.4675971388999,
+          955.1984700322998,
+          242.35028017560012,
+          987.0005970414998,
+          1686.8220141605398
+        ],
+        "occtTriangulationBoundsErrorMm": 1085.599402959,
+        "triangulatedFaceCount": 467,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-126",
+        "mesh": 125,
+        "primitiveCount": 1,
+        "triangleCount": 28,
+        "boundsGlbMm": [
+          1037.150898577,
+          682.0,
+          -651.0574790254002,
+          1110.270234207,
+          712.0,
+          -519.1286798514
+        ],
+        "occtTriangulationBoundsErrorMm": 2293.1657019437234,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-127",
+        "mesh": 126,
+        "primitiveCount": 1,
+        "triangleCount": 36,
+        "boundsGlbMm": [
+          1061.33233643,
+          -15.000000000000227,
+          1234.55877555,
+          1249.6986072480001,
+          15.000000000000227,
+          1325.8752879800002
+        ],
+        "occtTriangulationBoundsErrorMm": 2165.351782072179,
+        "triangulatedFaceCount": 6,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-128",
+        "mesh": 127,
+        "primitiveCount": 1,
+        "triangleCount": 164,
+        "boundsGlbMm": [
+          -2.0,
+          -248.5,
+          -478.5,
+          2.0,
+          -56.5,
+          43.5
+        ],
+        "occtTriangulationBoundsErrorMm": 1217.0,
+        "triangulatedFaceCount": 21,
+        "missingTriangulatedFaceCount": 0
+      },
+      {
+        "id": "entity-129",
+        "mesh": 128,
+        "primitiveCount": 1,
+        "triangleCount": 96,
+        "boundsGlbMm": [
+          0.0,
+          -360.0,
+          -305.5,
+          2.0,
+          0.0,
+          216.5
+        ],
+        "occtTriangulationBoundsErrorMm": 1044.0,
+        "triangulatedFaceCount": 10,
+        "missingTriangulatedFaceCount": 0
+      }
+    ]
+  }
+}

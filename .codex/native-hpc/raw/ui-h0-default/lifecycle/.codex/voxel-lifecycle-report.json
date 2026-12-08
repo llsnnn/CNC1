@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-07T09:13:17.667Z",
+  "executor": "Codex",
+  "url": "http://127.0.0.1:13983/",
+  "cases": {},
+  "errors": [],
+  "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "pass": false,
+  "failure": "AssertionError [ERR_ASSERTION]: 本机 CUDA 返回实际计算结果\n\n429 !== 200\n\n    at releaseGpuResponse (D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\lifecycle\\tests\\voxel-lifecycle.cjs:155:10)\n    at async D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\lifecycle\\tests\\voxel-lifecycle.cjs:248:5",
+  "failureState": {
+    "name": "VOXEL_LIFECYCLE.MPF",
+    "running": false,
+    "progress": 0.10459375119704285,
+    "alarm": "",
+    "mountedTool": 1,
+    "readiness": [
+      true,
+      true,
+      false
+    ],
+    "material": {
+      "shape": "box",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 0.5,
+      "voxelChunkSize": 32,
+      "stockFitsPath": true,
+      "removedVoxels": 0,
+      "removedVolumeMm3": 0,
+      "displayedRemovedVoxels": 0,
+      "displayedRemovedVolumeMm3": 0,
+      "displayedProgress": 0.10459375119704285,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 2,
+      "cutSamples": 44,
+      "materialVoxels": 2752512,
+      "cutProgress": 0.10459375119704285,
+      "targetProgress": 0.10459375119704285,
+      "cutWorkMs": 0,
+      "meshWorkMs": 0,
+      "gpuAvailable": true,
+      "gpuError": null,
+      "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "gpuPending": false,
+      "gpuBatches": 0,
+      "gpuMilliseconds": 0,
+      "pendingSegments": 0
+    },
+    "toast": "已请求导出 workspace.bo-cnc.json"
+  }
+}

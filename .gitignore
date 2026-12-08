@@ -1,0 +1,42 @@
+data/
+runtime_original/
+__pycache__/
+node_modules/
+
+# Local environments, caches, and build outputs.
+/tools/cad_converter/vendor/
+/tools/cad_converter/vendor_vtk/
+/.codex/cad-env/
+/.codex/dmu-python/
+/.codex/native-hpc/build/
+/.codex/native-hpc/deps/
+/.codex/native-hpc/h3/build/
+/.codex/native-hpc/h3/work/h32-stock-cpu/
+/.codex/native-hpc/h3/work/tmpxft_*
+/.codex/native-hpc/**/work/*.exe
+/.codex/native-hpc/**/work/*.exp
+/.codex/native-hpc/**/work/*.lib
+/.codex/native-hpc/**/work/*.obj
+
+# Local emulator extracts and browser/Qt profiles.
+/.codex/operate-tools/
+/.codex/operate-chm/
+/.codex/sinitrain-case/
+/.codex/sinitrain-decompiled/
+/.codex/tools/
+/.codex/*-qt-*/
+/.codex/qt-files-*/
+/.codex/native-hpc/**/temp/
+/.codex/native-hpc/**/server/
+/.codex/native-hpc/**/qt-profile/
+/.codex/native-hpc/**/downloads/
+/.codex/**/QtWebEngine/
+
+# Local credentials and signing keys.
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pfx
+*.p12
+*.key

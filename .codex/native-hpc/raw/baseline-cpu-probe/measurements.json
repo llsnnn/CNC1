@@ -1,0 +1,1015 @@
+{
+  "schemaVersion": 1,
+  "device": null,
+  "repetitions": 6,
+  "workloads": [
+    {
+      "id": "flat",
+      "B0": [
+        {
+          "initializationMs": 1.3392999999999802,
+          "computeMs": 35.96469999999999,
+          "headlessMs": 37.32499999999993,
+          "removedSha256": "f5d6f9b6b375c2fac819d9e38117bc82d2dbfdbfdc6bc49e7f8e797c2ef65640",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 172,
+          "removedVoxels": 10176,
+          "removedVolumeMm3": 159,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 81984,
+          "dirtyChunks": 56,
+          "windows": [
+            {
+              "cutMs": 35.949199999999905
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.5911000000000968,
+          "computeMs": 4.2327999999999975,
+          "headlessMs": 4.829800000000091,
+          "removedSha256": "f5d6f9b6b375c2fac819d9e38117bc82d2dbfdbfdc6bc49e7f8e797c2ef65640",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 172,
+          "removedVoxels": 10176,
+          "removedVolumeMm3": 159,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 81984,
+          "dirtyChunks": 56,
+          "windows": [
+            {
+              "cutMs": 4.225400000000036
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.3089999999999691,
+          "computeMs": 3.8099999999999454,
+          "headlessMs": 4.122299999999996,
+          "removedSha256": "f5d6f9b6b375c2fac819d9e38117bc82d2dbfdbfdc6bc49e7f8e797c2ef65640",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 172,
+          "removedVoxels": 10176,
+          "removedVolumeMm3": 159,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 81984,
+          "dirtyChunks": 56,
+          "windows": [
+            {
+              "cutMs": 3.8048
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.27700000000004366,
+          "computeMs": 6.116999999999962,
+          "headlessMs": 6.398299999999949,
+          "removedSha256": "f5d6f9b6b375c2fac819d9e38117bc82d2dbfdbfdc6bc49e7f8e797c2ef65640",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 172,
+          "removedVoxels": 10176,
+          "removedVolumeMm3": 159,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 81984,
+          "dirtyChunks": 56,
+          "windows": [
+            {
+              "cutMs": 6.104900000000043
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.5915999999999713,
+          "computeMs": 4.182099999999991,
+          "headlessMs": 4.779099999999971,
+          "removedSha256": "f5d6f9b6b375c2fac819d9e38117bc82d2dbfdbfdc6bc49e7f8e797c2ef65640",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 172,
+          "removedVoxels": 10176,
+          "removedVolumeMm3": 159,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 81984,
+          "dirtyChunks": 56,
+          "windows": [
+            {
+              "cutMs": 4.1737000000000535
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.2215999999999667,
+          "computeMs": 3.915200000000027,
+          "headlessMs": 4.141000000000076,
+          "removedSha256": "f5d6f9b6b375c2fac819d9e38117bc82d2dbfdbfdc6bc49e7f8e797c2ef65640",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 172,
+          "removedVoxels": 10176,
+          "removedVolumeMm3": 159,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 81984,
+          "dirtyChunks": 56,
+          "windows": [
+            {
+              "cutMs": 3.908900000000017
+            }
+          ]
+        }
+      ],
+      "B1": []
+    },
+    {
+      "id": "ball",
+      "B0": [
+        {
+          "initializationMs": 0.25279999999997926,
+          "computeMs": 21.686199999999985,
+          "headlessMs": 21.94629999999995,
+          "removedSha256": "6e19412851f8de1375568c2c5a617226a000908f9ada5eabbace1865fab539cb",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 180,
+          "removedVoxels": 8640,
+          "removedVolumeMm3": 135,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 83520,
+          "dirtyChunks": 44,
+          "windows": [
+            {
+              "cutMs": 21.672500000000014
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.3571999999999207,
+          "computeMs": 5.007000000000062,
+          "headlessMs": 5.369199999999978,
+          "removedSha256": "6e19412851f8de1375568c2c5a617226a000908f9ada5eabbace1865fab539cb",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 180,
+          "removedVoxels": 8640,
+          "removedVolumeMm3": 135,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 83520,
+          "dirtyChunks": 44,
+          "windows": [
+            {
+              "cutMs": 4.999699999999962
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.3103000000000975,
+          "computeMs": 4.513699999999972,
+          "headlessMs": 4.8297999999999774,
+          "removedSha256": "6e19412851f8de1375568c2c5a617226a000908f9ada5eabbace1865fab539cb",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 180,
+          "removedVoxels": 8640,
+          "removedVolumeMm3": 135,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 83520,
+          "dirtyChunks": 44,
+          "windows": [
+            {
+              "cutMs": 4.5103999999998905
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.2562000000000353,
+          "computeMs": 4.871300000000019,
+          "headlessMs": 5.139099999999985,
+          "removedSha256": "6e19412851f8de1375568c2c5a617226a000908f9ada5eabbace1865fab539cb",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 180,
+          "removedVoxels": 8640,
+          "removedVolumeMm3": 135,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 83520,
+          "dirtyChunks": 44,
+          "windows": [
+            {
+              "cutMs": 4.869100000000003
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.2318000000000211,
+          "computeMs": 4.548900000000003,
+          "headlessMs": 4.783300000000054,
+          "removedSha256": "6e19412851f8de1375568c2c5a617226a000908f9ada5eabbace1865fab539cb",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 180,
+          "removedVoxels": 8640,
+          "removedVolumeMm3": 135,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 83520,
+          "dirtyChunks": 44,
+          "windows": [
+            {
+              "cutMs": 4.546400000000062
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.2153000000000702,
+          "computeMs": 4.587400000000002,
+          "headlessMs": 4.804900000000089,
+          "removedSha256": "6e19412851f8de1375568c2c5a617226a000908f9ada5eabbace1865fab539cb",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 180,
+          "removedVoxels": 8640,
+          "removedVolumeMm3": 135,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 83520,
+          "dirtyChunks": 44,
+          "windows": [
+            {
+              "cutMs": 4.583500000000072
+            }
+          ]
+        }
+      ],
+      "B1": []
+    },
+    {
+      "id": "bull",
+      "B0": [
+        {
+          "initializationMs": 0.3507999999999356,
+          "computeMs": 16.342899999999986,
+          "headlessMs": 16.701299999999947,
+          "removedSha256": "74a945095dd0d278351446f9dcf651343e8eedd9a9bce6ec4f9c523a19e61c82",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 172,
+          "removedVoxels": 9776,
+          "removedVolumeMm3": 152.75,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 82384,
+          "dirtyChunks": 56,
+          "windows": [
+            {
+              "cutMs": 16.3365
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.19580000000007658,
+          "computeMs": 4.184999999999945,
+          "headlessMs": 4.384500000000003,
+          "removedSha256": "74a945095dd0d278351446f9dcf651343e8eedd9a9bce6ec4f9c523a19e61c82",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 172,
+          "removedVoxels": 9776,
+          "removedVolumeMm3": 152.75,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 82384,
+          "dirtyChunks": 56,
+          "windows": [
+            {
+              "cutMs": 4.182700000000068
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.17169999999998709,
+          "computeMs": 4.580600000000004,
+          "headlessMs": 4.7549999999999955,
+          "removedSha256": "74a945095dd0d278351446f9dcf651343e8eedd9a9bce6ec4f9c523a19e61c82",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 172,
+          "removedVoxels": 9776,
+          "removedVolumeMm3": 152.75,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 82384,
+          "dirtyChunks": 56,
+          "windows": [
+            {
+              "cutMs": 4.5779999999999745
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.24360000000001492,
+          "computeMs": 4.46429999999998,
+          "headlessMs": 4.7105999999999995,
+          "removedSha256": "74a945095dd0d278351446f9dcf651343e8eedd9a9bce6ec4f9c523a19e61c82",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 172,
+          "removedVoxels": 9776,
+          "removedVolumeMm3": 152.75,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 82384,
+          "dirtyChunks": 56,
+          "windows": [
+            {
+              "cutMs": 4.458700000000022
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.5391999999999371,
+          "computeMs": 4.994100000000003,
+          "headlessMs": 5.5434999999999945,
+          "removedSha256": "74a945095dd0d278351446f9dcf651343e8eedd9a9bce6ec4f9c523a19e61c82",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 172,
+          "removedVoxels": 9776,
+          "removedVolumeMm3": 152.75,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 82384,
+          "dirtyChunks": 56,
+          "windows": [
+            {
+              "cutMs": 4.988899999999944
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.10730000000000928,
+          "computeMs": 4.1638000000000375,
+          "headlessMs": 4.274700000000053,
+          "removedSha256": "74a945095dd0d278351446f9dcf651343e8eedd9a9bce6ec4f9c523a19e61c82",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 172,
+          "removedVoxels": 9776,
+          "removedVolumeMm3": 152.75,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 82384,
+          "dirtyChunks": 56,
+          "windows": [
+            {
+              "cutMs": 4.161899999999946
+            }
+          ]
+        }
+      ],
+      "B1": []
+    },
+    {
+      "id": "taper-ball",
+      "B0": [
+        {
+          "initializationMs": 0.11059999999997672,
+          "computeMs": 32.67070000000001,
+          "headlessMs": 32.78559999999993,
+          "removedSha256": "e7d11f5b9923432a623f2c52aff883721d5f43c98b795e7e628c186f29e23473",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 180,
+          "removedVoxels": 9304,
+          "removedVolumeMm3": 145.375,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 82856,
+          "dirtyChunks": 48,
+          "windows": [
+            {
+              "cutMs": 32.665700000000015
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.11879999999996471,
+          "computeMs": 9.849300000000085,
+          "headlessMs": 9.97199999999998,
+          "removedSha256": "e7d11f5b9923432a623f2c52aff883721d5f43c98b795e7e628c186f29e23473",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 180,
+          "removedVoxels": 9304,
+          "removedVolumeMm3": 145.375,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 82856,
+          "dirtyChunks": 48,
+          "windows": [
+            {
+              "cutMs": 9.846000000000004
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.09569999999996526,
+          "computeMs": 11.947099999999978,
+          "headlessMs": 12.045599999999922,
+          "removedSha256": "e7d11f5b9923432a623f2c52aff883721d5f43c98b795e7e628c186f29e23473",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 180,
+          "removedVoxels": 9304,
+          "removedVolumeMm3": 145.375,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 82856,
+          "dirtyChunks": 48,
+          "windows": [
+            {
+              "cutMs": 11.942499999999995
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.10019999999997253,
+          "computeMs": 9.959500000000048,
+          "headlessMs": 10.063499999999976,
+          "removedSha256": "e7d11f5b9923432a623f2c52aff883721d5f43c98b795e7e628c186f29e23473",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 180,
+          "removedVoxels": 9304,
+          "removedVolumeMm3": 145.375,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 82856,
+          "dirtyChunks": 48,
+          "windows": [
+            {
+              "cutMs": 9.955500000000029
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.10349999999993997,
+          "computeMs": 9.692300000000046,
+          "headlessMs": 9.798400000000015,
+          "removedSha256": "e7d11f5b9923432a623f2c52aff883721d5f43c98b795e7e628c186f29e23473",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 180,
+          "removedVoxels": 9304,
+          "removedVolumeMm3": 145.375,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 82856,
+          "dirtyChunks": 48,
+          "windows": [
+            {
+              "cutMs": 9.689700000000016
+            }
+          ]
+        },
+        {
+          "initializationMs": 0.09960000000000946,
+          "computeMs": 9.602599999999939,
+          "headlessMs": 9.704499999999939,
+          "removedSha256": "e7d11f5b9923432a623f2c52aff883721d5f43c98b795e7e628c186f29e23473",
+          "resolutionMm": 0.25,
+          "chunkSize": 8,
+          "chunks": 180,
+          "removedVoxels": 9304,
+          "removedVolumeMm3": 145.375,
+          "cutSegments": 1,
+          "cutSamples": 81,
+          "materialVoxels": 82856,
+          "dirtyChunks": 48,
+          "windows": [
+            {
+              "cutMs": 9.599100000000021
+            }
+          ]
+        }
+      ],
+      "B1": []
+    },
+    {
+      "id": "rotating",
+      "B0": [
+        {
+          "initializationMs": 8.37360000000001,
+          "computeMs": 50.63339999999994,
+          "headlessMs": 59.075199999999995,
+          "removedSha256": "ea066352e3cf291925aa52d42140d97dd39769092bd00d20ceeebf50d35d4615",
+          "resolutionMm": 0.7,
+          "chunkSize": 32,
+          "chunks": 8,
+          "removedVoxels": 25295,
+          "removedVolumeMm3": 8676.184999999998,
+          "cutSegments": 1,
+          "cutSamples": 233,
+          "materialVoxels": 101273,
+          "dirtyChunks": 7,
+          "windows": [
+            {
+              "cutMs": 50.62329999999997
+            }
+          ]
+        },
+        {
+          "initializationMs": 9.002899999999954,
+          "computeMs": 32.04250000000002,
+          "headlessMs": 41.05520000000001,
+          "removedSha256": "ea066352e3cf291925aa52d42140d97dd39769092bd00d20ceeebf50d35d4615",
+          "resolutionMm": 0.7,
+          "chunkSize": 32,
+          "chunks": 8,
+          "removedVoxels": 25295,
+          "removedVolumeMm3": 8676.184999999998,
+          "cutSegments": 1,
+          "cutSamples": 233,
+          "materialVoxels": 101273,
+          "dirtyChunks": 7,
+          "windows": [
+            {
+              "cutMs": 32.03369999999995
+            }
+          ]
+        },
+        {
+          "initializationMs": 1.8184999999999718,
+          "computeMs": 32.675700000000006,
+          "headlessMs": 34.50469999999996,
+          "removedSha256": "ea066352e3cf291925aa52d42140d97dd39769092bd00d20ceeebf50d35d4615",
+          "resolutionMm": 0.7,
+          "chunkSize": 32,
+          "chunks": 8,
+          "removedVoxels": 25295,
+          "removedVolumeMm3": 8676.184999999998,
+          "cutSegments": 1,
+          "cutSamples": 233,
+          "materialVoxels": 101273,
+          "dirtyChunks": 7,
+          "windows": [
+            {
+              "cutMs": 32.66949999999997
+            }
+          ]
+        },
+        {
+          "initializationMs": 2.3349999999999227,
+          "computeMs": 34.89190000000008,
+          "headlessMs": 37.23760000000004,
+          "removedSha256": "ea066352e3cf291925aa52d42140d97dd39769092bd00d20ceeebf50d35d4615",
+          "resolutionMm": 0.7,
+          "chunkSize": 32,
+          "chunks": 8,
+          "removedVoxels": 25295,
+          "removedVolumeMm3": 8676.184999999998,
+          "cutSegments": 1,
+          "cutSamples": 233,
+          "materialVoxels": 101273,
+          "dirtyChunks": 7,
+          "windows": [
+            {
+              "cutMs": 34.88589999999999
+            }
+          ]
+        },
+        {
+          "initializationMs": 1.2735999999999876,
+          "computeMs": 32.586200000000076,
+          "headlessMs": 33.86930000000007,
+          "removedSha256": "ea066352e3cf291925aa52d42140d97dd39769092bd00d20ceeebf50d35d4615",
+          "resolutionMm": 0.7,
+          "chunkSize": 32,
+          "chunks": 8,
+          "removedVoxels": 25295,
+          "removedVolumeMm3": 8676.184999999998,
+          "cutSegments": 1,
+          "cutSamples": 233,
+          "materialVoxels": 101273,
+          "dirtyChunks": 7,
+          "windows": [
+            {
+              "cutMs": 32.582899999999995
+            }
+          ]
+        },
+        {
+          "initializationMs": 1.2070999999998548,
+          "computeMs": 31.58680000000004,
+          "headlessMs": 32.803899999999885,
+          "removedSha256": "ea066352e3cf291925aa52d42140d97dd39769092bd00d20ceeebf50d35d4615",
+          "resolutionMm": 0.7,
+          "chunkSize": 32,
+          "chunks": 8,
+          "removedVoxels": 25295,
+          "removedVolumeMm3": 8676.184999999998,
+          "cutSegments": 1,
+          "cutSamples": 233,
+          "materialVoxels": 101273,
+          "dirtyChunks": 7,
+          "windows": [
+            {
+              "cutMs": 31.58290000000011
+            }
+          ]
+        }
+      ],
+      "B1": []
+    },
+    {
+      "id": "nc-transforms",
+      "B0": [
+        {
+          "initializationMs": 2.1767999999999574,
+          "computeMs": 21.588600000000042,
+          "headlessMs": 37.75030000000015,
+          "physicalSeconds": 14.851883783850603,
+          "parseMs": 12.47849999999994,
+          "motionMs": 1.3221000000000913,
+          "removedSha256": "b7ce493a764289307cd8c39c25b5242d4bbe3612d2486cef4fc466f0010699e4",
+          "resolutionMm": 0.5,
+          "chunkSize": 16,
+          "chunks": 600,
+          "removedVoxels": 8835,
+          "removedVolumeMm3": 1104.375,
+          "cutSegments": 39,
+          "cutSamples": 267,
+          "materialVoxels": 2203005,
+          "dirtyChunks": 16,
+          "windows": [
+            {
+              "cutMs": 10.18360000000007
+            },
+            {
+              "cutMs": 11.39370000000008
+            }
+          ]
+        },
+        {
+          "initializationMs": 2.1963999999998123,
+          "computeMs": 22.428600000000188,
+          "headlessMs": 26.584100000000035,
+          "physicalSeconds": 14.851883783850603,
+          "parseMs": 1.5765000000001237,
+          "motionMs": 0.37639999999987594,
+          "removedSha256": "b7ce493a764289307cd8c39c25b5242d4bbe3612d2486cef4fc466f0010699e4",
+          "resolutionMm": 0.5,
+          "chunkSize": 16,
+          "chunks": 600,
+          "removedVoxels": 8835,
+          "removedVolumeMm3": 1104.375,
+          "cutSegments": 39,
+          "cutSamples": 267,
+          "materialVoxels": 2203005,
+          "dirtyChunks": 16,
+          "windows": [
+            {
+              "cutMs": 10.86389999999983
+            },
+            {
+              "cutMs": 11.558099999999968
+            }
+          ]
+        },
+        {
+          "initializationMs": 2.3512000000000626,
+          "computeMs": 22.511999999999944,
+          "headlessMs": 26.967599999999948,
+          "physicalSeconds": 14.851883783850603,
+          "parseMs": 1.5269999999998163,
+          "motionMs": 0.5752999999999702,
+          "removedSha256": "b7ce493a764289307cd8c39c25b5242d4bbe3612d2486cef4fc466f0010699e4",
+          "resolutionMm": 0.5,
+          "chunkSize": 16,
+          "chunks": 600,
+          "removedVoxels": 8835,
+          "removedVolumeMm3": 1104.375,
+          "cutSegments": 39,
+          "cutSamples": 267,
+          "materialVoxels": 2203005,
+          "dirtyChunks": 16,
+          "windows": [
+            {
+              "cutMs": 10.610500000000002
+            },
+            {
+              "cutMs": 11.894399999999905
+            }
+          ]
+        },
+        {
+          "initializationMs": 2.2853999999999814,
+          "computeMs": 23.0163,
+          "headlessMs": 27.185999999999922,
+          "physicalSeconds": 14.851883783850603,
+          "parseMs": 1.5791999999999007,
+          "motionMs": 0.30340000000001055,
+          "removedSha256": "b7ce493a764289307cd8c39c25b5242d4bbe3612d2486cef4fc466f0010699e4",
+          "resolutionMm": 0.5,
+          "chunkSize": 16,
+          "chunks": 600,
+          "removedVoxels": 8835,
+          "removedVolumeMm3": 1104.375,
+          "cutSegments": 39,
+          "cutSamples": 267,
+          "materialVoxels": 2203005,
+          "dirtyChunks": 16,
+          "windows": [
+            {
+              "cutMs": 11.099699999999984
+            },
+            {
+              "cutMs": 11.907699999999977
+            }
+          ]
+        },
+        {
+          "initializationMs": 2.3400000000001455,
+          "computeMs": 22.2670999999998,
+          "headlessMs": 26.15819999999985,
+          "physicalSeconds": 14.851883783850603,
+          "parseMs": 1.2571000000000367,
+          "motionMs": 0.29169999999999163,
+          "removedSha256": "b7ce493a764289307cd8c39c25b5242d4bbe3612d2486cef4fc466f0010699e4",
+          "resolutionMm": 0.5,
+          "chunkSize": 16,
+          "chunks": 600,
+          "removedVoxels": 8835,
+          "removedVolumeMm3": 1104.375,
+          "cutSegments": 39,
+          "cutSamples": 267,
+          "materialVoxels": 2203005,
+          "dirtyChunks": 16,
+          "windows": [
+            {
+              "cutMs": 10.825000000000045
+            },
+            {
+              "cutMs": 11.43380000000002
+            }
+          ]
+        },
+        {
+          "initializationMs": 2.274400000000014,
+          "computeMs": 22.813899999999876,
+          "headlessMs": 26.48759999999993,
+          "physicalSeconds": 14.851883783850603,
+          "parseMs": 1.145100000000184,
+          "motionMs": 0.25260000000002947,
+          "removedSha256": "b7ce493a764289307cd8c39c25b5242d4bbe3612d2486cef4fc466f0010699e4",
+          "resolutionMm": 0.5,
+          "chunkSize": 16,
+          "chunks": 600,
+          "removedVoxels": 8835,
+          "removedVolumeMm3": 1104.375,
+          "cutSegments": 39,
+          "cutSamples": 267,
+          "materialVoxels": 2203005,
+          "dirtyChunks": 16,
+          "windows": [
+            {
+              "cutMs": 11.123100000000022
+            },
+            {
+              "cutMs": 11.68320000000017
+            }
+          ]
+        }
+      ],
+      "B1": []
+    },
+    {
+      "id": "t7-05",
+      "B0": [
+        {
+          "initializationMs": 125.20479999999998,
+          "computeMs": 1036.8651000000002,
+          "headlessMs": 1162.8154000000002,
+          "removedSha256": "8d896eeaf0d17dfab1cef4f4e2c2971251f13c665ba19de649b1d50781a8e4ee",
+          "resolutionMm": 0.5,
+          "chunkSize": 16,
+          "chunks": 2142,
+          "removedVoxels": 73487,
+          "removedVolumeMm3": 9185.875,
+          "cutSegments": 576,
+          "cutSamples": 3224,
+          "materialVoxels": 6428375,
+          "dirtyChunks": 90,
+          "windows": [
+            {
+              "cutMs": 132.0150000000001
+            },
+            {
+              "cutMs": 228.55399999999986
+            },
+            {
+              "cutMs": 58.518100000000004
+            },
+            {
+              "cutMs": 189.41460000000006
+            },
+            {
+              "cutMs": 308.4305999999997
+            },
+            {
+              "cutMs": 119.89150000000018
+            }
+          ]
+        },
+        {
+          "initializationMs": 97.47749999999996,
+          "computeMs": 976.4372000000003,
+          "headlessMs": 1074.4119,
+          "removedSha256": "8d896eeaf0d17dfab1cef4f4e2c2971251f13c665ba19de649b1d50781a8e4ee",
+          "resolutionMm": 0.5,
+          "chunkSize": 16,
+          "chunks": 2142,
+          "removedVoxels": 73487,
+          "removedVolumeMm3": 9185.875,
+          "cutSegments": 576,
+          "cutSamples": 3224,
+          "materialVoxels": 6428375,
+          "dirtyChunks": 90,
+          "windows": [
+            {
+              "cutMs": 97.45569999999998
+            },
+            {
+              "cutMs": 215.39779999999973
+            },
+            {
+              "cutMs": 58.602200000000266
+            },
+            {
+              "cutMs": 180.04230000000007
+            },
+            {
+              "cutMs": 304.6712000000002
+            },
+            {
+              "cutMs": 120.23819999999978
+            }
+          ]
+        },
+        {
+          "initializationMs": 75.39899999999989,
+          "computeMs": 1000.1246000000006,
+          "headlessMs": 1076.0126000000005,
+          "removedSha256": "8d896eeaf0d17dfab1cef4f4e2c2971251f13c665ba19de649b1d50781a8e4ee",
+          "resolutionMm": 0.5,
+          "chunkSize": 16,
+          "chunks": 2142,
+          "removedVoxels": 73487,
+          "removedVolumeMm3": 9185.875,
+          "cutSegments": 576,
+          "cutSamples": 3224,
+          "materialVoxels": 6428375,
+          "dirtyChunks": 90,
+          "windows": [
+            {
+              "cutMs": 94.87710000000015
+            },
+            {
+              "cutMs": 216.85910000000013
+            },
+            {
+              "cutMs": 60.30639999999994
+            },
+            {
+              "cutMs": 180.70399999999972
+            },
+            {
+              "cutMs": 317.25
+            },
+            {
+              "cutMs": 130.08809999999994
+            }
+          ]
+        },
+        {
+          "initializationMs": 80.06370000000061,
+          "computeMs": 1021.8693999999996,
+          "headlessMs": 1102.4292999999998,
+          "removedSha256": "8d896eeaf0d17dfab1cef4f4e2c2971251f13c665ba19de649b1d50781a8e4ee",
+          "resolutionMm": 0.5,
+          "chunkSize": 16,
+          "chunks": 2142,
+          "removedVoxels": 73487,
+          "removedVolumeMm3": 9185.875,
+          "cutSegments": 576,
+          "cutSamples": 3224,
+          "materialVoxels": 6428375,
+          "dirtyChunks": 90,
+          "windows": [
+            {
+              "cutMs": 108.3769999999995
+            },
+            {
+              "cutMs": 216.10779999999977
+            },
+            {
+              "cutMs": 59.5649999999996
+            },
+            {
+              "cutMs": 190.6794
+            },
+            {
+              "cutMs": 312.0639999999994
+            },
+            {
+              "cutMs": 135.04809999999998
+            }
+          ]
+        },
+        {
+          "initializationMs": 84.62089999999989,
+          "computeMs": 1048.8246,
+          "headlessMs": 1133.9492,
+          "removedSha256": "8d896eeaf0d17dfab1cef4f4e2c2971251f13c665ba19de649b1d50781a8e4ee",
+          "resolutionMm": 0.5,
+          "chunkSize": 16,
+          "chunks": 2142,
+          "removedVoxels": 73487,
+          "removedVolumeMm3": 9185.875,
+          "cutSegments": 576,
+          "cutSamples": 3224,
+          "materialVoxels": 6428375,
+          "dirtyChunks": 90,
+          "windows": [
+            {
+              "cutMs": 111.08529999999973
+            },
+            {
+              "cutMs": 231.89469999999983
+            },
+            {
+              "cutMs": 56.90689999999995
+            },
+            {
+              "cutMs": 186.28359999999975
+            },
+            {
+              "cutMs": 336.84869999999955
+            },
+            {
+              "cutMs": 125.76980000000003
+            }
+          ]
+        },
+        {
+          "initializationMs": 105.22409999999945,
+          "computeMs": 1265.3589000000002,
+          "headlessMs": 1371.0803999999998,
+          "removedSha256": "8d896eeaf0d17dfab1cef4f4e2c2971251f13c665ba19de649b1d50781a8e4ee",
+          "resolutionMm": 0.5,
+          "chunkSize": 16,
+          "chunks": 2142,
+          "removedVoxels": 73487,
+          "removedVolumeMm3": 9185.875,
+          "cutSegments": 576,
+          "cutSamples": 3224,
+          "materialVoxels": 6428375,
+          "dirtyChunks": 90,
+          "windows": [
+            {
+              "cutMs": 103.49139999999989
+            },
+            {
+              "cutMs": 241.28789999999935
+            },
+            {
+              "cutMs": 77.63300000000072
+            },
+            {
+              "cutMs": 244.0625
+            },
+            {
+              "cutMs": 455.47220000000016
+            },
+            {
+              "cutMs": 143.35190000000057
+            }
+          ]
+        }
+      ],
+      "B1": []
+    }
+  ]
+}

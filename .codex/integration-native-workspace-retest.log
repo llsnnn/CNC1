@@ -1,0 +1,2 @@
+page.waitForFunction: Timeout 45000ms exceeded.
+    at D:\CNC1\tests\sinumerik-native-workspace.cjs:27:16

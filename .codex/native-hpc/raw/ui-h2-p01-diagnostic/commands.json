@@ -1,0 +1,37 @@
+{
+  "cwd": "D:\\CNC1",
+  "dateUtc": "2026-12-07T09:31:42.467055+00:00",
+  "service": [
+    "E:\\Python3\\python.exe",
+    "-B",
+    "D:\\CNC1\\.codex\\native-hpc\\h0-ui.py",
+    "--serve",
+    "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-p01-diagnostic\\server"
+  ],
+  "serviceExitOnTermination": 1,
+  "cases": [
+    {
+      "case": "interactive",
+      "exitCode": 1,
+      "wallS": 22.92199999996228,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\h0-ui-interactive.cjs",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-p01-diagnostic\\interactive\\benchmark.json",
+        "1",
+        "B3",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-interactive\\interactive\\benchmark.json"
+      ],
+      "environment": {
+        "BO_P01_TIMEOUT_MS": "14000",
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-p01-diagnostic\\temp",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-p01-diagnostic\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-p01-diagnostic\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:9033/"
+      },
+      "inputSha256": {
+        ".codex\\native-hpc\\h0-ui-interactive.cjs": "930c590c0632a0f8aa768070a079202aced60e639af44beba7477703a42a5307"
+      }
+    }
+  ]
+}

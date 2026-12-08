@@ -1,0 +1,26 @@
+{
+  "options": {
+    "width": 44,
+    "length": 39,
+    "depth": 36.1,
+    "resolution": 0.7,
+    "chunkSize": 32,
+    "shape": "cylinder"
+  },
+  "stats": {
+    "resolutionMm": 0.7,
+    "chunkSize": 32,
+    "chunks": 8,
+    "removedVoxels": 25295,
+    "removedVolumeMm3": 8676.184999999998,
+    "cutSegments": 1,
+    "cutSamples": 233,
+    "materialVoxels": 101273,
+    "dirtyChunks": 7
+  },
+  "baseSignature": "b2-8-b22a7555-35995591",
+  "motionSha256": "1997f7981a3b1af48808428718db1443806b7eab854cf408fd08d8cf2b0b5c40",
+  "baseSha256": "450d3ccecae07b91f6eefe5055391f72c0b175786b8f30d881e16ff0a16ed2f1",
+  "removedSha256": "ea066352e3cf291925aa52d42140d97dd39769092bd00d20ceeebf50d35d4615",
+  "batchSize": 1
+}

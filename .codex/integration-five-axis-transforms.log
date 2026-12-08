@@ -1,0 +1,7 @@
+PASS TCP 中段实际刀尖与工件坐标，采样 6 帧
+PASS TCP 实体去料 1102 个体素，验证刀路点及邻近余料
+PASS TCP 断点恢复刀尖、回转轴、坐标变换和去料，保持暂停
+PASS CYCLE800 对齐平面法线，分度过程保持机床 XYZ
+AssertionError [ERR_ASSERTION]: 切换到机床读数：实测 2,-19.586,-380.847，预期 2,-19.585879880048466,49.15321248268239
+    at near (D:\CNC1\tests\five-axis-transforms.cjs:25:10)
+    at D:\CNC1\tests\five-axis-transforms.cjs:166:5

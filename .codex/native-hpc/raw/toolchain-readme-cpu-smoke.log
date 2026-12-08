@@ -1,0 +1,9 @@
+CPU Release CLI
+{"backend":"native-cpu","batches":1,"stockVersion":1,"removedVoxels":10176,"remainingVoxels":81984,"dirtyChunksReported":56,"removedBytes":2432,"initializeMs":0.104700,"computeCommitMs":2.919200,"prepareMs":2.917400,"commitMs":0.001800,"snapshotMs":0.008900,"matchesReference":true}
+EXIT 0
+python-debug
+{"module": "D:\\CNC1\\.codex\\native-hpc\\build\\python-debug\\bo_native_hpc.cp310-win_amd64.pyd", "capabilities": {"backend": "native-cpu", "schemaVersion": 1, "cpu": true, "cuda": false, "device": "", "reason": "\u6b64\u6784\u5efa\u6216\u5f53\u524d\u8bbe\u5907\u65e0\u6cd5\u4f7f\u7528 CUDA \u5e38\u9a7b\u540e\u7aef"}, "backend": "native-cpu", "case": "flat", "requests": 1, "removedVoxels": 10176, "remainingVoxels": 81984, "removedSha256": "f5d6f9b6b375c2fac819d9e38117bc82d2dbfdbfdc6bc49e7f8e797c2ef65640", "transactionRetry": true, "snapshotRoundTrip": true, "badSignatureRejected": true, "discard": true}
+EXIT 0
+python-release
+{"module": "D:\\CNC1\\.codex\\native-hpc\\build\\python-release\\bo_native_hpc.cp310-win_amd64.pyd", "capabilities": {"backend": "native-cpu", "schemaVersion": 1, "cpu": true, "cuda": false, "device": "", "reason": "\u6b64\u6784\u5efa\u6216\u5f53\u524d\u8bbe\u5907\u65e0\u6cd5\u4f7f\u7528 CUDA \u5e38\u9a7b\u540e\u7aef"}, "backend": "native-cpu", "case": "flat", "requests": 1, "removedVoxels": 10176, "remainingVoxels": 81984, "removedSha256": "f5d6f9b6b375c2fac819d9e38117bc82d2dbfdbfdc6bc49e7f8e797c2ef65640", "transactionRetry": true, "snapshotRoundTrip": true, "badSignatureRejected": true, "discard": true}
+EXIT 0

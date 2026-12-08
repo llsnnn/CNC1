@@ -1,0 +1,439 @@
+=================================================================
+  PE 逆向分析报告 - sitcontroller.dll
+  文件大小: 1478656 bytes (1.41 MB)
+=================================================================
+
+[1] 文件哈希 (取证标识)
+  MD5:    46af4ea5d2575e2edc191ed47ca36d11
+  SHA1:   91c80641ff4d9a8ad64e53e08242ee4a9bb82705
+  SHA256: fd43c91e6ecbd82d104c96ac6e5a95ac81ba533866c570c175c1e5c8890d5e84
+
+[2] PE 基本信息
+  文件类型:     PE32 (32-bit)
+  链接器版本:   14.16
+  入口点 RVA:  0x81ca3
+  镜像基址:     0x10000000
+  子系统:       2 (Windows GUI)
+  DLL 特征:    0x140
+  编译时间戳:   2022-01-24 14:19:26 UTC (0x61eeb56e)
+  Image Size:   0x171000 (1511424 bytes)
+
+[3] 段 (Sections) 分析
+  Name         VirtAddr     VirtSize     RawAddr      Entropy  Flags
+  .text        0x1000       0x84c64      0x400        5.15     X,R
+  .rdata       0x86000      0xdd942      0x85200      5.92     R
+  .data        0x164000     0x84ac       0x162c00     5.76     R,W
+  .rsrc        0x16d000     0x480        0x166400     3.44     R
+  .reloc       0x16e000     0x2480       0x166a00     6.29     R
+
+  [加壳检测]
+    [?] 未发现明显加壳特征（但无法排除自定义壳）
+
+[4] 可疑段详细分析
+
+  --- .reloc (熵值: 6.2885) ---
+    VirtualAddr:  0x16e000
+    VirtualSize:  0x2480 (9344 bytes)
+    RawAddr:      0x166a00
+    RawSize:      0x2600
+    Entropy:      6.2885
+    Characteristics: 0x42000040
+    [?] 未在已知壳数据库中匹配 (可能是私有壳/自定义保护)
+
+[5] 导入表 (Import Table) 分析
+
+  DLL: frameapplication.dll (76 functions)
+      - ?CleanAfterWork@CSiTProgressWorker@@QBEXXZ
+      - ??0CSiTTimeoutListener@@QAE@XZ
+      - ??1CSiTTimeoutListener@@UAE@XZ
+      - ?IsProgressErrorOccurred@CSiTProgressWorker@@QBE_NXZ
+      - ?IsTimeoutOccured@CSiTTimeoutListener@@QAE_NXZ
+      - ?NotifySiTListeners@CSiTObserverUtilities@@SAXW4SiTEventEnum@@K@Z
+      - ?IsValidMachIdentity@CSiTWBMachIdentity@@QBE_NXZ
+      - ?GetSPID@CSiTWBMachIdentity@@QBEIXZ
+      ... 共 76 个函数
+
+  DLL: sitcmnframeapplication.dll (65 functions)
+      - ?GetMachineHMILanguage@CSiTMachineCommandParams@@QBE_NAAW4LanguageEnum@@@Z
+      - ?WriteDevmodeIntoCommand@CSiTPrintCommandDevmodeParams@@QAE_NABU_devicemodeW@@@Z
+      - ??0CSiTUnknownCommandExecuter@@QAE@ABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@0@Z
+      - ?GetMachineName@CSiTMachineCommandParams@@QBE_NAAV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@Z
+      - ?InstallTopLevelExceptionHandler@CSiTTLExceptionHandler@@QAEXXZ
+      - ??1CSiTTLExceptionHandler@@UAE@XZ
+      - ??1CSiTUserDataService@@UAE@XZ
+      - ??0CSiTUserDataService@@QAE@PAVISiTUserDataStrategy@@@Z
+      ... 共 65 个函数
+
+  DLL: simutilities.dll (130 functions)
+      - ??0CSiTCmdInterfaceSharedMemoryHandler@@QAE@_NABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@Z
+      - ?LoadXSDFromResource@CSiTResourceLoadHelper@@UBE_NIAAV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@Z
+      - ?LoadBINResource@CSiTResourceLoadHelper@@UBE_NIAAPAEAAK@Z
+      - ?LoadXMLResource@CSiTResourceLoadHelper@@UBE_NIAAV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@Z
+      - ??1CSiTProcessWatcher@@UAE@XZ
+      - ?StopProcessWatcher@CSiTProcessWatcher@@UAE_NXZ
+      - ?StartProcessWatcher@CSiTProcessWatcher@@UAE_NXZ
+      - ??1CSiTLibLoader@@UAE@XZ
+      ... 共 130 个函数
+
+  DLL: KERNEL32.dll (43 functions)
+      - GetLastError
+      - OutputDebugStringW
+      - SetCurrentDirectoryW
+      - OpenProcess
+      - CreateSemaphoreW
+      - LoadLibraryW
+      - InitializeCriticalSection
+      - GetUserDefaultLangID
+      ... 共 43 个函数
+
+  DLL: MSVCP140.dll (62 functions)
+      - ?xsputn@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MAE_JPB_W_J@Z
+      - ?setbuf@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MAEPAV12@PA_W_J@Z
+      - ?sync@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MAEHXZ
+      - ?imbue@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MAEXABVlocale@2@@Z
+      - ?id@?$ctype@_W@std@@2V0locale@2@A
+      - ?is@?$ctype@_W@std@@QBE_NF_W@Z
+      - ?narrow@?$ctype@_W@std@@QBED_WD@Z
+      - ?rdbuf@?$basic_ios@_WU?$char_traits@_W@std@@@std@@QBEPAV?$basic_streambuf@_WU?$char_traits@_W@std@@@2@XZ
+      ... 共 62 个函数
+
+  DLL: VCRUNTIME140.dll (18 functions)
+      - __CxxQueryExceptionSize
+      - __CxxExceptionFilter
+      - _purecall
+      - memset
+      - __CxxFrameHandler3
+      - __std_terminate
+      - __std_exception_copy
+      - __std_exception_destroy
+      ... 共 18 个函数
+
+  DLL: api-ms-win-crt-stdio-l1-1-0.dll (1 functions)
+      - __stdio_common_vsnwprintf_s
+
+  DLL: api-ms-win-crt-string-l1-1-0.dll (2 functions)
+      - tolower
+      - wcsncpy_s
+
+  DLL: api-ms-win-crt-runtime-l1-1-0.dll (15 functions)
+      - abort
+      - _configure_narrow_argv
+      - _initterm_e
+      - _initialize_narrow_environment
+      - _initialize_onexit_table
+      - _register_onexit_function
+      - _execute_onexit_table
+      - _invalid_parameter_noinfo_noreturn
+      ... 共 15 个函数
+
+  DLL: api-ms-win-crt-heap-l1-1-0.dll (3 functions)
+      - _callnewh
+      - malloc
+      - free
+
+  DLL: sitcmnutilities.dll (23 functions)
+      - ?AddParameterString@CSiTCmdInterfaceXMLHelper@@QAEXABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@0@Z
+      - ?GetParameterUint@CSiTCmdInterfaceXMLHelper@@QBE_NABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@AAI@Z
+      - ?GetParameterBool@CSiTCmdInterfaceXMLHelper@@QBE_NABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@AA_N@Z
+      - ?GetParameterEnum@CSiTCmdInterfaceXMLHelper@@QBE_NABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@0AAV23@@Z
+      - ?AddParameterUint@CSiTCmdInterfaceXMLHelper@@QAEXABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@I@Z
+      - ?AddParameterEnum@CSiTCmdInterfaceXMLHelper@@QAEXABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@00@Z
+      - ?AddParameterBool@CSiTCmdInterfaceXMLHelper@@QAEXABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@_N@Z
+      - ?GetParameterString@CSiTCmdInterfaceXMLHelper@@QBE_NABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@AAV23@@Z
+      ... 共 23 个函数
+
+  DLL: sitwbmachine.dll (14 functions)
+      - ?GetType@CSiTWBMachine@@QBE?BW4MachTypeEnum@@XZ
+      - ?GetId@CSiTWBMachine@@QBE?BIXZ
+      - ?IsValid@CSiTWBMachine@@QBE_NXZ
+      - ?GetTemplateIcon@CSiTWBMachine@@QBEPBUSiTMemFile@@XZ
+      - ?GetTechno@CSiTWBMachine@@QBE?BW4MachTechnoEnum@@XZ
+      - ?GetName@CSiTWBMachine@@QBE?AV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@XZ
+      - ?GetDescription@CSiTWBMachine@@QBE?AV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@XZ
+      - ?GetHmiResolution@CSiTWBMachine@@QBE?AW4ResolutionEnum@@XZ
+      ... 共 14 个函数
+
+  DLL: sitslhook.dll (2 functions)
+      - ?UninstallHook@@YGHXZ
+      - ?InstallHook@@YGHPAUHWND__@@@Z
+
+  DLL: sitcmnenumconverter.dll (30 functions)
+      - ?ConvertTeachKBKeyEnum2String@CSiTStringTeachKBKeyEnumConverter@@SA?AV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@ABW4TeachKBKeyEnum@@@Z
+      - ?ConvertString2MachineShutDownStateEnum@CSiTStringMachineShutDownStateEnumConverter@@SA?AW4MachineShutDownStateEnum@@ABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@Z
+      - ?GetEnumTypeName@CSiTStringTechnoEnumConverter@@SA?BV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@XZ
+      - ?ConvertMTE2String@CSiTStringTechnoEnumConverter@@SA?AV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@ABW4MachTechnoEnum@@@Z
+      - ?ConvertString2ExamineArchiveErrorEnum@CSiTStringExamineArchiveErrorEnumConverter@@SA?AW4ExamineArchiveErrorEnum@@ABV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@Z
+      - ?GetEnumTypeName@CSiTStringLanguageEnumConverter@@SA?BV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@XZ
+      - ?ConvertResolutionEnum2ResolutionStruct@CSiTStringResolutionEnumConverter@@SA?AUResolutionStruct@@ABW4ResolutionEnum@@@Z
+      - ?GetEnumTypeName@CSiTStringResolutionEnumConverter@@SA?BV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@XZ
+      ... 共 30 个函数
+
+  DLL: situtilities.dll (50 functions)
+      - ?GetFactoredObject@CSiTVersionServiceFactory@@SAPAVISiTVersionService@@XZ
+      - ?WriteWindowSplitState@CSiTSettings@@SA_N_NW4WorkspaceAreaEnum@@@Z
+      - ??1CSiTVersionInfoXMLHandler@@UAE@XZ
+      - ?GetSinumerikVersion@CSiTVersionInfoXMLHandler@@QBE_NABVCSiTVersion@@AAV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@Z
+      - ?ReadSelectedMachine@CSiTSettings@@SA_NAAIAAVCSiTVersion@@@Z
+      - ?WriteSelectedMachine@CSiTSettings@@SA_NIABVCSiTVersion@@W4WorkspaceAreaEnum@@@Z
+      - ?ReadMachineExportTimeout@CSiTSettings@@SA_NAAK@Z
+      - ?GetImportHint@CSiTVersionInfoXMLHandler@@QBE_NABVCSiTVersion@@AAV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@@Z
+      ... 共 50 个函数
+
+  DLL: USER32.dll (8 functions)
+      - IsWindow
+      - ReleaseDC
+      - SendInput
+      - GetDC
+      - MessageBoxW
+      - GetKeyState
+      - GetSystemMetrics
+      - SetProcessDPIAware
+
+  DLL: GDI32.dll (1 functions)
+      - GetDeviceCaps
+
+  DLL: ADVAPI32.dll (3 functions)
+      - RegQueryValueExA
+      - RegCloseKey
+      - RegOpenKeyExA
+
+  DLL: api-ms-win-crt-convert-l1-1-0.dll (2 functions)
+      - mbstowcs_s
+      - _wtoi
+
+  DLL: mscoree.dll (1 functions)
+      - _CorDllMain
+
+  [统计] DLL 数量: 20, 导入函数总数: 549
+
+  [行为推断] 基于导入 API:
+    [!] 可执行系统命令/进程 (ShellExecuteA/WinExec/CreateProcess)
+    [!] 注册表操作 (可能保存激活信息/配置/反分析)
+    [!] 网络通信 (可能连接 C2 服务器/远程验证/数据外泄)
+    [!] 键盘钩子 (可能记录按键)
+
+[6] 导出表 (Export Table)
+  DLL Name: sitcontroller.dll
+  导出函数数: 125
+    [0] ??0CSiTController@@QAE@PAVISiTFrameView@@PAVISiTResourceHandles@@@Z @ 0x4a644
+    [1] ??0CSiTControllerMachineUtilities@@QAE@ABV0@@Z @ 0x68c81
+    [2] ??0CSiTControllerMachineUtilities@@QAE@PAVISiTController@@@Z @ 0x68cbe
+    [3] ??0CSiTHintDispatcher@@QAE@ABV0@@Z @ 0x68fd4
+    [4] ??0CSiTHintDispatcher@@QAE@XZ @ 0x69094
+    [5] ??0CSiTImportControllerUtilities@@QAE@ABV0@@Z @ 0xaf1d
+    [6] ??0CSiTImportControllerUtilities@@QAE@PAVISiTFrameView@@PAVISiTController@@@Z @ 0xfdab
+    [7] ??0CSiTLanguageDefaultSelector@@QAE@ABV0@@Z @ 0x289bd
+    [8] ??0CSiTLanguageDefaultSelector@@QAE@PBVISiTLanguageHandler@@@Z @ 0x6910a
+    [9] ??0CSiTLanguageHandlerFactory@@AAE@XZ @ 0x69289
+    [10] ??0CSiTLanguageHandlerFactory@@QAE@ABV0@@Z @ 0x28a49
+    [11] ??0CSiTProgressClientProxy@@QAE@ABV0@@Z @ 0x697ac
+    [12] ??0CSiTProgressClientProxy@@QAE@U?$gcroot@P$AAUISiTProgressClientManaged@FrameapplicationWPF@SinuTrain@Siemens@@@@@Z @ 0x6986c
+    [13] ??0CSiTUserDataStrategy@@QAE@ABV0@@Z @ 0x28bfc
+    [14] ??0CSiTUserDataStrategy@@QAE@PAVISiTResourceLoadHelper@@@Z @ 0x52c8c
+    ... 共 125 个导出函数
+
+[7] 资源 (.rsrc) 分析
+  资源类型: RT_VERSION (ID:16) - 1 个资源
+  资源类型: RT_MANIFEST (ID:24) - 1 个资源
+
+[8] 字符串提取 (感兴趣内容)
+
+  [PATH] 发现的文件路径:
+    a:\sinutrain\sinutrain\components\sitcontroller\sitarchivecontroller.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitarchivehelper.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitarchiveinvestigator.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitarchivereader.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitcreatepaneltransferhmexecuter.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitimportcontroller.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitimportcontrollerutilities.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitlanguageinstalldialogvisitor.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitlicencehandler.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitmachinesettingscontroller.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitmachineliststorecontroller.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitmanagecustomtemplatesdialogproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitmanagecustomtemplatesdialogvisitor.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitprintdialogproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitprintingpossibleexecuter.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitprintvisitor.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitsinumerikversionvisitorhelper.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspcheckprintingpossiblehelper.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitsplngupdatehandler.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitmachineerrorexecuter.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitmachlistvisitorhelper.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitmcpcommunication.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitsppanelprovider.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspprinthandler.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitprogresssetabortstateexecuter.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitprogresssetposexecuter.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitprogresssettimeoutstateexecuter.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitprogressupdatetextexecuter.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitsetmcpledstatusexecuter.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitcontrollerutilities.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitindepresourceserver.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitinitializer.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitmachlistctrlproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitmachlisttreecreator.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitmachloadselector.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitmachsettingvisitorhelper.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitprogressstepexecuter.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitsetprogressrangeexecuter.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspbootservice.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspcommandinterpreter.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitsplicencehandler.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspmachineiterator.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspmachine.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspmachinedata.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspmachinemanager.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspmachineutilities.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspmanager.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitsppanelandkeyhandler.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspproperties.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sittemplateiconstrategy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitversioninfotools.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitcontroller.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitexportcontroller.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitcopymachinetools.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sithelpservice.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitlanguageupdateservice.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitprintservice.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\situserdatastrategy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitsp.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspprocesscontroller.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspservice.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspversioninfo.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspsyncobjectset.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspcommandlistener.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitspcommandsender.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitprintpreparationdataprovider.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitcontrollermachineutilities.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitlanguagedefaultselector.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitprogressclientproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitkbhandler.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitappinfodialogvisitor.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitmachinesettingsdialogvisitor.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitlngupdatedialogvisitor.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitnewmachinedialogvisitor.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitfillmachsettingsdialogallspvaluesvisitor.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitsettingsdialogvisitor.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitguicommandserver.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitresourceprovider.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitguiobserverhost.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitinitializerhost.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitappinfodialogproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitdialogproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\siteditmachinedialogproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitframeviewproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitimportmachinedialogproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitlanguageupdatedialogproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitnewmachinedialogproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitreadarchivedialogproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitsettingsdialogproxy.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitopcommunication.cpp
+    a:\sinutrain\sinutrain\components\sitcontroller\sitindepresourceloadhelper.cpp
+    A:\sinutrain\sinutrain\bin\release\sitcontroller.pdb
+    X:\:`:x:|:::::::::::
+
+[9] 入口点 (OEP) 简易反汇编
+  EP RVA: 0x81ca3, EP Offset: 0x810a3
+
+  地址       指令
+  ------------------------------------------------------------
+  000810A3: JMP/CALL r/m32
+  000810A4: DB 25
+  000810A5: DB D8
+  000810A6: DB 63
+  000810A7: DB 08
+  000810A8: DB 10
+  000810A9: INT3 (调试断点)
+  000810AA: INT3 (调试断点)
+  000810AB: INT3 (调试断点)
+  000810AC: INT3 (调试断点)
+  000810AD: INT3 (调试断点)
+  000810AE: INT3 (调试断点)
+  000810AF: INT3 (调试断点)
+  000810B0: DB 8D
+  000810B1: DB 8D
+  000810B2: DB C0
+  000810B3: DB EF
+  000810B4: JMP/CALL r/m32
+  000810B5: JMP/CALL r/m32
+  000810B6: JMP near -> 0x7cf90
+  000810BB: DB 8D
+  000810BC: DB 8D
+  000810BD: DB A8
+  000810BE: DB EF
+  000810BF: JMP/CALL r/m32
+  000810C0: JMP/CALL r/m32
+  000810C1: JMP near -> 0x7cf90
+  000810C6: DB 8D
+  000810C7: DB 8D
+  000810C8: DB D8
+  000810C9: DB EF
+  000810CA: JMP/CALL r/m32
+  000810CB: JMP/CALL r/m32
+  000810CC: JMP near -> 0x7e920
+  000810D1: DB 8B
+  000810D2: DB 54
+  000810D3: DB 24
+  000810D4: DB 08
+  000810D5: DB 8D
+  000810D6: DB 42
+  000810D7: DB 0C
+  000810D8: DB 8B
+  000810D9: DB 8A
+  000810DA: DB AC
+  000810DB: DB EF
+  000810DC: JMP/CALL r/m32
+  000810DD: JMP/CALL r/m32
+  000810DE: XOR r32, r/m32
+  000810DF: DB C8
+  000810E0: CALL near -> 0x7eacd
+
+[10] CTF 逆向建议 - 下一步行动
+
+  ════════════════════════════════════════════════════════════
+  关键发现总结：
+  ════════════════════════════════════════════════════════════
+
+  ════════════════════════════════════════════════════════════
+  推荐脱壳方法 (x32dbg / x64dbg / OD):
+  ════════════════════════════════════════════════════════════
+
+  方法 A - ESP 定律脱壳法 (推荐):
+    1. x32dbg 加载目标程序
+    2. 程序暂停在 EP (注意第一条指令是否是 PUSHAD / PUSHFD)
+    3. 如果是 PUSHAD，单步 (F7) 执行它
+    4. 在 ESP 寄存器值上 右键 → Breakpoint → Hardware, on access
+    5. F9 运行，硬件断点触发时通常已接近 OEP
+    6. 在断点处查看反汇编，识别原程序入口特征
+    7. 用 Scylla 插件 dump 内存中的脱壳程序
+    8. 用 Scylla 修复 IAT (导入地址表)
+
+  方法 B - 在关键 API 设断跟踪:
+    1. x32dbg 中 Ctrl+G → 输入 ShellExecuteA (在 kernel32.dll 中)
+    2. 在函数开头 F2 设断
+    3. F9 运行程序，调用时断下
+    4. Alt+K 查看调用栈，找到调用来源
+    5. 回到调用代码，分析其参数
+
+  方法 C - 内存字符串搜索 (脱壳后):
+    1. 壳解包完成后 (或手动脱壳后)，在 x32dbg 中用搜索
+    2. 搜索字符串 "flag" "key" "password" "serial" "激活" "注册"
+    3. 找到后，在引用这些字符串的代码处设断
+
+
+  ════════════════════════════════════════════════════════════
+  静态分析备选 (如不想动态调试):
+  ════════════════════════════════════════════════════════════
+
+  1. 用 PEiD / RDG Packer Detector / Detect It Easy 识别壳类型
+  2. 如果是 UPX → 直接用 upx -d 脱壳
+  3. 如果是 Themida/VMProtect → 需要动态调试或找 OEP
+  4. 用 strings 工具提取所有字符串，搜索关键关键词
+  5. 用 Pestudio / CFF Explorer 查看导入表、资源、字符串
+  6. 用 Die (Detect It Easy) 查看编译器特征、段信息
+
+
+=================================================================
+  分析完成
+=================================================================

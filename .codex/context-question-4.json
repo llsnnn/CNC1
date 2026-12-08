@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-23",
+  "executor": "Codex",
+  "priority": "high",
+  "question": "三轴 G1 段内，怎样让刀杆检查看到刀刃此前在同一段中移除的材料，同时保证预测不提交到用户工件？",
+  "evidence": [
+    "scene.js: removeMillSegment 与 removeMillSweep 使用 millSurface.values 表示剩余高度场",
+    "scene.js: updateMaterialRemoval 在段间同步切削进度",
+    "scene.js: inspectNonCuttingToolStockCollision 查询当前高度场三角片"
+  ],
+  "decision": "按高度场网格步距遍历线性段；切削段对实际高度数组使用 collisionJournal 记下首次写前值，逐步调用既有刀具去料并查询非切削包络，finally 中完整恢复高度与去料统计；非切削运动不模拟去料。",
+  "verification": "tool-collision.test.mjs 覆盖中途接触、同段开槽、窄刀反例及数组/统计/版本状态不变；mill-stock-clearance-browser.cjs 覆盖原铣床和 Haas 的 AUTO/MDI。"
+}

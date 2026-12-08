@@ -1,0 +1,256 @@
+{
+  "contractHash": "53e40e1e973eefd420254a06a2d5207a8c7076958471a0f0aa2c7003598d7a72",
+  "binaryHash": "7ff13410335630921a3193b55e6297015b0fea102f426c9a79ae8c413ab777c5",
+  "smoke": "Fixed-axis CPU smoke passed",
+  "rationalOracle": {
+    "counts": {
+      "flat": {
+        "R": 37,
+        "N": 697,
+        "uncertain_hit": 4,
+        "U": 4
+      },
+      "ball": {
+        "uncertain_hit": 6,
+        "U": 6,
+        "R": 27,
+        "N": 705
+      },
+      "bull": {
+        "R": 61,
+        "N": 673,
+        "uncertain_hit": 5,
+        "U": 5
+      },
+      "taper-ball": {
+        "uncertain_hit": 4,
+        "U": 4,
+        "R": 174,
+        "N": 560
+      }
+    },
+    "groups": {
+      "caps-joins-static": {
+        "R": 11,
+        "N": 8,
+        "U": 9
+      },
+      "special-motion": {
+        "U": 5,
+        "R": 15
+      },
+      "zero-width": {
+        "R": 5,
+        "N": 7
+      },
+      "near-coordinate-limit": {
+        "R": 4,
+        "U": 4,
+        "N": 4
+      },
+      "random-tilt-split": {
+        "N": 1973,
+        "R": 187
+      },
+      "random-reverse": {
+        "N": 643,
+        "R": 77
+      },
+      "node-budget": {
+        "U": 1
+      }
+    },
+    "intervalNodes": {
+      "flat": 0,
+      "ball": 0,
+      "bull": 739,
+      "taper-ball": 0
+    },
+    "splitAndReverseGroups": 720,
+    "inputHash": "de037460b03b7e23432cf982634586042e2a878981b400916d7b10ee5b62e5ef",
+    "cases": 2953
+  },
+  "straightSlot": [
+    {
+      "tool": "flat",
+      "stepMm": 1.0,
+      "cells": 1440,
+      "counts": {
+        "N": 1284,
+        "exactHits": 156,
+        "uncertainHits": 0,
+        "R": 156
+      },
+      "volumeInnerMm3": 156.0,
+      "volumeOuterMm3": 156.0,
+      "analyticVolumeMm3": 157.6991118430775,
+      "priorOcctVolumeMm3": 157.6991118430774
+    },
+    {
+      "tool": "flat",
+      "stepMm": 0.5,
+      "cells": 11520,
+      "counts": {
+        "N": 10248,
+        "exactHits": 1272,
+        "uncertainHits": 0,
+        "R": 1272
+      },
+      "volumeInnerMm3": 159.0,
+      "volumeOuterMm3": 159.0,
+      "analyticVolumeMm3": 157.6991118430775,
+      "priorOcctVolumeMm3": 157.6991118430774
+    },
+    {
+      "tool": "flat",
+      "stepMm": 0.25,
+      "cells": 92160,
+      "counts": {
+        "N": 81984,
+        "exactHits": 10176,
+        "uncertainHits": 0,
+        "R": 10176
+      },
+      "volumeInnerMm3": 159.0,
+      "volumeOuterMm3": 159.0,
+      "analyticVolumeMm3": 157.6991118430775,
+      "priorOcctVolumeMm3": 157.6991118430774
+    },
+    {
+      "tool": "ball",
+      "stepMm": 1.0,
+      "cells": 1440,
+      "counts": {
+        "N": 1312,
+        "exactHits": 128,
+        "uncertainHits": 0,
+        "R": 128
+      },
+      "volumeInnerMm3": 128.0,
+      "volumeOuterMm3": 128.0,
+      "analyticVolumeMm3": 132.1533845053006,
+      "priorOcctVolumeMm3": 132.15338450530044
+    },
+    {
+      "tool": "ball",
+      "stepMm": 0.5,
+      "cells": 11520,
+      "counts": {
+        "N": 10436,
+        "exactHits": 1084,
+        "uncertainHits": 0,
+        "R": 1084
+      },
+      "volumeInnerMm3": 135.5,
+      "volumeOuterMm3": 135.5,
+      "analyticVolumeMm3": 132.1533845053006,
+      "priorOcctVolumeMm3": 132.15338450530044
+    },
+    {
+      "tool": "ball",
+      "stepMm": 0.25,
+      "cells": 92160,
+      "counts": {
+        "N": 83520,
+        "exactHits": 8640,
+        "uncertainHits": 0,
+        "R": 8640
+      },
+      "volumeInnerMm3": 135.0,
+      "volumeOuterMm3": 135.0,
+      "analyticVolumeMm3": 132.1533845053006,
+      "priorOcctVolumeMm3": 132.15338450530044
+    },
+    {
+      "tool": "bull",
+      "stepMm": 1.0,
+      "cells": 1440,
+      "counts": {
+        "N": 1284,
+        "exactHits": 156,
+        "uncertainHits": 0,
+        "R": 156
+      },
+      "volumeInnerMm3": 156.0,
+      "volumeOuterMm3": 156.0,
+      "analyticVolumeMm3": 151.01149445319498,
+      "priorOcctVolumeMm3": 151.0114944532054
+    },
+    {
+      "tool": "bull",
+      "stepMm": 0.5,
+      "cells": 11520,
+      "counts": {
+        "N": 10308,
+        "exactHits": 1212,
+        "uncertainHits": 0,
+        "R": 1212
+      },
+      "volumeInnerMm3": 151.5,
+      "volumeOuterMm3": 151.5,
+      "analyticVolumeMm3": 151.01149445319498,
+      "priorOcctVolumeMm3": 151.0114944532054
+    },
+    {
+      "tool": "bull",
+      "stepMm": 0.25,
+      "cells": 92160,
+      "counts": {
+        "N": 82384,
+        "exactHits": 9776,
+        "uncertainHits": 0,
+        "R": 9776
+      },
+      "volumeInnerMm3": 152.75,
+      "volumeOuterMm3": 152.75,
+      "analyticVolumeMm3": 151.01149445319498,
+      "priorOcctVolumeMm3": 151.0114944532054
+    },
+    {
+      "tool": "taper-ball",
+      "stepMm": 1.0,
+      "cells": 1440,
+      "counts": {
+        "N": 1308,
+        "exactHits": 132,
+        "uncertainHits": 0,
+        "R": 132
+      },
+      "volumeInnerMm3": 132.0,
+      "volumeOuterMm3": 132.0,
+      "analyticVolumeMm3": 143.5730604007142,
+      "priorOcctVolumeMm3": 143.57306040071444
+    },
+    {
+      "tool": "taper-ball",
+      "stepMm": 0.5,
+      "cells": 11520,
+      "counts": {
+        "N": 10364,
+        "exactHits": 1156,
+        "uncertainHits": 0,
+        "R": 1156
+      },
+      "volumeInnerMm3": 144.5,
+      "volumeOuterMm3": 144.5,
+      "analyticVolumeMm3": 143.5730604007142,
+      "priorOcctVolumeMm3": 143.57306040071444
+    },
+    {
+      "tool": "taper-ball",
+      "stepMm": 0.25,
+      "cells": 92160,
+      "counts": {
+        "N": 82856,
+        "exactHits": 9304,
+        "uncertainHits": 0,
+        "R": 9304
+      },
+      "volumeInnerMm3": 145.375,
+      "volumeOuterMm3": 145.375,
+      "analyticVolumeMm3": 143.5730604007142,
+      "priorOcctVolumeMm3": 143.57306040071444
+    }
+  ],
+  "deterministicMisclassifications": 0
+}

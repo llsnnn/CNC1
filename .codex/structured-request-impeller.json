@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-19",
+  "executor": "Codex",
+  "source": "demo/impeller_alternate_1.238",
+  "sha256": "8f8b4abef275a83f720c942e75d20e768ba50570e4c57532677bf9bbaddd9d1b",
+  "request": "转换 STEP-NC 为 DMU75 / SINUMERIK 五轴仿真程序，叶轮约160mm，Ti6Al4V。",
+  "tools": "无 sequential-thinking/shrimp/code-index/exa，采用本地 XML、结构化计划、rg及厂商网页直读。",
+  "plan": [
+    "解析按工作计划排列的重复工步与分度姿态、刀位/刀轴和技术参数。",
+    "按当前总装反解连续 A/C 及 XYZ，输出全量和分阶段 MPF 与工作区。",
+    "应用入口及钛合金设置；明确高度场近似显示边界。",
+    "逐点反算、全量解释、模型行程校验和实际界面运行验收。"
+  ]
+}

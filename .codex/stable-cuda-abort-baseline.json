@@ -1,0 +1,56 @@
+[
+  {
+    "abortCount": 0,
+    "acceptedRequestMs": 73.60479999999995,
+    "responseBytes": 49296,
+    "abandoned": []
+  },
+  {
+    "abortCount": 0,
+    "acceptedRequestMs": 69.87470000000008,
+    "responseBytes": 49296,
+    "abandoned": []
+  },
+  {
+    "abortCount": 0,
+    "acceptedRequestMs": 68.827,
+    "responseBytes": 49296,
+    "abandoned": []
+  },
+  {
+    "abortCount": 5,
+    "acceptedRequestMs": 167.97529999999995,
+    "responseBytes": 49296,
+    "abandoned": [
+      "AbortError",
+      "AbortError",
+      "AbortError",
+      "AbortError",
+      "AbortError"
+    ]
+  },
+  {
+    "abortCount": 5,
+    "acceptedRequestMs": 106.24000000000001,
+    "responseBytes": 49296,
+    "abandoned": [
+      "AbortError",
+      "AbortError",
+      "AbortError",
+      "AbortError",
+      "AbortError"
+    ]
+  },
+  {
+    "abortCount": 5,
+    "acceptedRequestMs": 104.27980000000002,
+    "responseBytes": 49296,
+    "abandoned": [
+      "AbortError",
+      "AbortError",
+      "AbortError",
+      "AbortError",
+      "AbortError"
+    ]
+  }
+]

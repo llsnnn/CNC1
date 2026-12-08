@@ -1,0 +1,959 @@
+{
+  "schemaVersion": 1,
+  "node": "v22.19.0",
+  "input": {
+    "demo/DMU75_IMPELLER_FULL_SIM.MPF": {
+      "bytes": 20448240,
+      "sha256": "8e0fbba5f92194ca7f4673a85411b286c562f485b1ee8af09ed56907bc39259c"
+    },
+    "demo/DMU75_IMPELLER_FULL_SIM.bo-cnc.json": {
+      "bytes": 20740639,
+      "sha256": "48226a170bf3b49e3cd5f00fa6e43177648282c56be1a97d5f3eafaf8d14fc38"
+    },
+    "demo/impeller-toolpaths.json": {
+      "bytes": 31255775,
+      "sha256": "d7cd0dceeb8d341214a25c5a6bff5b6af87f6a63c22c23ecdd1a319c8b55ca01"
+    },
+    "assets/programs/impeller-blank.json": {
+      "bytes": 989553,
+      "sha256": "0e1d4b64a1187f8b462e4bf971e96825e462bf1362f19e3bcd7202387f0b0427"
+    }
+  },
+  "modelId": "dmg75-sinumerik-5x",
+  "controllerProfile": "sinumerik-840dsl",
+  "initialState": {
+    "positionMm": [
+      0,
+      0,
+      50
+    ],
+    "modal": {
+      "a": 0,
+      "c": 0,
+      "tool": 1
+    },
+    "machineOriginMm": [
+      0,
+      0,
+      374
+    ],
+    "blockSkip": false
+  },
+  "stock": {
+    "stock": [
+      161,
+      161,
+      92
+    ],
+    "stockShape": "impeller-preform",
+    "sweepOnly": false,
+    "voxelMode": "sparse",
+    "voxelResolutionMm": 1,
+    "voxelChunkSize": 16,
+    "voxelMaxUpdates": 40000,
+    "material": "Ti6Al4V",
+    "tool": 1
+  },
+  "workOffsetsMm": {
+    "54": [
+      0,
+      0,
+      0
+    ]
+  },
+  "tools": {
+    "7": {
+      "name": "AP238 T7 圆角立铣刀",
+      "shape": "bull",
+      "radius": 5,
+      "cornerRadius": 2,
+      "ballRadius": 0,
+      "taperAngle": 0,
+      "cuttingLength": 35,
+      "physicalLength": 0,
+      "length": 0,
+      "lengthWear": 0,
+      "radiusWear": 0,
+      "sourceEntity": "id126563",
+      "note": "仿真挂点增量为 0，参与体积去料的刃长假设为 35 mm。"
+    },
+    "8": {
+      "name": "AP238 T8 锥球刀",
+      "shape": "taper-ball",
+      "radius": 3.7958585,
+      "cornerRadius": 4,
+      "ballRadius": 4,
+      "taperAngle": 3,
+      "cuttingLength": 35,
+      "physicalLength": 0,
+      "length": 0,
+      "lengthWear": 0,
+      "radiusWear": 0,
+      "sourceEntity": "id126633",
+      "note": "仿真挂点增量为 0，参与体积去料的刃长假设为 35 mm。"
+    },
+    "9": {
+      "name": "AP238 T9 圆角立铣刀",
+      "shape": "bull",
+      "radius": 4,
+      "cornerRadius": 2,
+      "ballRadius": 0,
+      "taperAngle": 0,
+      "cuttingLength": 35,
+      "physicalLength": 0,
+      "length": 0,
+      "lengthWear": 0,
+      "radiusWear": 0,
+      "sourceEntity": "id126598",
+      "note": "仿真挂点增量为 0，参与体积去料的刃长假设为 35 mm。"
+    },
+    "10": {
+      "name": "AP238 T10 锥球刀",
+      "shape": "taper-ball",
+      "radius": 2.8468935,
+      "cornerRadius": 3,
+      "ballRadius": 3,
+      "taperAngle": 3,
+      "cuttingLength": 35,
+      "physicalLength": 0,
+      "length": 0,
+      "lengthWear": 0,
+      "radiusWear": 0,
+      "sourceEntity": "id126668",
+      "note": "仿真挂点增量为 0，参与体积去料的刃长假设为 35 mm。"
+    }
+  },
+  "rotaryLimits": {
+    "A": {
+      "axis": "A",
+      "sceneAxis": "x",
+      "direction": 1,
+      "min": -110,
+      "max": 110,
+      "verified": false,
+      "evidence": "NX 总装 2955895_DUMMY 与 2737664 夹紧环同轴支承面"
+    },
+    "C": {
+      "axis": "C",
+      "sceneAxis": "y",
+      "direction": 1,
+      "min": -360,
+      "max": 360,
+      "verified": false,
+      "evidence": "NX 总装 2927927 台盘同轴圆柱面；显示范围尚待机床参数核对"
+    }
+  },
+  "clock": "解释器每段 duration 原值，NC 进给/快进/主轴倍率均为 100%。不含回参考点、换刀机构动画、暂停、碰撞、材料去除、网络、显示或最终排空。",
+  "parseWallMs": 10886.537,
+  "ledgerWallMs": 44949.8671,
+  "nominalSeconds": 14236.512755176196,
+  "parserTotalSeconds": 14236.512755176196,
+  "pointsIncludingAnchor": 287765,
+  "blocks": 287764,
+  "lastLine": 290255,
+  "lastPositionMm": [
+    0,
+    150,
+    300
+  ],
+  "lastRotary": {
+    "A": 0,
+    "B": 0,
+    "C": 0
+  },
+  "diagnostics": [],
+  "totals": {
+    "rapid": {
+      "points": 759,
+      "nominalSeconds": 1128.9886595841542,
+      "motionSeconds": 1128.9886595841542,
+      "cutEligiblePoints": 0
+    },
+    "feed": {
+      "points": 287005,
+      "nominalSeconds": 13107.524095592244,
+      "motionSeconds": 13107.524095592244,
+      "cutEligiblePoints": 282434
+    }
+  },
+  "worksteps": {
+    "id113066": {
+      "points": 10,
+      "nominalSeconds": 5.625511010000001,
+      "cutEligiblePoints": 0,
+      "cutEligibleSeconds": 0
+    },
+    "id113080": {
+      "points": 3103,
+      "nominalSeconds": 161.46625752705842,
+      "cutEligiblePoints": 3052,
+      "cutEligibleSeconds": 154.67145030372478
+    },
+    "id113096": {
+      "points": 3103,
+      "nominalSeconds": 161.92282499849154,
+      "cutEligiblePoints": 3052,
+      "cutEligibleSeconds": 154.67145030372478
+    },
+    "id113112": {
+      "points": 3103,
+      "nominalSeconds": 162.61392012705838,
+      "cutEligiblePoints": 3052,
+      "cutEligibleSeconds": 154.67145030372478
+    },
+    "id113128": {
+      "points": 3023,
+      "nominalSeconds": 165.75977240926733,
+      "cutEligiblePoints": 2972,
+      "cutEligibleSeconds": 154.67145456926755
+    },
+    "id113144": {
+      "points": 3023,
+      "nominalSeconds": 164.37285707593406,
+      "cutEligiblePoints": 2972,
+      "cutEligibleSeconds": 154.67145456926755
+    },
+    "id113160": {
+      "points": 3023,
+      "nominalSeconds": 162.60275642151396,
+      "cutEligiblePoints": 2972,
+      "cutEligibleSeconds": 154.67145456926755
+    },
+    "id113176": {
+      "points": 3023,
+      "nominalSeconds": 163.2149773426007,
+      "cutEligiblePoints": 2972,
+      "cutEligibleSeconds": 154.67145456926755
+    },
+    "id113192": {
+      "points": 3103,
+      "nominalSeconds": 165.158715193725,
+      "cutEligiblePoints": 3052,
+      "cutEligibleSeconds": 154.67145030372478
+    },
+    "id113208": {
+      "points": 1971,
+      "nominalSeconds": 115.64328915158129,
+      "cutEligiblePoints": 1936,
+      "cutEligibleSeconds": 106.44121444491455
+    },
+    "id113220": {
+      "points": 1971,
+      "nominalSeconds": 113.3561962182479,
+      "cutEligiblePoints": 1936,
+      "cutEligibleSeconds": 106.44121444491455
+    },
+    "id113232": {
+      "points": 1971,
+      "nominalSeconds": 113.9515605849146,
+      "cutEligiblePoints": 1936,
+      "cutEligibleSeconds": 106.44121444491455
+    },
+    "id113244": {
+      "points": 1971,
+      "nominalSeconds": 116.95156058491463,
+      "cutEligiblePoints": 1936,
+      "cutEligibleSeconds": 106.44121444491455
+    },
+    "id113256": {
+      "points": 1793,
+      "nominalSeconds": 117.94016650869132,
+      "cutEligiblePoints": 1758,
+      "cutEligibleSeconds": 106.44121325202462
+    },
+    "id113268": {
+      "points": 1793,
+      "nominalSeconds": 114.07797947535799,
+      "cutEligiblePoints": 1758,
+      "cutEligibleSeconds": 106.44121325202462
+    },
+    "id113280": {
+      "points": 1793,
+      "nominalSeconds": 114.67334384202465,
+      "cutEligiblePoints": 1758,
+      "cutEligibleSeconds": 106.44121325202462
+    },
+    "id113292": {
+      "points": 1793,
+      "nominalSeconds": 117.67334384202466,
+      "cutEligiblePoints": 1758,
+      "cutEligibleSeconds": 106.44121325202462
+    },
+    "id113304": {
+      "points": 2534,
+      "nominalSeconds": 114.686684664889,
+      "cutEligiblePoints": 2419,
+      "cutEligibleSeconds": 103.11623862155561
+    },
+    "id113316": {
+      "points": 2534,
+      "nominalSeconds": 112.27777056488907,
+      "cutEligiblePoints": 2419,
+      "cutEligibleSeconds": 103.11623862155562
+    },
+    "id113328": {
+      "points": 2534,
+      "nominalSeconds": 110.83232589822235,
+      "cutEligiblePoints": 2419,
+      "cutEligibleSeconds": 103.11623862155564
+    },
+    "id113340": {
+      "points": 2556,
+      "nominalSeconds": 113.72535812651276,
+      "cutEligiblePoints": 2441,
+      "cutEligibleSeconds": 103.1162378798461
+    },
+    "id113352": {
+      "points": 2556,
+      "nominalSeconds": 115.17080279317946,
+      "cutEligiblePoints": 2441,
+      "cutEligibleSeconds": 103.1162378798461
+    },
+    "id113364": {
+      "points": 2556,
+      "nominalSeconds": 113.67080279317946,
+      "cutEligiblePoints": 2441,
+      "cutEligibleSeconds": 103.11623787984611
+    },
+    "id113376": {
+      "points": 2556,
+      "nominalSeconds": 112.22535812651284,
+      "cutEligiblePoints": 2441,
+      "cutEligibleSeconds": 103.11623787984612
+    },
+    "id113388": {
+      "points": 2534,
+      "nominalSeconds": 112.33232589822235,
+      "cutEligiblePoints": 2419,
+      "cutEligibleSeconds": 103.11623862155564
+    },
+    "id113400": {
+      "points": 9,
+      "nominalSeconds": 8.364744353333332,
+      "cutEligiblePoints": 2,
+      "cutEligibleSeconds": 0.151
+    },
+    "id113409": {
+      "points": 10,
+      "nominalSeconds": 5.39402202,
+      "cutEligiblePoints": 2,
+      "cutEligibleSeconds": 0.151
+    },
+    "id113418": {
+      "points": 1165,
+      "nominalSeconds": 74.88795957040546,
+      "cutEligiblePoints": 1126,
+      "cutEligibleSeconds": 68.54349627373887
+    },
+    "id113430": {
+      "points": 1165,
+      "nominalSeconds": 75.66657173707212,
+      "cutEligiblePoints": 1126,
+      "cutEligibleSeconds": 68.54349627373885
+    },
+    "id113442": {
+      "points": 1165,
+      "nominalSeconds": 77.20764127040543,
+      "cutEligiblePoints": 1126,
+      "cutEligibleSeconds": 68.54349627373887
+    },
+    "id113454": {
+      "points": 1165,
+      "nominalSeconds": 78.8504435935813,
+      "cutEligiblePoints": 1126,
+      "cutEligibleSeconds": 68.54351068691474
+    },
+    "id113466": {
+      "points": 1165,
+      "nominalSeconds": 77.79626612691467,
+      "cutEligiblePoints": 1126,
+      "cutEligibleSeconds": 68.54351068691474
+    },
+    "id113478": {
+      "points": 1165,
+      "nominalSeconds": 76.34641306024803,
+      "cutEligiblePoints": 1126,
+      "cutEligibleSeconds": 68.54351068691473
+    },
+    "id113490": {
+      "points": 1165,
+      "nominalSeconds": 77.88748259358132,
+      "cutEligiblePoints": 1126,
+      "cutEligibleSeconds": 68.54351068691474
+    },
+    "id113502": {
+      "points": 1165,
+      "nominalSeconds": 78.17060227040541,
+      "cutEligiblePoints": 1126,
+      "cutEligibleSeconds": 68.54349627373885
+    },
+    "id113514": {
+      "points": 1159,
+      "nominalSeconds": 78.30589517489747,
+      "cutEligiblePoints": 1120,
+      "cutEligibleSeconds": 69.19046706823067
+    },
+    "id113526": {
+      "points": 1159,
+      "nominalSeconds": 76.77083474156417,
+      "cutEligiblePoints": 1120,
+      "cutEligibleSeconds": 69.19046706823067
+    },
+    "id113538": {
+      "points": 1159,
+      "nominalSeconds": 76.34373854156416,
+      "cutEligiblePoints": 1120,
+      "cutEligibleSeconds": 69.19046706823067
+    },
+    "id113550": {
+      "points": 1151,
+      "nominalSeconds": 79.87971456819177,
+      "cutEligiblePoints": 1112,
+      "cutEligibleSeconds": 69.19045285819169
+    },
+    "id113562": {
+      "points": 1151,
+      "nominalSeconds": 79.48626603485845,
+      "cutEligiblePoints": 1112,
+      "cutEligibleSeconds": 69.19045285819169
+    },
+    "id113574": {
+      "points": 1151,
+      "nominalSeconds": 77.39505265593567,
+      "cutEligiblePoints": 1112,
+      "cutEligibleSeconds": 69.19045285819169
+    },
+    "id113586": {
+      "points": 1151,
+      "nominalSeconds": 76.95029890152512,
+      "cutEligiblePoints": 1112,
+      "cutEligibleSeconds": 69.19045285819169
+    },
+    "id113598": {
+      "points": 1159,
+      "nominalSeconds": 79.27315420823078,
+      "cutEligiblePoints": 1120,
+      "cutEligibleSeconds": 69.19046706823066
+    },
+    "id113610": {
+      "points": 9,
+      "nominalSeconds": 8.195297753333332,
+      "cutEligiblePoints": 2,
+      "cutEligibleSeconds": 0.151
+    },
+    "id113619": {
+      "points": 10,
+      "nominalSeconds": 5.39402202,
+      "cutEligiblePoints": 2,
+      "cutEligibleSeconds": 0.151
+    },
+    "id113628": {
+      "points": 799,
+      "nominalSeconds": 58.87117748608396,
+      "cutEligiblePoints": 784,
+      "cutEligibleSeconds": 52.15616108941735
+    },
+    "id113640": {
+      "points": 799,
+      "nominalSeconds": 59.84247151977036,
+      "cutEligiblePoints": 784,
+      "cutEligibleSeconds": 52.15616108941736
+    },
+    "id113652": {
+      "points": 799,
+      "nominalSeconds": 59.379244786083966,
+      "cutEligiblePoints": 784,
+      "cutEligibleSeconds": 52.15616108941735
+    },
+    "id113664": {
+      "points": 797,
+      "nominalSeconds": 62.52938749258233,
+      "cutEligiblePoints": 782,
+      "cutEligibleSeconds": 52.15616097258239
+    },
+    "id113676": {
+      "points": 797,
+      "nominalSeconds": 62.25646342591566,
+      "cutEligiblePoints": 782,
+      "cutEligibleSeconds": 52.15616097258239
+    },
+    "id113688": {
+      "points": 797,
+      "nominalSeconds": 60.46290412861261,
+      "cutEligiblePoints": 782,
+      "cutEligibleSeconds": 52.1561609725824
+    },
+    "id113700": {
+      "points": 797,
+      "nominalSeconds": 59.901992759249005,
+      "cutEligiblePoints": 782,
+      "cutEligibleSeconds": 52.15616097258239
+    },
+    "id113712": {
+      "points": 799,
+      "nominalSeconds": 62.00663951941733,
+      "cutEligiblePoints": 784,
+      "cutEligibleSeconds": 52.15616108941735
+    },
+    "id113724": {
+      "points": 9,
+      "nominalSeconds": 8.255559986666665,
+      "cutEligiblePoints": 2,
+      "cutEligibleSeconds": 0.151
+    },
+    "id113733": {
+      "points": 10,
+      "nominalSeconds": 5.39402202,
+      "cutEligiblePoints": 2,
+      "cutEligibleSeconds": 0.151
+    },
+    "id113742": {
+      "points": 1021,
+      "nominalSeconds": 95.19513333096023,
+      "cutEligiblePoints": 1006,
+      "cutEligibleSeconds": 88.63858296096018
+    },
+    "id113754": {
+      "points": 1021,
+      "nominalSeconds": 96.20857738273742,
+      "cutEligiblePoints": 1006,
+      "cutEligibleSeconds": 88.63858296096019
+    },
+    "id113766": {
+      "points": 1021,
+      "nominalSeconds": 98.67517179762686,
+      "cutEligiblePoints": 1006,
+      "cutEligibleSeconds": 88.63858296096018
+    },
+    "id113778": {
+      "points": 1012,
+      "nominalSeconds": 101.33440767247285,
+      "cutEligiblePoints": 997,
+      "cutEligibleSeconds": 88.63858235580624
+    },
+    "id113790": {
+      "points": 1012,
+      "nominalSeconds": 95.99172113913963,
+      "cutEligiblePoints": 997,
+      "cutEligibleSeconds": 88.63858235580624
+    },
+    "id113802": {
+      "points": 1012,
+      "nominalSeconds": 96.75188200457994,
+      "cutEligiblePoints": 997,
+      "cutEligibleSeconds": 88.63858235580625
+    },
+    "id113814": {
+      "points": 1012,
+      "nominalSeconds": 99.14410287247287,
+      "cutEligiblePoints": 997,
+      "cutEligibleSeconds": 88.63858235580624
+    },
+    "id113826": {
+      "points": 1021,
+      "nominalSeconds": 100.86547659762687,
+      "cutEligiblePoints": 1006,
+      "cutEligibleSeconds": 88.63858296096018
+    },
+    "id113838": {
+      "points": 5156,
+      "nominalSeconds": 207.68239861003076,
+      "cutEligiblePoints": 5089,
+      "cutEligibleSeconds": 200.23198910669737
+    },
+    "id113850": {
+      "points": 5156,
+      "nominalSeconds": 207.25082970030348,
+      "cutEligiblePoints": 5089,
+      "cutEligibleSeconds": 200.23198910669737
+    },
+    "id113862": {
+      "points": 5156,
+      "nominalSeconds": 208.31071497669757,
+      "cutEligiblePoints": 5089,
+      "cutEligibleSeconds": 200.23198910669743
+    },
+    "id113874": {
+      "points": 5156,
+      "nominalSeconds": 211.3107149766974,
+      "cutEligiblePoints": 5089,
+      "cutEligibleSeconds": 200.2319891066973
+    },
+    "id113886": {
+      "points": 5080,
+      "nominalSeconds": 211.81904436571565,
+      "cutEligiblePoints": 5013,
+      "cutEligibleSeconds": 200.23198979571558
+    },
+    "id113898": {
+      "points": 5080,
+      "nominalSeconds": 207.7715334170463,
+      "cutEligiblePoints": 5013,
+      "cutEligibleSeconds": 200.23198979571558
+    },
+    "id113910": {
+      "points": 5080,
+      "nominalSeconds": 208.7769151657158,
+      "cutEligiblePoints": 5013,
+      "cutEligibleSeconds": 200.23198979571563
+    },
+    "id113922": {
+      "points": 5080,
+      "nominalSeconds": 211.77691516571568,
+      "cutEligiblePoints": 5013,
+      "cutEligibleSeconds": 200.23198979571552
+    },
+    "id113934": {
+      "points": 9,
+      "nominalSeconds": 9.391124319999998,
+      "cutEligiblePoints": 2,
+      "cutEligibleSeconds": 0.151
+    },
+    "id113943": {
+      "points": 9,
+      "nominalSeconds": 5.393022020000001,
+      "cutEligiblePoints": 2,
+      "cutEligibleSeconds": 0.151
+    },
+    "id113952": {
+      "points": 1046,
+      "nominalSeconds": 51.09993344704196,
+      "cutEligiblePoints": 995,
+      "cutEligibleSeconds": 43.57526135037535
+    },
+    "id113964": {
+      "points": 1046,
+      "nominalSeconds": 51.451614547041956,
+      "cutEligiblePoints": 995,
+      "cutEligibleSeconds": 43.57526135037535
+    },
+    "id113976": {
+      "points": 1033,
+      "nominalSeconds": 53.643371866644145,
+      "cutEligiblePoints": 982,
+      "cutEligibleSeconds": 43.57526125997751
+    },
+    "id113988": {
+      "points": 1033,
+      "nominalSeconds": 55.84873406664418,
+      "cutEligiblePoints": 982,
+      "cutEligibleSeconds": 43.57526125997749
+    },
+    "id114000": {
+      "points": 1033,
+      "nominalSeconds": 54.34873406664416,
+      "cutEligiblePoints": 982,
+      "cutEligibleSeconds": 43.5752612599775
+    },
+    "id114012": {
+      "points": 1033,
+      "nominalSeconds": 52.84873406664415,
+      "cutEligiblePoints": 982,
+      "cutEligibleSeconds": 43.57526125997749
+    },
+    "id114024": {
+      "points": 1046,
+      "nominalSeconds": 52.24625234704199,
+      "cutEligiblePoints": 995,
+      "cutEligibleSeconds": 43.575261350375364
+    },
+    "id114036": {
+      "points": 1046,
+      "nominalSeconds": 54.45161454704197,
+      "cutEligiblePoints": 995,
+      "cutEligibleSeconds": 43.57526135037535
+    },
+    "id114048": {
+      "points": 1051,
+      "nominalSeconds": 47.31222933306508,
+      "cutEligiblePoints": 1000,
+      "cutEligibleSeconds": 38.635141609731775
+    },
+    "id114060": {
+      "points": 1051,
+      "nominalSeconds": 47.105168666398434,
+      "cutEligiblePoints": 1000,
+      "cutEligibleSeconds": 38.63514160973178
+    },
+    "id114072": {
+      "points": 1051,
+      "nominalSeconds": 45.60516866639845,
+      "cutEligiblePoints": 1000,
+      "cutEligibleSeconds": 38.635141609731775
+    },
+    "id114084": {
+      "points": 1051,
+      "nominalSeconds": 48.57050857235733,
+      "cutEligiblePoints": 1000,
+      "cutEligibleSeconds": 38.63514118235728
+    },
+    "id114096": {
+      "points": 1051,
+      "nominalSeconds": 49.91464483902401,
+      "cutEligiblePoints": 1000,
+      "cutEligibleSeconds": 38.63514118235727
+    },
+    "id114108": {
+      "points": 1051,
+      "nominalSeconds": 48.414644839024,
+      "cutEligiblePoints": 1000,
+      "cutEligibleSeconds": 38.63514118235727
+    },
+    "id114120": {
+      "points": 1051,
+      "nominalSeconds": 46.91464483902398,
+      "cutEligiblePoints": 1000,
+      "cutEligibleSeconds": 38.63514118235727
+    },
+    "id114132": {
+      "points": 1051,
+      "nominalSeconds": 47.261032399731754,
+      "cutEligiblePoints": 1000,
+      "cutEligibleSeconds": 38.63514160973179
+    },
+    "id114144": {
+      "points": 13965,
+      "nominalSeconds": 353.50219312016657,
+      "cutEligiblePoints": 13842,
+      "cutEligibleSeconds": 342.13506711350055
+    },
+    "id114156": {
+      "points": 13698,
+      "nominalSeconds": 351.408282623871,
+      "cutEligiblePoints": 13575,
+      "cutEligibleSeconds": 342.1350661705382
+    },
+    "id114168": {
+      "points": 13698,
+      "nominalSeconds": 354.40828262387123,
+      "cutEligiblePoints": 13575,
+      "cutEligibleSeconds": 342.1350661705382
+    },
+    "id114180": {
+      "points": 13698,
+      "nominalSeconds": 352.8609425893196,
+      "cutEligiblePoints": 13575,
+      "cutEligibleSeconds": 342.13506617053827
+    },
+    "id114192": {
+      "points": 13698,
+      "nominalSeconds": 352.7361106905379,
+      "cutEligiblePoints": 13575,
+      "cutEligibleSeconds": 342.13506617053827
+    },
+    "id114204": {
+      "points": 13965,
+      "nominalSeconds": 351.1311130868334,
+      "cutEligiblePoints": 13842,
+      "cutEligibleSeconds": 342.1350671135004
+    },
+    "id114216": {
+      "points": 13965,
+      "nominalSeconds": 354.13111308683295,
+      "cutEligiblePoints": 13842,
+      "cutEligibleSeconds": 342.1350671135004
+    },
+    "id114228": {
+      "points": 13965,
+      "nominalSeconds": 352.6010215748039,
+      "cutEligiblePoints": 13842,
+      "cutEligibleSeconds": 342.13506711350044
+    },
+    "id114240": {
+      "points": 941,
+      "nominalSeconds": 213.34504475951928,
+      "cutEligiblePoints": 926,
+      "cutEligibleSeconds": 203.4740832361859
+    },
+    "id114252": {
+      "points": 933,
+      "nominalSeconds": 214.05014313027053,
+      "cutEligiblePoints": 918,
+      "cutEligibleSeconds": 203.47408258693721
+    },
+    "id114264": {
+      "points": 933,
+      "nominalSeconds": 217.0501431302704,
+      "cutEligiblePoints": 918,
+      "cutEligibleSeconds": 203.4740825869372
+    },
+    "id114276": {
+      "points": 933,
+      "nominalSeconds": 215.18663278730597,
+      "cutEligiblePoints": 918,
+      "cutEligibleSeconds": 203.4740825869372
+    },
+    "id114288": {
+      "points": 933,
+      "nominalSeconds": 214.85799826360383,
+      "cutEligiblePoints": 918,
+      "cutEligibleSeconds": 203.47408258693721
+    },
+    "id114300": {
+      "points": 941,
+      "nominalSeconds": 213.58771925951925,
+      "cutEligiblePoints": 926,
+      "cutEligibleSeconds": 203.4740832361859
+    },
+    "id114312": {
+      "points": 941,
+      "nominalSeconds": 216.5877192595193,
+      "cutEligiblePoints": 926,
+      "cutEligibleSeconds": 203.4740832361859
+    },
+    "id114324": {
+      "points": 941,
+      "nominalSeconds": 214.75478940385136,
+      "cutEligiblePoints": 926,
+      "cutEligibleSeconds": 203.4740832361859
+    },
+    "id114336": {
+      "points": 9,
+      "nominalSeconds": 8.544920119999999,
+      "cutEligiblePoints": 2,
+      "cutEligibleSeconds": 0.151
+    },
+    "id114345": {
+      "points": 10,
+      "nominalSeconds": 5.39402202,
+      "cutEligiblePoints": 2,
+      "cutEligibleSeconds": 0.151
+    },
+    "id114354": {
+      "points": 1378,
+      "nominalSeconds": 103.96156745991128,
+      "cutEligiblePoints": 1359,
+      "cutEligibleSeconds": 97.57799813657789
+    },
+    "id114366": {
+      "points": 1378,
+      "nominalSeconds": 105.37547909324465,
+      "cutEligiblePoints": 1359,
+      "cutEligibleSeconds": 97.57799813657789
+    },
+    "id114378": {
+      "points": 1376,
+      "nominalSeconds": 107.38239381439966,
+      "cutEligiblePoints": 1357,
+      "cutEligibleSeconds": 97.57800215106631
+    },
+    "id114390": {
+      "points": 1376,
+      "nominalSeconds": 108.37056581439965,
+      "cutEligiblePoints": 1357,
+      "cutEligibleSeconds": 97.57800215106631
+    },
+    "id114402": {
+      "points": 1376,
+      "nominalSeconds": 106.64738249809801,
+      "cutEligiblePoints": 1357,
+      "cutEligibleSeconds": 97.5780021510663
+    },
+    "id114414": {
+      "points": 1376,
+      "nominalSeconds": 106.01051334773301,
+      "cutEligiblePoints": 1357,
+      "cutEligibleSeconds": 97.57800215106631
+    },
+    "id114426": {
+      "points": 1378,
+      "nominalSeconds": 106.74735955991133,
+      "cutEligiblePoints": 1359,
+      "cutEligibleSeconds": 97.57799813657789
+    },
+    "id114438": {
+      "points": 1378,
+      "nominalSeconds": 107.73553155991132,
+      "cutEligiblePoints": 1359,
+      "cutEligibleSeconds": 97.57799813657789
+    },
+    "id114450": {
+      "points": 977,
+      "nominalSeconds": 77.63969465575376,
+      "cutEligiblePoints": 958,
+      "cutEligibleSeconds": 69.27435581908715
+    },
+    "id114462": {
+      "points": 977,
+      "nominalSeconds": 77.04010432242042,
+      "cutEligiblePoints": 958,
+      "cutEligibleSeconds": 69.27435581908715
+    },
+    "id114474": {
+      "points": 977,
+      "nominalSeconds": 77.59432612242041,
+      "cutEligiblePoints": 958,
+      "cutEligibleSeconds": 69.27435581908715
+    },
+    "id114486": {
+      "points": 977,
+      "nominalSeconds": 79.11451023854376,
+      "cutEligiblePoints": 958,
+      "cutEligibleSeconds": 69.27436104187711
+    },
+    "id114498": {
+      "points": 977,
+      "nominalSeconds": 79.06625703758654,
+      "cutEligiblePoints": 958,
+      "cutEligibleSeconds": 69.27436104187711
+    },
+    "id114510": {
+      "points": 977,
+      "nominalSeconds": 77.66215750521043,
+      "cutEligiblePoints": 958,
+      "cutEligibleSeconds": 69.27436104187711
+    },
+    "id114522": {
+      "points": 977,
+      "nominalSeconds": 78.21637930521044,
+      "cutEligiblePoints": 958,
+      "cutEligibleSeconds": 69.27436104187711
+    },
+    "id114534": {
+      "points": 977,
+      "nominalSeconds": 78.49245705575373,
+      "cutEligiblePoints": 958,
+      "cutEligibleSeconds": 69.27435581908715
+    },
+    "id114546": {
+      "points": 13,
+      "nominalSeconds": 10.736422129999998,
+      "cutEligiblePoints": 2,
+      "cutEligibleSeconds": 0.151
+    }
+  },
+  "toolChanges": [
+    {
+      "line": 23,
+      "fromTool": 1,
+      "toTool": 7,
+      "tSimS": 2.5049999999999994
+    },
+    {
+      "line": 60735,
+      "fromTool": 7,
+      "toTool": 9,
+      "tSimS": 3155.413716542594
+    },
+    {
+      "line": 79607,
+      "fromTool": 9,
+      "toTool": 7,
+      "tSimS": 4410.221371365449
+    },
+    {
+      "line": 86063,
+      "fromTool": 7,
+      "toTool": 8,
+      "tSimS": 4909.12123448987
+    },
+    {
+      "line": 271273,
+      "fromTool": 8,
+      "toTool": 10,
+      "tSimS": 12745.946142645622
+    }
+  ],
+  "ledger": "nominal-segments.csv.gz",
+  "ledgerDataSha256": "825bd0126f0d403cf971701b25217f89a42fa6c2048c26d9ce9ef566ccb1d198"
+}

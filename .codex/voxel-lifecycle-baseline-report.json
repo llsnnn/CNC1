@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-20T04:51:12.034Z",
+  "executor": "Codex",
+  "url": "http://127.0.0.1:10979/",
+  "cases": {
+    "pause": {
+      "digest": "bd97bf72863447cf1e6b1eb6f72c0ea6d035ebc446894ff543e8fa69f6925837",
+      "cut": {
+        "shape": "box",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 32,
+        "stockFitsPath": true,
+        "removedVoxels": 24896,
+        "removedVolumeMm3": 3112,
+        "displayedRemovedVoxels": 24896,
+        "displayedRemovedVolumeMm3": 3112,
+        "displayedProgress": 0.15265773980529898,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 11,
+        "cutSamples": 91,
+        "materialVoxels": 2727616,
+        "cutProgress": 0.15265773980529898,
+        "targetProgress": 0.15265773980529898,
+        "cutWorkMs": 0,
+        "meshWorkMs": 0,
+        "gpuAvailable": true,
+        "gpuError": null,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 1,
+        "gpuMilliseconds": 72.19999998807907,
+        "pendingSegments": 0
+      },
+      "position": [
+        -31.279164272581433,
+        -17,
+        -8
+      ],
+      "rotary": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "progress": 0.15265773980529898,
+      "elapsed": 0.13339999999999966,
+      "running": false,
+      "manual": false,
+      "mountedTool": 1,
+      "change": {
+        "active": false,
+        "phase": "idle",
+        "progress": 0,
+        "fromTool": 1,
+        "toTool": 1,
+        "mountedTool": 1,
+        "paused": true,
+        "modelId": "dmg75-sinumerik-5x",
+        "toolParent": null,
+        "magazineRotation": null,
+        "magazineSlots": null,
+        "history": []
+      },
+      "spindle": true,
+      "coolant": false,
+      "executionPrepared": true,
+      "alarm": ""
+    },
+    "toolChange": {
+      "digest": "71c1649c8dcbf7985fcbaf5726ceb68a5fe5ea9c2fe57e85ed98e4f542d48437",
+      "cut": {
+        "shape": "box",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 32,
+        "stockFitsPath": true,
+        "removedVoxels": 144320,
+        "removedVolumeMm3": 18040,
+        "displayedRemovedVoxels": 144320,
+        "displayedRemovedVolumeMm3": 18040,
+        "displayedProgress": 0.55,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 31,
+        "cutSamples": 564,
+        "materialVoxels": 2608192,
+        "cutProgress": 0.55,
+        "targetProgress": 0.55,
+        "cutWorkMs": 0,
+        "meshWorkMs": 0,
+        "gpuAvailable": true,
+        "gpuError": null,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 19,
+        "gpuMilliseconds": 302.3000000715256,
+        "pendingSegments": 0
+      },
+      "position": [
+        0,
+        0,
+        60
+      ],
+      "rotary": {
+        "A": 4,
+        "B": 0,
+        "C": 12
+      },
+      "progress": 0.55,
+      "elapsed": 0.3778353521828656,
+      "running": false,
+      "manual": false,
+      "mountedTool": 2,
+      "change": {
+        "active": false,
+        "phase": "idle",
+        "progress": 1,
+        "fromTool": 1,
+        "toTool": 2,
+        "mountedTool": 2,
+        "paused": true,
+        "modelId": "dmg75-sinumerik-5x",
+        "toolParent": null,
+        "magazineRotation": null,
+        "magazineSlots": null,
+        "history": [
+          {
+            "fromTool": 1,
+            "toTool": 2,
+            "duration": 1.8
+          }
+        ]
+      },
+      "spindle": false,
+      "coolant": false,
+      "executionPrepared": true,
+      "alarm": ""
+    }
+  },
+  "errors": [],
+  "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "pass": false,
+  "failure": "AssertionError [ERR_ASSERTION]: 实际下载文件应包含加工断点\n\nundefined !== 1\n\n    at D:\\CNC1\\tests\\voxel-lifecycle.cjs:224:12"
+}

@@ -1,0 +1,47 @@
+
+Caption     : Microsoft Windows 11 家庭版 中文版
+Version     : 10.0.26100
+BuildNumber : 26100
+
+
+Name                      : AMD Ryzen 9 5900HS with Radeon Graphics        
+NumberOfCores             : 8
+NumberOfLogicalProcessors : 16
+
+RAM_bytes=33722486784
+index, name, memory.total [MiB], driver_version, compute_cap, temperature.gpu, clocks.current.graphics [MHz], clocks.current.memory [MHz]
+0, NVIDIA GeForce RTX 3070 Laptop GPU, 8192 MiB, 610.88, 8.6, 49, 1290 MHz, 6001 MHz
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2024 NVIDIA Corporation
+Built on Thu_Sep_12_02:55:00_Pacific_Daylight_Time_2024
+Cuda compilation tools, release 12.6, V12.6.77
+Build cuda_12.6.r12.6/compiler.34841621_0
+cmake version 3.31.6-msvc6
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+ctest version 3.31.6-msvc6
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+1.12.1
+NVIDIA Nsight Systems version 2024.5.1.113-245134619542v0
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2024 NVIDIA Corporation
+Version 2024.3.2.0 (build 34861637) (public-release)
+v22.19.0
+3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)] E:\Python3\python.exe 64
+.cp310-win_amd64.pyd E:\Python3\Include None
+PySide6 6.11.2 Qt 6.11.2 NumPy 2.1.3
+{'available': True, 'device': 'NVIDIA GeForce RTX 3070 Laptop GPU', 'deviceIndex': 0, 'cupyVersion': '13.4.1'}
+CuPy CUDA runtime 12080 driver API 13030 cc 86
+OCP 7.9.3.1 D:\CNC1\tools/cad_converter/vendor\OCP\__init__.py
+
+FullName                      Length
+--------                      ------
+E:\Python3\libs\python310.lib 356438
+python310_d.lib=False
+
+
+Algorithm : SHA256
+Hash      : 237C41E29157B962835D356B370EDEDD57594A26D5894A795960F0047CB5CAF5
+Path      : D:\CNC1\.codex\native-hpc\deps\pybind11-wheels\pybind11-2.13.6-py3-none-any.whl
+

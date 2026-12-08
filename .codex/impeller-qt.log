@@ -1,0 +1,1 @@
+{"controller": "sinumerik-840dsl", "faces": 428463, "mountGap": 0, "axes": 5, "area": "machine", "horizontal": 8, "vertical": 8, "selected": "DMU75_DEMO.MPF", "running": false, "mode": "AUTO", "webGL": true}

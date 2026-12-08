@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "matchedSweeps": 349,
+  "matchedSeeds": 2,
+  "joinKeys": [
+    "stockId",
+    "runId",
+    "jobId",
+    "sequence",
+    "stockVersionBefore",
+    "version"
+  ],
+  "wall": {
+    "B3": {
+      "traceOffMs": [
+        10917.600000023842,
+        10400.899999976158
+      ],
+      "traceOnMs": [
+        10067.300000011921,
+        10167.300000011921
+      ],
+      "hotPairedDeltasMs": [
+        -233.5999999642372
+      ]
+    }
+  },
+  "hotTraceIntervalStats": {
+    "capture-start": {
+      "n": 1,
+      "p50Ms": 0.0,
+      "p95Ms": 0.0,
+      "maxMs": 0.0
+    },
+    "encode-no-submit": {
+      "n": 201,
+      "p50Ms": 0,
+      "p95Ms": 0.09999996423721313,
+      "maxMs": 0.10000002384185791
+    },
+    "mesh": {
+      "n": 730,
+      "p50Ms": 3.0,
+      "p95Ms": 3.5,
+      "maxMs": 4.400000035762787
+    },
+    "collision": {
+      "n": 10,
+      "p50Ms": 3.75,
+      "p95Ms": 7.299999952316284,
+      "maxMs": 7.299999952316284
+    },
+    "publish": {
+      "n": 254,
+      "p50Ms": 0.0,
+      "p95Ms": 0.0,
+      "maxMs": 0
+    },
+    "render-submit": {
+      "n": 608,
+      "p50Ms": 2.800000011920929,
+      "p95Ms": 3.600000023841858,
+      "maxMs": 9.100000023841858
+    },
+    "encode-stock": {
+      "n": 1,
+      "p50Ms": 4.699999988079071,
+      "p95Ms": 4.699999988079071,
+      "maxMs": 4.699999988079071
+    },
+    "request": {
+      "n": 1,
+      "p50Ms": 23.80000001192093,
+      "p95Ms": 23.80000001192093,
+      "maxMs": 23.80000001192093
+    },
+    "encode-poses": {
+      "n": 175,
+      "p50Ms": 0.10000002384185791,
+      "p95Ms": 0.20000004768371582,
+      "maxMs": 0.800000011920929
+    },
+    "await-submit": {
+      "n": 175,
+      "p50Ms": 0,
+      "p95Ms": 0.10000002384185791,
+      "maxMs": 28.899999976158142
+    },
+    "fetchToHeadersMs": {
+      "n": 175,
+      "p50Ms": 9.5,
+      "p95Ms": 10.800000011920929,
+      "maxMs": 11.800000011920929
+    },
+    "headersToFullBodyMs": {
+      "n": 175,
+      "p50Ms": 0.19999998807907104,
+      "p95Ms": 0.30000001192092896,
+      "maxMs": 0.40000003576278687
+    },
+    "server.httpMeta": {
+      "n": 175,
+      "p50Ms": 0.0386,
+      "p95Ms": 0.0522,
+      "maxMs": 0.0673
+    },
+    "server.httpReadAndAdmission": {
+      "n": 175,
+      "p50Ms": 0.0039,
+      "p95Ms": 0.0058,
+      "maxMs": 0.0067
+    },
+    "server.requestValidation": {
+      "n": 175,
+      "p50Ms": 0.0653,
+      "p95Ms": 0.0843,
+      "maxMs": 0.1116
+    },
+    "server.pybindPrepare": {
+      "n": 175,
+      "p50Ms": 5.6664,
+      "p95Ms": 6.5839,
+      "maxMs": 7.0937
+    },
+    "server.pybindCommitWithLock": {
+      "n": 175,
+      "p50Ms": 0.4932,
+      "p95Ms": 0.6135,
+      "maxMs": 2.7714
+    },
+    "server.receiptAndRecords": {
+      "n": 175,
+      "p50Ms": 0.0315,
+      "p95Ms": 0.0573,
+      "maxMs": 0.1854
+    },
+    "server.receiptCache": {
+      "n": 175,
+      "p50Ms": 0.005,
+      "p95Ms": 0.0092,
+      "maxMs": 0.0183
+    },
+    "server.serviceToHeaders": {
+      "n": 175,
+      "p50Ms": 6.1413,
+      "p95Ms": 7.3514,
+      "maxMs": 8.7368
+    },
+    "server.httpWrite": {
+      "n": 175,
+      "p50Ms": 0.2197,
+      "p95Ms": 0.3517,
+      "maxMs": 0.4605
+    },
+    "native.prepareHostMs": {
+      "n": 175,
+      "p50Ms": 5.6492,
+      "p95Ms": 6.5681,
+      "maxMs": 7.0751
+    },
+    "native.decodeHostMs": {
+      "n": 175,
+      "p50Ms": 0.0039000000000000003,
+      "p95Ms": 0.0062,
+      "maxMs": 0.0097
+    },
+    "native.cpuCalculateHostMs": {
+      "n": 175,
+      "p50Ms": 0.0,
+      "p95Ms": 0.0,
+      "maxMs": 0.0
+    },
+    "native.pairHostMs": {
+      "n": 175,
+      "p50Ms": 0.0684,
+      "p95Ms": 0.0994,
+      "maxMs": 0.1184
+    },
+    "native.reserveHostMs": {
+      "n": 175,
+      "p50Ms": 0.0004,
+      "p95Ms": 0.0478,
+      "maxMs": 0.0989
+    },
+    "native.hostToDeviceSubmitHostMs": {
+      "n": 175,
+      "p50Ms": 0.0629,
+      "p95Ms": 0.0907,
+      "maxMs": 0.1939
+    },
+    "native.deviceToHostSubmitHostMs": {
+      "n": 175,
+      "p50Ms": 4.889,
+      "p95Ms": 5.8206,
+      "maxMs": 6.338699999999999
+    },
+    "native.syncHostMs": {
+      "n": 175,
+      "p50Ms": 0.4404,
+      "p95Ms": 0.5672,
+      "maxMs": 2.7418
+    },
+    "native.sortPackHostMs": {
+      "n": 175,
+      "p50Ms": 0.0041,
+      "p95Ms": 0.035,
+      "maxMs": 0.0416
+    },
+    "native.dirtyHostMs": {
+      "n": 175,
+      "p50Ms": 0.1997,
+      "p95Ms": 0.4172,
+      "maxMs": 0.6617
+    },
+    "native.commitHostMs": {
+      "n": 175,
+      "p50Ms": 0.4709,
+      "p95Ms": 0.5944,
+      "maxMs": 2.7548
+    },
+    "native.h2dDeviceMs": {
+      "n": 175,
+      "p50Ms": 0.014336000196635723,
+      "p95Ms": 0.5911999940872192,
+      "maxMs": 2.52239990234375
+    },
+    "native.clearDeviceMs": {
+      "n": 175,
+      "p50Ms": 0.021503999829292297,
+      "p95Ms": 0.02252800017595291,
+      "maxMs": 0.023552000522613525
+    },
+    "native.prepareDeviceMs": {
+      "n": 175,
+      "p50Ms": 4.196352005004883,
+      "p95Ms": 4.9991679191589355,
+      "maxMs": 5.831679821014404
+    },
+    "native.compactDeviceMs": {
+      "n": 175,
+      "p50Ms": 0.020479999482631683,
+      "p95Ms": 0.025599999353289604,
+      "maxMs": 0.026623999699950218
+    },
+    "native.applyDeviceMs": {
+      "n": 175,
+      "p50Ms": 0.4477759897708893,
+      "p95Ms": 0.5151360034942627,
+      "maxMs": 2.7331840991973877
+    },
+    "native.d2hDeviceMs": {
+      "n": 175,
+      "p50Ms": 0.11324800364673138,
+      "p95Ms": 0.20345600321888924,
+      "maxMs": 0.4113280102610588
+    },
+    "native.recordPackHostMs": {
+      "n": 175,
+      "p50Ms": 0.0053,
+      "p95Ms": 0.0088,
+      "maxMs": 0.0124
+    },
+    "validate-mirror": {
+      "n": 175,
+      "p50Ms": 0.0,
+      "p95Ms": 0.10000002384185791,
+      "maxMs": 0.19999998807907104
+    },
+    "apply-mirror": {
+      "n": 175,
+      "p50Ms": 0.09999996423721313,
+      "p95Ms": 0.19999998807907104,
+      "maxMs": 0.800000011920929
+    }
+  },
+  "hotClockTotalsByDispositionMs": [
+    {
+      "advance": 4248.700000000014,
+      "request-in-flight": 33.399999999999636,
+      "mesh-backlog": 5884.599999999986
+    }
+  ],
+  "pass": true
+}

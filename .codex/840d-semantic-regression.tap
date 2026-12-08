@@ -1,0 +1,394 @@
+TAP version 13
+# Subtest: 三个平面的顺、逆圆弧具有正确正向、弧长、端点与单段结束标志
+ok 1 - 三个平面的顺、逆圆弧具有正确正向、弧长、端点与单段结束标志
+  ---
+  duration_ms: 14.37
+  type: 'test'
+  ...
+# Subtest: CR 正负选择短弧或长弧，半圆和完整圆按手册区分
+ok 2 - CR 正负选择短弧或长弧，半圆和完整圆按手册区分
+  ---
+  duration_ms: 12.3811
+  type: 'test'
+  ...
+# Subtest: G91 只影响终点，IJK 起点增量与 AC 绝对圆心、单位、变量和 G55 保持一致
+ok 3 - G91 只影响终点，IJK 起点增量与 AC 绝对圆心、单位、变量和 G55 保持一致
+  ---
+  duration_ms: 5.2248
+  type: 'test'
+  ...
+# Subtest: 分批解释与同步解释产生相同圆弧；精确停只加在整段末尾，模态圆弧可用于下一段
+ok 4 - 分批解释与同步解释产生相同圆弧；精确停只加在整段末尾，模态圆弧可用于下一段
+  ---
+  duration_ms: 4.4049
+  type: 'test'
+  ...
+# Subtest: 刚性程序框架映射平面圆弧；大半径全圆的实际弦高受控并允许异步取消
+ok 5 - 刚性程序框架映射平面圆弧；大半径全圆的实际弦高受控并允许异步取消
+  ---
+  duration_ms: 31.006
+  type: 'test'
+  ...
+# Subtest: 有误和未实现组合产生源行诊断，并清除全部候选刀轨
+ok 6 - 有误和未实现组合产生源行诊断，并清除全部候选刀轨
+  ---
+  duration_ms: 3.7997
+  type: 'test'
+  ...
+# Subtest: 手册第 233 页的铣削螺旋示例按总转角线性下刀，进给采用三维弧长
+ok 7 - 手册第 233 页的铣削螺旋示例按总转角线性下刀，进给采用三维弧长
+  ---
+  duration_ms: 3.9639
+  type: 'test'
+  ...
+# Subtest: 螺旋 G18/G19 以及重合终点保持顺逆、增量单位与附加圈数的逐段性
+ok 8 - 螺旋 G18/G19 以及重合终点保持顺逆、增量单位与附加圈数的逐段性
+  ---
+  duration_ms: 4.5908
+  type: 'test'
+  ...
+# Subtest: TURN 验证 0–999 整数、单段生效和不支持的几何组合
+ok 9 - TURN 验证 0–999 整数、单段生效和不支持的几何组合
+  ---
+  duration_ms: 7.8496
+  type: 'test'
+  ...
+# Subtest: 840D 语义覆盖矩阵从解释器入口可读且条目唯一
+ok 10 - 840D 语义覆盖矩阵从解释器入口可读且条目唯一
+  ---
+  duration_ms: 1.0325
+  type: 'test'
+  ...
+# Subtest: G4 支持手册规定的秒数/主轴转数形式，G4 段内地址不更改后续模态
+ok 11 - G4 支持手册规定的秒数/主轴转数形式，G4 段内地址不更改后续模态
+  ---
+  duration_ms: 6.1087
+  type: 'test'
+  ...
+# Subtest: 主轴定位、参考点返回及未实现循环不会被静默转换成空轨迹
+ok 12 - 主轴定位、参考点返回及未实现循环不会被静默转换成空轨迹
+  ---
+  duration_ms: 1.8972
+  type: 'test'
+  ...
+# Subtest: 点钻接受原始循环并支持英寸相对孔深与按圈停留
+ok 13 - 点钻接受原始循环并支持英寸相对孔深与按圈停留
+  ---
+  duration_ms: 2.5613
+  type: 'test'
+  ...
+# Subtest: 原始啄钻的各次进给、排屑退回、重入高度和末孔停留
+ok 14 - 原始啄钻的各次进给、排屑退回、重入高度和末孔停留
+  ---
+  duration_ms: 0.6736
+  type: 'test'
+  ...
+# Subtest: 断屑仅局部抬刀，绝对首啄及首段进给倍率随参数变化
+ok 15 - 断屑仅局部抬刀，绝对首啄及首段进给倍率随参数变化
+  ---
+  duration_ms: 0.2788
+  type: 'test'
+  ...
+# Subtest: 线性递减啄深遇到不足一啄的末段直接钻到孔底
+ok 16 - 线性递减啄深遇到不足一啄的末段直接钻到孔底
+  ---
+  duration_ms: 0.7277
+  type: 'test'
+  ...
+# Subtest: 攻丝以源导程同步进退刀并切换主轴，退出后恢复进给和转速
+ok 17 - 攻丝以源导程同步进退刀并切换主轴，退出后恢复进给和转速
+  ---
+  duration_ms: 0.791
+  type: 'test'
+  ...
+# Subtest: 分步攻丝能够局部退让断屑或回到安全平面排屑
+ok 18 - 分步攻丝能够局部退让断屑或回到安全平面排屑
+  ---
+  duration_ms: 0.4427
+  type: 'test'
+  ...
+# Subtest: 缺损、冲突、越界和未配置循环选项给出有意义的错误
+ok 19 - 缺损、冲突、越界和未配置循环选项给出有意义的错误
+  ---
+  duration_ms: 6.6163
+  type: 'test'
+  ...
+# Subtest: 同一 840D 语义可使用注入的机床运动学适配器
+ok 20 - 同一 840D 语义可使用注入的机床运动学适配器
+  ---
+  duration_ms: 11.1977
+  type: 'test'
+  ...
+# Subtest: 配置了不完整的机床运动学适配器时返回可读诊断
+ok 21 - 配置了不完整的机床运动学适配器时返回可读诊断
+  ---
+  duration_ms: 0.5747
+  type: 'test'
+  ...
+# Subtest: 机床运动学适配器不能声明非法回转轴
+ok 22 - 机床运动学适配器不能声明非法回转轴
+  ---
+  duration_ms: 0.3324
+  type: 'test'
+  ...
+# Subtest: 以中文登记名精确预选，再换刀和选择刀沿；消息和注释与刀名独立
+ok 23 - 以中文登记名精确预选，再换刀和选择刀沿；消息和注释与刀名独立
+  ---
+  duration_ms: 20.7677
+  type: 'test'
+  ...
+# Subtest: SUPA 单段绕过 G54 和可编程框架，D0 不消除实际刀具伸出长度
+ok 24 - SUPA 单段绕过 G54 和可编程框架，D0 不消除实际刀具伸出长度
+  ---
+  duration_ms: 10.547
+  type: 'test'
+  ...
+# Subtest: DMU 75 默认 SUPA 在更换毛坯与装刀后仍回到同一主轴位置
+ok 25 - DMU 75 默认 SUPA 在更换毛坯与装刀后仍回到同一主轴位置
+  ---
+  duration_ms: 1.2073
+  type: 'test'
+  ...
+# Subtest: MCALL 钻两孔、在每孔底停留并取消，后续单段不再钻孔
+ok 26 - MCALL 钻两孔、在每孔底停留并取消，后续单段不再钻孔
+  ---
+  duration_ms: 5.756
+  type: 'test'
+  ...
+# Subtest: 刀补倒角、消息空段和 G40 退出沿用连续的实际刀尖坐标
+ok 27 - 刀补倒角、消息空段和 G40 退出沿用连续的实际刀尖坐标
+  ---
+  duration_ms: 6.9727
+  type: 'test'
+  ...
+# Subtest: 精确停与高速轮廓使用不同的轨迹和到位计时
+ok 28 - 精确停与高速轮廓使用不同的轨迹和到位计时
+  ---
+  duration_ms: 3.0416
+  type: 'test'
+  ...
+# Subtest: 原始 GBK 玉兔程序保持哈希且无机床原点时返回 SUPA 源行诊断
+ok 29 - 原始 GBK 玉兔程序保持哈希且无机床原点时返回 SUPA 源行诊断
+  ---
+  duration_ms: 79.6146
+  type: 'test'
+  ...
+# Subtest: 测试专用设置前缀执行 CYCLE82，并解释原始 N31030–N32320 CUT3DC 轮廓
+ok 30 - 测试专用设置前缀执行 CYCLE82，并解释原始 N31030–N32320 CUT3DC 轮廓
+  ---
+  duration_ms: 13.8211
+  type: 'test'
+  ...
+# Subtest: 840D 实数变量声明和同块赋值
+ok 31 - 840D 实数变量声明和同块赋值
+  ---
+  duration_ms: 6.091
+  type: 'test'
+  ...
+# Subtest: 地址表达式转换不修改刀具名称或 MSG 字符串
+ok 32 - 地址表达式转换不修改刀具名称或 MSG 字符串
+  ---
+  duration_ms: 1.8329
+  type: 'test'
+  ...
+# Subtest: 数值表达式和循环参数支持空参数、方括号与引号
+ok 33 - 数值表达式和循环参数支持空参数、方括号与引号
+  ---
+  duration_ms: 1.2449
+  type: 'test'
+  ...
+# Subtest: 注释剥离保留 MSG/CYCLE 调用，并检查括号配对
+ok 34 - 注释剥离保留 MSG/CYCLE 调用，并检查括号配对
+  ---
+  duration_ms: 1.1567
+  type: 'test'
+  ...
+# Subtest: INT/BOOL 声明按类型保存，赋值采用同一类型
+ok 35 - INT/BOOL 声明按类型保存，赋值采用同一类型
+  ---
+  duration_ms: 0.6373
+  type: 'test'
+  ...
+# Subtest: 未实现的 SPOS/SPOSA 与系统变量写入返回诊断，不进入局部变量表
+ok 36 - 未实现的 SPOS/SPOSA 与系统变量写入返回诊断，不进入局部变量表
+  ---
+  duration_ms: 0.5816
+  type: 'test'
+  ...
+# Subtest: 坐标地址不被当作变量声明或普通变量赋值
+ok 37 - 坐标地址不被当作变量声明或普通变量赋值
+  ---
+  duration_ms: 0.3746
+  type: 'test'
+  ...
+# Subtest: NX2212 源程序中的全部 DEF 和变量赋值均可被词法层消费
+ok 38 - NX2212 源程序中的全部 DEF 和变量赋值均可被词法层消费
+  ---
+  duration_ms: 267.8066
+  type: 'test'
+  ...
+# Subtest: D2 使用独立几何，切回 D1 后恢复 T 级默认值
+ok 39 - D2 使用独立几何，切回 D1 后恢复 T 级默认值
+  ---
+  duration_ms: 7.3228
+  type: 'test'
+  ...
+# Subtest: 未配置的 D 刀沿返回明确诊断
+ok 40 - 未配置的 D 刀沿返回明确诊断
+  ---
+  duration_ms: 0.5151
+  type: 'test'
+  ...
+# Subtest: 独立停留块保留原进给，刀具不进给也不去料
+ok 41 - 独立停留块保留原进给，刀具不进给也不去料
+  ---
+  duration_ms: 6.4075
+  type: 'test'
+  ...
+# Subtest: G4 S 按主轴转数停留，且不覆盖先前的进给与转速
+ok 42 - G4 S 按主轴转数停留，且不覆盖先前的进给与转速
+  ---
+  duration_ms: 2.39
+  type: 'test'
+  ...
+# Subtest: 显式连续 C 保留多圈插补，普通程序仍使用原限位
+ok 43 - 显式连续 C 保留多圈插补，普通程序仍使用原限位
+  ---
+  duration_ms: 3.0358
+  type: 'test'
+  ...
+# Subtest: SINUMERIK 六刀程序产生六个实际 M6 事件并回到 T1
+ok 44 - SINUMERIK 六刀程序产生六个实际 M6 事件并回到 T1
+  ---
+  duration_ms: 11.6981
+  type: 'test'
+  ...
+# Subtest: G90/G91 与 A/C 联动保持姿态和刀轴向量
+ok 45 - G90/G91 与 A/C 联动保持姿态和刀轴向量
+  ---
+  duration_ms: 0.9057
+  type: 'test'
+  ...
+# Subtest: 840D 的三十二项逻辑刀表与 CAD 刀位个数独立
+ok 46 - 840D 的三十二项逻辑刀表与 CAD 刀位个数独立
+  ---
+  duration_ms: 0.5035
+  type: 'test'
+  ...
+# Subtest: 长刀 M6 保持主轴接口高度，后续增量 Z 从新刀尖位置开始
+ok 47 - 长刀 M6 保持主轴接口高度，后续增量 Z 从新刀尖位置开始
+  ---
+  duration_ms: 0.3331
+  type: 'test'
+  ...
+# Subtest: 原生 MPF 使用五轴联动并完成六次换刀，回到起点
+ok 48 - 原生 MPF 使用五轴联动并完成六次换刀，回到起点
+  ---
+  duration_ms: 7.0228
+  type: 'test'
+  ...
+# Subtest: MPF 单位、工件偏置和段末 M30 符合当前解释子集
+ok 49 - MPF 单位、工件偏置和段末 M30 符合当前解释子集
+  ---
+  duration_ms: 2.0051
+  type: 'test'
+  ...
+# Subtest: MDA 继承旋转轴和预选刀，显式整圈角度保留持续时间
+ok 50 - MDA 继承旋转轴和预选刀，显式整圈角度保留持续时间
+  ---
+  duration_ms: 3.3508
+  type: 'test'
+  ...
+# Subtest: A 轴超出 DMG75 显示配置范围时返回源行诊断
+ok 51 - A 轴超出 DMG75 显示配置范围时返回源行诊断
+  ---
+  duration_ms: 0.5427
+  type: 'test'
+  ...
+# Subtest: 未配置的 B 轴不能被悄悄解析成五轴联动
+ok 52 - 未配置的 B 轴不能被悄悄解析成五轴联动
+  ---
+  duration_ms: 0.3461
+  type: 'test'
+  ...
+# Subtest: 相互冲突的同段运动和模态 G 代码拒绝生成歧义刀轨
+ok 53 - 相互冲突的同段运动和模态 G 代码拒绝生成歧义刀轨
+  ---
+  duration_ms: 0.67
+  type: 'test'
+  ...
+# Subtest: 枢轴正逆变换随毛坯高度闭环
+ok 54 - 枢轴正逆变换随毛坯高度闭环
+  ---
+  duration_ms: 0.4288
+  type: 'test'
+  ...
+# Subtest: TRAORI 与 ORIVECT 将 R50 原始方向向量换算为 DMU75 刀尖轨迹
+ok 55 - TRAORI 与 ORIVECT 将 R50 原始方向向量换算为 DMU75 刀尖轨迹
+  ---
+  duration_ms: 253.8999
+  type: 'test'
+  ...
+# Subtest: TCP 插补在工件刀尖坐标中采样而非线性连接机床端点
+ok 56 - TCP 插补在工件刀尖坐标中采样而非线性连接机床端点
+  ---
+  duration_ms: 0.7111
+  type: 'test'
+  ...
+# Subtest: CYCLE800 倾斜框架定位 A/C、变换刀尖并支持框架取消
+ok 57 - CYCLE800 倾斜框架定位 A/C、变换刀尖并支持框架取消
+  ---
+  duration_ms: 1.3593
+  type: 'test'
+  ...
+# Subtest: 空间角与叠加框架可只计算坐标，保持转台原位
+ok 58 - 空间角与叠加框架可只计算坐标，保持转台原位
+  ---
+  duration_ms: 0.5677
+  type: 'test'
+  ...
+# Subtest: 既有直线轴程序保留原进给计时
+ok 59 - 既有直线轴程序保留原进给计时
+  ---
+  duration_ms: 0.2074
+  type: 'test'
+  ...
+# Subtest: 方向插补和工作零点切换继承实际刀位
+ok 60 - 方向插补和工作零点切换继承实际刀位
+  ---
+  duration_ms: 1.1653
+  type: 'test'
+  ...
+# Subtest: 不支持的刀具变换组选项和退刀参数不会被忽略
+ok 61 - 不支持的刀具变换组选项和退刀参数不会被忽略
+  ---
+  duration_ms: 1.1041
+  type: 'test'
+  ...
+# Subtest: 标准 XYZAC 行沿用当前起点、进给与零点设置，并执行轴限制校验
+ok 62 - 标准 XYZAC 行沿用当前起点、进给与零点设置，并执行轴限制校验
+  ---
+  duration_ms: 0.6061
+  type: 'test'
+  ...
+# Subtest: 分批解释产生相同的轨迹、加工时间和跨批次诊断
+ok 63 - 分批解释产生相同的轨迹、加工时间和跨批次诊断
+  ---
+  duration_ms: 65.236
+  type: 'test'
+  ...
+# Subtest: 分批解释可取消，连续注释和空行也会让出事件循环
+ok 64 - 分批解释可取消，连续注释和空行也会让出事件循环
+  ---
+  duration_ms: 3.2075
+  type: 'test'
+  ...
+1..64
+# tests 64
+# suites 0
+# pass 64
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2561.4307

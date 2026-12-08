@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-19",
+  "executor": "Codex",
+  "entryPoints": ["app.js 工作区与回放", "scene.js 运动和网格提交", "sparse-voxel.js 占用内核", "desktop.py 本地宿主"],
+  "examples": ["圆柱与长方体毛坯", "既有五轴同步测试", "既有 Open Cascade CAD 转换"],
+  "questions": ["顶部残料是否来自源毛坯", "刀刃轮廓、刀杆和姿态是否一致", "GPU 与 CPU 占用是否一致，传输后是否仍加速"],
+  "contract": "切削输入为工件局部坐标中的刀尖、刀轴和毫米轮廓，输出为占用位掩码。仅提交同一毛坯、同一刀路和仍有效的批次。",
+  "localValidation": ["Node 占用和控制器回归", "Edge 完整回放与实时帧采样", "Qt 窗口 CUDA 计算", "OCCT CAD 体积及顶部余料对照"],
+  "fallback": "工具清单未提供 sequential-thinking、shrimp-task-manager、code-index、Exa，使用本地计划、rg 及现有测试。"
+}

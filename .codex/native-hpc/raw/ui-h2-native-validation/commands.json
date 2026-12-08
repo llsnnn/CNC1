@@ -1,0 +1,55 @@
+{
+  "cwd": "D:\\CNC1",
+  "dateUtc": "2026-12-07T09:33:41.072028+00:00",
+  "service": [
+    "E:\\Python3\\python.exe",
+    "-B",
+    "D:\\CNC1\\.codex\\native-hpc\\h0-ui.py",
+    "--serve",
+    "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-native-validation\\server"
+  ],
+  "serviceExitOnTermination": 1,
+  "cases": [
+    {
+      "case": "native-lifecycle",
+      "exitCode": 0,
+      "wallS": 28.81199999997625,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\h2-ui-lifecycle.cjs",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-native-validation\\native-lifecycle\\lifecycle.json",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-interactive\\interactive\\benchmark.json"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-native-validation\\temp",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-native-validation\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-native-validation\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:9419/"
+      },
+      "inputSha256": {
+        ".codex\\native-hpc\\h2-ui-lifecycle.cjs": "9da2c0e6499d840dab32712ae0b10ea53d38c232254641d6ade44b3afbfb46f2"
+      }
+    },
+    {
+      "case": "native-qt",
+      "exitCode": 0,
+      "wallS": 16.735000000044238,
+      "command": [
+        "E:\\Python3\\python.exe",
+        "-B",
+        "D:\\CNC1\\.codex\\native-hpc\\h0-ui.py",
+        "--qt",
+        "{\"run\": \"D:\\\\CNC1\\\\.codex\\\\native-hpc\\\\raw\\\\ui-h2-native-validation\\\\native-qt\", \"url\": \"http://127.0.0.1:9419/?voxelBackend=native-cuda\"}"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-native-validation\\temp",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-native-validation\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-native-validation\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:9419/"
+      },
+      "inputSha256": {
+        "tests\\voxel_cuda_qt.py": "ba84bde431fcd936db9a2eb0df228560af180801171f2bd9b2b5b01a73a1b75a"
+      }
+    }
+  ]
+}

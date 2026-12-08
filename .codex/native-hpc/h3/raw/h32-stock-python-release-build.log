@@ -1,0 +1,46 @@
+
+D:\CNC1>setlocal
+
+D:\CNC1>call "D:\VisualStudio\VC\Auxiliary\Build\vcvarsall.bat" x64 
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.15
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+Preset CMake variables:
+
+  BO_BUILD_PYTHON:BOOL="TRUE"
+  BUILD_TESTING:BOOL="TRUE"
+  CMAKE_BUILD_TYPE="Release"
+  CMAKE_EXPORT_COMPILE_COMMANDS:BOOL="TRUE"
+  pybind11_DIR="D:/CNC1/native/../.codex/native-hpc/deps/pybind11/pybind11/share/cmake/pybind11"
+
+Preset environment variables:
+
+  VSLANG="1033"
+
+-- Found pybind11: D:/CNC1/.codex/native-hpc/deps/pybind11/pybind11/include (found version "2.13.6")
+-- Configuring done (0.6s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/CNC1/.codex/native-hpc/h3/build/python-release
+[1/11] Building CXX object CMakeFiles\bo_stock.dir\src\fixed_axis_sweep.cpp.obj
+[2/11] Building CXX object CMakeFiles\bo_stock.dir\src\stock.cpp.obj
+[3/11] Linking CXX static library bo_stock.lib
+[4/11] Building CXX object CMakeFiles\bo_replay.dir\cli\replay.cpp.obj
+[5/11] Building CXX object CMakeFiles\bo_fixed_axis_test.dir\tests\fixed_axis_sweep_test.cpp.obj
+[6/11] Building CXX object CMakeFiles\bo_stock_test.dir\tests\stock_test.cpp.obj
+[7/11] Linking CXX executable bo_replay.exe
+[8/11] Linking CXX executable bo_fixed_axis_test.exe
+[9/11] Linking CXX executable bo_stock_test.exe
+[10/11] Building CXX object CMakeFiles\bo_native_hpc.dir\bindings\pybind.cpp.obj
+[11/11] Linking CXX shared module bo_native_hpc.cp310-win_amd64.pyd
+Internal ctest changing into directory: D:/CNC1/.codex/native-hpc/h3/build/python-release
+Test project D:/CNC1/.codex/native-hpc/h3/build/python-release
+    Start 1: fixed_axis_points_cpu
+1/2 Test #1: fixed_axis_points_cpu ............   Passed    0.06 sec
+    Start 2: stock_transactions
+2/2 Test #2: stock_transactions ...............   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.09 sec

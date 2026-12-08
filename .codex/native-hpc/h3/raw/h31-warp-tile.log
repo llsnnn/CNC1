@@ -1,0 +1,9 @@
+flat {'--cuda': 1.82625, '--cuda-block': 1.77665}
+ball {'--cuda': 1.7298, '--cuda-block': 1.71685}
+bull {'--cuda': 1.84525, '--cuda-block': 1.8036500000000002}
+taper-ball {'--cuda': 2.3779, '--cuda-block': 2.3699}
+rotating {'--cuda': 4.81795, '--cuda-block': 3.6262999999999996}
+nc-transforms {'--cuda': 2.9560500000000003, '--cuda-block': 2.6078}
+t7-05 {'--cuda': 57.339650000000006, '--cuda-block': 40.648849999999996}
+stl-cavity {'--cuda': 1.19375, '--cuda-block': 1.2640500000000001}
+t7-full-nc-step {'--cuda': 171.51274999999998, '--cuda-block': 126.60875}

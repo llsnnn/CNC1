@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-17",
+  "executor": "Codex",
+  "question": "CAD 的单位、实体分组与运动件可识别程度",
+  "evidence": [
+    "haas/CNC.STEP 为 STEP AP214、毫米单位、单一 PRODUCT、49 个实体、0 个装配 occurrence。",
+    "assets/machines/haas/config.json 与 conversion-report.json 记录 49 个 GLB 节点、1813 个源面、117326 个三角形。",
+    "entity-002 为工作台候选，entity-010 为主轴箱候选；源文件没有滑鞍、丝杠或独立转子定义。"
+  ],
+  "decision": "使用保留全局 CAD 坐标的 haas.glb；仅启用可由几何参考支持的台面/主轴箱显示组，sourceRotor=false、manufacturerTravelVerified=false。"
+}

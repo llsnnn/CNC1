@@ -1,0 +1,34 @@
+{
+  "method": "All nominal source cutter path samples applied in order at 1 mm, then check modeled T8 shank immediately after each pose in the four candidate steps. Look for occupied voxel centers inside shank.",
+  "steps": [
+    {
+      "id": "id114144",
+      "tool": 8,
+      "checked": 11854,
+      "hits": 0,
+      "first": null
+    },
+    {
+      "id": "id114168",
+      "tool": 8,
+      "checked": 11854,
+      "hits": 0,
+      "first": null
+    },
+    {
+      "id": "id114192",
+      "tool": 8,
+      "checked": 11854,
+      "hits": 0,
+      "first": null
+    },
+    {
+      "id": "id114216",
+      "tool": 8,
+      "checked": 11854,
+      "hits": 0,
+      "first": null
+    }
+  ],
+  "elapsedMs": 135135.34670000002
+}

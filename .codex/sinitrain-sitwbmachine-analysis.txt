@@ -1,0 +1,254 @@
+=================================================================
+  PE 逆向分析报告 - sitwbmachine.dll
+  文件大小: 38912 bytes (0.04 MB)
+=================================================================
+
+[1] 文件哈希 (取证标识)
+  MD5:    3979ee8600cbaa24c83d0473fe2533ed
+  SHA1:   2906500e7fa5b232b414e7cb76a58d2845820f46
+  SHA256: 153b57a9439c7ada93393b345e0ed23310fbf3911773e43d8d19d4c425fba7ea
+
+[2] PE 基本信息
+  文件类型:     PE32 (32-bit)
+  链接器版本:   14.16
+  入口点 RVA:  0x5401
+  镜像基址:     0x10000000
+  子系统:       2 (Windows GUI)
+  DLL 特征:    0x140
+  编译时间戳:   2022-01-24 14:10:30 UTC (0x61eeb356)
+  Image Size:   0xd000 (53248 bytes)
+
+[3] 段 (Sections) 分析
+  Name         VirtAddr     VirtSize     RawAddr      Entropy  Flags
+  .text        0x1000       0x5246       0x400        6.18     X,R
+  .rdata       0x7000       0x2fd6       0x5800       4.85     R
+  .data        0xa000       0x9d8        0x8800       3.97     R,W
+  .rsrc        0xb000       0x480        0x8a00       3.42     R
+  .reloc       0xc000       0x704        0x9000       6.18     R
+
+  [加壳检测]
+    [?] 未发现明显加壳特征（但无法排除自定义壳）
+
+[4] 可疑段详细分析
+
+  --- .reloc (熵值: 6.1766) ---
+    VirtualAddr:  0xc000
+    VirtualSize:  0x704 (1796 bytes)
+    RawAddr:      0x9000
+    RawSize:      0x800
+    Entropy:      6.1766
+    Characteristics: 0x42000040
+    [?] 未在已知壳数据库中匹配 (可能是私有壳/自定义保护)
+
+[5] 导入表 (Import Table) 分析
+
+  DLL: simutilities.dll (25 functions)
+      - ??0CSiTCompoundFileHelper@@QAE@XZ
+      - ??1CSiTCompoundFileHelper@@UAE@XZ
+      - ?OpenRootStorage@CSiTCompoundFileHelper@@QBE?AV?$CComPtr@UIStorage@@@ATL@@PB_W_N@Z
+      - ?GetFiles@CSiTMemDir@@QBEXABVpath@filesystem@boost@@AAV?$vector@USiTMemFile@@V?$allocator@USiTMemFile@@@std@@@std@@@Z
+      - ?Unzip@CSiTMemFileZip@@QAE_NV?$CComPtr@UIStream@@@ATL@@@Z
+      - ??1CSiTMemFileZip@@UAE@XZ
+      - ??0CSiTMemFileZip@@QAE@AAVCSiTMemDir@@@Z
+      - ??1CSiTMemDir@@UAE@XZ
+      ... 共 25 个函数
+
+  DLL: KERNEL32.dll (28 functions)
+      - GetModuleHandleW
+      - LeaveCriticalSection
+      - EnterCriticalSection
+      - IsDebuggerPresent
+      - GetCurrentThreadId
+      - FreeLibrary
+      - DeleteCriticalSection
+      - GetProcAddress
+      ... 共 28 个函数
+
+  DLL: MSVCP140.dll (1 functions)
+      - ?_Xlength_error@std@@YAXPBD@Z
+
+  DLL: VCRUNTIME140.dll (10 functions)
+      - _except_handler4_common
+      - __std_type_info_destroy_list
+      - memset
+      - memmove
+      - memcpy
+      - _CxxThrowException
+      - __std_exception_destroy
+      - __std_exception_copy
+      ... 共 10 个函数
+
+  DLL: api-ms-win-crt-heap-l1-1-0.dll (3 functions)
+      - malloc
+      - _callnewh
+      - free
+
+  DLL: api-ms-win-crt-runtime-l1-1-0.dll (12 functions)
+      - _register_onexit_function
+      - _execute_onexit_table
+      - _crt_atexit
+      - _cexit
+      - terminate
+      - _initterm
+      - _initterm_e
+      - _initialize_onexit_table
+      ... 共 12 个函数
+
+  DLL: api-ms-win-crt-string-l1-1-0.dll (1 functions)
+      - wcsncpy_s
+
+  DLL: api-ms-win-crt-convert-l1-1-0.dll (1 functions)
+      - mbstowcs_s
+
+  DLL: api-ms-win-crt-stdio-l1-1-0.dll (1 functions)
+      - __stdio_common_vsnwprintf_s
+
+  DLL: sitcmnenumconverter.dll (1 functions)
+      - ?ConvertResolutionEnum2ResolutionStruct@CSiTStringResolutionEnumConverter@@SA?AUResolutionStruct@@ABW4ResolutionEnum@@@Z
+
+  [统计] DLL 数量: 10, 导入函数总数: 83
+
+  [行为推断] 基于导入 API:
+    [!] 可执行系统命令/进程 (ShellExecuteA/WinExec/CreateProcess)
+
+[6] 导出表 (Export Table)
+  DLL Name: sitwbmachine.dll
+  导出函数数: 15
+    [0] ??0CSiTWBMachine@@QAE@XZ @ 0x1c70
+    [1] ??1CSiTWBMachine@@UAE@XZ @ 0x1e20
+    [2] ??_7CSiTWBMachine@@6B@ @ 0x76fc
+    [3] ?GetDescription@CSiTWBMachine@@QBE?AV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@XZ @ 0x2340
+    [4] ?GetHmiLanguage@CSiTWBMachine@@QBE?AW4LanguageEnum@@XZ @ 0x2370
+    [5] ?GetHmiResolution@CSiTWBMachine@@QBE?AW4ResolutionEnum@@XZ @ 0x2360
+    [6] ?GetId@CSiTWBMachine@@QBE?BIXZ @ 0x23e0
+    [7] ?GetMachImage@CSiTWBMachine@@QBEPBUSiTMemFile@@XZ @ 0x23a0
+    [8] ?GetName@CSiTWBMachine@@QBE?AV?$basic_string@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@XZ @ 0x2320
+    [9] ?GetSiTVersion@CSiTWBMachine@@QBE?AVCSiTVersion@@XZ @ 0x2380
+    [10] ?GetTechno@CSiTWBMachine@@QBE?BW4MachTechnoEnum@@XZ @ 0x23c0
+    [11] ?GetTemplateIcon@CSiTWBMachine@@QBEPBUSiTMemFile@@XZ @ 0x23b0
+    [12] ?GetType@CSiTWBMachine@@QBE?BW4MachTypeEnum@@XZ @ 0x23d0
+    [13] ?IsValid@CSiTWBMachine@@QBE_NXZ @ 0x23f0
+    [14] ?LoadMachine@CSiTWBMachine@@QAE_NABVpath@filesystem@boost@@@Z @ 0x1e80
+
+[7] 资源 (.rsrc) 分析
+  资源类型: RT_VERSION (ID:16) - 1 个资源
+  资源类型: RT_MANIFEST (ID:24) - 1 个资源
+
+[8] 字符串提取 (感兴趣内容)
+
+  [PATH] 发现的文件路径:
+    a:\sinutrain\sinutrain\components\sitwbmachine\sitwbmachine.cpp
+    a:\sinutrain\common\components\sitcmnmachine\sitcmnmachiddata.cpp
+    a:\sinutrain\common\components\sitcmnmachine\sitcmnmachsettings.cpp
+    a:\sinutrain\common\components\sitcmnmachine\sitcmnmachimages.cpp
+    a:\sinutrain\common\components\sitcmnmachine\sitcmnmachwatch.cpp
+    A:\sinutrain\sinutrain\bin\Release\sitwbmachine.pdb
+    T:\:b:p:|::::::::::::
+    T:\:h:::::::::::::::
+
+[9] 入口点 (OEP) 简易反汇编
+  EP RVA: 0x5401, EP Offset: 0x4801
+
+  地址       指令
+  ------------------------------------------------------------
+  00004801: PUSH EBP
+  00004802: DB 8B
+  00004803: DB EC
+  00004804: DB 83
+  00004805: DB 7D
+  00004806: DB 0C
+  00004807: DB 01
+  00004808: DB 75
+  00004809: DB 05
+  0000480A: CALL near -> 0x59c0
+  0000480F: JMP/CALL r/m32
+  00004810: DB 75
+  00004811: DB 10
+  00004812: JMP/CALL r/m32
+  00004813: DB 75
+  00004814: DB 0C
+  00004815: JMP/CALL r/m32
+  00004816: DB 75
+  00004817: DB 08
+  00004818: CALL near -> 0x52d0
+  0000481D: DB 83
+  0000481E: DB C4
+  0000481F: DB 0C
+  00004820: DB 5D
+  00004821: DB C2
+  00004822: DB 0C
+  00004823: DB 00
+  00004824: RET
+  00004825: PUSH EBP
+  00004826: DB 8B
+  00004827: DB EC
+  00004828: DB 6A
+  00004829: DB 00
+  0000482A: JMP/CALL r/m32
+  0000482B: DB 15
+  0000482C: DB 44
+  0000482D: DB 70
+  0000482E: DB 00
+  0000482F: DB 10
+  00004830: JMP/CALL r/m32
+  00004831: DB 75
+  00004832: DB 08
+  00004833: JMP/CALL r/m32
+  00004834: DB 15
+  00004835: DB 48
+  00004836: DB 70
+  00004837: DB 00
+  00004838: DB 10
+  00004839: PUSH 0xc0000409
+  0000483E: JMP/CALL r/m32
+  0000483F: DB 15
+  00004840: DB 40
+
+[10] CTF 逆向建议 - 下一步行动
+
+  ════════════════════════════════════════════════════════════
+  关键发现总结：
+  ════════════════════════════════════════════════════════════
+
+  ════════════════════════════════════════════════════════════
+  推荐脱壳方法 (x32dbg / x64dbg / OD):
+  ════════════════════════════════════════════════════════════
+
+  方法 A - ESP 定律脱壳法 (推荐):
+    1. x32dbg 加载目标程序
+    2. 程序暂停在 EP (注意第一条指令是否是 PUSHAD / PUSHFD)
+    3. 如果是 PUSHAD，单步 (F7) 执行它
+    4. 在 ESP 寄存器值上 右键 → Breakpoint → Hardware, on access
+    5. F9 运行，硬件断点触发时通常已接近 OEP
+    6. 在断点处查看反汇编，识别原程序入口特征
+    7. 用 Scylla 插件 dump 内存中的脱壳程序
+    8. 用 Scylla 修复 IAT (导入地址表)
+
+  方法 B - 在关键 API 设断跟踪:
+    1. x32dbg 中 Ctrl+G → 输入 ShellExecuteA (在 kernel32.dll 中)
+    2. 在函数开头 F2 设断
+    3. F9 运行程序，调用时断下
+    4. Alt+K 查看调用栈，找到调用来源
+    5. 回到调用代码，分析其参数
+
+  方法 C - 内存字符串搜索 (脱壳后):
+    1. 壳解包完成后 (或手动脱壳后)，在 x32dbg 中用搜索
+    2. 搜索字符串 "flag" "key" "password" "serial" "激活" "注册"
+    3. 找到后，在引用这些字符串的代码处设断
+
+
+  ════════════════════════════════════════════════════════════
+  静态分析备选 (如不想动态调试):
+  ════════════════════════════════════════════════════════════
+
+  1. 用 PEiD / RDG Packer Detector / Detect It Easy 识别壳类型
+  2. 如果是 UPX → 直接用 upx -d 脱壳
+  3. 如果是 Themida/VMProtect → 需要动态调试或找 OEP
+  4. 用 strings 工具提取所有字符串，搜索关键关键词
+  5. 用 Pestudio / CFF Explorer 查看导入表、资源、字符串
+  6. 用 Die (Detect It Easy) 查看编译器特征、段信息
+
+
+=================================================================
+  分析完成
+=================================================================

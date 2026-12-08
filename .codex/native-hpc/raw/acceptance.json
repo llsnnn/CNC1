@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-07",
+  "author": "Codex",
+  "compiledPresets": [
+    "toolchain-cpu-debug-h2-parity.log",
+    "toolchain-cpu-release-h2-parity.log",
+    "toolchain-python-debug-h2-parity.log",
+    "toolchain-python-release-h2-parity.log",
+    "toolchain-cuda-release-utf8.log",
+    "toolchain-cuda-python-release-utf8.log"
+  ],
+  "node": {
+    "tests": 254,
+    "pass": 254,
+    "fail": 0,
+    "skipped": 0
+  },
+  "workloads": [
+    {
+      "id": "flat",
+      "runsPerBackend": 6,
+      "volume": 10176,
+      "sha256": "f5d6f9b6b375c2fac819d9e38117bc82d2dbfdbfdc6bc49e7f8e797c2ef65640"
+    },
+    {
+      "id": "ball",
+      "runsPerBackend": 6,
+      "volume": 8640,
+      "sha256": "6e19412851f8de1375568c2c5a617226a000908f9ada5eabbace1865fab539cb"
+    },
+    {
+      "id": "bull",
+      "runsPerBackend": 6,
+      "volume": 9776,
+      "sha256": "74a945095dd0d278351446f9dcf651343e8eedd9a9bce6ec4f9c523a19e61c82"
+    },
+    {
+      "id": "taper-ball",
+      "runsPerBackend": 6,
+      "volume": 9304,
+      "sha256": "e7d11f5b9923432a623f2c52aff883721d5f43c98b795e7e628c186f29e23473"
+    },
+    {
+      "id": "rotating",
+      "runsPerBackend": 6,
+      "volume": 25295,
+      "sha256": "ea066352e3cf291925aa52d42140d97dd39769092bd00d20ceeebf50d35d4615"
+    },
+    {
+      "id": "nc-transforms",
+      "runsPerBackend": 6,
+      "volume": 8835,
+      "sha256": "b7ce493a764289307cd8c39c25b5242d4bbe3612d2486cef4fc466f0010699e4"
+    },
+    {
+      "id": "t7-05",
+      "runsPerBackend": 6,
+      "volume": 73487,
+      "sha256": "8d896eeaf0d17dfab1cef4f4e2c2971251f13c665ba19de649b1d50781a8e4ee"
+    },
+    {
+      "id": "stl-cavity",
+      "runsPerBackend": 6,
+      "volume": 72,
+      "sha256": "18552ec140cb36b40ef1b94b1cc104b76c5c05aeb5b7c3561e4b617c92a56cab"
+    },
+    {
+      "id": "t7-full-nc-step",
+      "runsPerBackend": 6,
+      "volume": 217648,
+      "sha256": "5885f6fe3f6783af8d3032d517396ba02803294f060a73ee126b93f63983602f"
+    }
+  ],
+  "edge": {
+    "B0": {
+      "completed": 6,
+      "warmWallS": 10.217400000035763
+    },
+    "B1": {
+      "completed": 6,
+      "warmWallS": 10.134899999976158
+    },
+    "B2": {
+      "completed": 6,
+      "warmWallS": 10.483399999976157
+    },
+    "B3": {
+      "completed": 6,
+      "warmWallS": 10.233
+    }
+  },
+  "qtNativeBatches": 13,
+  "qtNativeRemoved": 37777,
+  "rechecked": true
+}

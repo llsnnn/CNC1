@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "modelId": "haas-mill",
+  "date": "2026-11-17",
+  "executor": "Codex",
+  "sourceSha256": "3ac997718f0d48a971af0743413808f054562b432a7f6c1b24c3c40f0ff5c093",
+  "units": "mm",
+  "tableSceneY": 28,
+  "workAnchorCadMm": [2416.195980208405, 775.734358546496, -740.6766110912208],
+  "spindleInterfaceCadMm": [2416.195980208405, 1186.18, -740.6766110912208],
+  "calibration": "geometry-reference",
+  "evidence": [
+    "entity-002：13 条水平槽台顶面，OCCT 平面 Y=775.734358546496 mm。",
+    "entity-010：同轴圆柱面半径211.325332566984/213.865333 mm，轴线 X=2416.195980208405，Z=-740.6766110912208，方向 CAD -Y。",
+    "显示刀具接口取该轴线与头箱最低水平平面 Y=1186.18 mm 的交点，不代表厂商锥柄基准、独立转子或实物鼻端尺寸。",
+    "CAD 原模型为单零件49实体。台面XY、头箱Z为基于可辨识几何建立的显示机构，非源CAD中的装配配合或运动约束。",
+    "滑门显示位移取实测门板X宽度571.5mm；左右把手分别随对应门板移动，不作真实门机构行程认证。"
+  ],
+  "groups": {
+    "table": ["entity-002"],
+    "spindle": ["entity-010"],
+    "rotor": [],
+    "toolMagazine": ["entity-012", "entity-013", "entity-014", "entity-015", "entity-016", "entity-017", "entity-018", "entity-019", "entity-020", "entity-021", "entity-022", "entity-023", "entity-024", "entity-025", "entity-026", "entity-027", "entity-028", "entity-029", "entity-030", "entity-031", "entity-032"],
+    "shell": ["entity-001", "entity-033", "entity-034", "entity-035", "entity-037", "entity-038", "entity-039", "entity-040", "entity-042", "entity-043"],
+    "doors": [
+      {"id":"door-left", "nodes":["entity-003", "entity-006"], "direction":-1, "travelMm":571.5},
+      {"id":"door-right", "nodes":["entity-004", "entity-007"], "direction":1, "travelMm":571.5}
+    ],
+    "hidden": []
+  },
+  "motion": {"tableScenePerMmX":[-2.1,0,0], "tableScenePerMmY":[0,0,2.1], "headScenePerMmZ":[0,2.1,0], "poseMode":"absolute-from-datum"},
+  "toolMagazineAxisCad": [1, 0, 0],
+  "toolMagazineCenterCadMm": [1890.317760026467, 1618.109679773173, -1022.442702066512],
+  "toolMagazineSlots": 21,
+  "toolMagazinePitchRadians": 0.2991993003418851,
+  "manufacturerTravelMm": null,
+  "sourceRotor": false,
+  "limitations": [
+    "未提供可验证的厂商行程、轴参考点、丝杠、滑鞍或独立主轴转子；不据此配置厂商软限位。",
+    "显示主轴箱经几何接口与现有黄色刀柄挂接。主轴转动由现有刀具动画表示，不旋转整个头箱。",
+    "干涉仅使用来自台面/头箱几何包围盒的显示代理，不是准确机床碰撞认证。",
+    "原STEP的3个刀库实体未通过本机OCCT实体有效性检查，但其三角化网格均保留；不自动修复原资料。"
+  ]
+}

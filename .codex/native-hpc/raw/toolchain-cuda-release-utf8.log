@@ -1,0 +1,42 @@
+
+D:\CNC1>setlocal
+
+D:\CNC1>call "D:\VisualStudio\VC\Auxiliary\Build\vcvarsall.bat" x64 
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.15
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+Preset CMake variables:
+
+  BO_ENABLE_CUDA:BOOL="TRUE"
+  BUILD_TESTING:BOOL="TRUE"
+  CMAKE_BUILD_TYPE="Release"
+  CMAKE_CUDA_ARCHITECTURES="86"
+  CMAKE_EXPORT_COMPILE_COMMANDS:BOOL="TRUE"
+
+Preset environment variables:
+
+  VSLANG="1033"
+
+-- Configuring done (3.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/CNC1/.codex/native-hpc/build/cuda-release
+[1/4] Building CUDA object CMakeFiles\bo_stock.dir\cuda\resident_stock.cu.obj
+resident_stock.cu
+
+tmpxft_000118e8_00000000-10_resident_stock.cudafe1.cpp
+
+[2/4] Linking CXX static library bo_stock.lib
+[3/4] Linking CXX executable bo_stock_test.exe
+[4/4] Linking CXX executable bo_replay.exe
+Test project D:/CNC1/.codex/native-hpc/build/cuda-release
+    Start 1: stock_transactions
+1/2 Test #1: stock_transactions ...............   Passed    0.07 sec
+    Start 2: stock_transactions_cuda
+2/2 Test #2: stock_transactions_cuda ..........   Passed    1.11 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   1.19 sec
+EXIT 0

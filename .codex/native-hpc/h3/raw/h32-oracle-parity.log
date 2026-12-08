@@ -1,0 +1,4 @@
+fixed-axis-cases.txt DE037460B03B7E23432CF982634586042E2A878981B400916D7B10EE5B62E5EF byte-equal: historical CPU / shared CPU / shared CUDA
+fixed-axis-case-results.txt A4E95C1FFEF2DBBC7F04E4C67D27A54ABBA79D81F946D535C83D778968B90D15 byte-equal: historical CPU / shared CPU / shared CUDA
+fixed-axis-slot-results.txt 04A9ABCC34BDFF3D9CA05DC55AFB19EB751D4130BAB1B0CF0B84983BCFFF8F63 byte-equal: historical CPU / shared CPU / shared CUDA
+Oracle aggregate JSON differs only by binary hash and successful smoke label: binaryHash smoke

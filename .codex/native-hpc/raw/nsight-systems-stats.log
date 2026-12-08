@@ -1,0 +1,45 @@
+Generating SQLite file D:\CNC1\.codex\native-hpc/raw/nsight-old-cupy.sqlite from D:\CNC1\.codex\native-hpc/raw/nsight-old-cupy.nsys-rep
+Processing [D:\CNC1\.codex\native-hpc/raw/nsight-old-cupy.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2024.5.1\host-windows-x64\reports\cuda_gpu_kern_sum.py]... 
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+100.0,460584981,6,76764163.5,39373179.0,38539622,241840361,81389292.5,cut_voxel_masks
+0.0,11392,1,11392.0,11392.0,11392,11392,0.0,cupy_cub_sum_pass2
+0.0,1984,1,1984.0,1984.0,1984,1984,0.0,cupy_arange__int_int_int32
+0.0,1952,1,1952.0,1952.0,1952,1952,0.0,cupy_cub_sum_pass1
+
+Processing [D:\CNC1\.codex\native-hpc/raw/nsight-old-cupy.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2024.5.1\host-windows-x64\reports\cuda_api_sum.py]... 
+Time (%),Total Time (ns),Num Calls,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+91.4,465823816,19,24517042.9,125436.0,19807,242546287,56608921.5,cudaMemcpyAsync
+5.7,29028666,4,7257166.5,5722308.5,446898,17137151,7520927.3,cuModuleLoadData
+2.1,10692796,4,2673199.0,1786283.0,296425,6823805,2903681.8,cuModuleUnload
+0.2,861454,2,430727.0,430727.0,9467,851987,595751.6,cudaHostAlloc
+0.1,755998,9,83999.8,80571.0,41528,174067,39495.2,cuLaunchKernel
+0.1,706924,6,117820.7,102665.0,98494,163546,27064.3,cudaMemsetAsync
+0.1,509490,7,72784.3,32091.0,28103,321678,109767.6,cudaStreamSynchronize
+0.1,461208,6,76868.0,20187.5,12122,298514,112962.0,cudaMalloc
+0.1,335919,12,27993.3,19301.0,13174,74540,18865.9,cudaEventRecord
+0.0,118182,19,6220.1,1212.0,922,92138,20813.4,cudaStreamIsCapturing_v10000
+0.0,90530,26,3481.9,1222.5,441,29886,6798.5,cudaEventQuery
+0.0,67917,1,67917.0,67917.0,67917,67917,0.0,cudaMemGetInfo
+0.0,53488,12,4457.3,3882.0,1813,11792,2685.9,cudaEventCreateWithFlags
+0.0,43802,1,43802.0,43802.0,43802,43802,0.0,cuCtxSynchronize
+0.0,23945,12,1995.4,1818.5,852,4488,1128.5,cudaEventDestroy
+0.0,2425,1,2425.0,2425.0,2425,2425,0.0,cuModuleGetLoadingMode
+0.0,301,1,301.0,301.0,301,301,0.0,cuDeviceGetLuid
+
+Processing [D:\CNC1\.codex\native-hpc/raw/nsight-old-cupy.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2024.5.1\host-windows-x64\reports\cuda_gpu_mem_time_sum.py]... 
+Time (%),Total Time (ns),Count,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Operation
+47.8,157728,7,22532.6,16896.0,6112,66656,19875.4,[CUDA memcpy Device-to-Host]
+44.9,148033,12,12336.1,9664.0,3008,38432,12384.1,[CUDA memcpy Host-to-Device]
+7.4,24288,6,4048.0,1696.0,1696,9024,3647.8,[CUDA memset]
+
+Processing [D:\CNC1\.codex\native-hpc/raw/nsight-old-cupy.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2024.5.1\host-windows-x64\reports\cuda_gpu_mem_size_sum.py]... 
+Total (MB),Count,Avg (MB),Med (MB),Min (MB),Max (MB),StdDev (MB),Operation
+0.645,7,0.092,0.108,0.000,0.108,0.041,[CUDA memcpy Device-to-Host]
+0.645,6,0.108,0.108,0.108,0.108,0.000,[CUDA memset]
+0.397,12,0.033,0.033,0.009,0.058,0.026,[CUDA memcpy Host-to-Device]
+
+Processing [D:\CNC1\.codex\native-hpc/raw/nsight-old-cupy.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2024.5.1\host-windows-x64\reports\nvtx_sum.py]... 
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Style,Range
+100.0,476481054,6,79413509.0,42085360.5,40647711,245512172,81892553.7,PushPop,:old CuPy T7 batch
+
+EXIT 0

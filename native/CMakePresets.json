@@ -1,0 +1,81 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 24,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "local",
+      "hidden": true,
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/../.codex/native-hpc/build/${presetName}",
+      "environment": {
+        "VSLANG": "1033"
+      },
+      "cacheVariables": {
+        "BUILD_TESTING": true,
+        "CMAKE_EXPORT_COMPILE_COMMANDS": true
+      }
+    },
+    {
+      "name": "cpu-debug",
+      "inherits": "local",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "cpu-release",
+      "inherits": "local",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "python-debug",
+      "inherits": "cpu-debug",
+      "cacheVariables": {
+        "BO_BUILD_PYTHON": true,
+        "pybind11_DIR": "${sourceDir}/../.codex/native-hpc/deps/pybind11/pybind11/share/cmake/pybind11"
+      }
+    },
+    {
+      "name": "python-release",
+      "inherits": "cpu-release",
+      "cacheVariables": {
+        "BO_BUILD_PYTHON": true,
+        "pybind11_DIR": "${sourceDir}/../.codex/native-hpc/deps/pybind11/pybind11/share/cmake/pybind11"
+      }
+    },
+    {
+      "name": "cuda-release",
+      "inherits": "cpu-release",
+      "cacheVariables": {
+        "BO_ENABLE_CUDA": true,
+        "CMAKE_CUDA_ARCHITECTURES": "86"
+      }
+    },
+    {
+      "name": "cuda-python-release",
+      "inherits": ["cuda-release", "python-release"]
+    }
+  ],
+  "buildPresets": [
+    { "name": "cpu-debug", "configurePreset": "cpu-debug" },
+    { "name": "cpu-release", "configurePreset": "cpu-release" },
+    { "name": "python-debug", "configurePreset": "python-debug" },
+    { "name": "python-release", "configurePreset": "python-release" },
+    { "name": "cuda-release", "configurePreset": "cuda-release" },
+    { "name": "cuda-python-release", "configurePreset": "cuda-python-release" }
+  ],
+  "testPresets": [
+    { "name": "cpu-debug", "configurePreset": "cpu-debug", "output": { "outputOnFailure": true } },
+    { "name": "cpu-release", "configurePreset": "cpu-release", "output": { "outputOnFailure": true } },
+    { "name": "python-debug", "configurePreset": "python-debug", "output": { "outputOnFailure": true } },
+    { "name": "python-release", "configurePreset": "python-release", "output": { "outputOnFailure": true } },
+    { "name": "cuda-release", "configurePreset": "cuda-release", "output": { "outputOnFailure": true } },
+    { "name": "cuda-python-release", "configurePreset": "cuda-python-release", "output": { "outputOnFailure": true } }
+  ]
+}

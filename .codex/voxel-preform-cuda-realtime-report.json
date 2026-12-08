@@ -1,0 +1,2887 @@
+{
+  "date": "2026-11-19T15:09:38.772Z",
+  "errors": [],
+  "consoleErrors": [],
+  "software": false,
+  "isolated": true,
+  "output": "voxel-preform-cuda-realtime",
+  "backend": "cuda",
+  "initial": {
+    "issue": null,
+    "dimensions": [
+      161,
+      161,
+      92
+    ],
+    "points": 78526,
+    "webGL": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "shadows": true,
+    "viewport": [
+      1100,
+      760
+    ],
+    "stock": {
+      "shape": "impeller-preform",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 0.5,
+      "voxelChunkSize": 16,
+      "stockFitsPath": false,
+      "removedVoxels": 0,
+      "removedVolumeMm3": 0,
+      "displayedRemovedVoxels": 0,
+      "displayedRemovedVolumeMm3": 0,
+      "displayedProgress": 0,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 0,
+      "cutSamples": 0,
+      "materialVoxels": 6501862,
+      "cutProgress": 0,
+      "targetProgress": 0,
+      "cutWorkMs": 0,
+      "meshWorkMs": 3.800000011920929,
+      "gpuAvailable": true,
+      "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "gpuPending": false,
+      "gpuBatches": 0,
+      "gpuMilliseconds": 0,
+      "pendingSegments": 0
+    },
+    "stockTriangles": 183512
+  },
+  "visualCut": {
+    "changedChunks": 7,
+    "drawnChangedChunks": 7,
+    "opaqueCutChunks": 7,
+    "meshPending": 0,
+    "removedVoxels": 2578,
+    "displayedRemovedVoxels": 2578,
+    "renderedFrame": 657
+  },
+  "pause": {
+    "before": {
+      "running": true,
+      "progress": 0.0007316508576850684,
+      "stats": {
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 2706,
+        "removedVolumeMm3": 338.25,
+        "displayedRemovedVoxels": 2706,
+        "displayedRemovedVolumeMm3": 338.25,
+        "displayedProgress": 0.0007316508576850684,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 74,
+        "cutSamples": 330,
+        "materialVoxels": 6499156,
+        "cutProgress": 0.0007316508576850684,
+        "targetProgress": 0.0007316508576850684,
+        "cutWorkMs": 0,
+        "meshWorkMs": 0,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      }
+    },
+    "after": {
+      "running": false,
+      "progress": 0.0007947324010614455,
+      "stats": {
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 3554,
+        "removedVolumeMm3": 444.25,
+        "displayedRemovedVoxels": 3554,
+        "displayedRemovedVolumeMm3": 444.25,
+        "displayedProgress": 0.0007947324010614455,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 81,
+        "cutSamples": 354,
+        "materialVoxels": 6498308,
+        "cutProgress": 0.0007947324010614455,
+        "targetProgress": 0.0007947324010614455,
+        "cutWorkMs": 0,
+        "meshWorkMs": 0,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 1,
+        "gpuMilliseconds": 78,
+        "pendingSegments": 0
+      }
+    },
+    "settled": {
+      "shape": "impeller-preform",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 0.5,
+      "voxelChunkSize": 16,
+      "stockFitsPath": false,
+      "removedVoxels": 3554,
+      "removedVolumeMm3": 444.25,
+      "displayedRemovedVoxels": 3554,
+      "displayedRemovedVolumeMm3": 444.25,
+      "displayedProgress": 0.0007947324010614455,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 81,
+      "cutSamples": 354,
+      "materialVoxels": 6498308,
+      "cutProgress": 0.0007947324010614455,
+      "targetProgress": 0.0007947324010614455,
+      "cutWorkMs": 0,
+      "meshWorkMs": 0,
+      "gpuAvailable": true,
+      "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "gpuPending": false,
+      "gpuBatches": 1,
+      "gpuMilliseconds": 78,
+      "pendingSegments": 0
+    }
+  },
+  "replay": {
+    "frameIntervalMs": {
+      "samples": 600,
+      "p50": 20.899999999999636,
+      "p95": 124.89999999999782,
+      "max": 277.8999999999978
+    },
+    "frameCpuMs": {
+      "samples": 601,
+      "p50": 0.7000000178813934,
+      "p95": 12.199999988079071,
+      "max": 44.19999998807907
+    },
+    "renderMs": {
+      "samples": 601,
+      "p50": 15.900000005960464,
+      "p95": 89.5,
+      "max": 233.80000001192093
+    },
+    "renderIntervalMs": {
+      "samples": 600,
+      "p50": 21.799999982118607,
+      "p95": 124,
+      "max": 272.10000002384186
+    },
+    "cutMs": {
+      "samples": 601,
+      "p50": 0.20000001788139343,
+      "p95": 7.700000017881393,
+      "max": 39.69999998807907
+    },
+    "meshMs": {
+      "samples": 621,
+      "p50": 0.09999999403953552,
+      "p95": 5.4000000059604645,
+      "max": 38.900000005960464
+    },
+    "longestGap": {
+      "ms": 277.8999999999978,
+      "before": {
+        "time": 31732.4,
+        "js": 2.0999999940395355,
+        "running": true,
+        "progress": 0.0007316508576850684,
+        "tipError": 0
+      },
+      "after": {
+        "time": 32010.3,
+        "js": 2.399999976158142,
+        "running": true,
+        "progress": 0.0007883790521494083,
+        "tipError": 0
+      }
+    },
+    "longTasks": [
+      {
+        "startTime": 514.0999999940395,
+        "duration": 484,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 1009.2999999821186,
+        "duration": 714,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 1724.0999999940395,
+        "duration": 1643,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 3716.0999999940395,
+        "duration": 187,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 4375,
+        "duration": 225,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 4600.9000000059605,
+        "duration": 60,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 4750.5,
+        "duration": 58,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 6878.299999982119,
+        "duration": 234,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 7180.5999999940395,
+        "duration": 422,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 9611.799999982119,
+        "duration": 52,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 13264.5,
+        "duration": 66,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 13366.90000000596,
+        "duration": 54,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 13667.699999988079,
+        "duration": 88,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 13816.59999999404,
+        "duration": 56,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 14478.299999982119,
+        "duration": 56,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 14798.5,
+        "duration": 54,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 14898.5,
+        "duration": 74,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 15990.699999988079,
+        "duration": 185,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 16446.40000000596,
+        "duration": 103,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 16549.79999998212,
+        "duration": 128,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 16681.29999998212,
+        "duration": 57,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 16870.5,
+        "duration": 64,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 16934.69999998808,
+        "duration": 69,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 17004.09999999404,
+        "duration": 63,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 17120,
+        "duration": 89,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 17406.69999998808,
+        "duration": 61,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 17468.5,
+        "duration": 124,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 17593.40000000596,
+        "duration": 112,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 17809.40000000596,
+        "duration": 60,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 17869.79999998212,
+        "duration": 84,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 17956.40000000596,
+        "duration": 60,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 18016.59999999404,
+        "duration": 56,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 18252.29999998212,
+        "duration": 69,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 18321.69999998808,
+        "duration": 111,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 18441.59999999404,
+        "duration": 123,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 18611.69999998808,
+        "duration": 71,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 18683.09999999404,
+        "duration": 76,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 18759.90000000596,
+        "duration": 159,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 19063.79999998212,
+        "duration": 57,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 19169.19999998808,
+        "duration": 132,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 19301.59999999404,
+        "duration": 88,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 19413.19999998808,
+        "duration": 63,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 19476.5,
+        "duration": 110,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 19587.5,
+        "duration": 110,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 19856.29999998212,
+        "duration": 71,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 19927.59999999404,
+        "duration": 131,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 20064.09999999404,
+        "duration": 70,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 20134.29999998212,
+        "duration": 61,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 20196,
+        "duration": 64,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 20439.09999999404,
+        "duration": 57,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 20501.90000000596,
+        "duration": 78,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 20787.19999998808,
+        "duration": 167,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 20954.5,
+        "duration": 146,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 21196.29999998212,
+        "duration": 98,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 21300.29999998212,
+        "duration": 92,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 21392.79999998212,
+        "duration": 82,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 21585.59999999404,
+        "duration": 82,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 21668.19999998808,
+        "duration": 140,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 21808.69999998808,
+        "duration": 153,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 22059.40000000596,
+        "duration": 69,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 22258.79999998212,
+        "duration": 120,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 22543.90000000596,
+        "duration": 76,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 22620.29999998212,
+        "duration": 244,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 22898,
+        "duration": 82,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 22980.69999998808,
+        "duration": 70,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 23052,
+        "duration": 172,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 23446.19999998808,
+        "duration": 58,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 23504.90000000596,
+        "duration": 118,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 23623.59999999404,
+        "duration": 102,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 24213.19999998808,
+        "duration": 52,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 24265.59999999404,
+        "duration": 167,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 24432.69999998808,
+        "duration": 105,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 24794,
+        "duration": 97,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 24891.69999998808,
+        "duration": 128,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 25024.09999999404,
+        "duration": 71,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 25176.5,
+        "duration": 68,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 25245.5,
+        "duration": 196,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 25577.69999998808,
+        "duration": 148,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 25726.5,
+        "duration": 206,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 26059.59999999404,
+        "duration": 172,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 26232.5,
+        "duration": 117,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 26475.5,
+        "duration": 77,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 26594.90000000596,
+        "duration": 73,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 26668.90000000596,
+        "duration": 90,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 26760.29999998212,
+        "duration": 69,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 26981.69999998808,
+        "duration": 55,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 27037.59999999404,
+        "duration": 160,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 27198,
+        "duration": 110,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 27476.09999999404,
+        "duration": 157,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 27633.79999998212,
+        "duration": 209,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 27948.19999998808,
+        "duration": 241,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 28189.59999999404,
+        "duration": 97,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 28406.5,
+        "duration": 81,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 28488,
+        "duration": 88,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 28576.5,
+        "duration": 216,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 28792.69999998808,
+        "duration": 50,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 28843.59999999404,
+        "duration": 88,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 28932.19999998808,
+        "duration": 141,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 29073.90000000596,
+        "duration": 117,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 29309.19999998808,
+        "duration": 89,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 29398.5,
+        "duration": 118,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 29516.59999999404,
+        "duration": 139,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 29656.59999999404,
+        "duration": 59,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 29716.19999998808,
+        "duration": 112,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 29828.79999998212,
+        "duration": 167,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 30227,
+        "duration": 53,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 30281,
+        "duration": 118,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 30399.19999998808,
+        "duration": 98,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 30497.59999999404,
+        "duration": 86,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 30876.59999999404,
+        "duration": 50,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 30927,
+        "duration": 115,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 31043.40000000596,
+        "duration": 118,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 31279.69999998808,
+        "duration": 69,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 31349.5,
+        "duration": 217,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 31566.69999998808,
+        "duration": 75,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 31682.79999998212,
+        "duration": 54,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 31885.5,
+        "duration": 125,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 32147.40000000596,
+        "duration": 133,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 32280.90000000596,
+        "duration": 84,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      },
+      {
+        "startTime": 32371.79999998212,
+        "duration": 82,
+        "name": "self",
+        "attribution": [
+          {
+            "name": "unknown",
+            "containerType": "window",
+            "containerName": "",
+            "containerId": ""
+          }
+        ]
+      }
+    ],
+    "peakPendingSegments": 5,
+    "maxTipErrorMm": 0,
+    "peakDirtyChunks": 6,
+    "changes": [
+      {
+        "ms": 21.200000017881393,
+        "running": true,
+        "elapsed": 16.046800000000005,
+        "rendered": 599,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 12,
+        "removedVolumeMm3": 1.5,
+        "displayedRemovedVoxels": 0,
+        "displayedRemovedVolumeMm3": 0,
+        "displayedProgress": 0.0004457179242279529,
+        "meshPending": 3,
+        "dirtyChunks": 2,
+        "cutSegments": 34,
+        "cutSamples": 201,
+        "materialVoxels": 6501850,
+        "cutProgress": 0.00046592995097720753,
+        "targetProgress": 0.00046592995097720753,
+        "cutWorkMs": 7,
+        "meshWorkMs": 13.900000005960464,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 5.0999999940395355,
+        "running": true,
+        "elapsed": 16.067600000000002,
+        "rendered": 601,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 18,
+        "removedVolumeMm3": 2.25,
+        "displayedRemovedVoxels": 18,
+        "displayedRemovedVolumeMm3": 2.25,
+        "displayedProgress": 0.0004705719640005934,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 35,
+        "cutSamples": 204,
+        "materialVoxels": 6501844,
+        "cutProgress": 0.0004705719640005934,
+        "targetProgress": 0.0004705719640005934,
+        "cutWorkMs": 2.0999999940395355,
+        "meshWorkMs": 2.5999999940395355,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 9.099999994039536,
+        "running": true,
+        "elapsed": 16.303700000000003,
+        "rendered": 602,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 76,
+        "removedVolumeMm3": 9.5,
+        "displayedRemovedVoxels": 76,
+        "displayedRemovedVolumeMm3": 9.5,
+        "displayedProgress": 0.0004966571155682904,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 38,
+        "cutSamples": 215,
+        "materialVoxels": 6501786,
+        "cutProgress": 0.0004966571155682904,
+        "targetProgress": 0.0005250192726274677,
+        "cutWorkMs": 5.699999988079071,
+        "meshWorkMs": 2.699999988079071,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 3
+      },
+      {
+        "ms": 12.700000017881393,
+        "running": true,
+        "elapsed": 16.401000000000003,
+        "rendered": 603,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 254,
+        "removedVolumeMm3": 31.75,
+        "displayedRemovedVoxels": 76,
+        "displayedRemovedVolumeMm3": 9.5,
+        "displayedProgress": 0.0004966571155682904,
+        "meshPending": 5,
+        "dirtyChunks": 4,
+        "cutSegments": 41,
+        "cutSamples": 225,
+        "materialVoxels": 6501608,
+        "cutProgress": 0.0005348615090735435,
+        "targetProgress": 0.0005554239722627517,
+        "cutWorkMs": 7.799999982118607,
+        "meshWorkMs": 4.5,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 2
+      },
+      {
+        "ms": 12.199999988079071,
+        "running": true,
+        "elapsed": 16.401000000000003,
+        "rendered": 604,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 309,
+        "removedVolumeMm3": 38.625,
+        "displayedRemovedVoxels": 309,
+        "displayedRemovedVolumeMm3": 38.625,
+        "displayedProgress": 0.0005475963069086279,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 42,
+        "cutSamples": 228,
+        "materialVoxels": 6501553,
+        "cutProgress": 0.0005475963069086279,
+        "targetProgress": 0.0005554239722627517,
+        "cutWorkMs": 5.0999999940395355,
+        "meshWorkMs": 4.700000017881393,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 1
+      },
+      {
+        "ms": 11.199999988079071,
+        "running": true,
+        "elapsed": 16.442700000000002,
+        "rendered": 605,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 415,
+        "removedVolumeMm3": 51.875,
+        "displayedRemovedVoxels": 309,
+        "displayedRemovedVolumeMm3": 38.625,
+        "displayedProgress": 0.0005475963069086279,
+        "meshPending": 8,
+        "dirtyChunks": 2,
+        "cutSegments": 44,
+        "cutSamples": 234,
+        "materialVoxels": 6501447,
+        "cutProgress": 0.0005686223623917702,
+        "targetProgress": 0.0005686223623917702,
+        "cutWorkMs": 4.5999999940395355,
+        "meshWorkMs": 6.200000017881393,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 13.5,
+        "running": true,
+        "elapsed": 16.5192,
+        "rendered": 607,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 431,
+        "removedVolumeMm3": 53.875,
+        "displayedRemovedVoxels": 415,
+        "displayedRemovedVolumeMm3": 51.875,
+        "displayedProgress": 0.0005686223623917702,
+        "meshPending": 6,
+        "dirtyChunks": 5,
+        "cutSegments": 45,
+        "cutSamples": 237,
+        "materialVoxels": 6501431,
+        "cutProgress": 0.0005730659025787965,
+        "targetProgress": 0.0005830872894130101,
+        "cutWorkMs": 6.0999999940395355,
+        "meshWorkMs": 6,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 1
+      },
+      {
+        "ms": 29.69999998807907,
+        "running": true,
+        "elapsed": 16.5192,
+        "rendered": 608,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 540,
+        "removedVolumeMm3": 67.5,
+        "displayedRemovedVoxels": 431,
+        "displayedRemovedVolumeMm3": 53.875,
+        "displayedProgress": 0.0005730659025787965,
+        "meshPending": 7,
+        "dirtyChunks": 6,
+        "cutSegments": 46,
+        "cutSamples": 241,
+        "materialVoxels": 6501322,
+        "cutProgress": 0.0005830872894130101,
+        "targetProgress": 0.0005830872894130101,
+        "cutWorkMs": 1.800000011920929,
+        "meshWorkMs": 24.099999994039536,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 15.599999994039536,
+        "running": true,
+        "elapsed": 16.6094,
+        "rendered": 611,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 578,
+        "removedVolumeMm3": 72.25,
+        "displayedRemovedVoxels": 540,
+        "displayedRemovedVolumeMm3": 67.5,
+        "displayedProgress": 0.0005830872894130101,
+        "meshPending": 6,
+        "dirtyChunks": 5,
+        "cutSegments": 47,
+        "cutSamples": 244,
+        "materialVoxels": 6501284,
+        "cutProgress": 0.0005858007004138809,
+        "targetProgress": 0.0005976868329927561,
+        "cutWorkMs": 6.300000011920929,
+        "meshWorkMs": 8.599999994039536,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 1
+      },
+      {
+        "ms": 7.700000017881393,
+        "running": true,
+        "elapsed": 16.6094,
+        "rendered": 614,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 710,
+        "removedVolumeMm3": 88.75,
+        "displayedRemovedVoxels": 578,
+        "displayedRemovedVolumeMm3": 72.25,
+        "displayedProgress": 0.0005858007004138809,
+        "meshPending": 7,
+        "dirtyChunks": 5,
+        "cutSegments": 48,
+        "cutSamples": 248,
+        "materialVoxels": 6501152,
+        "cutProgress": 0.0005976868329927561,
+        "targetProgress": 0.0005976868329927561,
+        "cutWorkMs": 1,
+        "meshWorkMs": 4.799999982118607,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 13.599999994039536,
+        "running": true,
+        "elapsed": 16.637100000000004,
+        "rendered": 617,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 767,
+        "removedVolumeMm3": 95.875,
+        "displayedRemovedVoxels": 710,
+        "displayedRemovedVolumeMm3": 88.75,
+        "displayedProgress": 0.0005976868329927561,
+        "meshPending": 7,
+        "dirtyChunks": 5,
+        "cutSegments": 50,
+        "cutSamples": 254,
+        "materialVoxels": 6501095,
+        "cutProgress": 0.0006022121248065059,
+        "targetProgress": 0.0006022121248065059,
+        "cutWorkMs": 5.0999999940395355,
+        "meshWorkMs": 7.5999999940395355,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 27.299999982118607,
+        "running": true,
+        "elapsed": 16.748300000000004,
+        "rendered": 622,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 894,
+        "removedVolumeMm3": 111.75,
+        "displayedRemovedVoxels": 767,
+        "displayedRemovedVolumeMm3": 95.875,
+        "displayedProgress": 0.0006022121248065059,
+        "meshPending": 7,
+        "dirtyChunks": 6,
+        "cutSegments": 51,
+        "cutSamples": 258,
+        "materialVoxels": 6500968,
+        "cutProgress": 0.0006112702960840497,
+        "targetProgress": 0.0006204684858104206,
+        "cutWorkMs": 12.599999994039536,
+        "meshWorkMs": 7,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 1
+      },
+      {
+        "ms": 9.899999976158142,
+        "running": true,
+        "elapsed": 16.748300000000004,
+        "rendered": 624,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 1011,
+        "removedVolumeMm3": 126.375,
+        "displayedRemovedVoxels": 894,
+        "displayedRemovedVolumeMm3": 111.75,
+        "displayedProgress": 0.0006112702960840497,
+        "meshPending": 7,
+        "dirtyChunks": 1,
+        "cutSegments": 52,
+        "cutSamples": 262,
+        "materialVoxels": 6500851,
+        "cutProgress": 0.0006204684858104206,
+        "targetProgress": 0.0006204684858104206,
+        "cutWorkMs": 3.7999999821186066,
+        "meshWorkMs": 3.699999988079071,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 10,
+        "running": true,
+        "elapsed": 16.783100000000005,
+        "rendered": 626,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 1090,
+        "removedVolumeMm3": 136.25,
+        "displayedRemovedVoxels": 1011,
+        "displayedRemovedVolumeMm3": 126.375,
+        "displayedProgress": 0.0006204684858104206,
+        "meshPending": 6,
+        "dirtyChunks": 4,
+        "cutSegments": 54,
+        "cutSamples": 268,
+        "materialVoxels": 6500772,
+        "cutProgress": 0.0006262109854624816,
+        "targetProgress": 0.0006262109854624816,
+        "cutWorkMs": 5.299999982118607,
+        "meshWorkMs": 4.299999982118607,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 10.5,
+        "running": true,
+        "elapsed": 16.824700000000004,
+        "rendered": 629,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 1190,
+        "removedVolumeMm3": 148.75,
+        "displayedRemovedVoxels": 1090,
+        "displayedRemovedVolumeMm3": 136.25,
+        "displayedProgress": 0.0006262109854624816,
+        "meshPending": 6,
+        "dirtyChunks": 3,
+        "cutSegments": 55,
+        "cutSamples": 271,
+        "materialVoxels": 6500672,
+        "cutProgress": 0.000633096101189549,
+        "targetProgress": 0.000633096101189549,
+        "cutWorkMs": 4.4000000059604645,
+        "meshWorkMs": 5.800000011920929,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 18.599999994039536,
+        "running": true,
+        "elapsed": 16.928900000000002,
+        "rendered": 632,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 1453,
+        "removedVolumeMm3": 181.625,
+        "displayedRemovedVoxels": 1190,
+        "displayedRemovedVolumeMm3": 148.75,
+        "displayedProgress": 0.000633096101189549,
+        "meshPending": 6,
+        "dirtyChunks": 1,
+        "cutSegments": 58,
+        "cutSamples": 281,
+        "materialVoxels": 6500409,
+        "cutProgress": 0.0006504001375749299,
+        "targetProgress": 0.0006504001375749299,
+        "cutWorkMs": 6.700000017881393,
+        "meshWorkMs": 7.699999988079071,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 5.5,
+        "running": true,
+        "elapsed": 16.949900000000003,
+        "rendered": 634,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 1507,
+        "removedVolumeMm3": 188.375,
+        "displayedRemovedVoxels": 1453,
+        "displayedRemovedVolumeMm3": 181.625,
+        "displayedProgress": 0.0006504001375749299,
+        "meshPending": 6,
+        "dirtyChunks": 4,
+        "cutSegments": 59,
+        "cutSamples": 284,
+        "materialVoxels": 6500355,
+        "cutProgress": 0.0006539038976689861,
+        "targetProgress": 0.0006539038976689861,
+        "cutWorkMs": 1.2000000178813934,
+        "meshWorkMs": 4,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 4.5,
+        "running": true,
+        "elapsed": 16.970800000000004,
+        "rendered": 637,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 1557,
+        "removedVolumeMm3": 194.625,
+        "displayedRemovedVoxels": 1507,
+        "displayedRemovedVolumeMm3": 188.375,
+        "displayedProgress": 0.0006539038976689861,
+        "meshPending": 6,
+        "dirtyChunks": 4,
+        "cutSegments": 60,
+        "cutSamples": 287,
+        "materialVoxels": 6500305,
+        "cutProgress": 0.0006573909731911659,
+        "targetProgress": 0.0006573909731911659,
+        "cutWorkMs": 1.300000011920929,
+        "meshWorkMs": 3.0999999940395355,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 7.700000017881393,
+        "running": true,
+        "elapsed": 16.991600000000002,
+        "rendered": 639,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 1614,
+        "removedVolumeMm3": 201.75,
+        "displayedRemovedVoxels": 1614,
+        "displayedRemovedVolumeMm3": 201.75,
+        "displayedProgress": 0.000660861364141469,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 61,
+        "cutSamples": 290,
+        "materialVoxels": 6500248,
+        "cutProgress": 0.000660861364141469,
+        "targetProgress": 0.000660861364141469,
+        "cutWorkMs": 0.9000000059604645,
+        "meshWorkMs": 6.4000000059604645,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 6.299999982118607,
+        "running": true,
+        "elapsed": 17.019300000000005,
+        "rendered": 640,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 1692,
+        "removedVolumeMm3": 211.5,
+        "displayedRemovedVoxels": 1614,
+        "displayedRemovedVolumeMm3": 201.75,
+        "displayedProgress": 0.000660861364141469,
+        "meshPending": 6,
+        "dirtyChunks": 5,
+        "cutSegments": 63,
+        "cutSamples": 296,
+        "materialVoxels": 6500170,
+        "cutProgress": 0.0006654995576874009,
+        "targetProgress": 0.0006654995576874009,
+        "cutWorkMs": 1.9000000059604645,
+        "meshWorkMs": 4,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 8.5,
+        "running": true,
+        "elapsed": 17.047100000000004,
+        "rendered": 644,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 1766,
+        "removedVolumeMm3": 220.75,
+        "displayedRemovedVoxels": 1692,
+        "displayedRemovedVolumeMm3": 211.5,
+        "displayedProgress": 0.0006654995576874009,
+        "meshPending": 6,
+        "dirtyChunks": 5,
+        "cutSegments": 64,
+        "cutSamples": 299,
+        "materialVoxels": 6500096,
+        "cutProgress": 0.000670161343071424,
+        "targetProgress": 0.000670161343071424,
+        "cutWorkMs": 1.5999999940395355,
+        "meshWorkMs": 6.5999999940395355,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 10.100000023841858,
+        "running": true,
+        "elapsed": 17.165100000000002,
+        "rendered": 648,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 2061,
+        "removedVolumeMm3": 257.625,
+        "displayedRemovedVoxels": 2061,
+        "displayedRemovedVolumeMm3": 257.625,
+        "displayedProgress": 0.0006876790830945558,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 66,
+        "cutSamples": 306,
+        "materialVoxels": 6499801,
+        "cutProgress": 0.0006876790830945558,
+        "targetProgress": 0.0006900234897193149,
+        "cutWorkMs": 5.699999988079071,
+        "meshWorkMs": 3.800000011920929,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 1
+      },
+      {
+        "ms": 7,
+        "running": true,
+        "elapsed": 17.1929,
+        "rendered": 649,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 2177,
+        "removedVolumeMm3": 272.125,
+        "displayedRemovedVoxels": 2177,
+        "displayedRemovedVolumeMm3": 272.125,
+        "displayedProgress": 0.0006947244709087598,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 67,
+        "cutSamples": 309,
+        "materialVoxels": 6499685,
+        "cutProgress": 0.0006947244709087598,
+        "targetProgress": 0.0006947244709087598,
+        "cutWorkMs": 1,
+        "meshWorkMs": 5.4000000059604645,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 7.9000000059604645,
+        "running": true,
+        "elapsed": 17.227700000000002,
+        "rendered": 650,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 2292,
+        "removedVolumeMm3": 286.5,
+        "displayedRemovedVoxels": 2292,
+        "displayedRemovedVolumeMm3": 286.5,
+        "displayedProgress": 0.0007006710996888863,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 69,
+        "cutSamples": 315,
+        "materialVoxels": 6499570,
+        "cutProgress": 0.0007006710996888863,
+        "targetProgress": 0.0007006710996888863,
+        "cutWorkMs": 5.199999988079071,
+        "meshWorkMs": 2.4000000059604645,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 6,
+        "running": true,
+        "elapsed": 17.2554,
+        "rendered": 651,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 2369,
+        "removedVolumeMm3": 296.125,
+        "displayedRemovedVoxels": 2292,
+        "displayedRemovedVolumeMm3": 286.5,
+        "displayedProgress": 0.0007006710996888863,
+        "meshPending": 5,
+        "dirtyChunks": 2,
+        "cutSegments": 70,
+        "cutSamples": 318,
+        "materialVoxels": 6499493,
+        "cutProgress": 0.0007068411305203669,
+        "targetProgress": 0.0007068411305203669,
+        "cutWorkMs": 0.9000000059604645,
+        "meshWorkMs": 4.800000011920929,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 15.599999994039536,
+        "running": true,
+        "elapsed": 17.324799999999996,
+        "rendered": 653,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 2578,
+        "removedVolumeMm3": 322.25,
+        "displayedRemovedVoxels": 2369,
+        "displayedRemovedVolumeMm3": 296.125,
+        "displayedProgress": 0.0007068411305203669,
+        "meshPending": 5,
+        "dirtyChunks": 4,
+        "cutSegments": 72,
+        "cutSamples": 324,
+        "materialVoxels": 6499284,
+        "cutProgress": 0.0007223406113454948,
+        "targetProgress": 0.0007223406113454948,
+        "cutWorkMs": 9,
+        "meshWorkMs": 6.199999988079071,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 8.400000005960464,
+        "running": true,
+        "elapsed": 17.366299999999995,
+        "rendered": 656,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 2706,
+        "removedVolumeMm3": 338.25,
+        "displayedRemovedVoxels": 2578,
+        "displayedRemovedVolumeMm3": 322.25,
+        "displayedProgress": 0.0007223406113454948,
+        "meshPending": 5,
+        "dirtyChunks": 1,
+        "cutSegments": 74,
+        "cutSamples": 330,
+        "materialVoxels": 6499156,
+        "cutProgress": 0.0007316508576850684,
+        "targetProgress": 0.0007316508576850684,
+        "cutWorkMs": 5.0999999940395355,
+        "meshWorkMs": 3,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 5.899999976158142,
+        "running": true,
+        "elapsed": 17.6163,
+        "rendered": 661,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 3469,
+        "removedVolumeMm3": 433.625,
+        "displayedRemovedVoxels": 2706,
+        "displayedRemovedVolumeMm3": 338.25,
+        "displayedProgress": 0.0007316508576850684,
+        "meshPending": 7,
+        "dirtyChunks": 1,
+        "cutSegments": 79,
+        "cutSamples": 348,
+        "materialVoxels": 6498393,
+        "cutProgress": 0.0007883790521494083,
+        "targetProgress": 0.0007883790521494083,
+        "cutWorkMs": 78,
+        "meshWorkMs": 5.699999988079071,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 1,
+        "gpuMilliseconds": 78,
+        "pendingSegments": 0
+      },
+      {
+        "ms": 13.099999994039536,
+        "running": true,
+        "elapsed": 17.644,
+        "rendered": 663,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 3487,
+        "removedVolumeMm3": 435.875,
+        "displayedRemovedVoxels": 3469,
+        "displayedRemovedVolumeMm3": 433.625,
+        "displayedProgress": 0.0007883790521494083,
+        "meshPending": 4,
+        "dirtyChunks": 3,
+        "cutSegments": 80,
+        "cutSamples": 351,
+        "materialVoxels": 6498375,
+        "cutProgress": 0.0007895574657752309,
+        "targetProgress": 0.0007947324010614455,
+        "cutWorkMs": 6.5999999940395355,
+        "meshWorkMs": 6.199999988079071,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 1,
+        "gpuMilliseconds": 78,
+        "pendingSegments": 1
+      },
+      {
+        "ms": 39.69999998807907,
+        "running": true,
+        "elapsed": 17.644,
+        "rendered": 665,
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 3554,
+        "removedVolumeMm3": 444.25,
+        "displayedRemovedVoxels": 3487,
+        "displayedRemovedVolumeMm3": 435.875,
+        "displayedProgress": 0.0007895574657752309,
+        "meshPending": 6,
+        "dirtyChunks": 4,
+        "cutSegments": 81,
+        "cutSamples": 354,
+        "materialVoxels": 6498308,
+        "cutProgress": 0.0007947324010614455,
+        "targetProgress": 0.0007947324010614455,
+        "cutWorkMs": 7.799999982118607,
+        "meshWorkMs": 7.800000011920929,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 1,
+        "gpuMilliseconds": 78,
+        "pendingSegments": 0
+      }
+    ],
+    "firstMesh": {
+      "ms": 0.10000002384185791,
+      "time": 10141.90000000596,
+      "running": true,
+      "chunks": 1283,
+      "triangles": 183512
+    },
+    "lastMesh": {
+      "ms": 6.199999988079071,
+      "time": 32488.79999998212,
+      "running": true,
+      "chunks": 1282,
+      "triangles": 184506
+    },
+    "sampleRender": {
+      "time": 32522.09999999404,
+      "ms": 32.599999994039536,
+      "frame": 667,
+      "triangles": 406699,
+      "lines": 202,
+      "calls": 1366,
+      "running": true
+    }
+  },
+  "seek": {
+    "rewind": {
+      "syncMs": 29.5,
+      "time": 33432.69999998808,
+      "progress": 0,
+      "immediate": {
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 0,
+        "removedVolumeMm3": 0,
+        "displayedRemovedVoxels": 0,
+        "displayedRemovedVolumeMm3": 0,
+        "displayedProgress": 0,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 0,
+        "cutSamples": 0,
+        "materialVoxels": 6501862,
+        "cutProgress": 0,
+        "targetProgress": 0,
+        "cutWorkMs": 0,
+        "meshWorkMs": 0,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 1,
+        "gpuMilliseconds": 78,
+        "pendingSegments": 0
+      },
+      "wallMs": 124.7000000178814,
+      "settled": {
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 0,
+        "removedVolumeMm3": 0,
+        "displayedRemovedVoxels": 0,
+        "displayedRemovedVolumeMm3": 0,
+        "displayedProgress": 0,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 0,
+        "cutSamples": 0,
+        "materialVoxels": 6501862,
+        "cutProgress": 0,
+        "targetProgress": 0,
+        "cutWorkMs": 0,
+        "meshWorkMs": 0,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 1,
+        "gpuMilliseconds": 78,
+        "pendingSegments": 0
+      }
+    },
+    "forward": {
+      "syncMs": 49.20000001788139,
+      "time": 33641.29999998212,
+      "progress": 0.002,
+      "immediate": {
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 0,
+        "removedVolumeMm3": 0,
+        "displayedRemovedVoxels": 0,
+        "displayedRemovedVolumeMm3": 0,
+        "displayedProgress": 0.00028016555237185607,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 2,
+        "cutSamples": 95,
+        "materialVoxels": 6501862,
+        "cutProgress": 0.00028016555237185607,
+        "targetProgress": 0.002,
+        "cutWorkMs": 5.299999982118607,
+        "meshWorkMs": 0,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 1,
+        "gpuMilliseconds": 78,
+        "pendingSegments": 136
+      },
+      "wallMs": 1320.7000000178814,
+      "settled": {
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 0.5,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 24433,
+        "removedVolumeMm3": 3054.125,
+        "displayedRemovedVoxels": 24433,
+        "displayedRemovedVolumeMm3": 3054.125,
+        "displayedProgress": 0.002,
+        "meshPending": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 138,
+        "cutSamples": 636,
+        "materialVoxels": 6477429,
+        "cutProgress": 0.002,
+        "targetProgress": 0.002,
+        "cutWorkMs": 0,
+        "meshWorkMs": 0,
+        "gpuAvailable": true,
+        "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "gpuPending": false,
+        "gpuBatches": 7,
+        "gpuMilliseconds": 1006.4999999403954,
+        "pendingSegments": 0
+      }
+    }
+  }
+}

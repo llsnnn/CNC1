@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-21",
+  "executor": "Codex",
+  "kernel": "OCCT via cadquery-ocp 7.9.3.1.1",
+  "source": "demo/impeller_alternate_1.238",
+  "sourceSha256": "8f8b4abef275a83f720c942e75d20e768ba50570e4c57532677bf9bbaddd9d1b",
+  "blankSolid": "id25329",
+  "blankVolumeMm3": 812647.7033674626,
+  "tool": {
+    "shape": "analytic-cylinder",
+    "radiusMm": 5.0,
+    "lengthMm": 35.0
+  },
+  "poses": 97,
+  "counts": [
+    {
+      "segments": 1,
+      "elapsedMs": 9.461699999519624,
+      "meanCutMs": 9.204100002534688,
+      "p95CutMs": 9.204100002534688,
+      "lastCutMs": 9.204100002534688,
+      "volumeMm3": 812647.7033674626,
+      "valid": true
+    },
+    {
+      "segments": 4,
+      "elapsedMs": 33.159999999043066,
+      "meanCutMs": 8.170625000275322,
+      "p95CutMs": 8.23810000292724,
+      "lastCutMs": 7.931799998914357,
+      "volumeMm3": 812647.7033674626,
+      "valid": true
+    },
+    {
+      "segments": 16,
+      "elapsedMs": 1839.2347999979393,
+      "meanCutMs": 114.78656249846608,
+      "p95CutMs": 253.3021999988705,
+      "lastCutMs": 274.56099999835715,
+      "volumeMm3": 812666.2839238655,
+      "valid": true
+    },
+    {
+      "segments": 32,
+      "elapsedMs": 9129.475000001548,
+      "meanCutMs": 285.01550937448883,
+      "p95CutMs": 588.8983000040753,
+      "lastCutMs": 725.7734999948298,
+      "volumeMm3": 812440.908275981,
+      "valid": true
+    },
+    {
+      "segments": 64,
+      "elapsedMs": 35271.445800004585,
+      "meanCutMs": 550.6013500001927,
+      "p95CutMs": 965.9161000017775,
+      "lastCutMs": 519.9177999966196,
+      "volumeMm3": 811635.5672711299,
+      "valid": true
+    },
+    {
+      "segments": 96,
+      "elapsedMs": 53755.35470000614,
+      "meanCutMs": 559.2438541666525,
+      "p95CutMs": 933.0886000025203,
+      "lastCutMs": 623.9071000018157,
+      "volumeMm3": 810690.616913517,
+      "valid": true
+    }
+  ],
+  "limitations": [
+    "逐刀位静态圆柱 Cut，不是连续五轴扫掠体",
+    "不含 Three.js 网格重建、浏览器传输和 CUDA 掩码",
+    "结果只用于估算 OCCT CPU 布尔代价，不改变仿真材料"
+  ]
+}

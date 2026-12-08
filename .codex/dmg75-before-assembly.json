@@ -1,0 +1,140 @@
+{
+  "info": {
+    "id": "dmg75-sinumerik-5x",
+    "name": "DMG MORI DMU 75 monoBLOCK（五轴）",
+    "system": "five-axis",
+    "loading": false,
+    "capabilities": {
+      "realCAD": true,
+      "axes": true,
+      "rotaryAxes": [
+        "A",
+        "C"
+      ],
+      "spindle": true,
+      "sourceRotor": false,
+      "manufacturerTravelVerified": false,
+      "calibration": "geometry-reference",
+      "collision": "display-aabb-proxies",
+      "requiresCalibration": true
+    },
+    "meshes": 129,
+    "triangles": 237700,
+    "cachedInstances": 2,
+    "point": [
+      0,
+      0,
+      50
+    ],
+    "relativeTip": [
+      0,
+      0,
+      50
+    ],
+    "sourceSha256": "348000abc88074f031f18c7f7b76e5409c560b5dcec3fd756805893746fdfe50",
+    "sourceEntities": 129,
+    "coordinateMatrix": [
+      2.1,
+      0,
+      0,
+      0,
+      0,
+      2.1,
+      0,
+      0,
+      0,
+      0,
+      2.1,
+      0,
+      -5138.490000000001,
+      -1601.0421529476416,
+      1090.0533,
+      1
+    ],
+    "tablePosition": [
+      0,
+      0,
+      0
+    ],
+    "spindlePosition": [
+      -64.47844156234987,
+      530,
+      -465.36758329156373
+    ],
+    "spindleInterfaceScene": [
+      -64.47844156234987,
+      530,
+      -465.36758329156373
+    ],
+    "tableOriginScene": [
+      0,
+      28,
+      0
+    ],
+    "mountGap": 0,
+    "sourceRotor": false,
+    "manufacturerTravelVerified": false,
+    "toolMagazineSlots": 21,
+    "rotary": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "limitations": [
+      "21 个重复实体只证明 CAD 显示分度槽位，不证明 DMG MORI 厂家刀库容量。",
+      "STEP 未提供可核实的换刀臂、交换站位或 RTCP/TCP 参数。",
+      "A/C 轴方向和行程用于显示联动，待厂家机床数据确认。"
+    ],
+    "collisionProxies": "measured head/table bounds"
+  },
+  "tags": [
+    "table",
+    "spindle",
+    "rotor",
+    "toolMagazine",
+    "doors"
+  ],
+  "size": [
+    [
+      -8130.990000000002,
+      -2749.7421529476414,
+      -1471.9467000000004
+    ],
+    [
+      -2964.9900000000007,
+      3134.4729901965484,
+      5820.322881444465
+    ]
+  ],
+  "spindle": [
+    [
+      -4067.4900000000007,
+      113.82200000000006,
+      887.4033
+    ],
+    [
+      -3815.4900000000007,
+      130.83200000000016,
+      1170.9033
+    ]
+  ],
+  "table": [
+    [
+      -3988.7400000000007,
+      347.75784705235856,
+      -1445.6967
+    ],
+    [
+      -3894.2400000000007,
+      431.75784705235856,
+      1956.3033
+    ]
+  ],
+  "doors": 0,
+  "frame": [
+    1294.3330452959808,
+    4232.5942644182705,
+    11948.93529828792
+  ],
+  "panel": "CNC STUDIO\nSINUMERIK 840D sl 示教操作台\n机械 mm\nX 0.000 · Y 0.000 · Z 50.000\n主轴停止\nBO\n数控操作面板\nSINUMERIK 840D sl\n机床电源 OFF\n伺服 OFF\n声音 ON\n65%\nSERVO OFF\nMODE MEM\n刀尖近景\nPOS\nPROG\nOFFSET\nSYSTEM\nMESSAGE\nALARM\nMACRO\nSINUMERIK 840D sl\n机床电源 OFF\n绝对\n相对\n机械\n轴\n坐标值 mm\n零点偏移\nX\n0.000\n0.000\nY\n0.000\n0.000\nZ\n50.000\n0.000\nG54\nF 100%\nS 800\nT01\nSRCH\n设工件零点\n相对清零\nF1\nPOS\nF2\nPROG\nF3\nOFFSET\nF4\nSYSTEM\nF5\nMESSAGE\nF6\nALARM\nF7\nMACRO\n数据输入面板\nEDIT · MDI · 程序搜索\n7\n8\n9\n4\n5\n6\n1\n2\n3\n+\n-\n0\n.\nX\nY\nZ\nG\nM\nF\nS\nT\nN\nH\nD\nI\nJ\nK\nR\nP\nQ\nL\nU\nW\n#\n[\n]\n=\n/\n*\nEOB\nINSERT\nALTER\nDELETE\nCAN\nINPUT\n运行方式\n编辑\n自动\nMDI\n点动\n手轮\n回零\n手动轴移动\nJOG\n×1\n×10\n×100\n×1000\nX 未回零\nY 未回零\nZ 未回零\nX\n轴\nY\n轴\nZ\n轴\n运行与辅助功能\n循环启动\n进给保持\n复位\n急停\n选择停止\n单段\n空运行\n机床锁定\n跳段\n主轴停止\n正反转\n冷却液关\n工作灯关\n舱门开关\n参考点返回\n倍率调整\n进给倍率\n100%\n快速倍率\n100%\n主轴倍率\n800 rpm\n\n面板按0i示教操作定义驱动三维仿真，状态、倍率和轴位置同步显示。"
+}

@@ -1,0 +1,11 @@
+test_cache_matches_without_rewriting_geometry (__main__.ConverterTests)
+相同源、转换器和参数命中缓存，不改正式资源时间或字节。 ... ok
+test_corrupt_input_preserves_existing_output (__main__.ConverterTests)
+损坏 STEP 转换失败时，先前有效资源和报告保留原样。 ... ok
+test_supplied_resource_and_source_match_report (__main__.ConverterTests)
+正式资源的源哈希、独立节点和每面三角化结果保持一致。 ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.023s
+
+OK

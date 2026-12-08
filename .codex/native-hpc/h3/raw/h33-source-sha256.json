@@ -1,0 +1,140 @@
+{
+  "workspace": "D:\\CNC1",
+  "date": "2026-12-07",
+  "executor": "Codex",
+  "scope": "H3 implementation and reproducible fixtures",
+  "files": [
+    {
+      "path": ".codex/native-hpc/h0-ui.py",
+      "sha256": "b0b3000c0d1992066e6a9d974d5645204785b41f6763fcd42145856ff095daef"
+    },
+    {
+      "path": ".codex/native-hpc/h3/build/cuda-python-release/bo_fixed_axis_cuda_test.exe",
+      "sha256": "ec9b86a95aab3352c443cdcbbdb8dc71e195b5b42a667575e16d20225a1a30ba"
+    },
+    {
+      "path": ".codex/native-hpc/h3/build/cuda-python-release/bo_native_hpc.cp310-win_amd64.pyd",
+      "sha256": "86789b768babbae6b44c22b0eb2707ab3c2cba288feb4ed45903b9a00acc2977"
+    },
+    {
+      "path": ".codex/native-hpc/h3/check-block-scheduler.py",
+      "sha256": "b7c6ba275f81277acef57b9316d4aec040469540e2bac88868d1f1e98de4fbdf"
+    },
+    {
+      "path": ".codex/native-hpc/h3/check-dmu75-arc.py",
+      "sha256": "8bd4c769830ed27f21874b318bd2d4201d000807d46578e8148f660c433964e3"
+    },
+    {
+      "path": ".codex/native-hpc/h3/check-dmu75-stock.py",
+      "sha256": "af3f762ba1861a89147c13e54156977fb69260a3ab97e6c0c9a4ec644d04ef99"
+    },
+    {
+      "path": ".codex/native-hpc/h3/check-fixed-stock.py",
+      "sha256": "f102f01933be0410e124b84d0537ade13af24c31bfa4e42941f5c2446e45ff44"
+    },
+    {
+      "path": ".codex/native-hpc/h3/dmu75-motion-fixture.mjs",
+      "sha256": "f256c2e832e015c1d9df7b7095e8fd7c157820bfe1c102a8acd8f72d1d4cd917"
+    },
+    {
+      "path": ".codex/native-hpc/h3/inspect-native-trace.py",
+      "sha256": "70420d04b3fb2fafa1f5fb8e3769954295cc16042c4d21bb4d66b1ceff15342f"
+    },
+    {
+      "path": ".codex/native-hpc/h3/work/h31-cub-sort.cu",
+      "sha256": "31556e628022fa22d6262ad2822276d8d0f87f929c3655f1803a52223bc24b75"
+    },
+    {
+      "path": "dmg75-kinematics.js",
+      "sha256": "06491dd0086501327ec585391ecffc5e0b716901f4cb11af1f9104f274ce3491"
+    },
+    {
+      "path": "kinematics.js",
+      "sha256": "007c56e7a46cd439947a405c7d44de3ad3794a534a384357ed8c78eaea40e3a6"
+    },
+    {
+      "path": "native_voxel_service.py",
+      "sha256": "fe877272201fb33b4cca2864611efe649124cdcfc05704cd13f14e3cdec0f301"
+    },
+    {
+      "path": "native-voxel.js",
+      "sha256": "a3cd3386355eb12ece1a1058e804a3f8a73b978f19f51461d877f8c8ea746be2"
+    },
+    {
+      "path": "native/bindings/pybind.cpp",
+      "sha256": "eb54398744eab9f14ddcad24dec2214352eb573950d6847fe6691ec2a2ceaed6"
+    },
+    {
+      "path": "native/cli/replay.cpp",
+      "sha256": "379d1d2fe97bd60c0bd4cf83d9348d171daf620313a88e30653f90ea8d3fac4d"
+    },
+    {
+      "path": "native/CMakeLists.txt",
+      "sha256": "e601333ad7494a123f80f54ad45bb3a0855ca8624904051131e29f4869a4e51f"
+    },
+    {
+      "path": "native/cuda/fixed_axis_queries.cu",
+      "sha256": "61952d9b2ed6413f7733f73ca50b62d2ac9b562c88fc61c0331bb0e7f3e4b7af"
+    },
+    {
+      "path": "native/cuda/resident_stock.cu",
+      "sha256": "5e40257ec643fdd3460f9a8e14d0e8d62089915949f8134e974187daf35ad524"
+    },
+    {
+      "path": "native/include/bo/dmu75_sweep.hpp",
+      "sha256": "ef2dd10a94639802878234f68aefb85aa7c0b4d6179e7d66a61c87fc4b31f3d4"
+    },
+    {
+      "path": "native/include/bo/fixed_axis_sweep.hpp",
+      "sha256": "5b0bb9d239284e63693c17309f0c63b81b1ca9b5add8831edf0dab1f0c470d61"
+    },
+    {
+      "path": "native/include/bo/stock_timing.hpp",
+      "sha256": "7c923b0f0e3f87f83d1b4544420b3bf8e094eb7c70b7284206aa261b7df1db05"
+    },
+    {
+      "path": "native/include/bo/stock.hpp",
+      "sha256": "6ea7a6dca4457fbca9498c4259793a8cdaf2d15bbcedb35afb785937f01441d7"
+    },
+    {
+      "path": "native/src/cuda_stock.hpp",
+      "sha256": "22414721a11947316ce3949d91bfc42f92d4714910aec0ae6acb778d3f7bb240"
+    },
+    {
+      "path": "native/src/dmu75_math.hpp",
+      "sha256": "b776a71974f3eb21855330c8a6a2298db365145eb114a079357efb4e29acd869"
+    },
+    {
+      "path": "native/src/dmu75_sweep.cpp",
+      "sha256": "058078066db3ce0bf44dabcc36c82abafce08012a0bbc01c1fb9e9297293ca78"
+    },
+    {
+      "path": "native/src/fixed_axis_math.hpp",
+      "sha256": "814a77108900c6ffa2fe13708d0bd6f4e9ec2191799617c98ccf89ba647f4a1b"
+    },
+    {
+      "path": "native/src/fixed_axis_sweep.cpp",
+      "sha256": "735880319339296efa7611524fac866958ee1e79f5d43847ba3ae6dc66adc17b"
+    },
+    {
+      "path": "native/src/host_timing.hpp",
+      "sha256": "df0bd33aa0ee52f0c2931bf73e3ca078ad9fad4ff7f5869ca2a435ae42a27979"
+    },
+    {
+      "path": "native/src/stock.cpp",
+      "sha256": "9b8c905a68668450c9322d01d68a560bede1602d7829eb2afa148860c97f8adf"
+    },
+    {
+      "path": "native/tests/fixed_axis_sweep_test.cpp",
+      "sha256": "36b39a3e7752e736a92db279ed520b5b6b6fc469cd3bd2a248ba3a2354ce7d74"
+    },
+    {
+      "path": "native/tests/stock_test.cpp",
+      "sha256": "f679a5fa54bf85bdc6f83a53d3f482e5acadde9529f0590b13283d600bdac7d3"
+    },
+    {
+      "path": "scene.js",
+      "sha256": "226acac54aa714bc5f2a2fa6901b70c695c4431bc53eb9c9ac1045e60817480f"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "native\\include\\bo\\fixed_axis_sweep.hpp": "9abe017d15370cbdc8622a31e705ce17ab5c7e48948f25cc042e517d5b7ee07d",
+  "native\\src\\fixed_axis_sweep.cpp": "f99295f26abeed331735ef76522c6c8758ecc53954a5ddf35eb88a5472b155d3",
+  "native\\tests\\fixed_axis_sweep_test.cpp": "e71cee5b9979031d16d38bd096d8d8d74d89b13e318e1ece8481d43ac4266310",
+  ".codex\\native-hpc\\h3\\fixed-axis-contract.md": "53e40e1e973eefd420254a06a2d5207a8c7076958471a0f0aa2c7003598d7a72",
+  ".codex\\native-hpc\\h3\\fixed-axis-oracle.py": "e62acca88c4890deb1634a795fdbbbf002efa157300ebafcea0dbdc8b01f4d30",
+  ".codex\\native-hpc\\h3\\fixed-axis-report.md": "4b94653062e8a570c34fce75da13d04911a85cb5ec8e9147565c8ea5981cbe8a"
+}

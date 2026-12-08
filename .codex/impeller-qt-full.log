@@ -1,0 +1,1 @@
+{"name": "DMU75_IMPELLER_FULL_SIM.MPF", "profile": "sinumerik-840dsl", "model": "dmg75-sinumerik-5x", "issue": null, "points": 287765, "shape": "cylinder", "sweep": true, "dimensions": [160, 160, 92], "guideIssue": null, "material": "Ti6Al4V \u00b7 \u00d8 160 \u00d7 92 \u00b7 \u5200\u8def\u4e0e\u8054\u52a8\u4eff\u771f\uff08\u4e0d\u53bb\u6599\uff09", "webGL": true, "passed": true}

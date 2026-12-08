@@ -1,0 +1,174 @@
+TAP version 13
+# Subtest: 叶轮源文件保持不变，检验工步与切削工步分离
+ok 1 - 叶轮源文件保持不变，检验工步与切削工步分离
+  ---
+  duration_ms: 66.8667
+  type: 'test'
+  ...
+# Subtest: 以 AP238 原毛坯初始化体积，顶部保留凸台与通孔，外圈空气不会被显示为余料
+ok 2 - 以 AP238 原毛坯初始化体积，顶部保留凸台与通孔，外圈空气不会被显示为余料
+  ---
+  duration_ms: 509.754
+  type: 'test'
+  ...
+# Subtest: 三轴高度场不会冒用平底刀包络处理圆角刀和锥球刀
+ok 3 - 三轴高度场不会冒用平底刀包络处理圆角刀和锥球刀
+  ---
+  duration_ms: 4.4665
+  type: 'test'
+  ...
+# Subtest: 五轴控制器随刀路记录完整刀具几何，换刀和修改刀表不会串用参数
+ok 4 - 五轴控制器随刀路记录完整刀具几何，换刀和修改刀表不会串用参数
+  ---
+  duration_ms: 6.5502
+  type: 'test'
+  ...
+# Subtest: FULL MPF 保留所有源端点、工步、方向并在显示限位内展开
+ok 5 - FULL MPF 保留所有源端点、工步、方向并在显示限位内展开
+  ---
+  duration_ms: 5463.9971
+  type: 'test'
+  ...
+# Subtest: ROUGH MPF 保留所有源端点、工步、方向并在显示限位内展开
+ok 6 - ROUGH MPF 保留所有源端点、工步、方向并在显示限位内展开
+  ---
+  duration_ms: 1393.7503
+  type: 'test'
+  ...
+# Subtest: SEMI MPF 保留所有源端点、工步、方向并在显示限位内展开
+ok 7 - SEMI MPF 保留所有源端点、工步、方向并在显示限位内展开
+  ---
+  duration_ms: 1039.5852
+  type: 'test'
+  ...
+# Subtest: FINISH MPF 保留所有源端点、工步、方向并在显示限位内展开
+ok 8 - FINISH MPF 保留所有源端点、工步、方向并在显示限位内展开
+  ---
+  duration_ms: 2444.5414
+  type: 'test'
+  ...
+# Subtest: 全量与三个阶段 MPF 均可由当前840D解释器编译并以M30结束
+ok 9 - 全量与三个阶段 MPF 均可由当前840D解释器编译并以M30结束
+  ---
+  duration_ms: 5334.1642
+  type: 'test'
+  ...
+# Subtest: 稀疏 box 毛坯按平底刀扫掠去料并统计体积
+ok 10 - 稀疏 box 毛坯按平底刀扫掠去料并统计体积
+  ---
+  duration_ms: 13.1898
+  type: 'test'
+  ...
+# Subtest: cylinder 毛坯保留圆周外材料为空
+ok 11 - cylinder 毛坯保留圆周外材料为空
+  ---
+  duration_ms: 4.318
+  type: 'test'
+  ...
+# Subtest: 分块初始化在非整数分辨率下与逐格毛坯定义一致
+ok 12 - 分块初始化在非整数分辨率下与逐格毛坯定义一致
+  ---
+  duration_ms: 7.0946
+  type: 'test'
+  ...
+# Subtest: 球刀、圆角刀和锥球刀均使用真实刀具截面
+ok 13 - 球刀、圆角刀和锥球刀均使用真实刀具截面
+  ---
+  duration_ms: 141.4905
+  type: 'test'
+  ...
+# Subtest: 球头刀只在刃长内切侧壁，显示刀杆不扩大去料体积
+ok 14 - 球头刀只在刃长内切侧壁，显示刀杆不扩大去料体积
+  ---
+  duration_ms: 5.2774
+  type: 'test'
+  ...
+# Subtest: 锥球刀以相切球冠和锥面共用一个毫米轮廓，保留零锥度
+ok 15 - 锥球刀以相切球冠和锥面共用一个毫米轮廓，保留零锥度
+  ---
+  duration_ms: 1.679
+  type: 'test'
+  ...
+# Subtest: 五轴显示按有效刃长绘制刀刃，长度补偿只移动刀柄挂点
+ok 16 - 五轴显示按有效刃长绘制刀刃，长度补偿只移动刀柄挂点
+  ---
+  duration_ms: 228.8455
+  type: 'test'
+  ...
+# Subtest: A/C 姿态插值能扫掠，局部更新只触及邻近块
+ok 17 - A/C 姿态插值能扫掠，局部更新只触及邻近块
+  ---
+  duration_ms: 251.1191
+  type: 'test'
+  ...
+# Subtest: 同一段重放结果一致，reset 可恢复
+ok 18 - 同一段重放结果一致，reset 可恢复
+  ---
+  duration_ms: 106.2115
+  type: 'test'
+  ...
+# Subtest: 逐块取出脏网格不复制整个待处理集合，空块仍可提交删除
+ok 19 - 逐块取出脏网格不复制整个待处理集合，空块仍可提交删除
+  ---
+  duration_ms: 2.5598
+  type: 'test'
+  ...
+# Subtest: 单体素删除与模板复位保持材料计数一致
+ok 20 - 单体素删除与模板复位保持材料计数一致
+  ---
+  duration_ms: 6.3107
+  type: 'test'
+  ...
+# Subtest: 完全位于毛坯外的扫掠提前返回且不产生脏块，触及边界仍可去料
+not ok 21 - 完全位于毛坯外的扫掠提前返回且不产生脏块，触及边界仍可去料
+  ---
+  duration_ms: 18.5916
+  type: 'test'
+  location: 'D:\\CNC1\\tests\\sparse-voxel.test.mjs:167:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///D:/CNC1/tests/sparse-voxel.test.mjs:176:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 体素表面网格合并平面、保留外法线并跳过被实心包围的完整块
+ok 22 - 体素表面网格合并平面、保留外法线并跳过被实心包围的完整块
+  ---
+  duration_ms: 50.7267
+  type: 'test'
+  ...
+# Subtest: 非整块 box 的分块网格只显示外边界，不重复内部块面
+ok 23 - 非整块 box 的分块网格只显示外边界，不重复内部块面
+  ---
+  duration_ms: 1.2369
+  type: 'test'
+  ...
+# Subtest: 侧向扫掠后，仅更新脏块的网格仍包围正确的剩余材料体积
+ok 24 - 侧向扫掠后，仅更新脏块的网格仍包围正确的剩余材料体积
+  ---
+  duration_ms: 37.7518
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 23
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 18853.7064

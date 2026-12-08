@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-23",
+  "executor": "Codex",
+  "task": "继续通用数控仿真系统实现，闭环机床适配器接线并验证刀具/毛坯碰撞运行时行为",
+  "location": {
+    "machineRegistry": "machine-models.js",
+    "applicationExecution": "app.js",
+    "collisionGeometry": "scene.js, tool-collision.js",
+    "tests": "tests/machine-definition.test.mjs, tests/tool-collision.test.mjs, tests/tool-collision-browser.cjs"
+  },
+  "existingBehavior": {
+    "kinematicsRegistry": "machine-models.js 注册 DMU 75 适配器，但 app.js 普通编译、长程序、断点恢复和点动仍直接引用 DMU 75 常量",
+    "collision": "scene.js 已提供静态体素接触和采样扫掠查询，尚未接入程序执行报警；完整机床碰撞仍为显示 AABB 代理",
+    "material": "五轴材料真值是稀疏体素，运行执行存在材料与显示进度同步机制"
+  },
+  "risks": [
+    "碰撞扫掠依赖当前刀具非切削轮廓和稀疏体素分辨率，仍不是连续精确碰撞",
+    "运行时报警必须冻结碰撞段且不允许直接续跑，同时保留 RESET、材料提交和断点保存语义",
+    "碰撞检测不能逐显示帧重复执行，需按刀路段缓存无接触结果"
+  ],
+  "verification": [
+    "运动学配置注册解析与旋转轴一致性单元测试",
+    "静态接触、扫掠和位姿恢复单元/浏览器测试",
+    "程序运行触发报警、暂停、阻止续跑及 RESET 清除浏览器回归",
+    "SINUMERIK 普通/长程序/断点恢复和串行全量 Node 回归"
+  ],
+  "tooling": "sequential-thinking、shrimp-task-manager、code-index、Exa MCP 本会话未挂载，使用本地 rg/PowerShell、已有测试和子任务只读审计替代"
+}

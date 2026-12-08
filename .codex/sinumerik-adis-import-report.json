@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-25T05:54:06.274Z",
+  "executor": "Codex",
+  "url": "http://127.0.0.1:8914/",
+  "source": "D:\\CNC1\\demo\\DMU75_MIXED_SURFACE_SIM.MPF",
+  "errors": [],
+  "passed": true,
+  "result": {
+    "name": "DMU75_MIXED_SURFACE_SIM.MPF",
+    "system": "five-axis",
+    "issue": null,
+    "points": 36079,
+    "g641Points": 36076,
+    "playDisabled": false,
+    "runState": "准备就绪"
+  }
+}

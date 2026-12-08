@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-17T05:40:25.496Z",
+  "executor": "Codex",
+  "url": "http://127.0.0.1:8767/",
+  "results": [
+    {
+      "name": "损坏配置文件失败后保留原模型",
+      "pass": true
+    },
+    {
+      "name": "GLB 读取失败后释放候选并保留原模型",
+      "pass": true
+    },
+    {
+      "name": "切换成功但本地存储失败时保留切换结果并明确提示",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

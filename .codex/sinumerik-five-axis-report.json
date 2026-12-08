@@ -1,0 +1,320 @@
+{
+  "date": "2026-11-23T11:45:49.887Z",
+  "executor": "Codex",
+  "url": "http://127.0.0.1:8914/",
+  "results": [
+    {
+      "name": "五轴入口加载 SINUMERIK profile 与 DMG75 CAD 资源",
+      "pass": true
+    },
+    {
+      "name": "总装实体跟随 Y/X/Z 滑座和 A/C 转心，刀柄实际上端与主轴底面重合",
+      "pass": true
+    },
+    {
+      "name": "840D sl 操作区、五轴实际值与总装舱门开合",
+      "pass": true
+    },
+    {
+      "name": "六刀 NC 执行完成六次换刀且状态回到 T1",
+      "pass": true
+    },
+    {
+      "name": "A/C 轨迹把 CAD 台面、毛坯和刀路同步到同一姿态",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "measurements": {
+    "assembly": {
+      "triangles": 428463,
+      "sourceEntities": 129,
+      "motion": {
+        "groups": [
+          {
+            "id": "ySlide",
+            "parent": null,
+            "axes": [
+              "Y"
+            ],
+            "sceneName": "Y-slide",
+            "mountDatum": "origin"
+          },
+          {
+            "id": "xSlide",
+            "parent": "ySlide",
+            "axes": [
+              "X"
+            ],
+            "sceneName": "X-slide",
+            "mountDatum": "origin"
+          },
+          {
+            "id": "zSlide",
+            "parent": "xSlide",
+            "axes": [
+              "Z"
+            ],
+            "sceneName": "Z-ram",
+            "mountDatum": "origin"
+          },
+          {
+            "id": "spindle",
+            "parent": "zSlide",
+            "axes": [],
+            "sceneName": "3595117-001-ASM",
+            "mountDatum": "spindleInterface"
+          },
+          {
+            "id": "rotor",
+            "parent": "spindle",
+            "axes": [],
+            "sceneName": "spindle-nose",
+            "mountDatum": "spindleInterface"
+          },
+          {
+            "id": "aBody",
+            "parent": null,
+            "axes": [
+              "A"
+            ],
+            "sceneName": "2955895-DUMMY",
+            "mountDatum": "aPivot"
+          },
+          {
+            "id": "cPlate",
+            "parent": "aBody",
+            "axes": [
+              "C"
+            ],
+            "sceneName": "2927927",
+            "mountDatum": "cPivot"
+          },
+          {
+            "id": "table",
+            "parent": "cPlate",
+            "axes": [],
+            "sceneName": "work-fixture",
+            "mountDatum": "origin"
+          }
+        ],
+        "toolCarrier": "spindle",
+        "workCarrier": "table"
+      },
+      "samples": [
+        {
+          "axis": "X",
+          "errors": {
+            "11": 0,
+            "126": 0,
+            "127": 0,
+            "131": 0,
+            "141": 0,
+            "157": 0,
+            "166": 0,
+            "178": 0
+          },
+          "noseGapMm": 0.0000060952380952380945,
+          "tipInside": true,
+          "spindleInside": true
+        },
+        {
+          "axis": "Y",
+          "errors": {
+            "11": 0,
+            "126": 0,
+            "127": 0,
+            "131": 0,
+            "141": 0,
+            "157": 0,
+            "166": 0,
+            "178": 0
+          },
+          "noseGapMm": 0.0000060952380952380945,
+          "tipInside": true,
+          "spindleInside": true
+        },
+        {
+          "axis": "Z",
+          "errors": {
+            "11": 0,
+            "126": 0,
+            "127": 0,
+            "131": 0,
+            "141": 0,
+            "157": 0,
+            "166": 0,
+            "178": 0
+          },
+          "noseGapMm": 0.0000060952380952380945,
+          "tipInside": true,
+          "spindleInside": true
+        },
+        {
+          "axis": "XYZ",
+          "errors": {
+            "11": 0,
+            "126": 0,
+            "127": 0,
+            "131": 0,
+            "141": 0,
+            "157": 0,
+            "166": 0,
+            "178": 0
+          },
+          "noseGapMm": 0.0000060952380952380945,
+          "tipInside": true,
+          "spindleInside": true
+        }
+      ],
+      "rotarySamples": [
+        {
+          "A": 0,
+          "C": 47,
+          "errors": {
+            "plate": 0,
+            "cradle": 0,
+            "spindle": 0,
+            "enclosure": 0,
+            "fixture": 0,
+            "path": 0
+          }
+        },
+        {
+          "A": 28,
+          "C": 0,
+          "errors": {
+            "plate": 0,
+            "cradle": 0,
+            "spindle": 0,
+            "enclosure": 0,
+            "fixture": 0,
+            "path": 0
+          }
+        },
+        {
+          "A": 28,
+          "C": 47,
+          "errors": {
+            "plate": 0,
+            "cradle": 0,
+            "spindle": 0,
+            "enclosure": 0,
+            "fixture": 0,
+            "path": 0
+          }
+        },
+        {
+          "A": -25,
+          "C": -70,
+          "errors": {
+            "plate": 0,
+            "cradle": 0,
+            "spindle": 0,
+            "enclosure": 0,
+            "fixture": 0,
+            "path": 0
+          }
+        },
+        {
+          "A": 0,
+          "C": 0,
+          "errors": {
+            "plate": 0,
+            "cradle": 0,
+            "spindle": 0,
+            "enclosure": 0,
+            "fixture": 0,
+            "path": 0
+          }
+        }
+      ]
+    },
+    "door": {
+      "closed": {
+        "angle": 0,
+        "vertex": [
+          1049.2818420410156,
+          3285.21197265625,
+          1450.9461914062504
+        ]
+      },
+      "open": {
+        "angle": 54.99283084020592,
+        "vertex": [
+          2490.439220437146,
+          3285.21197265625,
+          -446.0856957947574
+        ]
+      },
+      "restored": {
+        "angle": 0.008298613595923106,
+        "vertex": [
+          1049.6197300483511,
+          3285.21197265625,
+          1450.7865869141083
+        ]
+      }
+    },
+    "toolChanges": {
+      "history": [
+        {
+          "fromTool": 1,
+          "toTool": 2,
+          "duration": 1.8
+        },
+        {
+          "fromTool": 2,
+          "toTool": 3,
+          "duration": 1.8
+        },
+        {
+          "fromTool": 3,
+          "toTool": 4,
+          "duration": 1.8
+        },
+        {
+          "fromTool": 4,
+          "toTool": 5,
+          "duration": 1.8
+        },
+        {
+          "fromTool": 5,
+          "toTool": 6,
+          "duration": 1.8
+        },
+        {
+          "fromTool": 6,
+          "toTool": 1,
+          "duration": 1.8
+        }
+      ],
+      "phases": [
+        "retract",
+        "index",
+        "exchange",
+        "engage"
+      ],
+      "frameCount": 49
+    },
+    "trajectory": {
+      "rotary": {
+        "A": 20,
+        "B": 0,
+        "C": 80
+      },
+      "point": [
+        11,
+        20,
+        30
+      ],
+      "sharedTransform": true,
+      "tipPathGap": 0.000003742632688905646,
+      "axes": {
+        "A": "+020.000°",
+        "C": "+080.000°"
+      }
+    }
+  },
+  "pass": true
+}

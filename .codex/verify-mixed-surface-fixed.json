@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "originalSha256": "E2291075DE24A9205657EC0B09D5F7BFBCA20CC96FA34A4A9CCE01A375E98EBC",
+  "diffMatchesPlan": true,
+  "rapidTransitionSourceLines": [
+    2037,
+    2038,
+    8049,
+    8050,
+    10053,
+    10054,
+    20073,
+    20074,
+    22077,
+    22078,
+    24081,
+    24082,
+    26085,
+    26086
+  ],
+  "issue": null,
+  "points": 36079,
+  "blocks": 36078,
+  "rapidPoints": 18,
+  "workSegments": 36072,
+  "g641Points": 36076,
+  "diagnostics": [
+    {
+      "line": 21,
+      "code": "G641_SIMULATION_SUBSET"
+    }
+  ],
+  "invalidCoordinates": 0,
+  "directionSamples": 36078,
+  "directionUnitErrors": 0,
+  "longWorkMovesOver50Mm": [],
+  "first": [
+    0,
+    0,
+    50
+  ],
+  "last": [
+    40.19106749942044,
+    108.05381860029574,
+    120.99132635886819
+  ],
+  "lastLine": 36112
+}

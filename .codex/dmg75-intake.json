@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-17",
+  "executor": "Codex subagent",
+  "scope": "只读检查 D:\\CNC1\\dmg75 的机床 CAD 资产与可见运动学证据",
+  "directory": "D:\\CNC1\\dmg75",
+  "inventory": {
+    "totalFiles": 147,
+    "byExtension": {
+      ".prt": {
+        "count": 145,
+        "bytes": 28435989
+      },
+      ".stp": {
+        "count": 1,
+        "bytes": 42051591
+      },
+      ".log": {
+        "count": 1,
+        "bytes": 82036
+      }
+    },
+    "stp": {
+      "file": "德玛吉-DMU-75mono五轴模型.stp",
+      "sha256": "348000ABC88074F031F18C7F7B76E5409C560B5DCEC3FD756805893746FDFE50",
+      "header": {
+        "stepSchema": "AUTOMOTIVE_DESIGN / AP214",
+        "originalSystem": "PRO/ENGINEER BY PARAMETRIC TECHNOLOGY CORPORATION, 2016240",
+        "fileName": "3595117_ASM",
+        "fileDate": "2017-10-17"
+      }
+    },
+    "nxConversionLog": {
+      "file": "德玛吉-DMU-75mono五轴模型.log",
+      "sha256": "167402D0083ECF7D87B592A0D600CF7C833BD621F76ED40AD790E649BE689553",
+      "evidence": {
+        "totalEntities": 441339,
+        "product": 145,
+        "nextAssemblyUsageOccurrence": 178,
+        "axis1Placement": 19,
+        "surfaceOfRevolution": 19,
+        "advancedBrepShapeRepresentation": 94,
+        "manifoldSolidBrep": 92
+      },
+      "notes": "NX STEP AP214 V2306.3001；日志声明 STEP to UG，按 D:\\机床 输出各组件 PRT，末尾记录根装配 PRT。"
+    },
+    "rootPrt": {
+      "file": "德玛吉-DMU-75mono五轴模型_stp.prt",
+      "sha256": "45CDBB3B8EFD9E85F8B9E07C12B0EC2C2D7DB7784B6BA50DF6A416CC29A1B4CB"
+    }
+  },
+  "kinematicEvidence": [
+    {
+      "finding": "A-axis support",
+      "evidence": "STEP line 64276: DESCRIPTIVE_REPRESENTATION_ITEM('BENENNUNGE','A-Achse DMU65'); associated item number 2737664, part name 'CLMP RING - 350*235*55.8 A-A.65'. Supports an A-axis-related part, not a complete axis definition."
+    },
+    {
+      "finding": "NC table",
+      "evidence": "STEP lines 83748/83751: BENENNUNG1='TISCHPLATTE', BENENNUNG2='NC-TISCH*DMU65'; lines 83906/83915 identify 'TABLE PLATE - DMU65'/'Tischplatte'."
+    },
+    {
+      "finding": "Linear structure",
+      "evidence": "Files include 2625986_X-SCHLITTEN_DMU65.prt, 2661346_Y-SCHLITTEN_DMU65.prt, 2661298_STAENDER_DMU65.prt, 2697112_SCHLITTEN_X/Y/Z_ASM.prt."
+    },
+    {
+      "finding": "C-axis",
+      "evidence": "Raw STEP text search found no literal 'C-Achse' and no explicit Dreh-/Rund-/Schwenktisch string; absence of text does not rule out a C axis inferable from geometry."
+    },
+    {
+      "finding": "Identity ambiguity",
+      "evidence": "Raw STEP string counts: DMU 65=221, DMU 75=2, A-Achse=1, C-Achse=0. Most PDM categories are '/Produkte/DMC DMU 65-MonoBlock/...'; DMU75 appears in documentation/category strings, and some shared enclosure parts say DMU65/75. Filename says DMU75, internal metadata predominantly says DMU65."
+    }
+  ],
+  "assessment": {
+    "confirmed": [
+      "NX-readable assembly-derived asset set exists",
+      "A-axis-labelled NC-table/clamping-ring evidence exists",
+      "X/Y/Z slide/headstock structure appears in source part names"
+    ],
+    "unconfirmed": [
+      "whether complete root assembly is DMU75 or DMU65/shared family CAD",
+      "C-axis direction and origin",
+      "A-axis direction/origin/positive-angle convention",
+      "controller kinematic chain and TCP/RTCP pivot parameters",
+      "axis travel and collision-safe envelope"
+    ],
+    "recommendation": "Treat A/C table-table topology as a provisional hypothesis only. Inspect the actual NX root assembly and rotary-table subassemblies, extract occurrence transforms and datum axes, verify model identity, and only then encode axes and travel limits."
+  },
+  "noChanges": "No source CAD or application files were modified."
+}

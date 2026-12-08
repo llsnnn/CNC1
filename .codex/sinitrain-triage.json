@@ -1,0 +1,1112 @@
+{
+  "CollectedUtc": "2026-11-17T15:04:17.2491057Z",
+  "Executor": "Codex",
+  "Target": "D:\\Program Files (x86)\\Siemens\\SinuTrain\\SinuTrain Workbench",
+  "ReadOnly": true,
+  "Files": [
+    {
+      "Path": "commonmanaged.dll",
+      "Extension": ".dll",
+      "Length": 6656,
+      "LastWriteTimeUtc": "2022-01-24T07:20:00Z",
+      "SHA256": "988a96ce44d0991c29d5fa76bf72067e0e43ede4f97cc60962356ad46bf3468e",
+      "FileVersion": "01.08.00.00.006",
+      "ProductVersion": "01.08.00.00.006",
+      "CompanyName": "Siemens AG",
+      "ProductName": "SinuTrain Workbench",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 3,
+        "Bit32Required": true,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": true,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "4.0.0.0",
+        "Culture": "",
+        "PublicKeyToken": null,
+        "Name": "commonmanaged"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "frameapplication.dll",
+      "Extension": ".dll",
+      "Length": 363008,
+      "LastWriteTimeUtc": "2022-01-24T07:20:14Z",
+      "SHA256": "fa977d3eb5698e221f2167f19667f685754e1e2659336f5a210576ea16e38dcc",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "0.0.0.0",
+        "Culture": "",
+        "PublicKeyToken": null,
+        "Name": "frameapplication"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "FrameapplicationWPF.dll",
+      "Extension": ".dll",
+      "Length": 48128,
+      "LastWriteTimeUtc": "2022-01-24T07:19:48Z",
+      "SHA256": "accf845885eb1479cbc96182bdedc277cc722c7670489edb6ed03a84e907a822",
+      "FileVersion": "01.08.00.00.006",
+      "ProductVersion": "01.08.00.00.006",
+      "CompanyName": "Siemens AG",
+      "ProductName": "SinuTrain Workbench",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 3,
+        "Bit32Required": true,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": true,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "4.0.0.0",
+        "Culture": "",
+        "PublicKeyToken": null,
+        "Name": "FrameapplicationWPF"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "GongSolutions.Wpf.DragDrop.dll",
+      "Extension": ".dll",
+      "Length": 68096,
+      "LastWriteTimeUtc": "2022-01-24T07:19:50Z",
+      "SHA256": "4f26dff8417445cd5a27a0be1a6d2c2f271f2d112e70c3222d7a066bb8a1de37",
+      "FileVersion": "1.0.0.0",
+      "ProductVersion": "GongSolutions.WPF.DragDrop 1.0.0-ALPHA017",
+      "CompanyName": "",
+      "ProductName": "GongSolutions.WPF.DragDrop 1.0.0",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 3,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": true,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "1.0.0.0",
+        "Culture": "",
+        "PublicKeyToken": null,
+        "Name": "GongSolutions.WPF.DragDrop"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "simutilities.dll",
+      "Extension": ".dll",
+      "Length": 740864,
+      "LastWriteTimeUtc": "2022-01-24T07:20:20Z",
+      "SHA256": "e14ecc202ec148b03685dba2f238f5ac0e48f05656374b7915f8ab8186b52f38",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sinutrain.exe",
+      "Extension": ".exe",
+      "Length": 1292544,
+      "LastWriteTimeUtc": "2022-01-24T07:23:48Z",
+      "SHA256": "21a40caf43b4bcf1f681faae1878328e06a86d23e0d2f1d4710d86853f10d85b",
+      "FileVersion": "01.08.00.00.006",
+      "ProductVersion": "01.08.00.00.006",
+      "CompanyName": "Siemens AG",
+      "ProductName": "SinuTrain Workbench",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 3,
+        "Bit32Required": true,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": true,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "4.0.0.0",
+        "Culture": "",
+        "PublicKeyToken": null,
+        "Name": "sinutrain"
+      },
+      "Signature": {
+        "Status": "Valid",
+        "Thumbprint": "5149CEE0785C7C5FF68AB5B757894439D07E23F5",
+        "Signer": "CN=SIEMENS AG, OU=DF MC TTI PLM 2, O=SIEMENS AG, L=Erlangen, S=Bayern, C=DE"
+      }
+    },
+    {
+      "Path": "sinutrain.exe.cfg",
+      "Extension": ".cfg",
+      "Length": 30,
+      "LastWriteTimeUtc": "2022-01-24T07:20:26Z",
+      "SHA256": "66a68b66ef74b140e59c25e194dba1003f0e9fecc242ebcd0d905d2aac0aaa7d",
+      "FileVersion": null,
+      "ProductVersion": null,
+      "CompanyName": null,
+      "ProductName": null,
+      "PE": {
+        "Pe": false
+      },
+      "Assembly": null,
+      "Signature": null
+    },
+    {
+      "Path": "sinutrain.xml",
+      "Extension": ".xml",
+      "Length": 1210,
+      "LastWriteTimeUtc": "2026-11-17T14:56:17.204222Z",
+      "SHA256": "195d34abcb785228f77d3d84f232a7faf4c2a1b9d6f61a5b91bbede0e9b9d5be",
+      "FileVersion": null,
+      "ProductVersion": null,
+      "CompanyName": null,
+      "ProductName": null,
+      "PE": {
+        "Pe": false
+      },
+      "Assembly": null,
+      "Signature": null
+    },
+    {
+      "Path": "sinutrainchs.dll",
+      "Extension": ".dll",
+      "Length": 24576,
+      "LastWriteTimeUtc": "2022-01-24T07:20:30Z",
+      "SHA256": "b1d2e9746146f77898bdad948aad4c91e99cb0eaf923768f05534dc4b730a1ea",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 2,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sinutraindeu.dll",
+      "Extension": ".dll",
+      "Length": 40960,
+      "LastWriteTimeUtc": "2022-01-24T07:20:32Z",
+      "SHA256": "3d929985ecb6c44fa6ba1859d6db1eac17f3f1e3c3e09e8898abcaab536664a4",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 2,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sinutraineng.dll",
+      "Extension": ".dll",
+      "Length": 37888,
+      "LastWriteTimeUtc": "2022-01-24T07:20:36Z",
+      "SHA256": "b67f5ebf62433d2a2bdfb5bae3977994de90f205e7707c1fa5ba3a90030bd638",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 2,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sinutrainindep.dll",
+      "Extension": ".dll",
+      "Length": 22528,
+      "LastWriteTimeUtc": "2022-01-24T07:20:44Z",
+      "SHA256": "08790417900fd18e6e78777cb8b494193cd276d984cde6e87c9ec6a6457e156c",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sinutraintrace.exe",
+      "Extension": ".exe",
+      "Length": 347392,
+      "LastWriteTimeUtc": "2022-01-24T07:23:48Z",
+      "SHA256": "b60d93799ab71d0921ec7e0327e202c20862915d687a5a14ef0c183601b3455c",
+      "FileVersion": "01.08.00.00.006",
+      "ProductVersion": "01.08.00.00.006",
+      "CompanyName": "Siemens AG",
+      "ProductName": "SinuTrain Trace Tool",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 3,
+        "Bit32Required": true,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": true,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "4.0.0.0",
+        "Culture": "",
+        "PublicKeyToken": null,
+        "Name": "sinutraintrace"
+      },
+      "Signature": {
+        "Status": "Valid",
+        "Thumbprint": "5149CEE0785C7C5FF68AB5B757894439D07E23F5",
+        "Signer": "CN=SIEMENS AG, OU=DF MC TTI PLM 2, O=SIEMENS AG, L=Erlangen, S=Bayern, C=DE"
+      }
+    },
+    {
+      "Path": "SinuTrainWPF.dll",
+      "Extension": ".dll",
+      "Length": 490496,
+      "LastWriteTimeUtc": "2022-01-24T07:19:54Z",
+      "SHA256": "278fdc0d362f6fe82888c9d0ba84bed3b8ac51f08e1fe8671300ba0a7067170a",
+      "FileVersion": "01.08.00.00.006",
+      "ProductVersion": "01.08.00.00.006",
+      "CompanyName": "Siemens AG",
+      "ProductName": "SinuTrain Workbench",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 3,
+        "Bit32Required": true,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": true,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "4.0.0.0",
+        "Culture": "",
+        "PublicKeyToken": null,
+        "Name": "SinuTrainWPF"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sitcmnenumconverter.dll",
+      "Extension": ".dll",
+      "Length": 81920,
+      "LastWriteTimeUtc": "2022-01-24T07:20:50Z",
+      "SHA256": "b2c08b5dbe3ad2dcbf2fdcf49fd1ab7a4701b30445734de647950bfdc78c2610",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sitcmnframeapplication.dll",
+      "Extension": ".dll",
+      "Length": 150528,
+      "LastWriteTimeUtc": "2022-01-24T07:20:52Z",
+      "SHA256": "5d0eb4ca56edf091d050b749647fa85f9ef9d0202499979c1646a3726e2197ab",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sitcmnutilities.dll",
+      "Extension": ".dll",
+      "Length": 75776,
+      "LastWriteTimeUtc": "2022-01-24T07:20:56Z",
+      "SHA256": "ef3a8be89f4c284cd3cb7dddcff7f020d89f5e8697ad4b35808b2dcd8ebceb2a",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sitcontroller.dll",
+      "Extension": ".dll",
+      "Length": 1478656,
+      "LastWriteTimeUtc": "2022-01-24T07:20:58Z",
+      "SHA256": "fd43c91e6ecbd82d104c96ac6e5a95ac81ba533866c570c175c1e5c8890d5e84",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "0.0.0.0",
+        "Culture": "",
+        "PublicKeyToken": null,
+        "Name": "sitcontroller"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sitmanagedtrace.dll",
+      "Extension": ".dll",
+      "Length": 6144,
+      "LastWriteTimeUtc": "2022-01-24T07:21:02Z",
+      "SHA256": "ce40336d0f1496027df8ec92aa0e93589fe8378962b039ddce664bc6118b1b35",
+      "FileVersion": "01.08.00.00.006",
+      "ProductVersion": "01.08.00.00.006",
+      "CompanyName": "Siemens AG",
+      "ProductName": "SinuTrain Workbench",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 3,
+        "Bit32Required": true,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": true,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "4.0.0.0",
+        "Culture": "",
+        "PublicKeyToken": null,
+        "Name": "sitmanagedtrace"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sitpanelwpf.dll",
+      "Extension": ".dll",
+      "Length": 26624,
+      "LastWriteTimeUtc": "2022-01-24T07:21:04Z",
+      "SHA256": "be6ee3de7bd012045728df2c3c3d0c8ab2ad9d5921720fe9b92883dfe2b2968b",
+      "FileVersion": "01.08.00.00.006",
+      "ProductVersion": "01.08.00.00.006",
+      "CompanyName": "Siemens AG",
+      "ProductName": "SinuTrain Workbench",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 3,
+        "Bit32Required": true,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": true,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "4.0.0.0",
+        "Culture": "",
+        "PublicKeyToken": null,
+        "Name": "sitpanelwpf"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sitslhook.dll",
+      "Extension": ".dll",
+      "Length": 10240,
+      "LastWriteTimeUtc": "2022-01-24T07:21:08Z",
+      "SHA256": "f9fba64fd414b4e443e1119bc8e1179732a2a4ec7a821e228c99c174de9cdc05",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 6,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "situtilities.dll",
+      "Extension": ".dll",
+      "Length": 143360,
+      "LastWriteTimeUtc": "2022-01-24T07:21:10Z",
+      "SHA256": "c17d6fa59a064948ac42a3ae0520fb711ab364a26a80a9b2712119ca93cac11c",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "situtilitiesmanaged.dll",
+      "Extension": ".dll",
+      "Length": 163328,
+      "LastWriteTimeUtc": "2022-01-24T07:21:12Z",
+      "SHA256": "4011cfe2589d1cf17d1880d685944f1d480b0351261908eb8f0b76a8f66bdc45",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "0.0.0.0",
+        "Culture": "",
+        "PublicKeyToken": null,
+        "Name": "situtilitiesmanaged"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sitversioninfo.dll",
+      "Extension": ".dll",
+      "Length": 51712,
+      "LastWriteTimeUtc": "2022-01-24T07:21:14Z",
+      "SHA256": "4f7c00199c51fca9a5f301b7c2a432c76f59919f516268344c1889111ee153e0",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "0.0.0.0",
+        "Culture": "",
+        "PublicKeyToken": null,
+        "Name": "sitversioninfo"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "sitwbmachine.dll",
+      "Extension": ".dll",
+      "Length": 38912,
+      "LastWriteTimeUtc": "2022-01-24T07:21:18Z",
+      "SHA256": "153b57a9439c7ada93393b345e0ed23310fbf3911773e43d8d19d4c425fba7ea",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "System.Windows.Interactivity.dll",
+      "Extension": ".dll",
+      "Length": 55904,
+      "LastWriteTimeUtc": "2022-01-24T07:19:56Z",
+      "SHA256": "93fbc59e4880afc9f136c3ac0976ada7f3faa7cacedce5c824b337cbca9d2ebf",
+      "FileVersion": "3.0.40218.0",
+      "ProductVersion": "3.0.40218.0",
+      "CompanyName": "Microsoft Corporation",
+      "ProductName": "System.Windows.Interactivity",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 3,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": true,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "4.5.0.0",
+        "Culture": "",
+        "PublicKeyToken": "31bf3856ad364e35",
+        "Name": "System.Windows.Interactivity"
+      },
+      "Signature": {
+        "Status": "Valid",
+        "Thumbprint": "AC1FD0922A4A2A6E5779ACDD628747C28394B0B9",
+        "Signer": "CN=Microsoft Corporation, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+      }
+    },
+    {
+      "Path": "trace.dll",
+      "Extension": ".dll",
+      "Length": 49152,
+      "LastWriteTimeUtc": "2022-01-24T07:21:22Z",
+      "SHA256": "b35a7e105e855145a4224d3630e47bec4ec7ecde54ee118db3821ce477fab4a6",
+      "FileVersion": "",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "versions.xml",
+      "Extension": ".xml",
+      "Length": 204,
+      "LastWriteTimeUtc": "2022-01-24T07:21:22Z",
+      "SHA256": "0346fdf278ab0163f48ee78b2f39174d3f1970914570227f4d80a2a060d4f825",
+      "FileVersion": null,
+      "ProductVersion": null,
+      "CompanyName": null,
+      "ProductName": null,
+      "PE": {
+        "Pe": false
+      },
+      "Assembly": null,
+      "Signature": null
+    },
+    {
+      "Path": "xerces-c_3_2.dll",
+      "Extension": ".dll",
+      "Length": 3324928,
+      "LastWriteTimeUtc": "2022-01-24T07:21:26Z",
+      "SHA256": "87e646be73077b718f8fe74f372048a2f047af2128c2ca6734a9dadee7904e48",
+      "FileVersion": "3, 2, 3",
+      "ProductVersion": "3, 2, 3",
+      "CompanyName": "Apache Software Foundation",
+      "ProductName": "Xerces-C++ Version 3.2.3",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 8,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "zlib1.dll",
+      "Extension": ".dll",
+      "Length": 97280,
+      "LastWriteTimeUtc": "2022-01-24T07:21:30Z",
+      "SHA256": "e8763a5fd25f5cab2cc2f8b251b15eb48e891a40682dbee292ff984a1434e044",
+      "FileVersion": "1.2.11",
+      "ProductVersion": "",
+      "CompanyName": "",
+      "ProductName": "ZLib.DLL",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 5,
+        "Bit32Required": false,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": false,
+        "Managed": false,
+        "Pe": true,
+        "ClrHeaderMajorMinor": null
+      },
+      "Assembly": null,
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "de-DE\\SinuTrainWPF.resources.dll",
+      "Extension": ".dll",
+      "Length": 28672,
+      "LastWriteTimeUtc": "2022-01-24T07:20:02Z",
+      "SHA256": "11e5c1cddb9c30d6e2af665722aeb964d9ada3f0ee3dec45af41a90d0997166d",
+      "FileVersion": "01.08.00.00.006",
+      "ProductVersion": "01.08.00.00.006",
+      "CompanyName": "Siemens AG",
+      "ProductName": "SinuTrain Workbench",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 3,
+        "Bit32Required": true,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": true,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "4.0.0.0",
+        "Culture": "de-DE",
+        "PublicKeyToken": null,
+        "Name": "SinuTrainWPF.resources"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "doc\\chs\\sinutrain.chm",
+      "Extension": ".chm",
+      "Length": 863689,
+      "LastWriteTimeUtc": "2021-11-15T04:34:08Z",
+      "SHA256": "85053454cc28ce9362da148cc0cc080a8ac18b446b4b9007f173e5d8312d85f2",
+      "FileVersion": null,
+      "ProductVersion": null,
+      "CompanyName": null,
+      "ProductName": null,
+      "PE": {
+        "Pe": false
+      },
+      "Assembly": null,
+      "Signature": null
+    },
+    {
+      "Path": "doc\\deu\\sinutrain.chm",
+      "Extension": ".chm",
+      "Length": 877166,
+      "LastWriteTimeUtc": "2021-11-15T04:54:54Z",
+      "SHA256": "741171dc958ed74c072b945ba99dbb3222f27e6ca31da22624bda0505eb58eb6",
+      "FileVersion": null,
+      "ProductVersion": null,
+      "CompanyName": null,
+      "ProductName": null,
+      "PE": {
+        "Pe": false
+      },
+      "Assembly": null,
+      "Signature": null
+    },
+    {
+      "Path": "doc\\eng\\sinutrain.chm",
+      "Extension": ".chm",
+      "Length": 871091,
+      "LastWriteTimeUtc": "2021-11-15T05:12:30Z",
+      "SHA256": "b5b1cb320505fd9288a67af8a5c982006c2653b9e77946c184540a8bb0ab3817",
+      "FileVersion": null,
+      "ProductVersion": null,
+      "CompanyName": null,
+      "ProductName": null,
+      "PE": {
+        "Pe": false
+      },
+      "Assembly": null,
+      "Signature": null
+    },
+    {
+      "Path": "en-US\\SinuTrainWPF.resources.dll",
+      "Extension": ".dll",
+      "Length": 27648,
+      "LastWriteTimeUtc": "2022-01-24T07:20:06Z",
+      "SHA256": "e217f935881d75d4a6dc6519279a8414d642246bc6b6cc73bf88749ce274544a",
+      "FileVersion": "01.08.00.00.006",
+      "ProductVersion": "01.08.00.00.006",
+      "CompanyName": "Siemens AG",
+      "ProductName": "SinuTrain Workbench",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 3,
+        "Bit32Required": true,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": true,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "4.0.0.0",
+        "Culture": "en-US",
+        "PublicKeyToken": null,
+        "Name": "SinuTrainWPF.resources"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    },
+    {
+      "Path": "zh-CN\\SinuTrainWPF.resources.dll",
+      "Extension": ".dll",
+      "Length": 26624,
+      "LastWriteTimeUtc": "2022-01-24T07:21:28Z",
+      "SHA256": "50e34f1b9c6a76d896225f9a8acd0c0d3c74e8668eafafa1fb641cb3638bffd8",
+      "FileVersion": "01.08.00.00.006",
+      "ProductVersion": "01.08.00.00.006",
+      "CompanyName": "Siemens AG",
+      "ProductName": "SinuTrain Workbench",
+      "PE": {
+        "OptionalHeader": "PE32",
+        "SectionCount": 3,
+        "Bit32Required": true,
+        "Architecture": "x86",
+        "Bit32Preferred": false,
+        "IlOnly": true,
+        "Managed": true,
+        "Pe": true,
+        "ClrHeaderMajorMinor": "2.5"
+      },
+      "Assembly": {
+        "Version": "4.0.0.0",
+        "Culture": "zh-CN",
+        "PublicKeyToken": null,
+        "Name": "SinuTrainWPF.resources"
+      },
+      "Signature": {
+        "Status": "NotSigned",
+        "Thumbprint": null,
+        "Signer": null
+      }
+    }
+  ],
+  "ExtensionCounts": [
+    {
+      "Extension": ".cfg",
+      "Count": 1
+    },
+    {
+      "Extension": ".chm",
+      "Count": 3
+    },
+    {
+      "Extension": ".dll",
+      "Count": 28
+    },
+    {
+      "Extension": ".exe",
+      "Count": 2
+    },
+    {
+      "Extension": ".xml",
+      "Count": 2
+    }
+  ],
+  "MainExecutable": {
+    "Path": "sinutrain.exe",
+    "Extension": ".exe",
+    "Length": 1292544,
+    "LastWriteTimeUtc": "2022-01-24T07:23:48Z",
+    "SHA256": "21a40caf43b4bcf1f681faae1878328e06a86d23e0d2f1d4710d86853f10d85b",
+    "FileVersion": "01.08.00.00.006",
+    "ProductVersion": "01.08.00.00.006",
+    "CompanyName": "Siemens AG",
+    "ProductName": "SinuTrain Workbench",
+    "PE": {
+      "OptionalHeader": "PE32",
+      "ClrRuntime": "2.5",
+      "SectionCount": 3,
+      "Bit32Required": true,
+      "Architecture": "x86",
+      "Bit32Preferred": false,
+      "IlOnly": true,
+      "Managed": true,
+      "Pe": true
+    },
+    "Assembly": {
+      "Version": "4.0.0.0",
+      "Culture": "",
+      "PublicKeyToken": null,
+      "Name": "sinutrain"
+    },
+    "Signature": {
+      "Status": "Valid",
+      "Thumbprint": "5149CEE0785C7C5FF68AB5B757894439D07E23F5",
+      "Signer": "CN=SIEMENS AG, OU=DF MC TTI PLM 2, O=SIEMENS AG, L=Erlangen, S=Bayern, C=DE"
+    }
+  },
+  "CompanionExecutable": {
+    "Path": "sinutraintrace.exe",
+    "Extension": ".exe",
+    "Length": 347392,
+    "LastWriteTimeUtc": "2022-01-24T07:23:48Z",
+    "SHA256": "b60d93799ab71d0921ec7e0327e202c20862915d687a5a14ef0c183601b3455c",
+    "FileVersion": "01.08.00.00.006",
+    "ProductVersion": "01.08.00.00.006",
+    "CompanyName": "Siemens AG",
+    "ProductName": "SinuTrain Trace Tool",
+    "PE": {
+      "OptionalHeader": "PE32",
+      "ClrRuntime": "2.5",
+      "SectionCount": 3,
+      "Bit32Required": true,
+      "Architecture": "x86",
+      "Bit32Preferred": false,
+      "IlOnly": true,
+      "Managed": true,
+      "Pe": true
+    },
+    "Assembly": {
+      "Version": "4.0.0.0",
+      "Culture": "",
+      "PublicKeyToken": null,
+      "Name": "sinutraintrace"
+    },
+    "Signature": {
+      "Status": "Valid",
+      "Thumbprint": "5149CEE0785C7C5FF68AB5B757894439D07E23F5",
+      "Signer": "CN=SIEMENS AG, OU=DF MC TTI PLM 2, O=SIEMENS AG, L=Erlangen, S=Bayern, C=DE"
+    }
+  }
+}

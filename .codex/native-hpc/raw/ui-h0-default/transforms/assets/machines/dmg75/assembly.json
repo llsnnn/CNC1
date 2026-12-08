@@ -1,0 +1,2440 @@
+{
+  "schemaVersion": 2,
+  "modelId": "dmg75-sinumerik-5x",
+  "source": {
+    "file": "德玛吉-DMU-75mono五轴模型_stp.prt",
+    "sha256": "3b26edc959762409da026fc60a52ae69888d3dc059d35328254c2347b5e104bc",
+    "format": "Siemens NX PRT assembly"
+  },
+  "geometry": {
+    "file": "dmu75-nx-assembly.glb",
+    "sha256": "26702cf03cb343120ee3671f5b9a4f5cda3c300f98e3853fc5edc513784612fb",
+    "nodeCount": 129,
+    "triangleCount": 428463,
+    "units": "mm",
+    "coordinates": "所有节点顶点均位于 NX 总装绝对坐标",
+    "facetToleranceMm": 0.08,
+    "maxBodyBoundsErrorMm": 0.07874
+  },
+  "axesCad": {
+    "x": [
+      1,
+      0,
+      0
+    ],
+    "y": [
+      0,
+      0,
+      -1
+    ],
+    "z": [
+      0,
+      1,
+      0
+    ]
+  },
+  "workAnchorCadMm": [
+    15,
+    190.1,
+    1025
+  ],
+  "spindleInterfaceCadMm": [
+    15,
+    310.1,
+    1025
+  ],
+  "aPivotCadMm": [
+    0,
+    260.1,
+    955
+  ],
+  "aAxisCad": [
+    1,
+    0,
+    0
+  ],
+  "cPivotCadMm": [
+    15,
+    190.1,
+    1025
+  ],
+  "cAxisCad": [
+    0,
+    1,
+    0
+  ],
+  "doorPivotCadMm": [
+    -10,
+    0,
+    605
+  ],
+  "doorAxisCad": [
+    0,
+    1,
+    0
+  ],
+  "doorOpenDegrees": 55,
+  "groups": {
+    "fixed": [
+      "occ-116-0",
+      "occ-118-0",
+      "occ-119-0",
+      "occ-120-0",
+      "occ-121-0",
+      "occ-122-0",
+      "occ-123-0",
+      "occ-124-0",
+      "occ-125-0",
+      "occ-128-0",
+      "occ-129-0",
+      "occ-176-0",
+      "occ-177-0",
+      "occ-178-0"
+    ],
+    "shell": [
+      "occ-001-0",
+      "occ-002-0",
+      "occ-022-0",
+      "occ-023-0",
+      "occ-024-0",
+      "occ-025-0",
+      "occ-026-0",
+      "occ-027-0",
+      "occ-028-0",
+      "occ-029-0",
+      "occ-030-0",
+      "occ-031-0",
+      "occ-032-0",
+      "occ-035-0",
+      "occ-036-0",
+      "occ-038-0",
+      "occ-040-0",
+      "occ-045-0",
+      "occ-046-0",
+      "occ-047-0",
+      "occ-048-0",
+      "occ-049-0",
+      "occ-052-0",
+      "occ-053-0",
+      "occ-056-0",
+      "occ-057-0",
+      "occ-058-0",
+      "occ-060-0",
+      "occ-062-0",
+      "occ-062-1",
+      "occ-063-0",
+      "occ-064-0",
+      "occ-069-0",
+      "occ-071-0",
+      "occ-072-0",
+      "occ-073-0",
+      "occ-077-0",
+      "occ-078-0",
+      "occ-079-0",
+      "occ-080-0",
+      "occ-082-0",
+      "occ-083-0",
+      "occ-085-0",
+      "occ-086-0",
+      "occ-087-0",
+      "occ-088-0",
+      "occ-089-0",
+      "occ-090-0",
+      "occ-092-0",
+      "occ-094-0",
+      "occ-095-0",
+      "occ-097-0"
+    ],
+    "door": [
+      "occ-004-0",
+      "occ-007-0",
+      "occ-008-0",
+      "occ-010-0",
+      "occ-011-0",
+      "occ-012-0",
+      "occ-013-0"
+    ],
+    "xSlide": [
+      "occ-098-0",
+      "occ-100-0",
+      "occ-101-0",
+      "occ-102-0",
+      "occ-103-0",
+      "occ-104-0",
+      "occ-105-0",
+      "occ-106-0",
+      "occ-109-0",
+      "occ-110-0",
+      "occ-135-0",
+      "occ-136-0",
+      "occ-137-0",
+      "occ-138-0",
+      "occ-156-0",
+      "occ-157-0",
+      "occ-159-0",
+      "occ-160-0",
+      "occ-161-0",
+      "occ-162-0"
+    ],
+    "ySlide": [
+      "occ-163-0",
+      "occ-164-0",
+      "occ-165-0",
+      "occ-166-0",
+      "occ-168-0",
+      "occ-169-0",
+      "occ-170-0",
+      "occ-171-0",
+      "occ-172-0",
+      "occ-173-0",
+      "occ-174-0",
+      "occ-175-0"
+    ],
+    "zSlide": [
+      "occ-131-0",
+      "occ-132-0",
+      "occ-133-0",
+      "occ-139-0"
+    ],
+    "spindle": [
+      "occ-140-0",
+      "occ-143-0",
+      "occ-144-0",
+      "occ-145-0",
+      "occ-146-0",
+      "occ-147-0",
+      "occ-148-0",
+      "occ-149-0",
+      "occ-150-0",
+      "occ-151-0",
+      "occ-152-0",
+      "occ-153-0",
+      "occ-154-0",
+      "occ-155-0"
+    ],
+    "rotor": [
+      "occ-141-0"
+    ],
+    "aBody": [
+      "occ-114-0",
+      "occ-115-0",
+      "occ-127-0"
+    ],
+    "cPlate": [
+      "occ-117-0",
+      "occ-126-0"
+    ]
+  },
+  "bodies": [
+    {
+      "node": "occ-001-0",
+      "part": "2884949",
+      "occurrence": 1,
+      "nxBoundsCadMm": [
+        558.0,
+        -98.5,
+        738.5,
+        560.0,
+        261.5,
+        1260.5
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 180,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-002-0",
+      "part": "2884947",
+      "occurrence": 2,
+      "nxBoundsCadMm": [
+        558.0,
+        251.5,
+        738.5,
+        562.0,
+        443.5,
+        1260.5
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 272,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-004-0",
+      "part": "2979682",
+      "occurrence": 4,
+      "nxBoundsCadMm": [
+        -662.4534,
+        366.5393,
+        1643.8028,
+        -520.8643,
+        1791.6002,
+        1722.5019
+      ],
+      "boundsErrorMm": 0.00025,
+      "triangles": 632,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-007-0",
+      "part": "2979789",
+      "occurrence": 7,
+      "nxBoundsCadMm": [
+        -560.164,
+        327.5,
+        1640.0544,
+        611.327,
+        1827.5,
+        1821.0
+      ],
+      "boundsErrorMm": 0.06763,
+      "triangles": 364,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-008-0",
+      "part": "2979913_2924856_GUMMI",
+      "occurrence": 8,
+      "nxBoundsCadMm": [
+        -532.6935,
+        352.1531,
+        1668.256,
+        590.6797,
+        1811.6,
+        1830.8001
+      ],
+      "boundsErrorMm": 0.00091,
+      "triangles": 8922,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-010-0",
+      "part": "2923586_HYDROPROFIL",
+      "occurrence": 10,
+      "nxBoundsCadMm": [
+        -670.978,
+        445.497,
+        1665.8471,
+        -606.4992,
+        1399.497,
+        1746.9101
+      ],
+      "boundsErrorMm": 0.00147,
+      "triangles": 14544,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-011-0",
+      "part": "2999631",
+      "occurrence": 11,
+      "nxBoundsCadMm": [
+        -662.4534,
+        1741.0668,
+        1599.8804,
+        707.9028,
+        2072.6002,
+        1835.0
+      ],
+      "boundsErrorMm": 0.0002,
+      "triangles": 4446,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-012-0",
+      "part": "2999631_UEBERLAPPUNG_LI",
+      "occurrence": 12,
+      "nxBoundsCadMm": [
+        -661.1257,
+        1782.6,
+        1642.1082,
+        -529.2015,
+        1812.6,
+        1715.2361
+      ],
+      "boundsErrorMm": 5e-05,
+      "triangles": 52,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-013-0",
+      "part": "2999631_UEBERLAPPUNG_RE",
+      "occurrence": 13,
+      "nxBoundsCadMm": [
+        -1043.4685,
+        1726.067,
+        -219.7337,
+        -915.6532,
+        1756.067,
+        -53.4836
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 68,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-022-0",
+      "part": "3422874",
+      "occurrence": 22,
+      "nxBoundsCadMm": [
+        -801.0,
+        -134.75,
+        -6.1348,
+        1035.0,
+        2227.0,
+        1612.3554
+      ],
+      "boundsErrorMm": 5e-05,
+      "triangles": 4402,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-023-0",
+      "part": "3422874_VERKL_VORN",
+      "occurrence": 23,
+      "nxBoundsCadMm": [
+        -644.6316,
+        28.322,
+        1383.936,
+        -584.0,
+        914.0,
+        1568.499
+      ],
+      "boundsErrorMm": 4e-05,
+      "triangles": 28,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-024-0",
+      "part": "3422871_WZW_KLAPPE",
+      "occurrence": 24,
+      "nxBoundsCadMm": [
+        -594.0,
+        409.0,
+        655.0,
+        -592.0,
+        939.0,
+        1395.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 12,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-025-0",
+      "part": "2684463_FEDERBLECH",
+      "occurrence": 25,
+      "nxBoundsCadMm": [
+        -592.4103,
+        407.0,
+        1378.506,
+        -583.5,
+        914.0,
+        1399.506
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 52,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-026-0",
+      "part": "2684464_LEISTE",
+      "occurrence": 26,
+      "nxBoundsCadMm": [
+        -583.5,
+        407.0,
+        1383.506,
+        -580.5,
+        914.0,
+        1399.506
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 12,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-027-0",
+      "part": "2684463_FEDERBLECH",
+      "occurrence": 27,
+      "nxBoundsCadMm": [
+        -592.4103,
+        407.0,
+        650.506,
+        -583.5,
+        914.0,
+        671.506
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 52,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-028-0",
+      "part": "2684464_LEISTE",
+      "occurrence": 28,
+      "nxBoundsCadMm": [
+        -583.5,
+        407.0,
+        650.5052,
+        -580.5,
+        914.0,
+        666.5052
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 12,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-029-0",
+      "part": "2986731",
+      "occurrence": 29,
+      "nxBoundsCadMm": [
+        801.3185,
+        880.0,
+        1070.5245,
+        973.3741,
+        1754.7085,
+        1270.4769
+      ],
+      "boundsErrorMm": 4e-05,
+      "triangles": 164,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-030-0",
+      "part": "3422874_RAHMEN",
+      "occurrence": 30,
+      "nxBoundsCadMm": [
+        -798.0,
+        883.0,
+        422.0,
+        1033.0,
+        2203.0,
+        522.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 164,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-031-0",
+      "part": "2889167_UNTERTEIL_RAHMEN_VERHAU",
+      "occurrence": 31,
+      "nxBoundsCadMm": [
+        -792.5,
+        883.0,
+        455.0,
+        1030.5,
+        946.0,
+        522.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 264,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-032-0",
+      "part": "2986730_DECKEL_RECHTS",
+      "occurrence": 32,
+      "nxBoundsCadMm": [
+        820.3074,
+        -21.0,
+        536.0,
+        1035.0,
+        740.0,
+        1150.9671
+      ],
+      "boundsErrorMm": 3e-05,
+      "triangles": 746,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-035-0",
+      "part": "3422879",
+      "occurrence": 35,
+      "nxBoundsCadMm": [
+        -917.0,
+        -148.0,
+        -1220.0,
+        894.0,
+        2205.0,
+        -1035.1873
+      ],
+      "boundsErrorMm": 5e-05,
+      "triangles": 1142,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-036-0",
+      "part": "2642834",
+      "occurrence": 36,
+      "nxBoundsCadMm": [
+        -222.0,
+        749.9964,
+        -1220.0,
+        382.0,
+        1153.2978,
+        -1188.5844
+      ],
+      "boundsErrorMm": 6e-05,
+      "triangles": 60,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-038-0",
+      "part": "2981240",
+      "occurrence": 38,
+      "nxBoundsCadMm": [
+        842.0,
+        409.0,
+        -1220.0,
+        932.0,
+        2205.0,
+        -597.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 206,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-040-0",
+      "part": "2981237",
+      "occurrence": 40,
+      "nxBoundsCadMm": [
+        842.0,
+        409.0,
+        -588.884,
+        932.0,
+        2205.0,
+        110.116
+      ],
+      "boundsErrorMm": 1e-05,
+      "triangles": 374,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-045-0",
+      "part": "2643134",
+      "occurrence": 45,
+      "nxBoundsCadMm": [
+        -602.0,
+        -91.0,
+        581.0,
+        -583.0,
+        414.0,
+        970.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 258,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-046-0",
+      "part": "2643133",
+      "occurrence": 46,
+      "nxBoundsCadMm": [
+        -600.0,
+        -91.0,
+        955.006,
+        -598.0,
+        414.0,
+        1421.006
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 208,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-047-0",
+      "part": "2643132",
+      "occurrence": 47,
+      "nxBoundsCadMm": [
+        -795.369,
+        -100.0,
+        381.0,
+        102.0,
+        880.9173,
+        649.296
+      ],
+      "boundsErrorMm": 1e-05,
+      "triangles": 192,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-048-0",
+      "part": "2889163",
+      "occurrence": 48,
+      "nxBoundsCadMm": [
+        83.0,
+        -100.0,
+        383.0,
+        1007.5232,
+        879.0,
+        733.7419
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 216,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-049-0",
+      "part": "2962628",
+      "occurrence": 49,
+      "nxBoundsCadMm": [
+        557.9976,
+        -95.0,
+        522.0,
+        1030.1419,
+        900.9716,
+        1375.6069
+      ],
+      "boundsErrorMm": 0.00241,
+      "triangles": 1008,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-052-0",
+      "part": "3422884_EINLEGEWANNE_WZW",
+      "occurrence": 52,
+      "nxBoundsCadMm": [
+        -1408.0,
+        449.0,
+        660.0,
+        -612.0,
+        533.3154,
+        1483.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 98,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-053-0",
+      "part": "2921363",
+      "occurrence": 53,
+      "nxBoundsCadMm": [
+        -1295.0,
+        2018.0,
+        1479.3,
+        -1015.0,
+        2078.0,
+        1485.0
+      ],
+      "boundsErrorMm": 5e-05,
+      "triangles": 3936,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-056-0",
+      "part": "3423361",
+      "occurrence": 56,
+      "nxBoundsCadMm": [
+        -1320.0,
+        376.0,
+        1479.0,
+        -1008.0,
+        1745.0,
+        1485.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 316,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-057-0",
+      "part": "3423363",
+      "occurrence": 57,
+      "nxBoundsCadMm": [
+        -1425.0,
+        376.0,
+        673.0,
+        -1419.0,
+        1745.0,
+        1427.7977
+      ],
+      "boundsErrorMm": 5e-05,
+      "triangles": 274,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-058-0",
+      "part": "3422885",
+      "occurrence": 58,
+      "nxBoundsCadMm": [
+        -1425.0,
+        376.0,
+        1424.7659,
+        -1318.5595,
+        1745.0,
+        1485.0
+      ],
+      "boundsErrorMm": 4e-05,
+      "triangles": 56,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-060-0",
+      "part": "3019956",
+      "occurrence": 60,
+      "nxBoundsCadMm": [
+        -1183.5,
+        418.0,
+        653.0,
+        -597.5,
+        480.0,
+        1411.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 358,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-062-0",
+      "part": "3422884",
+      "occurrence": 62,
+      "nxBoundsCadMm": [
+        -1425.0075,
+        -68.0,
+        -1220.0,
+        -607.0,
+        2205.0,
+        1485.0
+      ],
+      "boundsErrorMm": 4e-05,
+      "triangles": 3532,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-062-1",
+      "part": "3422884",
+      "occurrence": 62,
+      "nxBoundsCadMm": [
+        -1425.0,
+        1728.0,
+        -1136.0,
+        -1423.0,
+        2028.0,
+        -801.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 12,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-063-0",
+      "part": "2981773",
+      "occurrence": 63,
+      "nxBoundsCadMm": [
+        -1425.0,
+        -460.0,
+        638.0,
+        -1395.0,
+        304.0,
+        1423.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 68,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-064-0",
+      "part": "3006045",
+      "occurrence": 64,
+      "nxBoundsCadMm": [
+        -1425.0,
+        -542.0,
+        1373.0,
+        -607.0,
+        -40.0,
+        1460.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 176,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-069-0",
+      "part": "2979681",
+      "occurrence": 69,
+      "nxBoundsCadMm": [
+        513.7993,
+        499.6275,
+        1556.4953,
+        764.7082,
+        1735.0777,
+        1716.4069
+      ],
+      "boundsErrorMm": 0.0002,
+      "triangles": 324,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-071-0",
+      "part": "2979680_BLENDE_UNTEN",
+      "occurrence": 71,
+      "nxBoundsCadMm": [
+        -662.4544,
+        98.5992,
+        1543.1949,
+        780.8273,
+        535.3472,
+        1835.0001
+      ],
+      "boundsErrorMm": 0.0016,
+      "triangles": 1912,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-072-0",
+      "part": "2979680_UEBERLAPPUNG_UNT_LI",
+      "occurrence": 72,
+      "nxBoundsCadMm": [
+        -661.1267,
+        349.0928,
+        1642.108,
+        -529.4533,
+        381.5994,
+        1715.1183
+      ],
+      "boundsErrorMm": 3e-05,
+      "triangles": 132,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-073-0",
+      "part": "2979680_UEBERLAPPUNG_UNT_RE",
+      "occurrence": 73,
+      "nxBoundsCadMm": [
+        587.1666,
+        480.111,
+        1559.9304,
+        755.6915,
+        547.4789,
+        1675.7324
+      ],
+      "boundsErrorMm": 5e-05,
+      "triangles": 180,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-077-0",
+      "part": "2981880_1",
+      "occurrence": 77,
+      "nxBoundsCadMm": [
+        -663.0717,
+        1741.1761,
+        1329.6913,
+        936.0429,
+        2255.0098,
+        1834.7734
+      ],
+      "boundsErrorMm": 0.01374,
+      "triangles": 27186,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-078-0",
+      "part": "2981880_2",
+      "occurrence": 78,
+      "nxBoundsCadMm": [
+        765.7191,
+        1721.178,
+        1332.6705,
+        931.9021,
+        1746.1793,
+        1559.8663
+      ],
+      "boundsErrorMm": 0.00043,
+      "triangles": 224,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-079-0",
+      "part": "2981881",
+      "occurrence": 79,
+      "nxBoundsCadMm": [
+        -663.0715,
+        1741.1775,
+        1558.1126,
+        777.9601,
+        2121.781,
+        1834.7726
+      ],
+      "boundsErrorMm": 0.0011,
+      "triangles": 25426,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-080-0",
+      "part": "2981872",
+      "occurrence": 80,
+      "nxBoundsCadMm": [
+        667.7457,
+        1721.2113,
+        1555.8672,
+        778.6477,
+        1761.1458,
+        1607.7906
+      ],
+      "boundsErrorMm": 0.00278,
+      "triangles": 548,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-082-0",
+      "part": "2981885",
+      "occurrence": 82,
+      "nxBoundsCadMm": [
+        637.6635,
+        524.3772,
+        1517.8628,
+        834.2806,
+        1735.1796,
+        1614.9978
+      ],
+      "boundsErrorMm": 0.00051,
+      "triangles": 2314,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-083-0",
+      "part": "2981883",
+      "occurrence": 83,
+      "nxBoundsCadMm": [
+        757.5385,
+        555.0696,
+        1329.6864,
+        936.1219,
+        1735.1798,
+        1565.9174
+      ],
+      "boundsErrorMm": 0.00583,
+      "triangles": 1138,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-085-0",
+      "part": "2981887_2",
+      "occurrence": 85,
+      "nxBoundsCadMm": [
+        822.7613,
+        542.2359,
+        1332.6652,
+        931.9048,
+        593.6767,
+        1520.1599
+      ],
+      "boundsErrorMm": 3e-05,
+      "triangles": 172,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-086-0",
+      "part": "2981887_1",
+      "occurrence": 86,
+      "nxBoundsCadMm": [
+        -663.0671,
+        -170.0,
+        1329.6844,
+        936.1718,
+        574.3285,
+        1834.764
+      ],
+      "boundsErrorMm": 0.00455,
+      "triangles": 34020,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-087-0",
+      "part": "2981889",
+      "occurrence": 87,
+      "nxBoundsCadMm": [
+        -663.0665,
+        -10.5408,
+        1503.1152,
+        855.33,
+        550.0971,
+        1834.7619
+      ],
+      "boundsErrorMm": 0.01131,
+      "triangles": 30902,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-088-0",
+      "part": "2981890",
+      "occurrence": 88,
+      "nxBoundsCadMm": [
+        726.3154,
+        505.1853,
+        1515.7683,
+        835.254,
+        569.5413,
+        1565.0974
+      ],
+      "boundsErrorMm": 0.00063,
+      "triangles": 642,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-089-0",
+      "part": "2981861_EMBLEMRUECKEN",
+      "occurrence": 89,
+      "nxBoundsCadMm": [
+        -642.8853,
+        11.3794,
+        1628.8943,
+        -33.3436,
+        70.2691,
+        1828.9195
+      ],
+      "boundsErrorMm": 0.00125,
+      "triangles": 834,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-090-0",
+      "part": "3422872_TUERE_RUND",
+      "occurrence": 90,
+      "nxBoundsCadMm": [
+        -671.9345,
+        -170.0,
+        535.0,
+        851.6481,
+        2255.0,
+        1775.0
+      ],
+      "boundsErrorMm": 0.04926,
+      "triangles": 6704,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-092-0",
+      "part": "2982211",
+      "occurrence": 92,
+      "nxBoundsCadMm": [
+        763.0847,
+        -10.998,
+        -1220.0,
+        932.0,
+        439.0,
+        110.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 124,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-094-0",
+      "part": "2924345_RAHMEN_G2",
+      "occurrence": 94,
+      "nxBoundsCadMm": [
+        -1280.0082,
+        2029.7693,
+        1478.4,
+        -1029.9918,
+        2066.2307,
+        1487.1143
+      ],
+      "boundsErrorMm": 0.00064,
+      "triangles": 15838,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-095-0",
+      "part": "2924345_LINSE_G2",
+      "occurrence": 95,
+      "nxBoundsCadMm": [
+        -1270.7958,
+        2032.7054,
+        1483.5523,
+        -1039.208,
+        2063.3034,
+        1487.1367
+      ],
+      "boundsErrorMm": 0.00092,
+      "triangles": 13806,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-097-0",
+      "part": "2981430_HALTER_LIGHT_2",
+      "occurrence": 97,
+      "nxBoundsCadMm": [
+        -909.4833,
+        -170.0,
+        1334.9793,
+        -576.374,
+        2255.0,
+        1640.8018
+      ],
+      "boundsErrorMm": 5e-05,
+      "triangles": 1120,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-098-0",
+      "part": "2994432_DMU_65_HEAD_KMPL_PART1",
+      "occurrence": 98,
+      "nxBoundsCadMm": [
+        -165.0001,
+        941.9849,
+        1081.3184,
+        195.0061,
+        2144.993,
+        1234.8742
+      ],
+      "boundsErrorMm": 0.00586,
+      "triangles": 39576,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-100-0",
+      "part": "2994432_HEAD_PART5",
+      "occurrence": 100,
+      "nxBoundsCadMm": [
+        -165.0001,
+        968.171,
+        852.0,
+        -152.4997,
+        2137.3657,
+        1170.7967
+      ],
+      "boundsErrorMm": 0.00256,
+      "triangles": 2836,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-101-0",
+      "part": "2994432_FASE_NEU",
+      "occurrence": 101,
+      "nxBoundsCadMm": [
+        181.025,
+        968.4764,
+        853.0061,
+        461.8803,
+        2144.687,
+        1192.5521
+      ],
+      "boundsErrorMm": 0.00269,
+      "triangles": 25443,
+      "facetToleranceMm": 0.02,
+      "facetDiagnostics": [
+        {
+          "code": 1570104,
+          "related": 1
+        }
+      ]
+    },
+    {
+      "node": "occ-102-0",
+      "part": "2994432_HEAD_PAR",
+      "occurrence": 102,
+      "nxBoundsCadMm": [
+        412.189,
+        1009.6849,
+        852.0,
+        461.8798,
+        2122.3243,
+        1135.1094
+      ],
+      "boundsErrorMm": 0.00017,
+      "triangles": 2128,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-103-0",
+      "part": "2994432_HEAD_PART4",
+      "occurrence": 103,
+      "nxBoundsCadMm": [
+        -159.0001,
+        1968.1472,
+        870.999,
+        455.7676,
+        2146.308,
+        881.0
+      ],
+      "boundsErrorMm": 0.0002,
+      "triangles": 508,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-104-0",
+      "part": "2649294_V2A-PROFIL",
+      "occurrence": 104,
+      "nxBoundsCadMm": [
+        -161.0,
+        1038.0831,
+        893.0,
+        -153.5,
+        2038.0831,
+        928.0
+      ],
+      "boundsErrorMm": 5e-05,
+      "triangles": 204,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-105-0",
+      "part": "2994432_DMU_65_HEAD_G2_PART06",
+      "occurrence": 105,
+      "nxBoundsCadMm": [
+        -165.0001,
+        2121.5772,
+        872.9999,
+        195.0001,
+        2151.4972,
+        1096.3205
+      ],
+      "boundsErrorMm": 0.00407,
+      "triangles": 2020,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-106-0",
+      "part": "29944432_DMU65_HEAD_INL",
+      "occurrence": 106,
+      "nxBoundsCadMm": [
+        -101.2081,
+        958.5969,
+        1193.9709,
+        131.2081,
+        1781.0383,
+        1234.7649
+      ],
+      "boundsErrorMm": 0.01622,
+      "triangles": 25288,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-109-0",
+      "part": "2673368",
+      "occurrence": 109,
+      "nxBoundsCadMm": [
+        -164.5,
+        972.1,
+        166.0,
+        461.5,
+        1013.1472,
+        912.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 154,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-110-0",
+      "part": "2673369",
+      "occurrence": 110,
+      "nxBoundsCadMm": [
+        -165.0,
+        990.1,
+        166.0,
+        462.0,
+        2084.3293,
+        878.0
+      ],
+      "boundsErrorMm": 5e-05,
+      "triangles": 156,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-114-0",
+      "part": "2975807",
+      "occurrence": 114,
+      "nxBoundsCadMm": [
+        -571.2959,
+        -219.7566,
+        725.9878,
+        -74.2824,
+        -114.208,
+        1191.0027
+      ],
+      "boundsErrorMm": 0.00536,
+      "triangles": 22728,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-115-0",
+      "part": "2752716_DUMMY",
+      "occurrence": 115,
+      "nxBoundsCadMm": [
+        -392.0,
+        9.1,
+        626.5,
+        -126.0,
+        120.0998,
+        706.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 692,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-116-0",
+      "part": "2641417_SW0001",
+      "occurrence": 116,
+      "nxBoundsCadMm": [
+        -751.2231,
+        903.0,
+        445.0,
+        978.5143,
+        2148.0,
+        528.891
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 400,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-117-0",
+      "part": "10220528_ZENTRIERBUCHSE",
+      "occurrence": 117,
+      "nxBoundsCadMm": [
+        -32.75,
+        155.05,
+        977.25,
+        62.75,
+        190.05,
+        1072.75
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 908,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-118-0",
+      "part": "2767170",
+      "occurrence": 118,
+      "nxBoundsCadMm": [
+        516.0,
+        160.1,
+        855.0,
+        783.5,
+        360.1,
+        1055.0
+      ],
+      "boundsErrorMm": 1e-05,
+      "triangles": 2808,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-119-0",
+      "part": "2663410",
+      "occurrence": 119,
+      "nxBoundsCadMm": [
+        565.0,
+        -6.9,
+        755.0,
+        725.0,
+        380.1,
+        1230.0
+      ],
+      "boundsErrorMm": 0.00378,
+      "triangles": 2180,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-120-0",
+      "part": "10219132",
+      "occurrence": 120,
+      "nxBoundsCadMm": [
+        589.0,
+        -15.0,
+        796.0,
+        701.0,
+        -6.9,
+        894.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 12,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-121-0",
+      "part": "10219132",
+      "occurrence": 121,
+      "nxBoundsCadMm": [
+        589.0,
+        -15.0,
+        1116.0,
+        701.0,
+        -6.9,
+        1214.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 12,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-122-0",
+      "part": "100E_PLATTE_FUEHRUNG_KLEIN",
+      "occurrence": 122,
+      "nxBoundsCadMm": [
+        582.0,
+        -7.0,
+        750.0,
+        715.0,
+        25.0,
+        755.1
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 110,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-123-0",
+      "part": "10219132",
+      "occurrence": 123,
+      "nxBoundsCadMm": [
+        -738.0,
+        -15.0,
+        1169.0,
+        -626.0,
+        -6.9,
+        1267.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 12,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-124-0",
+      "part": "10219132",
+      "occurrence": 124,
+      "nxBoundsCadMm": [
+        -738.0,
+        -15.0,
+        776.0,
+        -626.0,
+        -6.9,
+        874.0
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 12,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-125-0",
+      "part": "100E_PLATTE_FUEHRUNG_KLEIN",
+      "occurrence": 125,
+      "nxBoundsCadMm": [
+        -795.0,
+        -7.0,
+        735.0,
+        -662.0,
+        25.0,
+        740.1
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 110,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-126-0",
+      "part": "2927927",
+      "occurrence": 126,
+      "nxBoundsCadMm": [
+        -310.0,
+        27.0,
+        700.0,
+        340.0,
+        190.1,
+        1350.0
+      ],
+      "boundsErrorMm": 0.07538,
+      "triangles": 4912,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-127-0",
+      "part": "2955895_DUMMY",
+      "occurrence": 127,
+      "nxBoundsCadMm": [
+        -831.0,
+        -219.9004,
+        700.0,
+        550.0,
+        402.6,
+        1350.0014
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 23286,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-128-0",
+      "part": "2737664",
+      "occurrence": 128,
+      "nxBoundsCadMm": [
+        -667.8,
+        85.1,
+        780.0,
+        -612.0,
+        423.1,
+        1130.0
+      ],
+      "boundsErrorMm": 0.0777,
+      "triangles": 7964,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-129-0",
+      "part": "3448647",
+      "occurrence": 129,
+      "nxBoundsCadMm": [
+        -999.5,
+        -6.9,
+        673.0,
+        -602.0,
+        423.1,
+        1383.0
+      ],
+      "boundsErrorMm": 1e-05,
+      "triangles": 5558,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-131-0",
+      "part": "2626300_SPISTO",
+      "occurrence": 131,
+      "nxBoundsCadMm": [
+        -148.0,
+        428.6,
+        895.0,
+        178.0,
+        1579.1,
+        1165.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 7002,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-132-0",
+      "part": "2637089_SCHIENE_1152-5",
+      "occurrence": 132,
+      "nxBoundsCadMm": [
+        125.0,
+        428.6,
+        880.0,
+        170.0,
+        1581.1,
+        920.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 148,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-133-0",
+      "part": "2637089_SCHIENE_1152-5",
+      "occurrence": 133,
+      "nxBoundsCadMm": [
+        -120.0,
+        428.6,
+        880.0,
+        -75.0,
+        1581.1,
+        920.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 148,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-135-0",
+      "part": "2637089_WAGEN_45-D_DUMMY",
+      "occurrence": 135,
+      "nxBoundsCadMm": [
+        -140.5,
+        1001.85,
+        850.0,
+        -54.5,
+        1174.35,
+        910.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 28,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-136-0",
+      "part": "2637089_WAGEN_45-D_DUMMY",
+      "occurrence": 136,
+      "nxBoundsCadMm": [
+        104.5,
+        1001.85,
+        850.0,
+        190.5,
+        1174.35,
+        910.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 28,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-137-0",
+      "part": "2637089_WAGEN_45-D_DUMMY",
+      "occurrence": 137,
+      "nxBoundsCadMm": [
+        -140.5,
+        1401.85,
+        850.0,
+        -54.5,
+        1574.35,
+        910.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 28,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-138-0",
+      "part": "2637089_WAGEN_45-D_DUMMY",
+      "occurrence": 138,
+      "nxBoundsCadMm": [
+        104.5,
+        1401.85,
+        850.0,
+        190.5,
+        1574.35,
+        910.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 28,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-139-0",
+      "part": "2630644_VERKLEIDUNG_SPISTO",
+      "occurrence": 139,
+      "nxBoundsCadMm": [
+        -150.0,
+        428.6,
+        921.0,
+        180.0,
+        1053.6,
+        1177.2005
+      ],
+      "boundsErrorMm": 0.07676,
+      "triangles": 292,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-140-0",
+      "part": "2971443_DUMMY_01",
+      "occurrence": 140,
+      "nxBoundsCadMm": [
+        -101.5,
+        322.9,
+        917.0,
+        131.5,
+        445.1,
+        1141.5
+      ],
+      "boundsErrorMm": 0.07874,
+      "triangles": 5904,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-141-0",
+      "part": "2971443_DUMMY_02",
+      "occurrence": 141,
+      "nxBoundsCadMm": [
+        -45.0,
+        310.1,
+        965.0,
+        75.0,
+        445.1,
+        1085.0
+      ],
+      "boundsErrorMm": 0.07701,
+      "triangles": 2056,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-143-0",
+      "part": "3042344",
+      "occurrence": 143,
+      "nxBoundsCadMm": [
+        -149.5,
+        402.6,
+        1121.5,
+        179.5,
+        428.6,
+        1176.5
+      ],
+      "boundsErrorMm": 0.03882,
+      "triangles": 1700,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-144-0",
+      "part": "10233339_DUESE",
+      "occurrence": 144,
+      "nxBoundsCadMm": [
+        142.0,
+        386.6,
+        1146.0,
+        147.0,
+        406.6,
+        1151.0
+      ],
+      "boundsErrorMm": 1e-05,
+      "triangles": 240,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-145-0",
+      "part": "10233339_DUESE",
+      "occurrence": 145,
+      "nxBoundsCadMm": [
+        125.0,
+        386.6,
+        1146.0,
+        130.0,
+        406.6,
+        1151.0
+      ],
+      "boundsErrorMm": 1e-05,
+      "triangles": 240,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-146-0",
+      "part": "10233339_DUESE",
+      "occurrence": 146,
+      "nxBoundsCadMm": [
+        108.0,
+        386.6,
+        1146.0,
+        113.0,
+        406.6,
+        1151.0
+      ],
+      "boundsErrorMm": 1e-05,
+      "triangles": 240,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-147-0",
+      "part": "10233339_DUESE",
+      "occurrence": 147,
+      "nxBoundsCadMm": [
+        91.0,
+        386.6,
+        1146.0,
+        96.0,
+        406.6,
+        1151.0
+      ],
+      "boundsErrorMm": 1e-05,
+      "triangles": 240,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-148-0",
+      "part": "10233339_DUESE",
+      "occurrence": 148,
+      "nxBoundsCadMm": [
+        74.0,
+        386.6,
+        1146.0,
+        79.0,
+        406.6,
+        1151.0
+      ],
+      "boundsErrorMm": 1e-05,
+      "triangles": 240,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-149-0",
+      "part": "10233339_DUESE",
+      "occurrence": 149,
+      "nxBoundsCadMm": [
+        57.0,
+        386.6,
+        1146.0,
+        62.0,
+        406.6,
+        1151.0
+      ],
+      "boundsErrorMm": 1e-05,
+      "triangles": 240,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-150-0",
+      "part": "10204611_ROHR_GEBOGEN",
+      "occurrence": 150,
+      "nxBoundsCadMm": [
+        -109.5,
+        382.1679,
+        1140.8841,
+        -103.5,
+        406.1686,
+        1152.5
+      ],
+      "boundsErrorMm": 3e-05,
+      "triangles": 868,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-151-0",
+      "part": "10204611_ROHR_GEBOGEN",
+      "occurrence": 151,
+      "nxBoundsCadMm": [
+        -92.5,
+        382.1679,
+        1140.8841,
+        -86.5,
+        406.1686,
+        1152.5
+      ],
+      "boundsErrorMm": 3e-05,
+      "triangles": 868,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-152-0",
+      "part": "10204611_ROHR_GEBOGEN",
+      "occurrence": 152,
+      "nxBoundsCadMm": [
+        -75.5,
+        382.1679,
+        1140.8841,
+        -69.5,
+        406.1686,
+        1152.5
+      ],
+      "boundsErrorMm": 3e-05,
+      "triangles": 868,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-153-0",
+      "part": "10204611_ROHR_GEBOGEN",
+      "occurrence": 153,
+      "nxBoundsCadMm": [
+        -58.5,
+        382.1679,
+        1140.8841,
+        -52.5,
+        406.1686,
+        1152.5
+      ],
+      "boundsErrorMm": 3e-05,
+      "triangles": 868,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-154-0",
+      "part": "10204611_ROHR_GEBOGEN",
+      "occurrence": 154,
+      "nxBoundsCadMm": [
+        -41.5,
+        382.1679,
+        1140.8841,
+        -35.5,
+        406.1686,
+        1152.5
+      ],
+      "boundsErrorMm": 3e-05,
+      "triangles": 868,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-155-0",
+      "part": "10204611_ROHR_GEBOGEN",
+      "occurrence": 155,
+      "nxBoundsCadMm": [
+        -24.5,
+        382.1679,
+        1140.8841,
+        -18.5,
+        406.1686,
+        1152.5
+      ],
+      "boundsErrorMm": 3e-05,
+      "triangles": 868,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-156-0",
+      "part": "100E_PLATTE_FUEHRUNG_KLEIN",
+      "occurrence": 156,
+      "nxBoundsCadMm": [
+        369.5,
+        1119.0,
+        79.0,
+        502.5,
+        1124.1,
+        111.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 110,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-157-0",
+      "part": "2625986_X-SCHLITTEN_DMU65",
+      "occurrence": 157,
+      "nxBoundsCadMm": [
+        -205.5,
+        995.6,
+        80.0,
+        502.5,
+        1908.1,
+        928.5
+      ],
+      "boundsErrorMm": 0.06653,
+      "triangles": 2518,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-159-0",
+      "part": "2637086_WAGEN_45_DUMMY",
+      "occurrence": 159,
+      "nxBoundsCadMm": [
+        348.75,
+        1754.1,
+        61.0,
+        521.25,
+        1874.1,
+        111.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 36,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-160-0",
+      "part": "2637086_WAGEN_45_DUMMY",
+      "occurrence": 160,
+      "nxBoundsCadMm": [
+        348.75,
+        999.1,
+        61.0,
+        521.25,
+        1119.1,
+        111.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 36,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-161-0",
+      "part": "2637086_WAGEN_45_DUMMY",
+      "occurrence": 161,
+      "nxBoundsCadMm": [
+        -224.25,
+        1754.1,
+        61.0,
+        -51.75,
+        1874.1,
+        111.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 36,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-162-0",
+      "part": "2637086_WAGEN_45_DUMMY",
+      "occurrence": 162,
+      "nxBoundsCadMm": [
+        -224.25,
+        999.1,
+        61.0,
+        -51.75,
+        1119.1,
+        111.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 36,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-163-0",
+      "part": "2893167_SCHIENE_X-ACHSE",
+      "occurrence": 163,
+      "nxBoundsCadMm": [
+        -661.0,
+        1036.6,
+        51.0,
+        874.0,
+        1081.6,
+        91.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 148,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-164-0",
+      "part": "2893167_SCHIENE_X-ACHSE",
+      "occurrence": 164,
+      "nxBoundsCadMm": [
+        -661.0,
+        1791.6,
+        51.0,
+        874.0,
+        1836.6,
+        91.0
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 148,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-165-0",
+      "part": "100E_PLATTE_FUEHRUNG_KLEIN",
+      "occurrence": 165,
+      "nxBoundsCadMm": [
+        504.9,
+        964.1,
+        -851.5,
+        510.0,
+        996.1,
+        -718.5
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 110,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-166-0",
+      "part": "2661346_Y-SCHLITTEN_DMU65",
+      "occurrence": 166,
+      "nxBoundsCadMm": [
+        -655.0,
+        903.6,
+        -856.5,
+        868.0,
+        1858.1,
+        113.0
+      ],
+      "boundsErrorMm": 0.01698,
+      "triangles": 1278,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-168-0",
+      "part": "2637086_WAGEN_45_DUMMY",
+      "occurrence": 168,
+      "nxBoundsCadMm": [
+        -417.0,
+        938.0,
+        -865.25,
+        -297.0,
+        988.0,
+        -692.75
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 36,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-169-0",
+      "part": "2637086_WAGEN_45_DUMMY",
+      "occurrence": 169,
+      "nxBoundsCadMm": [
+        510.0,
+        938.0,
+        -865.25,
+        630.0,
+        988.0,
+        -692.75
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 36,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-170-0",
+      "part": "2637086_WAGEN_45_DUMMY",
+      "occurrence": 170,
+      "nxBoundsCadMm": [
+        -417.0,
+        938.0,
+        -115.25,
+        -297.0,
+        988.0,
+        57.25
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 36,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-171-0",
+      "part": "2637086_WAGEN_45_DUMMY",
+      "occurrence": 171,
+      "nxBoundsCadMm": [
+        510.0,
+        938.0,
+        -115.25,
+        630.0,
+        988.0,
+        57.25
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 36,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-172-0",
+      "part": "100E_PLATTE_FUEHRUNG_GROSS",
+      "occurrence": 172,
+      "nxBoundsCadMm": [
+        510.0,
+        988.0,
+        -846.5,
+        630.0,
+        996.1,
+        -711.5
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 134,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-173-0",
+      "part": "100E_PLATTE_FUEHRUNG_GROSS",
+      "occurrence": 173,
+      "nxBoundsCadMm": [
+        -417.0,
+        988.0,
+        -846.5,
+        -297.0,
+        996.1,
+        -711.5
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 134,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-174-0",
+      "part": "100E_PLATTE_FUEHRUNG_GROSS",
+      "occurrence": 174,
+      "nxBoundsCadMm": [
+        510.0,
+        988.0,
+        -96.5,
+        630.0,
+        996.1,
+        38.5
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 134,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-175-0",
+      "part": "100E_PLATTE_FUEHRUNG_GROSS",
+      "occurrence": 175,
+      "nxBoundsCadMm": [
+        -417.0,
+        988.0,
+        -96.5,
+        -297.0,
+        996.1,
+        38.5
+      ],
+      "boundsErrorMm": 2e-05,
+      "triangles": 134,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-176-0",
+      "part": "2637088_SCHIENE_1625",
+      "occurrence": 176,
+      "nxBoundsCadMm": [
+        -379.5,
+        928.0,
+        -1207.5,
+        -334.5,
+        968.0,
+        412.5
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 148,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-177-0",
+      "part": "2637088_SCHIENE_1625",
+      "occurrence": 177,
+      "nxBoundsCadMm": [
+        547.5,
+        928.0,
+        -1207.5,
+        592.5,
+        968.0,
+        412.5
+      ],
+      "boundsErrorMm": 0.0,
+      "triangles": 148,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    },
+    {
+      "node": "occ-178-0",
+      "part": "2661298_STAENDER_DMU65",
+      "occurrence": 178,
+      "nxBoundsCadMm": [
+        -915.0,
+        -547.0,
+        -1215.0,
+        1020.0,
+        1025.0,
+        1635.0
+      ],
+      "boundsErrorMm": 0.02051,
+      "triangles": 17580,
+      "facetToleranceMm": 0.08,
+      "facetDiagnostics": []
+    }
+  ],
+  "manufacturerTravelVerified": false,
+  "evidence": {
+    "occurrenceCountIncludingRoot": 179,
+    "unloadedParts": [],
+    "table": "2927927 顶面在 Y=190.1，外圆 R325 以 X=15、Z=1025 为轴。盘中心定位套 10220528 随盘。",
+    "tilt": "用户所称 Z955895-DUMMY 在本目录/总装中写作 2955895_DUMMY，其同轴支承和 2737664 夹紧环圆柱面确定 A 轴线 Y=260.1、Z=955。",
+    "spindle": "3595117_001_ASM 中 2971443_DUMMY_02 底面 Y=310.1、内孔轴位于 X=15、Z=1025。其余头箱零件随直线轴运动。四个 Z 导轨固定滑块随 X 滑座。",
+    "linear": "固定的 2637088 纵轨支承 Y 滑座；横向 2893167 导轨固定在 Y 滑座；X 滑座承载 Z 滑块，竖直导轨随滑枕。",
+    "door": "2999631 横梁的 R1230 与 3422872_TUERE_RUND 的 R1170 为同心圆柱，轴平行 CAD Y。55° 为显示开度。",
+    "surface": "NX 对头罩饰件 2994432_FASE_NEU 的一处修剪面报告 1570104，减小至 0.02 mm 后该饰件仍有 17 条开边，集中在约 4.21 × 0.35 × 0.08 mm 范围。",
+    "calibration": "A/C 正角按右手显示约定。厂商轴行程、限位和刀库额定容量未标定。"
+  }
+}

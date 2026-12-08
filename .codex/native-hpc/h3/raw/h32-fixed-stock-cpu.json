@@ -1,0 +1,3616 @@
+{
+  "modes": [
+    "native-cpu"
+  ],
+  "module": "D:\\CNC1\\.codex\\native-hpc\\h3\\build\\python-release\\bo_native_hpc.cp310-win_amd64.pyd",
+  "moduleSha256": "2c585354a0d3ebabe5b6e6473c19cf6d9e13443fedcdf2757b89c2ef6b53d75a",
+  "runnerSha256": "f102f01933be0410e124b84d0537ade13af24c31bfa4e42941f5c2446e45ff44",
+  "hardware": null,
+  "tip": [
+    -6.0,
+    -0.25,
+    -1.0
+  ],
+  "travel": [
+    12.0,
+    0.0,
+    0.0
+  ],
+  "axis": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "window": [
+    0.0,
+    1.0
+  ],
+  "split": 0.375,
+  "tools": {
+    "flat": [
+      3.75,
+      1.25
+    ],
+    "ball": [
+      3.75,
+      1.25
+    ],
+    "bull": [
+      3.75,
+      1.75,
+      0.625
+    ],
+    "taper_ball": [
+      3.75,
+      1.25,
+      0.0,
+      0.5,
+      1.0,
+      0.75
+    ]
+  },
+  "sweepBudget": {
+    "nodes": 4096,
+    "depth": 48,
+    "minWidth": 1e-12
+  },
+  "grids": {
+    "8": {
+      "grid": {
+        "size": [
+          41,
+          19,
+          17
+        ],
+        "side": 8,
+        "origin": [
+          -10.125,
+          -4.875,
+          -3.875
+        ],
+        "step": 0.5
+      },
+      "initialCells": 11858,
+      "initialSha256": "18d62a5224fa625bb3a85090d73ba8494ff442883ee1c8472b7d7188273ffe80",
+      "initialBase64": "AAAAAAAAAAAAAAAA/v/f+/9/7/3v/f+/9/7/3//f+/9/7/3//f+/9/7/3/vf+/9/7/3/v/+/9/7/3/v/+/9/7/3/v/e/9/7/3/v/fwEAAAAAAAAAAAAAAPf+/9/7/3/vf+/9/7/3/v/+/9/7/3/v/e/9/7/3/v/f/9/7/3/v/f/9/7/3/v/fG9/7/3/v/f8f/7/3/v/f+x8CAAAAAAAAAAAAAAC/9/7/3/v/f/9/7/3/v/f+9/7/3/v/f+9/7/3/v/f+//7/3/v/f+/97/3/v/f+/4D/3/v/f+/9gP3/v/f+/9+AAwAAAAAAAAAAAAAA/7/3/v/f+//7/3/v/f+/97/3/v/f+/9//3/v/f+/9/73/v/f+/9/73/v/f+/9/7//v/f+/9/7/3v/f+/9/7/3wQAAAAAAAAAAAAAAP3/v/f+/9/73/v/f+/9/7//v/f+/9/7//v/f+/9/7/3v/f+/9/7/3//f+/9/7/3/vf+/9/7/3/vf+/9/7/3/v8FAAAAAAAAAAAAAAABAQEBAQABAQEBAQEBAQEBAQEBAQABAQEBAQEBAQEBAQEBAQABAQEBAQEBAQEBAQEBAQABAQEBAQEBAQEBAQEAAAAAAAEAAAAAAAAA/7/3/v/f+//7/3/v/f+/97/3/v/f+/9//3/v/f+/9/73/v/f+/9/73/v/f+/9/7//v/f+/9/7/3v/f+/9/7/3wEAAAABAAAAAAAAAP3/v/f+/9/73/v/f+/9/7//v/f+/9/7//v/f+/9/7/3v/f+/9/7/38fHw8d/7/3/hceHx/7/3/vHw8dH7/3/v8CAAAAAQAAAAAAAADv/f+/9/7/3//f+/9/7/3//f+/9/7/3/vf+/9/7/3/v/+/9/7/3/v/gIAAgP3/v/eAgICA3/v/f4AAgID/v/f+AwAAAAEAAAAAAAAAf+/9/7/3/v/+/9/7/3/v/e/9/7/3/v/f/9/7/3/v/f/9/7/3/v/f+9/7/3/v/f+//7/3/v/f+//7/3/v/f+/9wQAAAABAAAAAAAAAP9/7/3/v/f+9/7/3/v/f+9/7/3/v/f+//7/3/v/f+/97/3/v/f+/9//3/v/f+/9//3/v/f+/9/73/v/f+/9/78FAAAAAQAAAAAAAAABAQEBAQEBAQEBAAEBAQEBAQEBAQEBAQABAAEBAQEBAQEBAQEBAQABAAEBAQEBAQEBAQEBAQABAQEBAQEBAQEBAAAAAAIAAAAAAAAAf+/9AAAAAAD+/98AAAAAAO/9/wAAAAAA/9/7AAAAAAD9/78AAAAAAN/7/wAAAAAA/7/3AAAAAAD7/38AAAAAAAEAAAACAAAAAAAAAP9/7wAAAAAA9/7/AAAAAAB/7/0AAAAAAP7/3wAAAAAA7/3/AAAAAAD/3/sAAAAAAP3/vwAAAAAA3/v/AAAAAAACAAAAAgAAAAAAAAD7/38AAAAAAL/3/gAAAAAA/3/vAAAAAAD3/v8AAAAAAH/v/QAAAAAA/v/fAAAAAADv/f8AAAAAAP/f+wAAAAAAAwAAAAIAAAAAAAAA3/v/AAAAAAD/v/cAAAAAAPv/fwAAAAAAv/f+AAAAAAD/f+8AAAAAAPf+/wAAAAAAf+/9AAAAAAD+/98AAAAAAAQAAAACAAAAAAAAAP/f+wAAAAAA/f+/AAAAAADf+/8AAAAAAP+/9wAAAAAA+/9/AAAAAAC/9/4AAAAAAP9/7wAAAAAA9/7/AAAAAAAFAAAAAgAAAAAAAAAAAQEAAAAAAAEBAQAAAAAAAQEBAAAAAAABAQEAAAAAAAEBAQAAAAAAAQEBAAAAAAABAQEAAAAAAAEBAAAAAAAAAAAAAAAAAAABAAAA/3/v/f+/9/73/v/f+/9/73/v/f+/9/7//v/f+/9/7/3v/f+/9/7/3//f+/9/7/3//f+/9/7/3/vf+/9/7/3/vwEAAAAAAAAAAQAAAPv/f+/9/78Xv/f+/9/7/3//f+/9/7/3/vf+/9/7/3/vf+/9/7/3/v/+/9/7/3/v/e/9/7/3/v/f/9/7/3/v/f8CAAAAAAAAAAEAAADf+/9/7/3/gP+/9/7/3/v/+/9/7/3/v/e/9/7/3/v/f/9/7/3/v/f+9/7/3/v/f+9/7/3/v/f+//7/3/v/f+/9AwAAAAAAAAABAAAA/9/7/3/v/f/9/7/3/v/f+9/7/3/v/f+//7/3/v/f+//7/3/v/f+/97/3/v/f+/9//3/v/f+/9/73/v/f+/9/7wQAAAAAAAAAAQAAAP7/3/v/f+/97/3/v/f+/9//3/v/f+/9//3/v/f+/9/73/v/f+/9/7//v/f+/9/7//v/f+/9/7/3v/f+/9/7/38FAAAAAAAAAAEAAAABAAEBAQEBAQEBAQEBAQABAAEBAQEBAQEBAQEBAQABAQEBAQEBAQEBAQEBAQABAQEBAQEBAQEBAQEBAQABAQEBAAAAAAEAAAABAAAA/9/7/3/v/f/9/7/3/v/f+9/7/3/v/f+//7/3/v/f+//7/3/v/f+/97/3/v/f+/9//3/v/f+/9/73/v/f+/9/7wEAAAABAAAAAQAAAB4fHxv/f+/97/3/v/f+/9//3/v/f+/9//3/v/f+/9/73/v/f+/9/7//v/f+/9/7//v/f+/9/7/3v/f+/9/7/38CAAAAAQAAAAEAAACAgICA+/9/73/v/f+/9/7//v/f+/9/7/3v/f+/9/7/3//f+/9/7/3//f+/9/7/3/vf+/9/7/3/v/+/9/7/3/v/AwAAAAEAAAABAAAAv/f+/9/7/3//f+/9/7/3/vf+/9/7/3/vf+/9/7/3/v/+/9/7/3/v/e/9/7/3/v/f/9/7/3/v/f/9/7/3/v/f+wQAAAABAAAAAQAAAP+/9/7/3/v/+/9/7/3/v/e/9/7/3/v/f/9/7/3/v/f+9/7/3/v/f+9/7/3/v/f+//7/3/v/f+/97/3/v/f+/98FAAAAAQAAAAEAAAABAQEBAAEBAQEBAQEBAQEBAQEBAAEBAQEBAQEBAQEBAQEBAAEBAQEBAQEBAQEBAQABAAEBAQEBAQEBAQEBAQABAAAAAAIAAAABAAAAv/f+AAAAAAD/f+8AAAAAAPf+/wAAAAAAf+/9AAAAAAD+/98AAAAAAO/9/wAAAAAA/9/7AAAAAAD9/78AAAAAAAEAAAACAAAAAQAAAP+/9wAAAAAA+/9/AAAAAAC/9/4AAAAAAP9/7wAAAAAA9/7/AAAAAAB/7/0AAAAAAP7/3wAAAAAA7/3/AAAAAAACAAAAAgAAAAEAAAD9/78AAAAAAN/7/wAAAAAA/7/3AAAAAAD7/38AAAAAAL/3/gAAAAAA/3/vAAAAAAD3/v8AAAAAAH/v/QAAAAAAAwAAAAIAAAABAAAA7/3/AAAAAAD/3/sAAAAAAP3/vwAAAAAA3/v/AAAAAAD/v/cAAAAAAPv/fwAAAAAAv/f+AAAAAAD/f+8AAAAAAAQAAAACAAAAAQAAAH/v/QAAAAAA/v/fAAAAAADv/f8AAAAAAP/f+wAAAAAA/f+/AAAAAADf+/8AAAAAAP+/9wAAAAAA+/9/AAAAAAAFAAAAAgAAAAEAAAABAQEAAAAAAAEAAQAAAAAAAQEBAAAAAAAAAQEAAAAAAAEBAQAAAAAAAQEBAAAAAAABAQEAAAAAAAEBAQAAAAAAAAAAAAAAAAACAAAA/7/3/v/f+/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAgAAAP3/v/f+/9/7AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAIAAADv/f+/9/7/3wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAACAAAAf+/9/7/3/v8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAgAAAP9/7/3/v/f+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAAIAAAABAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAACAAAAf+/9/7/3/v8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAABAAAAAgAAAP9/7/3/v/f+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAQAAAAIAAAD7/3/v/f+/9wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAEAAAACAAAA3/v/f+/9/78AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAABAAAAAgAAAP/f+/9/7/3/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAQAAAAIAAAAAAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAACAAAA3/v/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAACAAAAAgAAAP/f+wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAgAAAAIAAAD+/98AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAIAAAACAAAA9/7/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAACAAAAAgAAAL/3/gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAgAAAAIAAAABAQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "fixtures": {
+        "flat": {
+          "expectedRemoved": 756,
+          "expectedMaskSha256": "cde48ba8359f4f7a97252d898f0ac1c8ace3e44a2b103f3c92263e24b26a8f5b",
+          "expectedSplitRemoved": [
+            331,
+            425
+          ],
+          "backends": {
+            "native-cpu": {
+              "whole": {
+                "version": 1,
+                "removed": 756,
+                "removedSha256": "cde48ba8359f4f7a97252d898f0ac1c8ace3e44a2b103f3c92263e24b26a8f5b",
+                "dirtyChunks": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    0,
+                    1
+                  ],
+                  [
+                    2,
+                    1,
+                    0
+                  ],
+                  [
+                    2,
+                    1,
+                    1
+                  ],
+                  [
+                    3,
+                    0,
+                    0
+                  ],
+                  [
+                    3,
+                    0,
+                    1
+                  ],
+                  [
+                    3,
+                    1,
+                    0
+                  ],
+                  [
+                    3,
+                    1,
+                    1
+                  ],
+                  [
+                    4,
+                    0,
+                    0
+                  ],
+                  [
+                    4,
+                    0,
+                    1
+                  ],
+                  [
+                    4,
+                    1,
+                    0
+                  ],
+                  [
+                    4,
+                    1,
+                    1
+                  ]
+                ],
+                "timing": {
+                  "prepareHostMs": 9.1778,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 9.1203,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0537,
+                  "commitHostMs": 0.0011,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 1,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0012
+                }
+              },
+              "split": [
+                {
+                  "version": 1,
+                  "removed": 331,
+                  "removedSha256": "74949e6023d5279b4b707cc4b755e3645409b84b9d9ca261b468c6a7172519c5",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      1,
+                      1
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 9.2694,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 9.2478,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0201,
+                    "commitHostMs": 0.0027,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 2,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0007
+                  }
+                },
+                {
+                  "version": 2,
+                  "removed": 425,
+                  "removedSha256": "0f600628eb0e658d5360df223dec5472fb6aa44b4431bf994b7aeefa2239a2a0",
+                  "dirtyChunks": [
+                    [
+                      2,
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      1,
+                      1
+                    ],
+                    [
+                      3,
+                      0,
+                      0
+                    ],
+                    [
+                      3,
+                      0,
+                      1
+                    ],
+                    [
+                      3,
+                      1,
+                      0
+                    ],
+                    [
+                      3,
+                      1,
+                      1
+                    ],
+                    [
+                      4,
+                      0,
+                      0
+                    ],
+                    [
+                      4,
+                      0,
+                      1
+                    ],
+                    [
+                      4,
+                      1,
+                      0
+                    ],
+                    [
+                      4,
+                      1,
+                      1
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 9.1177,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 9.0825,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0338,
+                    "commitHostMs": 0.0008,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 3,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0008
+                  }
+                }
+              ],
+              "restoredReplay": {
+                "version": 5,
+                "removed": 0,
+                "removedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "dirtyChunks": [],
+                "timing": {
+                  "prepareHostMs": 8.2579,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 8.257,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0002,
+                  "commitHostMs": 0.0007,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 4,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0001
+                }
+              },
+              "initialSignature": "b2-54-5d2d79c0-55718234"
+            }
+          }
+        },
+        "ball": {
+          "expectedRemoved": 733,
+          "expectedMaskSha256": "f5c60224505dd0b3f824d28c7e6c2f657a7aaab23608bd7d1e3b9b79dea3c9b8",
+          "expectedSplitRemoved": [
+            320,
+            413
+          ],
+          "backends": {
+            "native-cpu": {
+              "whole": {
+                "version": 1,
+                "removed": 733,
+                "removedSha256": "f5c60224505dd0b3f824d28c7e6c2f657a7aaab23608bd7d1e3b9b79dea3c9b8",
+                "dirtyChunks": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    0,
+                    1
+                  ],
+                  [
+                    2,
+                    1,
+                    0
+                  ],
+                  [
+                    2,
+                    1,
+                    1
+                  ],
+                  [
+                    3,
+                    0,
+                    0
+                  ],
+                  [
+                    3,
+                    0,
+                    1
+                  ],
+                  [
+                    3,
+                    1,
+                    0
+                  ],
+                  [
+                    3,
+                    1,
+                    1
+                  ],
+                  [
+                    4,
+                    0,
+                    0
+                  ],
+                  [
+                    4,
+                    0,
+                    1
+                  ],
+                  [
+                    4,
+                    1,
+                    0
+                  ],
+                  [
+                    4,
+                    1,
+                    1
+                  ]
+                ],
+                "timing": {
+                  "prepareHostMs": 11.0978,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 11.044,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0526,
+                  "commitHostMs": 0.0012,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 5,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.001
+                }
+              },
+              "split": [
+                {
+                  "version": 1,
+                  "removed": 320,
+                  "removedSha256": "2bab7a730e22e1a7885b52f9a16b96dfb3dfd068b2871bb808cdd595f171a58f",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      1,
+                      1
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 11.1607,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 11.1399,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0202,
+                    "commitHostMs": 0.0009,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 6,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0006
+                  }
+                },
+                {
+                  "version": 2,
+                  "removed": 413,
+                  "removedSha256": "21f157a3707728864ce6648998aae9054dee9d6c2ca83740074391a2578ac312",
+                  "dirtyChunks": [
+                    [
+                      2,
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      1,
+                      1
+                    ],
+                    [
+                      3,
+                      0,
+                      0
+                    ],
+                    [
+                      3,
+                      0,
+                      1
+                    ],
+                    [
+                      3,
+                      1,
+                      0
+                    ],
+                    [
+                      3,
+                      1,
+                      1
+                    ],
+                    [
+                      4,
+                      0,
+                      0
+                    ],
+                    [
+                      4,
+                      0,
+                      1
+                    ],
+                    [
+                      4,
+                      1,
+                      0
+                    ],
+                    [
+                      4,
+                      1,
+                      1
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 10.7952,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 10.768,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0264,
+                    "commitHostMs": 0.0007,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 7,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0008
+                  }
+                }
+              ],
+              "restoredReplay": {
+                "version": 5,
+                "removed": 0,
+                "removedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "dirtyChunks": [],
+                "timing": {
+                  "prepareHostMs": 10.4139,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 10.4118,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.001,
+                  "commitHostMs": 0.0001,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 8,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0001
+                }
+              },
+              "initialSignature": "b2-54-5d2d79c0-55718234"
+            }
+          }
+        },
+        "bull": {
+          "expectedRemoved": 1176,
+          "expectedMaskSha256": "19e07acaaa2c663dc37d96f347521c2c050ad0a6d61b1a8c20caac6ffb68dcf0",
+          "expectedSplitRemoved": [
+            542,
+            634
+          ],
+          "backends": {
+            "native-cpu": {
+              "whole": {
+                "version": 1,
+                "removed": 1176,
+                "removedSha256": "19e07acaaa2c663dc37d96f347521c2c050ad0a6d61b1a8c20caac6ffb68dcf0",
+                "dirtyChunks": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    0,
+                    1
+                  ],
+                  [
+                    2,
+                    1,
+                    0
+                  ],
+                  [
+                    2,
+                    1,
+                    1
+                  ],
+                  [
+                    3,
+                    0,
+                    0
+                  ],
+                  [
+                    3,
+                    0,
+                    1
+                  ],
+                  [
+                    3,
+                    1,
+                    0
+                  ],
+                  [
+                    3,
+                    1,
+                    1
+                  ],
+                  [
+                    4,
+                    0,
+                    0
+                  ],
+                  [
+                    4,
+                    0,
+                    1
+                  ],
+                  [
+                    4,
+                    1,
+                    0
+                  ],
+                  [
+                    4,
+                    1,
+                    1
+                  ]
+                ],
+                "timing": {
+                  "prepareHostMs": 9.9412,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 9.865,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0745,
+                  "commitHostMs": 0.0012,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 9,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0013
+                }
+              },
+              "split": [
+                {
+                  "version": 1,
+                  "removed": 542,
+                  "removedSha256": "9c318c5742a0cf3f9cf2d62c9193c9a26a463bc6a2ba29fe7ebac948d78a481d",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      1,
+                      1
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 9.6115,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 9.579,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0318,
+                    "commitHostMs": 0.0011,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 10,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0007
+                  }
+                },
+                {
+                  "version": 2,
+                  "removed": 634,
+                  "removedSha256": "1bc9e09c87ab002b3ddf10e9b0997c4e870c950ced9ce7654f641ebb050964ff",
+                  "dirtyChunks": [
+                    [
+                      2,
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      1,
+                      1
+                    ],
+                    [
+                      3,
+                      0,
+                      0
+                    ],
+                    [
+                      3,
+                      0,
+                      1
+                    ],
+                    [
+                      3,
+                      1,
+                      0
+                    ],
+                    [
+                      3,
+                      1,
+                      1
+                    ],
+                    [
+                      4,
+                      0,
+                      0
+                    ],
+                    [
+                      4,
+                      0,
+                      1
+                    ],
+                    [
+                      4,
+                      1,
+                      0
+                    ],
+                    [
+                      4,
+                      1,
+                      1
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 9.4161,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 9.3803,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0344,
+                    "commitHostMs": 0.0007,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 11,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0007
+                  }
+                }
+              ],
+              "restoredReplay": {
+                "version": 5,
+                "removed": 0,
+                "removedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "dirtyChunks": [],
+                "timing": {
+                  "prepareHostMs": 8.3237,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 8.3222,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0009,
+                  "commitHostMs": 0.0001,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 12,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0002
+                }
+              },
+              "initialSignature": "b2-54-5d2d79c0-55718234"
+            }
+          }
+        },
+        "taper_ball": {
+          "expectedRemoved": 1519,
+          "expectedMaskSha256": "07d56bd2e870fd1d12567b3f493b9d5f1c02d956c8c03bfe4e9d049d8db3922e",
+          "expectedSplitRemoved": [
+            773,
+            746
+          ],
+          "backends": {
+            "native-cpu": {
+              "whole": {
+                "version": 1,
+                "removed": 1519,
+                "removedSha256": "07d56bd2e870fd1d12567b3f493b9d5f1c02d956c8c03bfe4e9d049d8db3922e",
+                "dirtyChunks": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    1
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    2,
+                    1
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    2,
+                    1
+                  ],
+                  [
+                    2,
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    0,
+                    1
+                  ],
+                  [
+                    2,
+                    1,
+                    0
+                  ],
+                  [
+                    2,
+                    1,
+                    1
+                  ],
+                  [
+                    2,
+                    2,
+                    1
+                  ],
+                  [
+                    3,
+                    0,
+                    0
+                  ],
+                  [
+                    3,
+                    0,
+                    1
+                  ],
+                  [
+                    3,
+                    1,
+                    0
+                  ],
+                  [
+                    3,
+                    1,
+                    1
+                  ],
+                  [
+                    3,
+                    2,
+                    1
+                  ],
+                  [
+                    4,
+                    0,
+                    0
+                  ],
+                  [
+                    4,
+                    0,
+                    1
+                  ],
+                  [
+                    4,
+                    1,
+                    0
+                  ],
+                  [
+                    4,
+                    1,
+                    1
+                  ],
+                  [
+                    4,
+                    2,
+                    1
+                  ]
+                ],
+                "timing": {
+                  "prepareHostMs": 12.4822,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 12.4005,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0802,
+                  "commitHostMs": 0.0037,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 13,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.001
+                }
+              },
+              "split": [
+                {
+                  "version": 1,
+                  "removed": 773,
+                  "removedSha256": "4b40211dfe286caf5be6158fdbc4ccc367409c45358f10cabca8b5fb334b25c2",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0,
+                      1
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      1
+                    ],
+                    [
+                      0,
+                      2,
+                      1
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1
+                    ],
+                    [
+                      1,
+                      2,
+                      1
+                    ],
+                    [
+                      2,
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2,
+                      1
+                    ],
+                    [
+                      3,
+                      0,
+                      1
+                    ],
+                    [
+                      3,
+                      1,
+                      1
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 12.2885,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 12.2495,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0377,
+                    "commitHostMs": 0.0008,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 14,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0008
+                  }
+                },
+                {
+                  "version": 2,
+                  "removed": 746,
+                  "removedSha256": "b9163f23357098257e6322b9a0d59fe70d0ab27b593318ad9b8ad372e0286f31",
+                  "dirtyChunks": [
+                    [
+                      2,
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      0,
+                      1
+                    ],
+                    [
+                      2,
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      2,
+                      1
+                    ],
+                    [
+                      3,
+                      0,
+                      0
+                    ],
+                    [
+                      3,
+                      0,
+                      1
+                    ],
+                    [
+                      3,
+                      1,
+                      0
+                    ],
+                    [
+                      3,
+                      1,
+                      1
+                    ],
+                    [
+                      3,
+                      2,
+                      1
+                    ],
+                    [
+                      4,
+                      0,
+                      0
+                    ],
+                    [
+                      4,
+                      0,
+                      1
+                    ],
+                    [
+                      4,
+                      1,
+                      0
+                    ],
+                    [
+                      4,
+                      1,
+                      1
+                    ],
+                    [
+                      4,
+                      2,
+                      1
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 11.9679,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 11.9255,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0414,
+                    "commitHostMs": 0.0011,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 15,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0007
+                  }
+                }
+              ],
+              "restoredReplay": {
+                "version": 5,
+                "removed": 0,
+                "removedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "dirtyChunks": [],
+                "timing": {
+                  "prepareHostMs": 10.2931,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 10.2921,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0002,
+                  "commitHostMs": 0.0001,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 16,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0
+                }
+              },
+              "initialSignature": "b2-54-5d2d79c0-55718234"
+            }
+          }
+        }
+      }
+    },
+    "16": {
+      "grid": {
+        "size": [
+          41,
+          19,
+          17
+        ],
+        "side": 16,
+        "origin": [
+          -10.125,
+          -4.875,
+          -3.875
+        ],
+        "step": 0.5
+      },
+      "initialCells": 11858,
+      "initialSha256": "d206d188f695d11e6f62ca7847709f358cb9fb4b02db89dd4cf016e0727a9e33",
+      "initialBase64": "AAAAAAAAAAAAAAAA/vf//t//+9//+3//73/97//9v//3v/73//7f//vf//vvf/3v//2///e//vf//t//+9//+3//73/97//9v//3v//+3//73//7f//vf/3v//2///e//vf//t//+9//+3///e///b//97/+9//+3//73//7f//vf/3v//2///e//vff//vf//t//+9//e///b//97/+9//+3//73//7f//vf//9v//3v/73//7f//vf/xt/H+8f/Q//Hb//97/+9//++9//+3//73/97//9v//3H/4X/x7fH/sf//t//+9//e+///e//vf//t//+9//+38f7x/9D/8dvx/3v/73//7f///7f//vf/3v//2///e//hf/Ht8f+x//G3//73/97//997/+9//+3//73//7f//vf/3v//2///e//vf//t//+99//+9//e///b//97/+9//+3//73//7f//vf/3v//2///73//7f//vf//t//+9//e///b//97/+9//+3//73//773/97//9v//3v/73//7f//vf//t//+9//e///b//97///t//+9//+3//73/97//9v//3v/73//7f//vf//t///3v//2///e//vf//t//+9//+3//73/97//9v//3v/733//73//7f//vf/3v//2///e//vf//t//+9//+3//738BAAAAAAAAAAAAAAC///e//vf//t//+9//+3//73/97//9v//3v/73//7f///7f//vf/3v//2///e//vf//t//+9//+3//73/97//997/+9//+3//73//7f//vf/3v//2///e//vf//t//+99//+9//e///b//97/+9//+3//73//7f//vf/3v//2///73//7f//vf//t//+9//e///b//97/+9//+3//73//773/97//9v//3v/73//6A/4DfgPsA/4B//e///b//97///t//+9//+3//73/974D9gP+Av4D3gP7f//vf//t///3v//2///e//vf//t//gN+A+wD/gH+A7//9v//3v/733//73//7f//vf/3v//2A/4C/gPeA/oD/+9//+3//73///b//97/+9//+3//73//7f//vf/3v//2///e//vf//vvf//t//+9//e///b//97/+9//+3//73//7f//vf/3vv//3v/73//7f//vf//t//+9//e///b//97/+9//+3///+3//73/97//9v//3v/73//7f//vf//t//+9//e///fe//vf//t//+9//+3//73/97//9v//3v/73//7f//vff//vf/3v//2///e//vf//t//+9//+3//73/97//9v//+9//+3//73//7f//vf/3v//2///e//vf//t//+9//+wIAAAAAAAAAAAAAAP0B/wG/AfcB/gH/AN8B+wH/AX8B7wH9Af8BvwH3Af4B3wH7Af8BfwHvAf0B/wG/AfcB/gH/AN8B+wH/AX8B7wH/Ab8B9wH+Af8A3wH7Af8BfwHvAf0B/wG/AfcB/gH/APsB/wF/Ae8B/QH/Ab8B9wH+Af8A3wH7Af8BfwHvAf0BvwH3Af4B/wDfAfsB/wF/Ae8B/QH/Ab8B9wH+Af8A3wH/AX8B7wH9Af8BvwH3Af4B/wDfAfsB/wF/Ae8B/QH/AfcB/gH/AN8B+wH/AX8B7wH9Af8BvwH3Af4B/wDfAfsBfwHvAf0B/wG/AfcB/gH/AN8B+wH/AX8B7wH9Af8BvwH+Af8A3wH7Af8BfwHvAf0B/wG/AfcB/gH/AN8B+wH/Ae8B/QH/Ab8B9wH+Af8A3wH7Af8BfwHvAf0B/wG/AfcB/wDfAfsB/wF/Ae8B/QH/Ab8B9wH+Af8A3wH7Af8BfwH9Af8BvwH3Af4B/wDfAfsB/wF/Ae8B/QH/Ab8B9wH+Ad8B+wH/AX8B7wH9Af8BvwH3Af4B/wDfAfsB/wF/Ae8B/wG/AfcB/gH/AN8B+wH/AX8B7wH9Af8BvwH3Af4B/wD7Af8BfwHvAf0B/wG/AfcB/gH/AN8B+wH/AX8B7wH9Ab8B9wH+Af8A3wH7Af8BfwHvAf0B/wG/AfcB/gH/AN8BAAAAAAEAAAAAAAAAf//vf/3vAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD+9//+3/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAO9//e///QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//7f//vfAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD97//9v/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAN//+9//+wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//2///e/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD73//7f/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAL//97/+9wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//t//+9/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD3v/73//4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//73/97wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/vf//t//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADvf/3v//0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/+3//73wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/e///b//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAQAAAAAAAAD73//7f/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAL//97/+9wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//t//+9/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD3v/73//4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH//73/97wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/vf//t//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADvf/3v//0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/+3//73wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/e///b//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADf//vf//sAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/9v//3vwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA+9//+3//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC///e//vcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/7f//vfwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA97/+9//+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//+9//e8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAP8A3wH7AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/QH/Ab8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADfAfsB/wEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8BvwH3AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA+wH/AX8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC/AfcB/gEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8BfwHvAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9wH+Af8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/Ae8B/QEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP4B/wDfAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA7wH9Af8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/AN8B+wEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP0B/wG/AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA3wH7Af8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/Ab8B9wEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPsB/wF/AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAA//2///e//vf//t//+9//+3//73/97//9v//3v/73//4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAEAAADvf/3v//2///e//vf//t//+9//+3//73/97//9v//3vwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAQAAAP8BfwHvAf0B/wG/AfcB/gH/AN8B+wH/AX8B7wH9Af8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAABAAAA3//73//7AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAQAAAAEAAAD+9//+3/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAABAAAAAQAAAL8B9wH+AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "fixtures": {
+        "flat": {
+          "expectedRemoved": 756,
+          "expectedMaskSha256": "7bfbe3a7dfbeb4f093cbdccc32864a3ba66732cb210d1c4b62a2d38241589d6d",
+          "expectedSplitRemoved": [
+            331,
+            425
+          ],
+          "backends": {
+            "native-cpu": {
+              "whole": {
+                "version": 1,
+                "removed": 756,
+                "removedSha256": "7bfbe3a7dfbeb4f093cbdccc32864a3ba66732cb210d1c4b62a2d38241589d6d",
+                "dirtyChunks": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    0,
+                    0
+                  ]
+                ],
+                "timing": {
+                  "prepareHostMs": 9.0672,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 9.0498,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0161,
+                  "commitHostMs": 0.0005,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 17,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0011
+                }
+              },
+              "split": [
+                {
+                  "version": 1,
+                  "removed": 331,
+                  "removedSha256": "72fc9327f40d34318221edefa60c750a7da2d3f2ae75cee8052414df13843a8f",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 9.1684,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 9.1572,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0105,
+                    "commitHostMs": 0.0004,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 18,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0008
+                  }
+                },
+                {
+                  "version": 2,
+                  "removed": 425,
+                  "removedSha256": "f9b0ab459643bbeeafe9602119011d101be763a976c6dbdc89d3b1a0129aabcd",
+                  "dirtyChunks": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 9.029,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 9.0208,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0076,
+                    "commitHostMs": 0.0004,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 19,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0009
+                  }
+                }
+              ],
+              "restoredReplay": {
+                "version": 5,
+                "removed": 0,
+                "removedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "dirtyChunks": [],
+                "timing": {
+                  "prepareHostMs": 8.3465,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 8.3446,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0013,
+                  "commitHostMs": 0.0001,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 20,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0001
+                }
+              },
+              "initialSignature": "b2-12-d27f6d41-8875cd79"
+            }
+          }
+        },
+        "ball": {
+          "expectedRemoved": 733,
+          "expectedMaskSha256": "c7326b24ab7400a7094fd988c568f697e30bdd19dc79b3e8d1c9d495d3d8eb50",
+          "expectedSplitRemoved": [
+            320,
+            413
+          ],
+          "backends": {
+            "native-cpu": {
+              "whole": {
+                "version": 1,
+                "removed": 733,
+                "removedSha256": "c7326b24ab7400a7094fd988c568f697e30bdd19dc79b3e8d1c9d495d3d8eb50",
+                "dirtyChunks": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    0,
+                    0
+                  ]
+                ],
+                "timing": {
+                  "prepareHostMs": 11.5436,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 11.5269,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0155,
+                  "commitHostMs": 0.0005,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 21,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.001
+                }
+              },
+              "split": [
+                {
+                  "version": 1,
+                  "removed": 320,
+                  "removedSha256": "e5def70b6b41da7e2251b1def81f989a837c14f9d978b335eae85ae2a8aee531",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 10.9601,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 10.9529,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0065,
+                    "commitHostMs": 0.0005,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 22,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0008
+                  }
+                },
+                {
+                  "version": 2,
+                  "removed": 413,
+                  "removedSha256": "742298dd6158fa32b3945ca2a1e3d77ac706b254158399fddf988e3843730b71",
+                  "dirtyChunks": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 14.2223,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 14.2079,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0135,
+                    "commitHostMs": 0.001,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 23,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0011
+                  }
+                }
+              ],
+              "restoredReplay": {
+                "version": 5,
+                "removed": 0,
+                "removedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "dirtyChunks": [],
+                "timing": {
+                  "prepareHostMs": 10.5542,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 10.5514,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0018,
+                  "commitHostMs": 0.0001,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 24,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0
+                }
+              },
+              "initialSignature": "b2-12-d27f6d41-8875cd79"
+            }
+          }
+        },
+        "bull": {
+          "expectedRemoved": 1176,
+          "expectedMaskSha256": "97f60bba3bf069cb4e60c69b1fb31b9ccbffbc27f7bf9ffae3971551b822dfd7",
+          "expectedSplitRemoved": [
+            542,
+            634
+          ],
+          "backends": {
+            "native-cpu": {
+              "whole": {
+                "version": 1,
+                "removed": 1176,
+                "removedSha256": "97f60bba3bf069cb4e60c69b1fb31b9ccbffbc27f7bf9ffae3971551b822dfd7",
+                "dirtyChunks": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    0,
+                    0
+                  ]
+                ],
+                "timing": {
+                  "prepareHostMs": 10.5375,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 10.513,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0232,
+                  "commitHostMs": 0.0007,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 25,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0011
+                }
+              },
+              "split": [
+                {
+                  "version": 1,
+                  "removed": 542,
+                  "removedSha256": "575d0be1038f62252b42519c9f9230243d046d7f3d420dbbbf64fb22c07bf1d2",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 10.0737,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 10.0612,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0114,
+                    "commitHostMs": 0.0008,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 26,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0009
+                  }
+                },
+                {
+                  "version": 2,
+                  "removed": 634,
+                  "removedSha256": "515191f89bff20fde36a3dcd107ececd87b8cde0cc37ad1c60fe86aab09f91d8",
+                  "dirtyChunks": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 9.4504,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 9.4367,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0124,
+                    "commitHostMs": 0.0004,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 27,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0009
+                  }
+                }
+              ],
+              "restoredReplay": {
+                "version": 5,
+                "removed": 0,
+                "removedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "dirtyChunks": [],
+                "timing": {
+                  "prepareHostMs": 8.2879,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 8.2865,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0009,
+                  "commitHostMs": 0.0,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 28,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0002
+                }
+              },
+              "initialSignature": "b2-12-d27f6d41-8875cd79"
+            }
+          }
+        },
+        "taper_ball": {
+          "expectedRemoved": 1519,
+          "expectedMaskSha256": "16ccd185d05f43ad3950b1287c14f09765aeefdec7b1f8b3ee40d4322ddd5074",
+          "expectedSplitRemoved": [
+            773,
+            746
+          ],
+          "backends": {
+            "native-cpu": {
+              "whole": {
+                "version": 1,
+                "removed": 1519,
+                "removedSha256": "16ccd185d05f43ad3950b1287c14f09765aeefdec7b1f8b3ee40d4322ddd5074",
+                "dirtyChunks": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    2,
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    1,
+                    0
+                  ]
+                ],
+                "timing": {
+                  "prepareHostMs": 12.4171,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 12.3828,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0325,
+                  "commitHostMs": 0.0007,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 29,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0011
+                }
+              },
+              "split": [
+                {
+                  "version": 1,
+                  "removed": 773,
+                  "removedSha256": "8391a1ae878fa7a9a0fd81000af37bf068030018325ce3af190ae29b10971864",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 13.4213,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 13.4027,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.017,
+                    "commitHostMs": 0.0006,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 30,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0009
+                  }
+                },
+                {
+                  "version": 2,
+                  "removed": 746,
+                  "removedSha256": "93f446aa1efbb8021c578b9cb2617d203d178f96695eb61324bee8b75c579d90",
+                  "dirtyChunks": [
+                    [
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      1,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 11.591,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 11.575,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0142,
+                    "commitHostMs": 0.0005,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 31,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0008
+                  }
+                }
+              ],
+              "restoredReplay": {
+                "version": 5,
+                "removed": 0,
+                "removedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "dirtyChunks": [],
+                "timing": {
+                  "prepareHostMs": 10.2138,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 10.2129,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0003,
+                  "commitHostMs": 0.0,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 32,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0001
+                }
+              },
+              "initialSignature": "b2-12-d27f6d41-8875cd79"
+            }
+          }
+        }
+      }
+    },
+    "32": {
+      "grid": {
+        "size": [
+          41,
+          19,
+          17
+        ],
+        "side": 32,
+        "origin": [
+          -10.125,
+          -4.875,
+          -3.875
+        ],
+        "step": 0.5
+      },
+      "initialCells": 11858,
+      "initialSha256": "ebbf25df182e6dce03961aa1869298a17ddda722e81758f4d25d721b26b175c7",
+      "initialBase64": "AAAAAAAAAAAAAAAA/ve////+97/f//73+9///v/73/9///vf73//+/3vf////e9/v//97/e///3+97////73v9///vf73//+//vf/3//+9/vf//7/e9//wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADvf//7/e9////973+///3v97///f73v////ve/3//+9/vf//7/+9//f//73+9///v973////3vf7///e/3v//9/ve////+97/f//73AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/+97/f//73+9///v/73/9///vf73//+/3vf////e9/v//97/e///3+97////73v9///vf73//+//vf/3//+9/vf//7/e9////9738AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/e9////973+///3v97///f73v////ve/3//+9/vf//7/+9//f//73+9///v973////3vf7///e/3v//9/ve////+97/f//73+9///gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADf//73+9///v/73/9///vf73//+/3vf////e9/v//97/e///3+97////73v9///vf73//+//vf/3//+9/vf//7/e9////973+///3vAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/973+///3v97///f73v////ve/3//+9/vf//7/G4D/fx+A3+8fgPv9DwD//x2Af7///e/3v//9/ve////+97/f//73+9///v/73/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA+9///v/73/9///vf73//+/3vf////e9/v//97/cfgP3+F4D//x6Av98fgPf7H4D+//vf/3//+9/vf//7/e9////973+///3v97///QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC///3v97///f73v////ve/3//+9/vf//7/+9//fx+A3+8fgPv9DwD//x2Af78fgO/3v//9/ve////+97/f//73+9///v/73/9///vfAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/73/9///vf73//+/3vf////e9/v//97/e///3+F4D//x6Av98fgPf7H4D+/xuA/3//+9/vf//7/e9////973+///3v97///f73v/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA97///f73v////ve/3//+9/vf//7/+9//f//73+9///v973////3vf7///e/3v//9/ve////+97/f//73+9///v/73/9///vf73//+wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB///vf73//+/3vf////e9/v//97/e///3+97////73v9///vf73//+//vf/3//+9/vf//7/e9////973+///3v97///f73v////ve/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP73v////ve/3//+9/vf//7/+9//f//73+9///v973////3vf7///e/3v//9/ve////+97/f//73+9///v/73/9///vf73//+/3vf/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA73//+/3vf////e9/v//97/e///3+97////73v9///vf73//+//vf/3//+9/vf//7/e9////973+///3v97///f73v////ve/3//+9wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//ve/3//+9/vf//7/+9//f//73+9///v973////3vf7///e/3v//9/ve////+97/f//73+9///v/73/9///vf73//+/3vf////e9/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP3vf////e9/v//97/e///3+97////73v9///vf73//+//vf/3//+9/vf//7/e9////973+///3v97///f73v////ve/3//+9/vf//4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA3//+9/vf//7/+9//f//73+9///v973////3vf7///e/3v//9/ve////+97/f//73+9///v/73/9///vf73//+/3vf////e9/v//97wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//e9/v//97/e///3+97////73v9///vf73//+//vf/3//+9/vf//7/e9////973+///3v97///f73v////ve/3//+9/vf//7/+9//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAP0BAAD/AQAAvwEAAPcBAAD+AQAA/wAAAN8BAAD7AQAA/wEAAH8BAADvAQAA/QEAAP8BAAC/AQAA9wEAAP4BAAD/AAAA3wEAAPsBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA3wEAAPsBAAD/AQAAfwEAAO8BAAD9AQAA/wEAAL8BAAD3AQAA/gEAAP8AAADfAQAA+wEAAP8BAAB/AQAA7wEAAP0BAAD/AQAAvwEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/AQAAvwEAAPcBAAD+AQAA/wAAAN8BAAD7AQAA/wEAAH8BAADvAQAA/QEAAP8BAAC/AQAA9wEAAP4BAAD/AAAA3wEAAPsBAAD/AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPsBAAD/AQAAfwEAAO8BAAD9AQAA/wEAAL8BAAD3AQAA/gEAAP8AAADfAQAA+wEAAP8BAAB/AQAA7wEAAP0BAAD/AQAAvwEAAPcBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAvwEAAPcBAAD+AQAA/wAAAN8BAAD7AQAA/wEAAH8BAADvAQAA/QEAAP8BAAC/AQAA9wEAAP4BAAD/AAAA3wEAAPsBAAD/AQAAfwEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/AQAAfwEAAO8BAAD9AQAA/wEAAL8BAAD3AQAA/gEAAP8AAADfAQAA+wEAAP8BAAB/AQAA7wEAAP0BAAD/AQAAvwEAAPcBAAD+AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPcBAAD+AQAA/wAAAN8BAAD7AQAA/wEAAH8BAADvAQAA/QEAAP8BAAC/AQAA9wEAAP4BAAD/AAAA3wEAAPsBAAD/AQAAfwEAAO8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfwEAAO8BAAD9AQAA/wEAAL8BAAD3AQAA/gEAAP8AAADfAQAA+wEAAP8BAAB/AQAA7wEAAP0BAAD/AQAAvwEAAPcBAAD+AQAA/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD+AQAA/wAAAN8BAAD7AQAA/wEAAH8BAADvAQAA/QEAAP8BAAC/AQAA9wEAAP4BAAD/AAAA3wEAAPsBAAD/AQAAfwEAAO8BAAD9AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAO8BAAD9AQAA/wEAAL8BAAD3AQAA/gEAAP8AAADfAQAA+wEAAP8BAAB/AQAA7wEAAP0BAAD/AQAAvwEAAPcBAAD+AQAA/wAAAN8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/wAAAN8BAAD7AQAA/wEAAH8BAADvAQAA/QEAAP8BAAC/AQAA9wEAAP4BAAD/AAAA3wEAAPsBAAD/AQAAfwEAAO8BAAD9AQAA/wEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD9AQAA/wEAAL8BAAD3AQAA/gEAAP8AAADfAQAA+wEAAP8BAAB/AQAA7wEAAP0BAAD/AQAAvwEAAPcBAAD+AQAA/wAAAN8BAAD7AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAN8BAAD7AQAA/wEAAH8BAADvAQAA/QEAAP8BAAC/AQAA9wEAAP4BAAD/AAAA3wEAAPsBAAD/AQAAfwEAAO8BAAD9AQAA/wEAAL8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/wEAAL8BAAD3AQAA/gEAAP8AAADfAQAA+wEAAP8BAAB/AQAA7wEAAP0BAAD/AQAAvwEAAPcBAAD+AQAA/wAAAN8BAAD7AQAA/wEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD7AQAA/wEAAH8BAADvAQAA/QEAAP8BAAC/AQAA9wEAAP4BAAD/AAAA3wEAAPsBAAD/AQAAfwEAAO8BAAD9AQAA/wEAAL8BAAD3AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAL8BAAD3AQAA/gEAAP8AAADfAQAA+wEAAP8BAAB/AQAA7wEAAP0BAAD/AQAAvwEAAPcBAAD+AQAA/wAAAN8BAAD7AQAA/wEAAH8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/wEAAH8BAADvAQAA/QEAAP8BAAC/AQAA9wEAAP4BAAD/AAAA3wEAAPsBAAD/AQAAfwEAAO8BAAD9AQAA/wEAAL8BAAD3AQAA/gEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+      "fixtures": {
+        "flat": {
+          "expectedRemoved": 756,
+          "expectedMaskSha256": "4aae5a11ea21c0fd735a3f4c9699b342000031c0f25cbb25fc0f95c583210685",
+          "expectedSplitRemoved": [
+            331,
+            425
+          ],
+          "backends": {
+            "native-cpu": {
+              "whole": {
+                "version": 1,
+                "removed": 756,
+                "removedSha256": "4aae5a11ea21c0fd735a3f4c9699b342000031c0f25cbb25fc0f95c583210685",
+                "dirtyChunks": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                "timing": {
+                  "prepareHostMs": 9.1205,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 9.1055,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0135,
+                  "commitHostMs": 0.0015,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 57,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0043
+                }
+              },
+              "split": [
+                {
+                  "version": 1,
+                  "removed": 331,
+                  "removedSha256": "66943449251450a0dc19d8f72fd6bd6ae0f4e4ace010b3f3cc18e517b21db010",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 9.0855,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 9.0787,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0061,
+                    "commitHostMs": 0.0007,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 58,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0024
+                  }
+                },
+                {
+                  "version": 2,
+                  "removed": 425,
+                  "removedSha256": "3e44ebe755366da444293b8ae190bba2094bcc144034c8edfd1027bfe8497430",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 9.3233,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 9.312,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0106,
+                    "commitHostMs": 0.0013,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 59,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0043
+                  }
+                }
+              ],
+              "restoredReplay": {
+                "version": 5,
+                "removed": 0,
+                "removedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "dirtyChunks": [],
+                "timing": {
+                  "prepareHostMs": 8.2281,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 8.2271,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0002,
+                  "commitHostMs": 0.0,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 60,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0001
+                }
+              },
+              "initialSignature": "b2-2-b5b5fdb0-64258ad8"
+            }
+          }
+        },
+        "ball": {
+          "expectedRemoved": 733,
+          "expectedMaskSha256": "ea3020feca5a074094657b50a89d7fd2374e1bb6d7dfe1ed00255920e928a08b",
+          "expectedSplitRemoved": [
+            320,
+            413
+          ],
+          "backends": {
+            "native-cpu": {
+              "whole": {
+                "version": 1,
+                "removed": 733,
+                "removedSha256": "ea3020feca5a074094657b50a89d7fd2374e1bb6d7dfe1ed00255920e928a08b",
+                "dirtyChunks": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                "timing": {
+                  "prepareHostMs": 11.0123,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 10.9976,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0134,
+                  "commitHostMs": 0.0013,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 61,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0037
+                }
+              },
+              "split": [
+                {
+                  "version": 1,
+                  "removed": 320,
+                  "removedSha256": "0a462712868695de3b7400edf61935aa0dca0584597dc443d76c67f09b7d692d",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 11.0512,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 11.0388,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0112,
+                    "commitHostMs": 0.0007,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 62,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0024
+                  }
+                },
+                {
+                  "version": 2,
+                  "removed": 413,
+                  "removedSha256": "faa0e631262bd0788ecab79064dee423d956267eb5043f16fc52711f4cbecad8",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 10.8765,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 10.8654,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0103,
+                    "commitHostMs": 0.0014,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 63,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0042
+                  }
+                }
+              ],
+              "restoredReplay": {
+                "version": 5,
+                "removed": 0,
+                "removedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "dirtyChunks": [],
+                "timing": {
+                  "prepareHostMs": 10.1476,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 10.1448,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0012,
+                  "commitHostMs": 0.0001,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 64,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0001
+                }
+              },
+              "initialSignature": "b2-2-b5b5fdb0-64258ad8"
+            }
+          }
+        },
+        "bull": {
+          "expectedRemoved": 1176,
+          "expectedMaskSha256": "e33c557ef3c5a08f4fc1c5aec61ffd77acbace5d7eaed4d94b093831e529c796",
+          "expectedSplitRemoved": [
+            542,
+            634
+          ],
+          "backends": {
+            "native-cpu": {
+              "whole": {
+                "version": 1,
+                "removed": 1176,
+                "removedSha256": "e33c557ef3c5a08f4fc1c5aec61ffd77acbace5d7eaed4d94b093831e529c796",
+                "dirtyChunks": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                "timing": {
+                  "prepareHostMs": 10.1114,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 10.0894,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0205,
+                  "commitHostMs": 0.0014,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 65,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0042
+                }
+              },
+              "split": [
+                {
+                  "version": 1,
+                  "removed": 542,
+                  "removedSha256": "5a632dae7411786a2f712b5bb9c07d6b42ea1e32a46b46a6078a2863e4f5fd8b",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 9.6193,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 9.6097,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0083,
+                    "commitHostMs": 0.0007,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 66,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0024
+                  }
+                },
+                {
+                  "version": 2,
+                  "removed": 634,
+                  "removedSha256": "922094c6c0360907be27617395b408e739d5f66159b4977cc8db3b03af0da15d",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 9.4497,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 9.435,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0142,
+                    "commitHostMs": 0.0013,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 67,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0042
+                  }
+                }
+              ],
+              "restoredReplay": {
+                "version": 5,
+                "removed": 0,
+                "removedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "dirtyChunks": [],
+                "timing": {
+                  "prepareHostMs": 8.4547,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 8.4504,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0023,
+                  "commitHostMs": 0.0001,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 68,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0001
+                }
+              },
+              "initialSignature": "b2-2-b5b5fdb0-64258ad8"
+            }
+          }
+        },
+        "taper_ball": {
+          "expectedRemoved": 1519,
+          "expectedMaskSha256": "cc27f26c3361fc76ec5bce6222e5d1d5e0d8f27dc3c235f339eee65fcf6808f4",
+          "expectedSplitRemoved": [
+            773,
+            746
+          ],
+          "backends": {
+            "native-cpu": {
+              "whole": {
+                "version": 1,
+                "removed": 1519,
+                "removedSha256": "cc27f26c3361fc76ec5bce6222e5d1d5e0d8f27dc3c235f339eee65fcf6808f4",
+                "dirtyChunks": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0,
+                    0
+                  ]
+                ],
+                "timing": {
+                  "prepareHostMs": 12.4225,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 12.3914,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.029,
+                  "commitHostMs": 0.0012,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 69,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0043
+                }
+              },
+              "split": [
+                {
+                  "version": 1,
+                  "removed": 773,
+                  "removedSha256": "df838c73ac8ea1291c4fadb7f46c850c0a27cf191fac855af4bcabe5a5e47521",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 12.143,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 12.1285,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0126,
+                    "commitHostMs": 0.0007,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 70,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0023
+                  }
+                },
+                {
+                  "version": 2,
+                  "removed": 746,
+                  "removedSha256": "ea156649558ac96d1f68eabd71dc88912d95d9fa4547de143b7d1ebd7dc9ca3b",
+                  "dirtyChunks": [
+                    [
+                      0,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      0,
+                      0
+                    ]
+                  ],
+                  "timing": {
+                    "prepareHostMs": 11.5672,
+                    "decodeHostMs": 0.0,
+                    "cpuCalculateHostMs": 11.5499,
+                    "pairHostMs": 0.0,
+                    "reserveHostMs": 0.0,
+                    "hostToDeviceSubmitHostMs": 0.0,
+                    "deviceToHostSubmitHostMs": 0.0,
+                    "syncHostMs": 0.0,
+                    "sortPackHostMs": 0.0,
+                    "dirtyHostMs": 0.0168,
+                    "commitHostMs": 0.0032,
+                    "h2dDeviceMs": 0.0,
+                    "clearDeviceMs": 0.0,
+                    "prepareDeviceMs": 0.0,
+                    "compactDeviceMs": 0.0,
+                    "applyDeviceMs": 0.0,
+                    "d2hDeviceMs": 0.0,
+                    "csrHostMs": 0.0,
+                    "transactionId": 71,
+                    "pairCount": 0,
+                    "candidateChunkCount": 0,
+                    "poseCount": 0,
+                    "h2dBytes": 0,
+                    "d2hBytes": 0,
+                    "minBlockPoses": 0,
+                    "maxBlockPoses": 0,
+                    "blockTasks": 0,
+                    "csrBytes": 0,
+                    "recordPackHostMs": 0.0044
+                  }
+                }
+              ],
+              "restoredReplay": {
+                "version": 5,
+                "removed": 0,
+                "removedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "dirtyChunks": [],
+                "timing": {
+                  "prepareHostMs": 10.4302,
+                  "decodeHostMs": 0.0,
+                  "cpuCalculateHostMs": 10.4273,
+                  "pairHostMs": 0.0,
+                  "reserveHostMs": 0.0,
+                  "hostToDeviceSubmitHostMs": 0.0,
+                  "deviceToHostSubmitHostMs": 0.0,
+                  "syncHostMs": 0.0,
+                  "sortPackHostMs": 0.0,
+                  "dirtyHostMs": 0.0007,
+                  "commitHostMs": 0.0001,
+                  "h2dDeviceMs": 0.0,
+                  "clearDeviceMs": 0.0,
+                  "prepareDeviceMs": 0.0,
+                  "compactDeviceMs": 0.0,
+                  "applyDeviceMs": 0.0,
+                  "d2hDeviceMs": 0.0,
+                  "csrHostMs": 0.0,
+                  "transactionId": 72,
+                  "pairCount": 0,
+                  "candidateChunkCount": 0,
+                  "poseCount": 0,
+                  "h2dBytes": 0,
+                  "d2hBytes": 0,
+                  "minBlockPoses": 0,
+                  "maxBlockPoses": 0,
+                  "blockTasks": 0,
+                  "csrBytes": 0,
+                  "recordPackHostMs": 0.0001
+                }
+              },
+              "initialSignature": "b2-2-b5b5fdb0-64258ad8"
+            }
+          }
+        }
+      }
+    }
+  },
+  "isolatedTiming": {
+    "side": 16,
+    "warm": 5,
+    "results": {
+      "flat": {
+        "native-cpu": {
+          "samples": [
+            {
+              "prepareMs": 9.0766,
+              "commitMs": 0.0035,
+              "prepareCommitMs": 9.0801
+            },
+            {
+              "prepareMs": 9.0732,
+              "commitMs": 0.0029,
+              "prepareCommitMs": 9.0761
+            },
+            {
+              "prepareMs": 9.0564,
+              "commitMs": 0.0028,
+              "prepareCommitMs": 9.0592
+            },
+            {
+              "prepareMs": 9.3731,
+              "commitMs": 0.0044,
+              "prepareCommitMs": 9.3775
+            },
+            {
+              "prepareMs": 9.0771,
+              "commitMs": 0.0033,
+              "prepareCommitMs": 9.0804
+            },
+            {
+              "prepareMs": 9.1109,
+              "commitMs": 0.0034,
+              "prepareCommitMs": 9.1143
+            }
+          ],
+          "warmMedianMs": 9.0804
+        }
+      },
+      "ball": {
+        "native-cpu": {
+          "samples": [
+            {
+              "prepareMs": 11.0363,
+              "commitMs": 0.0035,
+              "prepareCommitMs": 11.0398
+            },
+            {
+              "prepareMs": 10.9804,
+              "commitMs": 0.0033,
+              "prepareCommitMs": 10.9837
+            },
+            {
+              "prepareMs": 11.0021,
+              "commitMs": 0.004,
+              "prepareCommitMs": 11.0061
+            },
+            {
+              "prepareMs": 11.0182,
+              "commitMs": 0.003,
+              "prepareCommitMs": 11.0212
+            },
+            {
+              "prepareMs": 11.0234,
+              "commitMs": 0.0037,
+              "prepareCommitMs": 11.0271
+            },
+            {
+              "prepareMs": 10.9725,
+              "commitMs": 0.002,
+              "prepareCommitMs": 10.9745
+            }
+          ],
+          "warmMedianMs": 11.0061
+        }
+      },
+      "bull": {
+        "native-cpu": {
+          "samples": [
+            {
+              "prepareMs": 10.0705,
+              "commitMs": 0.0055,
+              "prepareCommitMs": 10.076
+            },
+            {
+              "prepareMs": 9.9245,
+              "commitMs": 0.0039,
+              "prepareCommitMs": 9.9284
+            },
+            {
+              "prepareMs": 9.8916,
+              "commitMs": 0.0019,
+              "prepareCommitMs": 9.8935
+            },
+            {
+              "prepareMs": 9.9591,
+              "commitMs": 0.0035,
+              "prepareCommitMs": 9.9626
+            },
+            {
+              "prepareMs": 9.8831,
+              "commitMs": 0.0023,
+              "prepareCommitMs": 9.8854
+            },
+            {
+              "prepareMs": 9.904,
+              "commitMs": 0.0036,
+              "prepareCommitMs": 9.9076
+            }
+          ],
+          "warmMedianMs": 9.9076
+        }
+      },
+      "taper_ball": {
+        "native-cpu": {
+          "samples": [
+            {
+              "prepareMs": 12.677,
+              "commitMs": 0.0077,
+              "prepareCommitMs": 12.6847
+            },
+            {
+              "prepareMs": 12.2746,
+              "commitMs": 0.005,
+              "prepareCommitMs": 12.2796
+            },
+            {
+              "prepareMs": 12.2685,
+              "commitMs": 0.0022,
+              "prepareCommitMs": 12.2707
+            },
+            {
+              "prepareMs": 12.3048,
+              "commitMs": 0.0037,
+              "prepareCommitMs": 12.3085
+            },
+            {
+              "prepareMs": 12.9313,
+              "commitMs": 0.0127,
+              "prepareCommitMs": 12.944
+            },
+            {
+              "prepareMs": 13.6243,
+              "commitMs": 0.0111,
+              "prepareCommitMs": 13.6354
+            }
+          ],
+          "warmMedianMs": 12.3085
+        }
+      }
+    }
+  },
+  "strictUncertainty": {
+    "grid": {
+      "size": [
+        1,
+        3,
+        1
+      ],
+      "side": 8,
+      "origin": [
+        7.25,
+        0.45,
+        0.55
+      ],
+      "step": 0.5
+    },
+    "initialBase64": "AAAAAAAAAAAAAAAAAQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+    "tip": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "travel": [
+      18.0,
+      0.0,
+      0.4
+    ],
+    "axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "window": [
+      0.0,
+      1.0
+    ],
+    "tool": [
+      2,
+      5,
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    "limitedNodes": 1,
+    "exactHits": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ]
+    ],
+    "offStockTip": [
+      100.0,
+      100.0,
+      100.0
+    ],
+    "offStockTravel": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "backends": {
+      "native-cpu": {
+        "offStock": {
+          "prepareHostMs": 0.0067,
+          "decodeHostMs": 0.0,
+          "cpuCalculateHostMs": 0.0056,
+          "pairHostMs": 0.0,
+          "reserveHostMs": 0.0,
+          "hostToDeviceSubmitHostMs": 0.0,
+          "deviceToHostSubmitHostMs": 0.0,
+          "syncHostMs": 0.0,
+          "sortPackHostMs": 0.0,
+          "dirtyHostMs": 0.0002,
+          "commitHostMs": 0.0001,
+          "h2dDeviceMs": 0.0,
+          "clearDeviceMs": 0.0,
+          "prepareDeviceMs": 0.0,
+          "compactDeviceMs": 0.0,
+          "applyDeviceMs": 0.0,
+          "d2hDeviceMs": 0.0,
+          "csrHostMs": 0.0,
+          "transactionId": 73,
+          "pairCount": 0,
+          "candidateChunkCount": 0,
+          "poseCount": 0,
+          "h2dBytes": 0,
+          "d2hBytes": 0,
+          "minBlockPoses": 0,
+          "maxBlockPoses": 0,
+          "blockTasks": 0,
+          "csrBytes": 0
+        },
+        "rejection": "fixed-axis sweep has unresolved occupied centers",
+        "beforeRetryVersion": 1,
+        "discardKeepsOccupancy": true,
+        "retry": {
+          "version": 2,
+          "removed": 2,
+          "removedSha256": "815395c1e9949ec667ba5f819906847e6579d239a01ce57aff918f2341ad9dd7",
+          "dirtyChunks": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "timing": {
+            "prepareHostMs": 0.0083,
+            "decodeHostMs": 0.0,
+            "cpuCalculateHostMs": 0.0077,
+            "pairHostMs": 0.0,
+            "reserveHostMs": 0.0,
+            "hostToDeviceSubmitHostMs": 0.0,
+            "deviceToHostSubmitHostMs": 0.0,
+            "syncHostMs": 0.0,
+            "sortPackHostMs": 0.0,
+            "dirtyHostMs": 0.0004,
+            "commitHostMs": 0.0001,
+            "h2dDeviceMs": 0.0,
+            "clearDeviceMs": 0.0,
+            "prepareDeviceMs": 0.0,
+            "compactDeviceMs": 0.0,
+            "applyDeviceMs": 0.0,
+            "d2hDeviceMs": 0.0,
+            "csrHostMs": 0.0,
+            "transactionId": 76,
+            "pairCount": 0,
+            "candidateChunkCount": 0,
+            "poseCount": 0,
+            "h2dBytes": 0,
+            "d2hBytes": 0,
+            "minBlockPoses": 0,
+            "maxBlockPoses": 0,
+            "blockTasks": 0,
+            "csrBytes": 0,
+            "recordPackHostMs": 0.0003
+          }
+        }
+      }
+    }
+  }
+}

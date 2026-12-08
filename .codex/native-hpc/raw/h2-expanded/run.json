@@ -1,0 +1,18 @@
+{
+  "command": [
+    "E:\\node\\node.EXE",
+    "--max-old-space-size=4096",
+    "tools/native-hpc-baseline.mjs",
+    "D:\\CNC1\\.codex\\native-hpc\\raw\\h2-expanded"
+  ],
+  "url": "http://127.0.0.1:2399/",
+  "expanded": true,
+  "wallSeconds": 4.575377100030892,
+  "exit": 1,
+  "gpuMonitor": [
+    "C:\\Windows\\system32\\nvidia-smi.EXE",
+    "--query-gpu=timestamp,memory.used,temperature.gpu,clocks.sm,utilization.gpu",
+    "--format=csv",
+    "--loop-ms=250"
+  ]
+}

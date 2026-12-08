@@ -1,0 +1,18 @@
+{
+  "backend": "native-cuda",
+  "ready": true,
+  "canvas": true,
+  "exitCode": 0,
+  "command": [
+    "D:\\CNC1\\desktop.py",
+    "--quit-after",
+    "30",
+    "--voxel-backend",
+    "native-cuda"
+  ],
+  "server": {
+    "url": "http://127.0.0.1:1953/?voxelBackend=native-cuda",
+    "pid": 73496,
+    "mode": "desktop"
+  }
+}

@@ -1,0 +1,8 @@
+PASS 铣削系统注册原铣床与Haas且默认原模型
+PASS 切换控件只展示兼容模型
+PASS Haas真实资源切换后保留状态、毛坯去料与对象身份
+PASS 模型切换期间锁定运动，错误资源保持当前模型
+PASS 恢复原模型保留共享对象引用并释放/缓存唯一
+PASS 快速重复切换不会让过期结果回写
+FAIL 连续20次模型切换后无场景对象或程序资源持续叠加: {"before":{"info":{"geometries":176,"textures":3},"instances":2},"after":{"info":{"geometries":257,"textures":3},"instances":2,"model":{"id":"mill-original","name":"原有三轴铣床","system":"mill","loading":false,"capabilities":{"realCAD":false,"axes":true,"legacy":true,"collision":"legacy-aabb-proxies","toolStockCollision":"not-implemented"},"meshes":161,"triangles":31440,"cachedInstances":2,"point":[12,8,-1],"relativeTip":[12,8,-0.9999999999999972]}}}
+RESULT 6/7; errors=0; exit=1

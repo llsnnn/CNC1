@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-19T05:36:30.083Z",
+  "result": {
+    "system": "mill",
+    "cylinder": {
+      "shape": "cylinder",
+      "sweepOnly": false,
+      "stockFitsPath": true,
+      "removedVertices": 0,
+      "maxDepthMm": 0,
+      "surfaceCellMm": 0.4,
+      "cutProgress": 0,
+      "finite": true,
+      "maxRadius": 80.00000385811066,
+      "bounds": [
+        -80,
+        80,
+        -80,
+        80
+      ],
+      "minBottomNormalY": -1,
+      "maxBottomNormalY": -1,
+      "vertices": 160801
+    },
+    "cut": {
+      "changed": true,
+      "shape": "cylinder",
+      "sweepOnly": false,
+      "stockFitsPath": true,
+      "removedVertices": 927,
+      "maxDepthMm": 3,
+      "surfaceCellMm": 0.4,
+      "cutProgress": 0,
+      "finite": true,
+      "maxRadius": 80.00000385811066,
+      "bounds": [
+        -80,
+        80,
+        -80,
+        80
+      ],
+      "minBottomNormalY": -1,
+      "maxBottomNormalY": -1,
+      "vertices": 160801
+    },
+    "pole": {
+      "changed": true,
+      "min": -2,
+      "max": -2,
+      "finite": true,
+      "maxRadius": 80.00000385811066,
+      "bounds": [
+        -80,
+        80,
+        -80,
+        80
+      ],
+      "minBottomNormalY": -1,
+      "maxBottomNormalY": -1,
+      "vertices": 160801
+    },
+    "reset": {
+      "shape": "cylinder",
+      "sweepOnly": false,
+      "stockFitsPath": true,
+      "removedVertices": 0,
+      "maxDepthMm": 0,
+      "surfaceCellMm": 0.4,
+      "cutProgress": 0,
+      "minimum": 0,
+      "finite": true,
+      "maxRadius": 80.00000385811066,
+      "bounds": [
+        -80,
+        80,
+        -80,
+        80
+      ],
+      "minBottomNormalY": -1,
+      "maxBottomNormalY": -1,
+      "vertices": 160801
+    },
+    "sweepOnly": {
+      "changed": false,
+      "shape": "cylinder",
+      "sweepOnly": true,
+      "stockFitsPath": true,
+      "removedVertices": 0,
+      "maxDepthMm": 0,
+      "surfaceCellMm": 0.4,
+      "cutProgress": 0
+    },
+    "invalidDiameter": "圆柱毛坯的 X、Y 尺寸须为相同直径",
+    "rectangle": {
+      "shape": "box",
+      "sweepOnly": false,
+      "stockFitsPath": true,
+      "removedVertices": 0,
+      "maxDepthMm": 0,
+      "surfaceCellMm": 0.4,
+      "cutProgress": 0,
+      "finite": true,
+      "maxRadius": 78.10249675906655,
+      "bounds": [
+        -60,
+        60,
+        -50,
+        50
+      ],
+      "minBottomNormalY": 0,
+      "maxBottomNormalY": 0,
+      "vertices": 75551
+    },
+    "rectangleCut": {
+      "changed": true,
+      "shape": "box",
+      "sweepOnly": false,
+      "stockFitsPath": true,
+      "removedVertices": 927,
+      "maxDepthMm": 3,
+      "surfaceCellMm": 0.4,
+      "cutProgress": 0,
+      "finite": true,
+      "maxRadius": 78.10249675906655,
+      "bounds": [
+        -60,
+        60,
+        -50,
+        50
+      ],
+      "minBottomNormalY": 0,
+      "maxBottomNormalY": 0,
+      "vertices": 75551
+    }
+  },
+  "errors": []
+}

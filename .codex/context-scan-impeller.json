@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-19", "executor": "Codex",
+  "location": {"source": "demo/impeller_alternate_1.238", "compiler": "sinumerik.js", "assembly": "assets/machines/dmg75/assembly.json", "ui": ["app.js", "operate-machine.js"], "scene": "scene.js"},
+  "existingPatterns": ["tools/postprocess_r50.py 使用真实装配回转中心", "app.js 项目样例入口及工作区导入", "scene.js 矩形高度场和球刀包络", "tests/tool-library-r50.cjs 完整虚拟帧运行"],
+  "stack": "原生ES modules、Three.js 0.180、PySide6；转换使用Python标准库zipfile与ElementTree",
+  "observations": ["源为AP238 Part28 XML压缩容器，按工步展开而非唯一operation遍历", "124切削工步255520源端点；784检测与10探针移动不输出为切削", "源毛坯与成品placement不一致；显式替代Ø160×92包络并统一Z+38.148899254016", "源CL参考点和负转速符号定义未确认，分别按仿真刀尖和M4约定", "高度场不能准确表达叶轮侧壁倒扣；工作区不去料", "完整MPF约20MB，需要会话目录和分行缓存"],
+  "questions": [{"priority":"high","question":"源坐标与毛坯如何统一？","resolution":"源成品BREP包络建立替代毛坯；原blank问题单列"},{"priority":"high","question":"XYZAC如何与当前CAD机构一致？","resolution":"使用两个不同回转中心，连续反解A/C，独立Three.js反算全部端点"},{"priority":"high","question":"如何交付可用的大程序和正确显示？","resolution":"全量加三阶段工作区，会话存储、圆柱、显示用圆角/锥球刀；完整插补执行验收"}],
+  "sufficiency": {"interfaceDefined":true,"selectionReasonKnown":true,"risksIdentified":true,"validationDefined":true},
+  "validation": ["Python提取审计11断言", "Node全部源端点与独立插补抽检", "浏览器完整M30及三阶段入口、错误恢复", "既有车铣UI/教学与Qt"],
+  "toolFallback": "sequential-thinking、shrimp-task-manager、code-index、exa未提供；使用结构化记录、rg、标准XML解析与本地测试。"
+}

@@ -1,0 +1,3658 @@
+{
+  "date": "2026-11-19",
+  "executor": "Codex",
+  "source": {
+    "file": "D:\\CNC1\\demo\\impeller_alternate_1.238",
+    "sha256": "8f8b4abef275a83f720c942e75d20e768ba50570e4c57532677bf9bbaddd9d1b",
+    "member": "iso_10303_28.xml",
+    "memberSha256": "916a3207b1c04dacd4a578909c0f5741c434e02baab7aabc314f8dad3d9aee90",
+    "memberBytes": 20004398,
+    "sourceUrl": "https://www.steptools.com/docs/stepncfiles/impeller/",
+    "rootWorkplan": "id144158"
+  },
+  "stock": {
+    "shape": "impeller-preform",
+    "asset": "assets/programs/impeller-blank.json",
+    "boundsXYMm": [
+      161,
+      161
+    ],
+    "heightMm": 92.0,
+    "sourceTopZ": -38.148899254016,
+    "sourceToStockTranslation": [
+      0,
+      0,
+      38.148899254016
+    ],
+    "basis": "AP238 preform id25329 in its native frame; datum id25918 aligns the finished BREP and CL"
+  },
+  "aPivotInStockMm": [
+    -15.0,
+    70.0,
+    -21.99999999999997
+  ],
+  "cPivotInStockMm": [
+    0.0,
+    0.0,
+    -92.0
+  ],
+  "interpolationCheck": "quarter/mid/three-quarter samples, recursive subdivision; not a formal continuous error bound",
+  "unsupportedInspection": {
+    "probingSteps": 784,
+    "probeTravelSteps": 10
+  },
+  "programs": [
+    {
+      "file": "DMU75_IMPELLER_FULL_SIM.MPF",
+      "bytes": 20448240,
+      "sha256": "8e0fbba5f92194ca7f4673a85411b286c562f485b1ee8af09ed56907bc39259c",
+      "steps": [
+        {
+          "sequence": 1,
+          "source": "id113066",
+          "operation": "id112588",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 18,
+          "lastLine": 30,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 2,
+          "source": "id113080",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 31,
+          "lastLine": 3157,
+          "sourcePoints": 2867,
+          "cRange": [
+            -64.51539686364549,
+            -0.7832698678017778
+          ]
+        },
+        {
+          "sequence": 3,
+          "source": "id113096",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 3158,
+          "lastLine": 6284,
+          "sourcePoints": 2867,
+          "cRange": [
+            -19.51539686364555,
+            44.216730132198194
+          ]
+        },
+        {
+          "sequence": 4,
+          "source": "id113112",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 6285,
+          "lastLine": 9411,
+          "sourcePoints": 2867,
+          "cRange": [
+            25.48460313635448,
+            89.21673013219825
+          ]
+        },
+        {
+          "sequence": 5,
+          "source": "id113128",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 9412,
+          "lastLine": 12458,
+          "sourcePoints": 2867,
+          "cRange": [
+            -109.51539686364555,
+            -45.7832698678018
+          ]
+        },
+        {
+          "sequence": 6,
+          "source": "id113144",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 12459,
+          "lastLine": 15505,
+          "sourcePoints": 2867,
+          "cRange": [
+            -64.5153968636455,
+            -0.7832698678017551
+          ]
+        },
+        {
+          "sequence": 7,
+          "source": "id113160",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 15506,
+          "lastLine": 18552,
+          "sourcePoints": 2867,
+          "cRange": [
+            -19.51539686364555,
+            44.21673013219821
+          ]
+        },
+        {
+          "sequence": 8,
+          "source": "id113176",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 18553,
+          "lastLine": 21599,
+          "sourcePoints": 2867,
+          "cRange": [
+            25.48460313635448,
+            89.21673013219825
+          ]
+        },
+        {
+          "sequence": 9,
+          "source": "id113192",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 21600,
+          "lastLine": 24726,
+          "sourcePoints": 2867,
+          "cRange": [
+            -109.51539686364555,
+            -45.78326986780178
+          ]
+        },
+        {
+          "sequence": 10,
+          "source": "id113208",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 24727,
+          "lastLine": 26713,
+          "sourcePoints": 1613,
+          "cRange": [
+            -65.27746371597948,
+            -3.2964640824470166
+          ]
+        },
+        {
+          "sequence": 11,
+          "source": "id113220",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 26714,
+          "lastLine": 28700,
+          "sourcePoints": 1613,
+          "cRange": [
+            -20.27746371597948,
+            41.70353591755293
+          ]
+        },
+        {
+          "sequence": 12,
+          "source": "id113232",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 28701,
+          "lastLine": 30687,
+          "sourcePoints": 1613,
+          "cRange": [
+            24.72253628402055,
+            86.70353591755297
+          ]
+        },
+        {
+          "sequence": 13,
+          "source": "id113244",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 30688,
+          "lastLine": 32674,
+          "sourcePoints": 1613,
+          "cRange": [
+            69.7225362840205,
+            131.70353591755293
+          ]
+        },
+        {
+          "sequence": 14,
+          "source": "id113256",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 32675,
+          "lastLine": 34483,
+          "sourcePoints": 1613,
+          "cRange": [
+            -65.27746371597945,
+            -3.296464082447022
+          ]
+        },
+        {
+          "sequence": 15,
+          "source": "id113268",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 34484,
+          "lastLine": 36292,
+          "sourcePoints": 1613,
+          "cRange": [
+            -20.277463715979486,
+            41.70353591755294
+          ]
+        },
+        {
+          "sequence": 16,
+          "source": "id113280",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 36293,
+          "lastLine": 38101,
+          "sourcePoints": 1613,
+          "cRange": [
+            24.722536284020546,
+            86.70353591755297
+          ]
+        },
+        {
+          "sequence": 17,
+          "source": "id113292",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 38102,
+          "lastLine": 39910,
+          "sourcePoints": 1613,
+          "cRange": [
+            69.72253628402052,
+            131.70353591755293
+          ]
+        },
+        {
+          "sequence": 18,
+          "source": "id113304",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 39911,
+          "lastLine": 42500,
+          "sourcePoints": 2345,
+          "cRange": [
+            -51.119233434226715,
+            -1.6432507318666012
+          ]
+        },
+        {
+          "sequence": 19,
+          "source": "id113316",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 42501,
+          "lastLine": 45090,
+          "sourcePoints": 2345,
+          "cRange": [
+            -6.119233434226771,
+            43.35674926813331
+          ]
+        },
+        {
+          "sequence": 20,
+          "source": "id113328",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 45091,
+          "lastLine": 47680,
+          "sourcePoints": 2345,
+          "cRange": [
+            38.880766565773285,
+            88.35674926813336
+          ]
+        },
+        {
+          "sequence": 21,
+          "source": "id113340",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 47681,
+          "lastLine": 50292,
+          "sourcePoints": 2345,
+          "cRange": [
+            -96.11923343422676,
+            -46.643250731866665
+          ]
+        },
+        {
+          "sequence": 22,
+          "source": "id113352",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 50293,
+          "lastLine": 52904,
+          "sourcePoints": 2345,
+          "cRange": [
+            -51.11923343422672,
+            -1.6432507318666356
+          ]
+        },
+        {
+          "sequence": 23,
+          "source": "id113364",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 52905,
+          "lastLine": 55516,
+          "sourcePoints": 2345,
+          "cRange": [
+            -6.119233434226754,
+            43.356749268133335
+          ]
+        },
+        {
+          "sequence": 24,
+          "source": "id113376",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 55517,
+          "lastLine": 58128,
+          "sourcePoints": 2345,
+          "cRange": [
+            38.88076656577328,
+            88.35674926813336
+          ]
+        },
+        {
+          "sequence": 25,
+          "source": "id113388",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 58129,
+          "lastLine": 60718,
+          "sourcePoints": 2345,
+          "cRange": [
+            -96.11923343422677,
+            -46.64325073186666
+          ]
+        },
+        {
+          "sequence": 26,
+          "source": "id113400",
+          "operation": "id112694",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 60719,
+          "lastLine": 60729,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 27,
+          "source": "id113409",
+          "operation": "id112698",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 60730,
+          "lastLine": 60742,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 28,
+          "source": "id113418",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 60743,
+          "lastLine": 61925,
+          "sourcePoints": 963,
+          "cRange": [
+            -56.518574232908065,
+            -11.366603290628518
+          ]
+        },
+        {
+          "sequence": 29,
+          "source": "id113430",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 61926,
+          "lastLine": 63108,
+          "sourcePoints": 963,
+          "cRange": [
+            -11.518574232908122,
+            33.633396709371425
+          ]
+        },
+        {
+          "sequence": 30,
+          "source": "id113442",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 63109,
+          "lastLine": 64291,
+          "sourcePoints": 963,
+          "cRange": [
+            33.481425767091906,
+            78.63339670937144
+          ]
+        },
+        {
+          "sequence": 31,
+          "source": "id113454",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 64292,
+          "lastLine": 65474,
+          "sourcePoints": 963,
+          "cRange": [
+            -101.51857423290814,
+            -56.36660329062859
+          ]
+        },
+        {
+          "sequence": 32,
+          "source": "id113466",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 65475,
+          "lastLine": 66657,
+          "sourcePoints": 963,
+          "cRange": [
+            -56.5185742329081,
+            -11.366603290628559
+          ]
+        },
+        {
+          "sequence": 33,
+          "source": "id113478",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 66658,
+          "lastLine": 67840,
+          "sourcePoints": 963,
+          "cRange": [
+            -11.518574232908131,
+            33.63339670937141
+          ]
+        },
+        {
+          "sequence": 34,
+          "source": "id113490",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 67841,
+          "lastLine": 69023,
+          "sourcePoints": 963,
+          "cRange": [
+            33.4814257670919,
+            78.63339670937144
+          ]
+        },
+        {
+          "sequence": 35,
+          "source": "id113502",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 69024,
+          "lastLine": 70206,
+          "sourcePoints": 963,
+          "cRange": [
+            -101.51857423290812,
+            -56.366603290628575
+          ]
+        },
+        {
+          "sequence": 36,
+          "source": "id113514",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 70207,
+          "lastLine": 71383,
+          "sourcePoints": 957,
+          "cRange": [
+            -67.69564444543602,
+            -39.09827201979931
+          ]
+        },
+        {
+          "sequence": 37,
+          "source": "id113526",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 71384,
+          "lastLine": 72560,
+          "sourcePoints": 957,
+          "cRange": [
+            -22.695644445436074,
+            5.901727980200661
+          ]
+        },
+        {
+          "sequence": 38,
+          "source": "id113538",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 72561,
+          "lastLine": 73737,
+          "sourcePoints": 957,
+          "cRange": [
+            22.304355554563955,
+            50.90172798020072
+          ]
+        },
+        {
+          "sequence": 39,
+          "source": "id113550",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 73738,
+          "lastLine": 74906,
+          "sourcePoints": 957,
+          "cRange": [
+            -112.69564444543606,
+            -84.09827201979932
+          ]
+        },
+        {
+          "sequence": 40,
+          "source": "id113562",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 74907,
+          "lastLine": 76075,
+          "sourcePoints": 957,
+          "cRange": [
+            -67.69564444543603,
+            -39.098272019799296
+          ]
+        },
+        {
+          "sequence": 41,
+          "source": "id113574",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 76076,
+          "lastLine": 77244,
+          "sourcePoints": 957,
+          "cRange": [
+            -22.695644445436066,
+            5.901727980200671
+          ]
+        },
+        {
+          "sequence": 42,
+          "source": "id113586",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 77245,
+          "lastLine": 78413,
+          "sourcePoints": 957,
+          "cRange": [
+            22.304355554563966,
+            50.901727980200704
+          ]
+        },
+        {
+          "sequence": 43,
+          "source": "id113598",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 78414,
+          "lastLine": 79590,
+          "sourcePoints": 957,
+          "cRange": [
+            -112.69564444543607,
+            -84.09827201979931
+          ]
+        },
+        {
+          "sequence": 44,
+          "source": "id113610",
+          "operation": "id112742",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 79591,
+          "lastLine": 79601,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 45,
+          "source": "id113619",
+          "operation": "id112746",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 79602,
+          "lastLine": 79614,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 46,
+          "source": "id113628",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 79615,
+          "lastLine": 80419,
+          "sourcePoints": 767,
+          "cRange": [
+            -69.78461450501504,
+            -10.36239206046622
+          ]
+        },
+        {
+          "sequence": 47,
+          "source": "id113640",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 80420,
+          "lastLine": 81224,
+          "sourcePoints": 767,
+          "cRange": [
+            -24.7846145050151,
+            34.63760793953372
+          ]
+        },
+        {
+          "sequence": 48,
+          "source": "id113652",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 81225,
+          "lastLine": 82029,
+          "sourcePoints": 767,
+          "cRange": [
+            20.21538549498493,
+            79.63760793953378
+          ]
+        },
+        {
+          "sequence": 49,
+          "source": "id113664",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 82030,
+          "lastLine": 82832,
+          "sourcePoints": 767,
+          "cRange": [
+            -114.7846145050151,
+            -55.36239206046626
+          ]
+        },
+        {
+          "sequence": 50,
+          "source": "id113676",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 82833,
+          "lastLine": 83635,
+          "sourcePoints": 767,
+          "cRange": [
+            -69.78461450501507,
+            -10.362392060466227
+          ]
+        },
+        {
+          "sequence": 51,
+          "source": "id113688",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 83636,
+          "lastLine": 84438,
+          "sourcePoints": 767,
+          "cRange": [
+            -24.7846145050151,
+            34.63760793953374
+          ]
+        },
+        {
+          "sequence": 52,
+          "source": "id113700",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 84439,
+          "lastLine": 85241,
+          "sourcePoints": 767,
+          "cRange": [
+            20.21538549498493,
+            79.63760793953378
+          ]
+        },
+        {
+          "sequence": 53,
+          "source": "id113712",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 85242,
+          "lastLine": 86046,
+          "sourcePoints": 767,
+          "cRange": [
+            -114.7846145050151,
+            -55.36239206046628
+          ]
+        },
+        {
+          "sequence": 54,
+          "source": "id113724",
+          "operation": "id112758",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 86047,
+          "lastLine": 86057,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 55,
+          "source": "id113733",
+          "operation": "id112762",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 86058,
+          "lastLine": 86070,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 56,
+          "source": "id113742",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 86071,
+          "lastLine": 87097,
+          "sourcePoints": 897,
+          "cRange": [
+            -66.72011148592975,
+            57.34232741929689
+          ]
+        },
+        {
+          "sequence": 57,
+          "source": "id113754",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 87098,
+          "lastLine": 88124,
+          "sourcePoints": 897,
+          "cRange": [
+            -21.720111485929806,
+            102.34232741929684
+          ]
+        },
+        {
+          "sequence": 58,
+          "source": "id113766",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 88125,
+          "lastLine": 89151,
+          "sourcePoints": 897,
+          "cRange": [
+            23.279888514070223,
+            147.34232741929688
+          ]
+        },
+        {
+          "sequence": 59,
+          "source": "id113778",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 89152,
+          "lastLine": 90169,
+          "sourcePoints": 897,
+          "cRange": [
+            -111.72011148592982,
+            12.342327419296845
+          ]
+        },
+        {
+          "sequence": 60,
+          "source": "id113790",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 90170,
+          "lastLine": 91187,
+          "sourcePoints": 897,
+          "cRange": [
+            -66.72011148592979,
+            57.342327419296886
+          ]
+        },
+        {
+          "sequence": 61,
+          "source": "id113802",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 91188,
+          "lastLine": 92205,
+          "sourcePoints": 897,
+          "cRange": [
+            -21.720111485929813,
+            102.34232741929685
+          ]
+        },
+        {
+          "sequence": 62,
+          "source": "id113814",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 92206,
+          "lastLine": 93223,
+          "sourcePoints": 897,
+          "cRange": [
+            23.279888514070215,
+            147.34232741929688
+          ]
+        },
+        {
+          "sequence": 63,
+          "source": "id113826",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 93224,
+          "lastLine": 94250,
+          "sourcePoints": 897,
+          "cRange": [
+            -111.7201114859298,
+            12.342327419296822
+          ]
+        },
+        {
+          "sequence": 64,
+          "source": "id113838",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 94251,
+          "lastLine": 99438,
+          "sourcePoints": 4840,
+          "cRange": [
+            -112.38002730715209,
+            38.535441339188765
+          ]
+        },
+        {
+          "sequence": 65,
+          "source": "id113850",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 99439,
+          "lastLine": 104626,
+          "sourcePoints": 4840,
+          "cRange": [
+            -67.38002730715209,
+            83.53544133918874
+          ]
+        },
+        {
+          "sequence": 66,
+          "source": "id113862",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 104627,
+          "lastLine": 109814,
+          "sourcePoints": 4840,
+          "cRange": [
+            -22.38002730715209,
+            128.53544133918876
+          ]
+        },
+        {
+          "sequence": 67,
+          "source": "id113874",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 109815,
+          "lastLine": 115002,
+          "sourcePoints": 4840,
+          "cRange": [
+            22.61997269284788,
+            173.53544133918874
+          ]
+        },
+        {
+          "sequence": 68,
+          "source": "id113886",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 115003,
+          "lastLine": 120114,
+          "sourcePoints": 4840,
+          "cRange": [
+            -112.38002730715209,
+            38.53544133918877
+          ]
+        },
+        {
+          "sequence": 69,
+          "source": "id113898",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 120115,
+          "lastLine": 125226,
+          "sourcePoints": 4840,
+          "cRange": [
+            -67.38002730715212,
+            83.53544133918874
+          ]
+        },
+        {
+          "sequence": 70,
+          "source": "id113910",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 125227,
+          "lastLine": 130338,
+          "sourcePoints": 4840,
+          "cRange": [
+            -22.380027307152094,
+            128.53544133918876
+          ]
+        },
+        {
+          "sequence": 71,
+          "source": "id113922",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 130339,
+          "lastLine": 135450,
+          "sourcePoints": 4840,
+          "cRange": [
+            22.61997269284788,
+            173.53544133918874
+          ]
+        },
+        {
+          "sequence": 72,
+          "source": "id113934",
+          "operation": "id112808",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 135451,
+          "lastLine": 135461,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 73,
+          "source": "id113943",
+          "operation": "id112812",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 135462,
+          "lastLine": 135472,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 74,
+          "source": "id113952",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 135473,
+          "lastLine": 136542,
+          "sourcePoints": 919,
+          "cRange": [
+            -10.580433151513375,
+            2.6278302646394707
+          ]
+        },
+        {
+          "sequence": 75,
+          "source": "id113964",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 136543,
+          "lastLine": 137612,
+          "sourcePoints": 919,
+          "cRange": [
+            34.41956684848654,
+            47.62783026463944
+          ]
+        },
+        {
+          "sequence": 76,
+          "source": "id113976",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 137613,
+          "lastLine": 138669,
+          "sourcePoints": 919,
+          "cRange": [
+            -100.58043315151342,
+            -87.37216973536054
+          ]
+        },
+        {
+          "sequence": 77,
+          "source": "id113988",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 138670,
+          "lastLine": 139726,
+          "sourcePoints": 919,
+          "cRange": [
+            -55.58043315151345,
+            -42.37216973536057
+          ]
+        },
+        {
+          "sequence": 78,
+          "source": "id114000",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 139727,
+          "lastLine": 140783,
+          "sourcePoints": 919,
+          "cRange": [
+            -10.580433151513418,
+            2.6278302646394653
+          ]
+        },
+        {
+          "sequence": 79,
+          "source": "id114012",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 140784,
+          "lastLine": 141840,
+          "sourcePoints": 919,
+          "cRange": [
+            34.419566848486554,
+            47.627830264639435
+          ]
+        },
+        {
+          "sequence": 80,
+          "source": "id114024",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 141841,
+          "lastLine": 142910,
+          "sourcePoints": 919,
+          "cRange": [
+            -100.58043315151343,
+            -87.37216973536056
+          ]
+        },
+        {
+          "sequence": 81,
+          "source": "id114036",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 142911,
+          "lastLine": 143980,
+          "sourcePoints": 919,
+          "cRange": [
+            -55.58043315151343,
+            -42.37216973536056
+          ]
+        },
+        {
+          "sequence": 82,
+          "source": "id114048",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 143981,
+          "lastLine": 145055,
+          "sourcePoints": 937,
+          "cRange": [
+            -49.99819682519592,
+            -37.696351176656606
+          ]
+        },
+        {
+          "sequence": 83,
+          "source": "id114060",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 145056,
+          "lastLine": 146130,
+          "sourcePoints": 937,
+          "cRange": [
+            -4.9981968251960325,
+            7.303648823343337
+          ]
+        },
+        {
+          "sequence": 84,
+          "source": "id114072",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 146131,
+          "lastLine": 147205,
+          "sourcePoints": 937,
+          "cRange": [
+            40.001803174804024,
+            52.303648823343394
+          ]
+        },
+        {
+          "sequence": 85,
+          "source": "id114084",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 147206,
+          "lastLine": 148280,
+          "sourcePoints": 937,
+          "cRange": [
+            -94.99819682519599,
+            -82.69635117665663
+          ]
+        },
+        {
+          "sequence": 86,
+          "source": "id114096",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 148281,
+          "lastLine": 149355,
+          "sourcePoints": 937,
+          "cRange": [
+            -49.99819682519597,
+            -37.69635117665661
+          ]
+        },
+        {
+          "sequence": 87,
+          "source": "id114108",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 149356,
+          "lastLine": 150430,
+          "sourcePoints": 937,
+          "cRange": [
+            -4.998196825195989,
+            7.303648823343361
+          ]
+        },
+        {
+          "sequence": 88,
+          "source": "id114120",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 150431,
+          "lastLine": 151505,
+          "sourcePoints": 937,
+          "cRange": [
+            40.00180317480404,
+            52.303648823343394
+          ]
+        },
+        {
+          "sequence": 89,
+          "source": "id114132",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 151506,
+          "lastLine": 152580,
+          "sourcePoints": 937,
+          "cRange": [
+            -94.99819682519598,
+            -82.69635117665666
+          ]
+        },
+        {
+          "sequence": 90,
+          "source": "id114144",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 152581,
+          "lastLine": 166605,
+          "sourcePoints": 11854,
+          "cRange": [
+            -58.141681907882116,
+            74.72284122878654
+          ]
+        },
+        {
+          "sequence": 91,
+          "source": "id114156",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 166606,
+          "lastLine": 180363,
+          "sourcePoints": 11854,
+          "cRange": [
+            -193.14168190788217,
+            -60.27715877121351
+          ]
+        },
+        {
+          "sequence": 92,
+          "source": "id114168",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 180364,
+          "lastLine": 194121,
+          "sourcePoints": 11854,
+          "cRange": [
+            -148.14168190788217,
+            -15.277158771213474
+          ]
+        },
+        {
+          "sequence": 93,
+          "source": "id114180",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 194122,
+          "lastLine": 207879,
+          "sourcePoints": 11854,
+          "cRange": [
+            -103.14168190788219,
+            29.722841228786493
+          ]
+        },
+        {
+          "sequence": 94,
+          "source": "id114192",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 207880,
+          "lastLine": 221637,
+          "sourcePoints": 11854,
+          "cRange": [
+            -58.141681907882145,
+            74.72284122878654
+          ]
+        },
+        {
+          "sequence": 95,
+          "source": "id114204",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 221638,
+          "lastLine": 235662,
+          "sourcePoints": 11854,
+          "cRange": [
+            -193.14168190788217,
+            -60.27715877121352
+          ]
+        },
+        {
+          "sequence": 96,
+          "source": "id114216",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 235663,
+          "lastLine": 249687,
+          "sourcePoints": 11854,
+          "cRange": [
+            -148.14168190788214,
+            -15.277158771213465
+          ]
+        },
+        {
+          "sequence": 97,
+          "source": "id114228",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 249688,
+          "lastLine": 263712,
+          "sourcePoints": 11854,
+          "cRange": [
+            -103.14168190788217,
+            29.72284122878648
+          ]
+        },
+        {
+          "sequence": 98,
+          "source": "id114240",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 263713,
+          "lastLine": 264659,
+          "sourcePoints": 740,
+          "cRange": [
+            -66.75427369014199,
+            57.11782742744184
+          ]
+        },
+        {
+          "sequence": 99,
+          "source": "id114252",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 264660,
+          "lastLine": 265598,
+          "sourcePoints": 740,
+          "cRange": [
+            -201.75427369014204,
+            -77.8821725725582
+          ]
+        },
+        {
+          "sequence": 100,
+          "source": "id114264",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 265599,
+          "lastLine": 266537,
+          "sourcePoints": 740,
+          "cRange": [
+            -156.754273690142,
+            -32.88217257255817
+          ]
+        },
+        {
+          "sequence": 101,
+          "source": "id114276",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 266538,
+          "lastLine": 267476,
+          "sourcePoints": 740,
+          "cRange": [
+            -111.75427369014204,
+            12.117827427441796
+          ]
+        },
+        {
+          "sequence": 102,
+          "source": "id114288",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 267477,
+          "lastLine": 268415,
+          "sourcePoints": 740,
+          "cRange": [
+            -66.754273690142,
+            57.11782742744183
+          ]
+        },
+        {
+          "sequence": 103,
+          "source": "id114300",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 268416,
+          "lastLine": 269362,
+          "sourcePoints": 740,
+          "cRange": [
+            -201.75427369014204,
+            -77.8821725725582
+          ]
+        },
+        {
+          "sequence": 104,
+          "source": "id114312",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 269363,
+          "lastLine": 270309,
+          "sourcePoints": 740,
+          "cRange": [
+            -156.754273690142,
+            -32.88217257255815
+          ]
+        },
+        {
+          "sequence": 105,
+          "source": "id114324",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 270310,
+          "lastLine": 271256,
+          "sourcePoints": 740,
+          "cRange": [
+            -111.75427369014204,
+            12.117827427441796
+          ]
+        },
+        {
+          "sequence": 106,
+          "source": "id114336",
+          "operation": "id112938",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 271257,
+          "lastLine": 271267,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 107,
+          "source": "id114345",
+          "operation": "id112942",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 271268,
+          "lastLine": 271280,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 108,
+          "source": "id114354",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 271281,
+          "lastLine": 272666,
+          "sourcePoints": 1311,
+          "cRange": [
+            -56.13373644653899,
+            13.927255030809818
+          ]
+        },
+        {
+          "sequence": 109,
+          "source": "id114366",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 272667,
+          "lastLine": 274052,
+          "sourcePoints": 1311,
+          "cRange": [
+            -11.133736446539046,
+            58.92725503080976
+          ]
+        },
+        {
+          "sequence": 110,
+          "source": "id114378",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 274053,
+          "lastLine": 275436,
+          "sourcePoints": 1311,
+          "cRange": [
+            -146.13373644653902,
+            -76.07274496919018
+          ]
+        },
+        {
+          "sequence": 111,
+          "source": "id114390",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 275437,
+          "lastLine": 276820,
+          "sourcePoints": 1311,
+          "cRange": [
+            -101.13373644653905,
+            -31.072744969190225
+          ]
+        },
+        {
+          "sequence": 112,
+          "source": "id114402",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 276821,
+          "lastLine": 278204,
+          "sourcePoints": 1311,
+          "cRange": [
+            -56.13373644653901,
+            13.927255030809821
+          ]
+        },
+        {
+          "sequence": 113,
+          "source": "id114414",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 278205,
+          "lastLine": 279588,
+          "sourcePoints": 1311,
+          "cRange": [
+            -11.133736446539041,
+            58.927255030809775
+          ]
+        },
+        {
+          "sequence": 114,
+          "source": "id114426",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 279589,
+          "lastLine": 280974,
+          "sourcePoints": 1311,
+          "cRange": [
+            -146.13373644653902,
+            -76.07274496919018
+          ]
+        },
+        {
+          "sequence": 115,
+          "source": "id114438",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 280975,
+          "lastLine": 282360,
+          "sourcePoints": 1311,
+          "cRange": [
+            -101.13373644653905,
+            -31.07274496919024
+          ]
+        },
+        {
+          "sequence": 116,
+          "source": "id114450",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 282361,
+          "lastLine": 283345,
+          "sourcePoints": 927,
+          "cRange": [
+            -64.96256643176446,
+            -8.00479295578873
+          ]
+        },
+        {
+          "sequence": 117,
+          "source": "id114462",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 283346,
+          "lastLine": 284330,
+          "sourcePoints": 927,
+          "cRange": [
+            -19.962566431764458,
+            36.99520704421121
+          ]
+        },
+        {
+          "sequence": 118,
+          "source": "id114474",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 284331,
+          "lastLine": 285315,
+          "sourcePoints": 927,
+          "cRange": [
+            25.037433568235542,
+            81.99520704421123
+          ]
+        },
+        {
+          "sequence": 119,
+          "source": "id114486",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 285316,
+          "lastLine": 286300,
+          "sourcePoints": 927,
+          "cRange": [
+            -109.96256643176451,
+            -53.0047929557888
+          ]
+        },
+        {
+          "sequence": 120,
+          "source": "id114498",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 286301,
+          "lastLine": 287285,
+          "sourcePoints": 927,
+          "cRange": [
+            -64.96256643176447,
+            -8.00479295578877
+          ]
+        },
+        {
+          "sequence": 121,
+          "source": "id114510",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 287286,
+          "lastLine": 288270,
+          "sourcePoints": 927,
+          "cRange": [
+            -19.9625664317645,
+            36.9952070442112
+          ]
+        },
+        {
+          "sequence": 122,
+          "source": "id114522",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 288271,
+          "lastLine": 289255,
+          "sourcePoints": 927,
+          "cRange": [
+            25.037433568235528,
+            81.99520704421123
+          ]
+        },
+        {
+          "sequence": 123,
+          "source": "id114534",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 289256,
+          "lastLine": 290240,
+          "sourcePoints": 927,
+          "cRange": [
+            -109.96256643176451,
+            -53.00479295578879
+          ]
+        },
+        {
+          "sequence": 124,
+          "source": "id114546",
+          "operation": "id112966",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 290241,
+          "lastLine": 290251,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        }
+      ],
+      "sourceEndpoints": 255520,
+      "insertedInterpolationPoints": 26916,
+      "axisBoundsXYZAC": [
+        [
+          -86.497373,
+          86.497373
+        ],
+        [
+          -91.525359,
+          150.0
+        ],
+        [
+          -127.964775,
+          135.640827
+        ],
+        [
+          -101.441656,
+          101.441656
+        ],
+        [
+          -201.754274,
+          173.535441
+        ]
+      ],
+      "maxRoundedEndpointErrorMm": 1.9736664763273518e-06,
+      "maxRoundedAxisErrorDeg": 6.991011578551513e-07,
+      "maxSampledInterpolationErrorMm": 0.00999911678193557,
+      "maxSampledInterpolationAxisErrorDeg": 0.012668072353184567
+    },
+    {
+      "file": "DMU75_IMPELLER_ROUGH_SIM.MPF",
+      "bytes": 5495401,
+      "sha256": "17db7d9cb25ec4a7a3c6b7b3c2cff08992bce89c0ba0a8ac30f85437b555ecfc",
+      "steps": [
+        {
+          "sequence": 1,
+          "source": "id113066",
+          "operation": "id112588",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 18,
+          "lastLine": 30,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 2,
+          "source": "id113080",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 31,
+          "lastLine": 3157,
+          "sourcePoints": 2867,
+          "cRange": [
+            -64.51539686364549,
+            -0.7832698678017778
+          ]
+        },
+        {
+          "sequence": 3,
+          "source": "id113096",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 3158,
+          "lastLine": 6284,
+          "sourcePoints": 2867,
+          "cRange": [
+            -19.51539686364555,
+            44.216730132198194
+          ]
+        },
+        {
+          "sequence": 4,
+          "source": "id113112",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 6285,
+          "lastLine": 9411,
+          "sourcePoints": 2867,
+          "cRange": [
+            25.48460313635448,
+            89.21673013219825
+          ]
+        },
+        {
+          "sequence": 5,
+          "source": "id113128",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 9412,
+          "lastLine": 12458,
+          "sourcePoints": 2867,
+          "cRange": [
+            -109.51539686364555,
+            -45.7832698678018
+          ]
+        },
+        {
+          "sequence": 6,
+          "source": "id113144",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 12459,
+          "lastLine": 15505,
+          "sourcePoints": 2867,
+          "cRange": [
+            -64.5153968636455,
+            -0.7832698678017551
+          ]
+        },
+        {
+          "sequence": 7,
+          "source": "id113160",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 15506,
+          "lastLine": 18552,
+          "sourcePoints": 2867,
+          "cRange": [
+            -19.51539686364555,
+            44.21673013219821
+          ]
+        },
+        {
+          "sequence": 8,
+          "source": "id113176",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 18553,
+          "lastLine": 21599,
+          "sourcePoints": 2867,
+          "cRange": [
+            25.48460313635448,
+            89.21673013219825
+          ]
+        },
+        {
+          "sequence": 9,
+          "source": "id113192",
+          "operation": "id112592",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 21600,
+          "lastLine": 24726,
+          "sourcePoints": 2867,
+          "cRange": [
+            -109.51539686364555,
+            -45.78326986780178
+          ]
+        },
+        {
+          "sequence": 10,
+          "source": "id113208",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 24727,
+          "lastLine": 26713,
+          "sourcePoints": 1613,
+          "cRange": [
+            -65.27746371597948,
+            -3.2964640824470166
+          ]
+        },
+        {
+          "sequence": 11,
+          "source": "id113220",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 26714,
+          "lastLine": 28700,
+          "sourcePoints": 1613,
+          "cRange": [
+            -20.27746371597948,
+            41.70353591755293
+          ]
+        },
+        {
+          "sequence": 12,
+          "source": "id113232",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 28701,
+          "lastLine": 30687,
+          "sourcePoints": 1613,
+          "cRange": [
+            24.72253628402055,
+            86.70353591755297
+          ]
+        },
+        {
+          "sequence": 13,
+          "source": "id113244",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 30688,
+          "lastLine": 32674,
+          "sourcePoints": 1613,
+          "cRange": [
+            69.7225362840205,
+            131.70353591755293
+          ]
+        },
+        {
+          "sequence": 14,
+          "source": "id113256",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 32675,
+          "lastLine": 34483,
+          "sourcePoints": 1613,
+          "cRange": [
+            -65.27746371597945,
+            -3.296464082447022
+          ]
+        },
+        {
+          "sequence": 15,
+          "source": "id113268",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 34484,
+          "lastLine": 36292,
+          "sourcePoints": 1613,
+          "cRange": [
+            -20.277463715979486,
+            41.70353591755294
+          ]
+        },
+        {
+          "sequence": 16,
+          "source": "id113280",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 36293,
+          "lastLine": 38101,
+          "sourcePoints": 1613,
+          "cRange": [
+            24.722536284020546,
+            86.70353591755297
+          ]
+        },
+        {
+          "sequence": 17,
+          "source": "id113292",
+          "operation": "id112618",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 38102,
+          "lastLine": 39910,
+          "sourcePoints": 1613,
+          "cRange": [
+            69.72253628402052,
+            131.70353591755293
+          ]
+        },
+        {
+          "sequence": 18,
+          "source": "id113304",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 39911,
+          "lastLine": 42500,
+          "sourcePoints": 2345,
+          "cRange": [
+            -51.119233434226715,
+            -1.6432507318666012
+          ]
+        },
+        {
+          "sequence": 19,
+          "source": "id113316",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 42501,
+          "lastLine": 45090,
+          "sourcePoints": 2345,
+          "cRange": [
+            -6.119233434226771,
+            43.35674926813331
+          ]
+        },
+        {
+          "sequence": 20,
+          "source": "id113328",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 45091,
+          "lastLine": 47680,
+          "sourcePoints": 2345,
+          "cRange": [
+            38.880766565773285,
+            88.35674926813336
+          ]
+        },
+        {
+          "sequence": 21,
+          "source": "id113340",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 47681,
+          "lastLine": 50292,
+          "sourcePoints": 2345,
+          "cRange": [
+            -96.11923343422676,
+            -46.643250731866665
+          ]
+        },
+        {
+          "sequence": 22,
+          "source": "id113352",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 50293,
+          "lastLine": 52904,
+          "sourcePoints": 2345,
+          "cRange": [
+            -51.11923343422672,
+            -1.6432507318666356
+          ]
+        },
+        {
+          "sequence": 23,
+          "source": "id113364",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 52905,
+          "lastLine": 55516,
+          "sourcePoints": 2345,
+          "cRange": [
+            -6.119233434226754,
+            43.356749268133335
+          ]
+        },
+        {
+          "sequence": 24,
+          "source": "id113376",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 55517,
+          "lastLine": 58128,
+          "sourcePoints": 2345,
+          "cRange": [
+            38.88076656577328,
+            88.35674926813336
+          ]
+        },
+        {
+          "sequence": 25,
+          "source": "id113388",
+          "operation": "id112636",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 58129,
+          "lastLine": 60718,
+          "sourcePoints": 2345,
+          "cRange": [
+            -96.11923343422677,
+            -46.64325073186666
+          ]
+        },
+        {
+          "sequence": 26,
+          "source": "id113400",
+          "operation": "id112694",
+          "stage": "roughing",
+          "tool": 7,
+          "firstLine": 60719,
+          "lastLine": 60729,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 27,
+          "source": "id113409",
+          "operation": "id112698",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 60730,
+          "lastLine": 60742,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 28,
+          "source": "id113418",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 60743,
+          "lastLine": 61925,
+          "sourcePoints": 963,
+          "cRange": [
+            -56.518574232908065,
+            -11.366603290628518
+          ]
+        },
+        {
+          "sequence": 29,
+          "source": "id113430",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 61926,
+          "lastLine": 63108,
+          "sourcePoints": 963,
+          "cRange": [
+            -11.518574232908122,
+            33.633396709371425
+          ]
+        },
+        {
+          "sequence": 30,
+          "source": "id113442",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 63109,
+          "lastLine": 64291,
+          "sourcePoints": 963,
+          "cRange": [
+            33.481425767091906,
+            78.63339670937144
+          ]
+        },
+        {
+          "sequence": 31,
+          "source": "id113454",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 64292,
+          "lastLine": 65474,
+          "sourcePoints": 963,
+          "cRange": [
+            -101.51857423290814,
+            -56.36660329062859
+          ]
+        },
+        {
+          "sequence": 32,
+          "source": "id113466",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 65475,
+          "lastLine": 66657,
+          "sourcePoints": 963,
+          "cRange": [
+            -56.5185742329081,
+            -11.366603290628559
+          ]
+        },
+        {
+          "sequence": 33,
+          "source": "id113478",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 66658,
+          "lastLine": 67840,
+          "sourcePoints": 963,
+          "cRange": [
+            -11.518574232908131,
+            33.63339670937141
+          ]
+        },
+        {
+          "sequence": 34,
+          "source": "id113490",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 67841,
+          "lastLine": 69023,
+          "sourcePoints": 963,
+          "cRange": [
+            33.4814257670919,
+            78.63339670937144
+          ]
+        },
+        {
+          "sequence": 35,
+          "source": "id113502",
+          "operation": "id112702",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 69024,
+          "lastLine": 70206,
+          "sourcePoints": 963,
+          "cRange": [
+            -101.51857423290812,
+            -56.366603290628575
+          ]
+        },
+        {
+          "sequence": 36,
+          "source": "id113514",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 70207,
+          "lastLine": 71383,
+          "sourcePoints": 957,
+          "cRange": [
+            -67.69564444543602,
+            -39.09827201979931
+          ]
+        },
+        {
+          "sequence": 37,
+          "source": "id113526",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 71384,
+          "lastLine": 72560,
+          "sourcePoints": 957,
+          "cRange": [
+            -22.695644445436074,
+            5.901727980200661
+          ]
+        },
+        {
+          "sequence": 38,
+          "source": "id113538",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 72561,
+          "lastLine": 73737,
+          "sourcePoints": 957,
+          "cRange": [
+            22.304355554563955,
+            50.90172798020072
+          ]
+        },
+        {
+          "sequence": 39,
+          "source": "id113550",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 73738,
+          "lastLine": 74906,
+          "sourcePoints": 957,
+          "cRange": [
+            -112.69564444543606,
+            -84.09827201979932
+          ]
+        },
+        {
+          "sequence": 40,
+          "source": "id113562",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 74907,
+          "lastLine": 76075,
+          "sourcePoints": 957,
+          "cRange": [
+            -67.69564444543603,
+            -39.098272019799296
+          ]
+        },
+        {
+          "sequence": 41,
+          "source": "id113574",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 76076,
+          "lastLine": 77244,
+          "sourcePoints": 957,
+          "cRange": [
+            -22.695644445436066,
+            5.901727980200671
+          ]
+        },
+        {
+          "sequence": 42,
+          "source": "id113586",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 77245,
+          "lastLine": 78413,
+          "sourcePoints": 957,
+          "cRange": [
+            22.304355554563966,
+            50.901727980200704
+          ]
+        },
+        {
+          "sequence": 43,
+          "source": "id113598",
+          "operation": "id112722",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 78414,
+          "lastLine": 79590,
+          "sourcePoints": 957,
+          "cRange": [
+            -112.69564444543607,
+            -84.09827201979931
+          ]
+        },
+        {
+          "sequence": 44,
+          "source": "id113610",
+          "operation": "id112742",
+          "stage": "roughing",
+          "tool": 9,
+          "firstLine": 79591,
+          "lastLine": 79601,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        }
+      ],
+      "sourceEndpoints": 69968,
+      "insertedInterpolationPoints": 6288,
+      "axisBoundsXYZAC": [
+        [
+          -81.718346,
+          81.718346
+        ],
+        [
+          -68.747832,
+          150.0
+        ],
+        [
+          -85.543608,
+          134.105515
+        ],
+        [
+          -96.521728,
+          96.521728
+        ],
+        [
+          -112.695644,
+          131.703536
+        ]
+      ],
+      "maxRoundedEndpointErrorMm": 1.9727368771678167e-06,
+      "maxRoundedAxisErrorDeg": 6.948580236109541e-07,
+      "maxSampledInterpolationErrorMm": 0.009969310154644502,
+      "maxSampledInterpolationAxisErrorDeg": 0.01040091086416763
+    },
+    {
+      "file": "DMU75_IMPELLER_SEMI_SIM.MPF",
+      "bytes": 3934700,
+      "sha256": "38ffa7c4b0db6903aed22e52db127e97d23761c816a1131738ec646a6318d913",
+      "steps": [
+        {
+          "sequence": 45,
+          "source": "id113619",
+          "operation": "id112746",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 18,
+          "lastLine": 30,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 46,
+          "source": "id113628",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 31,
+          "lastLine": 835,
+          "sourcePoints": 767,
+          "cRange": [
+            -69.78461450501504,
+            -10.36239206046622
+          ]
+        },
+        {
+          "sequence": 47,
+          "source": "id113640",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 836,
+          "lastLine": 1640,
+          "sourcePoints": 767,
+          "cRange": [
+            -24.7846145050151,
+            34.63760793953372
+          ]
+        },
+        {
+          "sequence": 48,
+          "source": "id113652",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 1641,
+          "lastLine": 2445,
+          "sourcePoints": 767,
+          "cRange": [
+            20.21538549498493,
+            79.63760793953378
+          ]
+        },
+        {
+          "sequence": 49,
+          "source": "id113664",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 2446,
+          "lastLine": 3248,
+          "sourcePoints": 767,
+          "cRange": [
+            -114.7846145050151,
+            -55.36239206046626
+          ]
+        },
+        {
+          "sequence": 50,
+          "source": "id113676",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 3249,
+          "lastLine": 4051,
+          "sourcePoints": 767,
+          "cRange": [
+            -69.78461450501507,
+            -10.362392060466227
+          ]
+        },
+        {
+          "sequence": 51,
+          "source": "id113688",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 4052,
+          "lastLine": 4854,
+          "sourcePoints": 767,
+          "cRange": [
+            -24.7846145050151,
+            34.63760793953374
+          ]
+        },
+        {
+          "sequence": 52,
+          "source": "id113700",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 4855,
+          "lastLine": 5657,
+          "sourcePoints": 767,
+          "cRange": [
+            20.21538549498493,
+            79.63760793953378
+          ]
+        },
+        {
+          "sequence": 53,
+          "source": "id113712",
+          "operation": "id112750",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 5658,
+          "lastLine": 6462,
+          "sourcePoints": 767,
+          "cRange": [
+            -114.7846145050151,
+            -55.36239206046628
+          ]
+        },
+        {
+          "sequence": 54,
+          "source": "id113724",
+          "operation": "id112758",
+          "stage": "semi-finishing",
+          "tool": 7,
+          "firstLine": 6463,
+          "lastLine": 6473,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 55,
+          "source": "id113733",
+          "operation": "id112762",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 6474,
+          "lastLine": 6486,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 56,
+          "source": "id113742",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 6487,
+          "lastLine": 7513,
+          "sourcePoints": 897,
+          "cRange": [
+            -66.72011148592975,
+            57.34232741929689
+          ]
+        },
+        {
+          "sequence": 57,
+          "source": "id113754",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 7514,
+          "lastLine": 8540,
+          "sourcePoints": 897,
+          "cRange": [
+            -21.720111485929806,
+            102.34232741929684
+          ]
+        },
+        {
+          "sequence": 58,
+          "source": "id113766",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 8541,
+          "lastLine": 9567,
+          "sourcePoints": 897,
+          "cRange": [
+            23.279888514070223,
+            147.34232741929688
+          ]
+        },
+        {
+          "sequence": 59,
+          "source": "id113778",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 9568,
+          "lastLine": 10585,
+          "sourcePoints": 897,
+          "cRange": [
+            -111.72011148592982,
+            12.342327419296845
+          ]
+        },
+        {
+          "sequence": 60,
+          "source": "id113790",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 10586,
+          "lastLine": 11603,
+          "sourcePoints": 897,
+          "cRange": [
+            -66.72011148592979,
+            57.342327419296886
+          ]
+        },
+        {
+          "sequence": 61,
+          "source": "id113802",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 11604,
+          "lastLine": 12621,
+          "sourcePoints": 897,
+          "cRange": [
+            -21.720111485929813,
+            102.34232741929685
+          ]
+        },
+        {
+          "sequence": 62,
+          "source": "id113814",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 12622,
+          "lastLine": 13639,
+          "sourcePoints": 897,
+          "cRange": [
+            23.279888514070215,
+            147.34232741929688
+          ]
+        },
+        {
+          "sequence": 63,
+          "source": "id113826",
+          "operation": "id112766",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 13640,
+          "lastLine": 14666,
+          "sourcePoints": 897,
+          "cRange": [
+            -111.7201114859298,
+            12.342327419296822
+          ]
+        },
+        {
+          "sequence": 64,
+          "source": "id113838",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 14667,
+          "lastLine": 19854,
+          "sourcePoints": 4840,
+          "cRange": [
+            -112.38002730715209,
+            38.535441339188765
+          ]
+        },
+        {
+          "sequence": 65,
+          "source": "id113850",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 19855,
+          "lastLine": 25042,
+          "sourcePoints": 4840,
+          "cRange": [
+            -67.38002730715209,
+            83.53544133918874
+          ]
+        },
+        {
+          "sequence": 66,
+          "source": "id113862",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 25043,
+          "lastLine": 30230,
+          "sourcePoints": 4840,
+          "cRange": [
+            -22.38002730715209,
+            128.53544133918876
+          ]
+        },
+        {
+          "sequence": 67,
+          "source": "id113874",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 30231,
+          "lastLine": 35418,
+          "sourcePoints": 4840,
+          "cRange": [
+            22.61997269284788,
+            173.53544133918874
+          ]
+        },
+        {
+          "sequence": 68,
+          "source": "id113886",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 35419,
+          "lastLine": 40530,
+          "sourcePoints": 4840,
+          "cRange": [
+            -112.38002730715209,
+            38.53544133918877
+          ]
+        },
+        {
+          "sequence": 69,
+          "source": "id113898",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 40531,
+          "lastLine": 45642,
+          "sourcePoints": 4840,
+          "cRange": [
+            -67.38002730715212,
+            83.53544133918874
+          ]
+        },
+        {
+          "sequence": 70,
+          "source": "id113910",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 45643,
+          "lastLine": 50754,
+          "sourcePoints": 4840,
+          "cRange": [
+            -22.380027307152094,
+            128.53544133918876
+          ]
+        },
+        {
+          "sequence": 71,
+          "source": "id113922",
+          "operation": "id112774",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 50755,
+          "lastLine": 55866,
+          "sourcePoints": 4840,
+          "cRange": [
+            22.61997269284788,
+            173.53544133918874
+          ]
+        },
+        {
+          "sequence": 72,
+          "source": "id113934",
+          "operation": "id112808",
+          "stage": "semi-finishing",
+          "tool": 8,
+          "firstLine": 55867,
+          "lastLine": 55877,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        }
+      ],
+      "sourceEndpoints": 52040,
+      "insertedInterpolationPoints": 2652,
+      "axisBoundsXYZAC": [
+        [
+          -86.497373,
+          86.497373
+        ],
+        [
+          -91.525359,
+          150.0
+        ],
+        [
+          -127.964775,
+          128.860289
+        ],
+        [
+          -101.441656,
+          101.441656
+        ],
+        [
+          -114.784615,
+          173.535441
+        ]
+      ],
+      "maxRoundedEndpointErrorMm": 1.9736664763273518e-06,
+      "maxRoundedAxisErrorDeg": 6.882423507626332e-07,
+      "maxSampledInterpolationErrorMm": 0.009977596851111594,
+      "maxSampledInterpolationAxisErrorDeg": 0.012668072353184567
+    },
+    {
+      "file": "DMU75_IMPELLER_FINISH_SIM.MPF",
+      "bytes": 11020240,
+      "sha256": "684118b814640788c23483d36561d2babcfcd6cdcb343b156dd02b7a71273b58",
+      "steps": [
+        {
+          "sequence": 73,
+          "source": "id113943",
+          "operation": "id112812",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 18,
+          "lastLine": 30,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 74,
+          "source": "id113952",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 31,
+          "lastLine": 1100,
+          "sourcePoints": 919,
+          "cRange": [
+            -10.580433151513375,
+            2.6278302646394707
+          ]
+        },
+        {
+          "sequence": 75,
+          "source": "id113964",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 1101,
+          "lastLine": 2170,
+          "sourcePoints": 919,
+          "cRange": [
+            34.41956684848654,
+            47.62783026463944
+          ]
+        },
+        {
+          "sequence": 76,
+          "source": "id113976",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 2171,
+          "lastLine": 3227,
+          "sourcePoints": 919,
+          "cRange": [
+            -100.58043315151342,
+            -87.37216973536054
+          ]
+        },
+        {
+          "sequence": 77,
+          "source": "id113988",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 3228,
+          "lastLine": 4284,
+          "sourcePoints": 919,
+          "cRange": [
+            -55.58043315151345,
+            -42.37216973536057
+          ]
+        },
+        {
+          "sequence": 78,
+          "source": "id114000",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 4285,
+          "lastLine": 5341,
+          "sourcePoints": 919,
+          "cRange": [
+            -10.580433151513418,
+            2.6278302646394653
+          ]
+        },
+        {
+          "sequence": 79,
+          "source": "id114012",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 5342,
+          "lastLine": 6398,
+          "sourcePoints": 919,
+          "cRange": [
+            34.419566848486554,
+            47.627830264639435
+          ]
+        },
+        {
+          "sequence": 80,
+          "source": "id114024",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 6399,
+          "lastLine": 7468,
+          "sourcePoints": 919,
+          "cRange": [
+            -100.58043315151343,
+            -87.37216973536056
+          ]
+        },
+        {
+          "sequence": 81,
+          "source": "id114036",
+          "operation": "id112816",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 7469,
+          "lastLine": 8538,
+          "sourcePoints": 919,
+          "cRange": [
+            -55.58043315151343,
+            -42.37216973536056
+          ]
+        },
+        {
+          "sequence": 82,
+          "source": "id114048",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 8539,
+          "lastLine": 9613,
+          "sourcePoints": 937,
+          "cRange": [
+            -49.99819682519592,
+            -37.696351176656606
+          ]
+        },
+        {
+          "sequence": 83,
+          "source": "id114060",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 9614,
+          "lastLine": 10688,
+          "sourcePoints": 937,
+          "cRange": [
+            -4.9981968251960325,
+            7.303648823343337
+          ]
+        },
+        {
+          "sequence": 84,
+          "source": "id114072",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 10689,
+          "lastLine": 11763,
+          "sourcePoints": 937,
+          "cRange": [
+            40.001803174804024,
+            52.303648823343394
+          ]
+        },
+        {
+          "sequence": 85,
+          "source": "id114084",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 11764,
+          "lastLine": 12838,
+          "sourcePoints": 937,
+          "cRange": [
+            -94.99819682519599,
+            -82.69635117665663
+          ]
+        },
+        {
+          "sequence": 86,
+          "source": "id114096",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 12839,
+          "lastLine": 13913,
+          "sourcePoints": 937,
+          "cRange": [
+            -49.99819682519597,
+            -37.69635117665661
+          ]
+        },
+        {
+          "sequence": 87,
+          "source": "id114108",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 13914,
+          "lastLine": 14988,
+          "sourcePoints": 937,
+          "cRange": [
+            -4.998196825195989,
+            7.303648823343361
+          ]
+        },
+        {
+          "sequence": 88,
+          "source": "id114120",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 14989,
+          "lastLine": 16063,
+          "sourcePoints": 937,
+          "cRange": [
+            40.00180317480404,
+            52.303648823343394
+          ]
+        },
+        {
+          "sequence": 89,
+          "source": "id114132",
+          "operation": "id112842",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 16064,
+          "lastLine": 17138,
+          "sourcePoints": 937,
+          "cRange": [
+            -94.99819682519598,
+            -82.69635117665666
+          ]
+        },
+        {
+          "sequence": 90,
+          "source": "id114144",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 17139,
+          "lastLine": 31163,
+          "sourcePoints": 11854,
+          "cRange": [
+            -58.141681907882116,
+            74.72284122878654
+          ]
+        },
+        {
+          "sequence": 91,
+          "source": "id114156",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 31164,
+          "lastLine": 44921,
+          "sourcePoints": 11854,
+          "cRange": [
+            -193.14168190788217,
+            -60.27715877121351
+          ]
+        },
+        {
+          "sequence": 92,
+          "source": "id114168",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 44922,
+          "lastLine": 58679,
+          "sourcePoints": 11854,
+          "cRange": [
+            -148.14168190788217,
+            -15.277158771213474
+          ]
+        },
+        {
+          "sequence": 93,
+          "source": "id114180",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 58680,
+          "lastLine": 72437,
+          "sourcePoints": 11854,
+          "cRange": [
+            -103.14168190788219,
+            29.722841228786493
+          ]
+        },
+        {
+          "sequence": 94,
+          "source": "id114192",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 72438,
+          "lastLine": 86195,
+          "sourcePoints": 11854,
+          "cRange": [
+            -58.141681907882145,
+            74.72284122878654
+          ]
+        },
+        {
+          "sequence": 95,
+          "source": "id114204",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 86196,
+          "lastLine": 100220,
+          "sourcePoints": 11854,
+          "cRange": [
+            -193.14168190788217,
+            -60.27715877121352
+          ]
+        },
+        {
+          "sequence": 96,
+          "source": "id114216",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 100221,
+          "lastLine": 114245,
+          "sourcePoints": 11854,
+          "cRange": [
+            -148.14168190788214,
+            -15.277158771213465
+          ]
+        },
+        {
+          "sequence": 97,
+          "source": "id114228",
+          "operation": "id112868",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 114246,
+          "lastLine": 128270,
+          "sourcePoints": 11854,
+          "cRange": [
+            -103.14168190788217,
+            29.72284122878648
+          ]
+        },
+        {
+          "sequence": 98,
+          "source": "id114240",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 128271,
+          "lastLine": 129217,
+          "sourcePoints": 740,
+          "cRange": [
+            -66.75427369014199,
+            57.11782742744184
+          ]
+        },
+        {
+          "sequence": 99,
+          "source": "id114252",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 129218,
+          "lastLine": 130156,
+          "sourcePoints": 740,
+          "cRange": [
+            -201.75427369014204,
+            -77.8821725725582
+          ]
+        },
+        {
+          "sequence": 100,
+          "source": "id114264",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 130157,
+          "lastLine": 131095,
+          "sourcePoints": 740,
+          "cRange": [
+            -156.754273690142,
+            -32.88217257255817
+          ]
+        },
+        {
+          "sequence": 101,
+          "source": "id114276",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 131096,
+          "lastLine": 132034,
+          "sourcePoints": 740,
+          "cRange": [
+            -111.75427369014204,
+            12.117827427441796
+          ]
+        },
+        {
+          "sequence": 102,
+          "source": "id114288",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 132035,
+          "lastLine": 132973,
+          "sourcePoints": 740,
+          "cRange": [
+            -66.754273690142,
+            57.11782742744183
+          ]
+        },
+        {
+          "sequence": 103,
+          "source": "id114300",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 132974,
+          "lastLine": 133920,
+          "sourcePoints": 740,
+          "cRange": [
+            -201.75427369014204,
+            -77.8821725725582
+          ]
+        },
+        {
+          "sequence": 104,
+          "source": "id114312",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 133921,
+          "lastLine": 134867,
+          "sourcePoints": 740,
+          "cRange": [
+            -156.754273690142,
+            -32.88217257255815
+          ]
+        },
+        {
+          "sequence": 105,
+          "source": "id114324",
+          "operation": "id112930",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 134868,
+          "lastLine": 135814,
+          "sourcePoints": 740,
+          "cRange": [
+            -111.75427369014204,
+            12.117827427441796
+          ]
+        },
+        {
+          "sequence": 106,
+          "source": "id114336",
+          "operation": "id112938",
+          "stage": "finishing",
+          "tool": 8,
+          "firstLine": 135815,
+          "lastLine": 135825,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 107,
+          "source": "id114345",
+          "operation": "id112942",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 135826,
+          "lastLine": 135838,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        },
+        {
+          "sequence": 108,
+          "source": "id114354",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 135839,
+          "lastLine": 137224,
+          "sourcePoints": 1311,
+          "cRange": [
+            -56.13373644653899,
+            13.927255030809818
+          ]
+        },
+        {
+          "sequence": 109,
+          "source": "id114366",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 137225,
+          "lastLine": 138610,
+          "sourcePoints": 1311,
+          "cRange": [
+            -11.133736446539046,
+            58.92725503080976
+          ]
+        },
+        {
+          "sequence": 110,
+          "source": "id114378",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 138611,
+          "lastLine": 139994,
+          "sourcePoints": 1311,
+          "cRange": [
+            -146.13373644653902,
+            -76.07274496919018
+          ]
+        },
+        {
+          "sequence": 111,
+          "source": "id114390",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 139995,
+          "lastLine": 141378,
+          "sourcePoints": 1311,
+          "cRange": [
+            -101.13373644653905,
+            -31.072744969190225
+          ]
+        },
+        {
+          "sequence": 112,
+          "source": "id114402",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 141379,
+          "lastLine": 142762,
+          "sourcePoints": 1311,
+          "cRange": [
+            -56.13373644653901,
+            13.927255030809821
+          ]
+        },
+        {
+          "sequence": 113,
+          "source": "id114414",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 142763,
+          "lastLine": 144146,
+          "sourcePoints": 1311,
+          "cRange": [
+            -11.133736446539041,
+            58.927255030809775
+          ]
+        },
+        {
+          "sequence": 114,
+          "source": "id114426",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 144147,
+          "lastLine": 145532,
+          "sourcePoints": 1311,
+          "cRange": [
+            -146.13373644653902,
+            -76.07274496919018
+          ]
+        },
+        {
+          "sequence": 115,
+          "source": "id114438",
+          "operation": "id112946",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 145533,
+          "lastLine": 146918,
+          "sourcePoints": 1311,
+          "cRange": [
+            -101.13373644653905,
+            -31.07274496919024
+          ]
+        },
+        {
+          "sequence": 116,
+          "source": "id114450",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 146919,
+          "lastLine": 147903,
+          "sourcePoints": 927,
+          "cRange": [
+            -64.96256643176446,
+            -8.00479295578873
+          ]
+        },
+        {
+          "sequence": 117,
+          "source": "id114462",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 147904,
+          "lastLine": 148888,
+          "sourcePoints": 927,
+          "cRange": [
+            -19.962566431764458,
+            36.99520704421121
+          ]
+        },
+        {
+          "sequence": 118,
+          "source": "id114474",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 148889,
+          "lastLine": 149873,
+          "sourcePoints": 927,
+          "cRange": [
+            25.037433568235542,
+            81.99520704421123
+          ]
+        },
+        {
+          "sequence": 119,
+          "source": "id114486",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 149874,
+          "lastLine": 150858,
+          "sourcePoints": 927,
+          "cRange": [
+            -109.96256643176451,
+            -53.0047929557888
+          ]
+        },
+        {
+          "sequence": 120,
+          "source": "id114498",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 150859,
+          "lastLine": 151843,
+          "sourcePoints": 927,
+          "cRange": [
+            -64.96256643176447,
+            -8.00479295578877
+          ]
+        },
+        {
+          "sequence": 121,
+          "source": "id114510",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 151844,
+          "lastLine": 152828,
+          "sourcePoints": 927,
+          "cRange": [
+            -19.9625664317645,
+            36.9952070442112
+          ]
+        },
+        {
+          "sequence": 122,
+          "source": "id114522",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 152829,
+          "lastLine": 153813,
+          "sourcePoints": 927,
+          "cRange": [
+            25.037433568235528,
+            81.99520704421123
+          ]
+        },
+        {
+          "sequence": 123,
+          "source": "id114534",
+          "operation": "id112956",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 153814,
+          "lastLine": 154798,
+          "sourcePoints": 927,
+          "cRange": [
+            -109.96256643176451,
+            -53.00479295578879
+          ]
+        },
+        {
+          "sequence": 124,
+          "source": "id114546",
+          "operation": "id112966",
+          "stage": "finishing",
+          "tool": 10,
+          "firstLine": 154799,
+          "lastLine": 154809,
+          "sourcePoints": 2,
+          "cRange": [
+            0,
+            0
+          ]
+        }
+      ],
+      "sourceEndpoints": 133512,
+      "insertedInterpolationPoints": 17976,
+      "axisBoundsXYZAC": [
+        [
+          -86.0236,
+          86.0236
+        ],
+        [
+          -81.579708,
+          150.0
+        ],
+        [
+          -118.233112,
+          135.640827
+        ],
+        [
+          -99.937513,
+          99.937513
+        ],
+        [
+          -201.754274,
+          81.995207
+        ]
+      ],
+      "maxRoundedEndpointErrorMm": 1.9678748690119504e-06,
+      "maxRoundedAxisErrorDeg": 6.991011578551513e-07,
+      "maxSampledInterpolationErrorMm": 0.00999911678193557,
+      "maxSampledInterpolationAxisErrorDeg": 0.009115659176057712
+    }
+  ]
+}

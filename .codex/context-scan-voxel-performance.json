@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-19",
+  "executor": "Codex",
+  "workspace": "D:\\CNC1",
+  "request": [
+    "检查五轴材料是否按真实三维体积实时去除，并纠正显示/游标不同步。",
+    "定位加工卡顿，先优化切削与网格刷新；仅在本机实测需要时评估 GPU 计算。"
+  ],
+  "tools": {
+    "sequentialThinking": "本会话未提供；已用源码证据、隔离测量和审查结论替代。",
+    "shrimpTaskManager": "本会话未提供；计划记录于本文件和 .codex/plan.md。",
+    "codeIndex": "本会话未提供；使用本地 rg 和 Get-Content。"
+  },
+  "implementation": {
+    "materialState": "sparse-voxel.js 使用分块 Uint8Array 保存实/空占用；刀具扫掠执行体素差集并维护去除体积。",
+    "surface": "chunkGeometry 从暴露占用面构造并贪心合并真实边界三角网格。",
+    "runtime": "scene.js 在每帧限时处理切削段和脏网格；app.js 推进材料游标并继续处理暂停后的积压。"
+  },
+  "findings": [
+    "原先集中追赶会阻塞帧；现已拆分至多帧预算内，时间轴回退使用初始表面缓存。",
+    "1 mm 网格是离散体素实体边界，外观阶梯来自采样分辨率，不等于平滑 CAD BREP。",
+    "AMD Radeon D3D11 WebGL 实测切削、网格及绘制耗时 p95 均低于 6 ms，未达到引入计算 GPU 的条件。",
+    "0.5 mm 网格约产生 8 倍体素数；界面已有可编辑分辨率设置，当前默认 1 mm 以保留实时余量。"
+  ],
+  "similarPathsReviewed": [
+    "scene.js: updateMaterialRemoval、rebuildVoxelStock、flushMaterialRemoval。",
+    "app.js: animate、finishExecution、showStock。",
+    "tests/voxel-realtime.cjs、tests/impeller-simulation.cjs、tests/sparse-voxel.test.mjs。"
+  ],
+  "verification": [
+    "Radeon D3D11 粗加工浏览器播放与时间轴回退/前跳。",
+    "完整 287765 点叶轮程序的 M30、去除量、换刀、A/C、侧切倒扣与 reset/replay。",
+    "孤立体素外表面法线、完整内块省略、非整块尺寸表面积，以及全量 Node/UI 回归。"
+  ],
+  "openRisks": [
+    "体素表面精度受配置分辨率限制；不作为精确 BREP 或实机认证。",
+    "本机帧数据不覆盖所有用户硬件，也不代表极端快进倍率。"
+  ]
+}

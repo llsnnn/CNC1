@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-07",
+  "author": "Codex",
+  "entrypoints": ["app.js", "scene.js", "nc.js", "sinumerik.js", "desktop.py"],
+  "material": ["mill-cutter.js", "sparse-voxel.js", "voxel-gpu.js", "voxel_gpu.py", "voxel_sweep.cu", "custom-stock.js", "impeller-stock.js"],
+  "collision": ["tool-collision.js", "fixture-collision.js", "turn-collision.js", "cad-interference.js"],
+  "configuration": ["machine-models.js", "machine-configurations.js", "kinematics.js", "dmg75-kinematics.js"],
+  "similarPatterns": ["既有解释器同步及异步入口", "模型注册与运动学适配", "GPU 批次取消与 CPU 回退", "加工断点预检及材料恢复"],
+  "stack": {"frontend": "原生 ES modules", "geometry": "three 0.180.0 / three-mesh-bvh 0.9.18", "desktop": "PySide6 6.11.2", "optionalCuda": "cupy-cuda12x 13.4.1"},
+  "validation": ["node:test 单元测试", "Playwright 浏览器脚本", "PySide6 桌面脚本", "解析几何及可选 OCCT 对照"],
+  "observations": ["整套程序仍包含多种专用计算路径", "CUDA 加速范围不等于完整仿真 GPU 化", "显示进度与材料提交进度需要分别记录", "已有刀补不能视为在线闭环补偿", "全机连续碰撞与物理预测能力必须单独验收"],
+  "questions": [
+    {"priority": "high", "question": "材料事实、显示与批次如何同步和恢复？", "owner": "twin_material_audit"},
+    {"priority": "high", "question": "碰撞的几何范围及连续性保证是什么？", "owner": "twin_collision_audit"},
+    {"priority": "high", "question": "物理预测和补偿已有何种数据，哪些仍需标定？", "owner": "twin_prediction_plan"},
+    {"priority": "medium", "question": "Agent 如何在后续 Codex 会话中可靠使用？", "resolution": "提供可移植 AGENT.md 与显式读取指令；技能规定的 .cursor/agents 注册单独提供，不声称 Codex 自动加载。"}
+  ],
+  "sufficiency": {"interfaces": true, "technologyReasons": true, "risks": true, "verificationMethod": true},
+  "toolsFallback": "当前工具目录无 sequential-thinking、shrimp-task-manager、code-index；使用本地结构化计划、rg、源码审计与并行子任务，未虚构调用。",
+  "memory": "轻量检索 MEMORY.md 无 CNC1/DMU75/SINUMERIK/数字孪生/材料去除相关命中。"
+}

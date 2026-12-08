@@ -1,0 +1,453 @@
+// 日期：2026-11-19；执行者：Codex。
+//
+// 稀疏分块体素材料内核。数据按 16^3 分块保存，只为仍包含材料的分配块
+// 建立 Uint8Array；刀具扫掠只访问扫掠包围盒内的体素。Three.js 负责显示，
+// 本模块只负责材料占用、刀具求差和局部网格数据，便于无 WebGL 单元测试。
+
+const DIRECTIONS = [
+  [-1, 0, 0, 0], [1, 0, 0, 1],
+  [0, -1, 0, 2], [0, 1, 0, 3],
+  [0, 0, -1, 4], [0, 0, 1, 5],
+];
+
+const finite = value => Number.isFinite(Number(value));
+const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+const lerp = (a, b, t) => a + (b - a) * t;
+
+function normalize(vector) {
+  const length = Math.hypot(...vector);
+  if (length < 1e-12) return [0, 0, 1];
+  return vector.map(value => value / length);
+}
+
+function dot(left, right) { return left[0] * right[0] + left[1] * right[1] + left[2] * right[2]; }
+function sub(left, right) { return left.map((value, index) => value - right[index]); }
+function chunkKey(cx, cy, cz) { return `${cx},${cy},${cz}`; }
+
+function cutterProfile(geometry, resolution) {
+  const shape = geometry.shape || 'flat';
+  const radius = Math.max(.001, Number(geometry.radius) || 1);
+  const ballRadius = Math.max(.001, Number(geometry.ballRadius) || radius);
+  const requestedCorner = Number(geometry.cornerRadius);
+  const cornerRadius = shape === 'bull'
+    ? clamp(Number.isFinite(requestedCorner) ? requestedCorner : radius, 0, radius)
+    : clamp(requestedCorner || radius, .001, radius);
+  const taper = Math.tan(clamp(Number(geometry.taperAngle) || 0, 0, 45) * Math.PI / 180);
+  const cuttingLength = Math.max(radius, shape === 'taper-ball' ? ballRadius : 0, Number(geometry.cuttingLength) || 35);
+  const taperedEndRadius = ballRadius + taper * Math.max(0, cuttingLength - ballRadius);
+  const boundRadius = Math.max(radius, ballRadius, taperedEndRadius);
+  const boundLength = Math.max(boundRadius, cuttingLength);
+  const boundBallRadius = ballRadius;
+  const reach = shape === 'ball' ? boundBallRadius : shape === 'taper-ball' ? Math.max(boundBallRadius, boundLength) : boundLength;
+  const padding = resolution * .55;
+  return {
+    shape, boundRadius: Math.max(boundRadius, boundBallRadius), ballRadius, cornerRadius, taper, cuttingLength, reach, padding,
+    radiusSquared: (radius + padding) ** 2,
+    ballSquared: (ballRadius + padding) ** 2,
+    cornerSquared: cornerRadius ** 2,
+    shoulderRadius: radius - cornerRadius + padding,
+  };
+}
+
+function cutterContains(dx, dy, dz, ax, ay, az, axial, profile) {
+  const { shape, ballRadius, padding, cuttingLength, cornerRadius } = profile;
+  if (shape === 'ball' || (shape === 'taper-ball' && axial <= ballRadius)) {
+    const sx = dx - ax * ballRadius, sy = dy - ay * ballRadius, sz = dz - az * ballRadius;
+    return sx * sx + sy * sy + sz * sz <= profile.ballSquared;
+  }
+  if (axial < -padding || axial > cuttingLength + padding) return false;
+  const radialSquared = dx * dx + dy * dy + dz * dz - axial * axial;
+  if (shape === 'bull' && axial < cornerRadius) {
+    const distance = cornerRadius - axial;
+    const radius = profile.shoulderRadius + Math.sqrt(Math.max(0, profile.cornerSquared - distance * distance));
+    return radialSquared <= radius * radius;
+  }
+  if (shape === 'taper-ball') {
+    const radius = ballRadius + profile.taper * (axial - ballRadius) + padding;
+    return radialSquared <= radius * radius;
+  }
+  return radialSquared <= profile.radiusSquared;
+}
+
+export class SparseVoxelStock {
+  constructor({ width, length, depth, resolution = 1, chunkSize = 16, shape = 'box' } = {}) {
+    if (![width, length, depth, resolution].every(finite) || width <= 0 || length <= 0 || depth <= 0 || resolution <= 0) {
+      throw new Error('稀疏体素毛坯尺寸和分辨率必须为正数');
+    }
+    this.width = Number(width);
+    this.length = Number(length);
+    this.depth = Number(depth);
+    this.resolution = Number(resolution);
+    this.chunkSize = Math.max(4, Math.floor(Number(chunkSize) || 16));
+    this.shape = shape === 'cylinder' ? 'cylinder' : 'box';
+    this.nx = Math.ceil(this.width / this.resolution);
+    this.ny = Math.ceil(this.length / this.resolution);
+    this.nz = Math.ceil(this.depth / this.resolution);
+    this.chunks = new Map();
+    this.baseChunks = null;
+    this.dirtyChunks = new Set();
+    this.removedVoxels = 0;
+    this.materialVoxels = 0;
+    this.cutSegments = 0;
+    this.cutSamples = 0;
+    this.reset();
+  }
+
+  reset() {
+    this.chunks.clear();
+    this.dirtyChunks.clear();
+    this.removedVoxels = 0;
+    this.materialVoxels = 0;
+    this.cutSegments = 0;
+    this.cutSamples = 0;
+    if (this.baseChunks) {
+      for (const [key, base] of this.baseChunks) {
+        this.chunks.set(key, { cx: base.cx, cy: base.cy, cz: base.cz, data: base.data.slice(), solid: base.solid });
+        this.materialVoxels += base.solid;
+      }
+    } else {
+      this.initializeStock();
+      this.baseChunks = new Map([...this.chunks].map(([key, chunk]) => [key, {
+        cx: chunk.cx, cy: chunk.cy, cz: chunk.cz, data: chunk.data.slice(), solid: chunk.solid,
+      }]));
+    }
+    this.markAllDirty();
+  }
+
+  initializeStock() {
+    const size = this.chunkSize;
+    const rows = Array.from({ length: this.ny }, (_, y) => {
+      if (this.shape !== 'cylinder') return { start: 0, end: this.nx };
+      const py = -this.length / 2 + (y + .5) * this.resolution;
+      const radius = Math.min(this.width, this.length) / 2;
+      const halfWidth = Math.sqrt(Math.max(0, radius * radius - py * py));
+      let start = Math.max(0, Math.ceil((this.width / 2 - halfWidth) / this.resolution - .5));
+      let end = Math.min(this.nx, Math.floor((this.width / 2 + halfWidth) / this.resolution - .5) + 1);
+      while (start < end && !this.insideStock(start, y, 0)) start++;
+      while (start > 0 && this.insideStock(start - 1, y, 0)) start--;
+      while (end > start && !this.insideStock(end - 1, y, 0)) end--;
+      while (end < this.nx && this.insideStock(end, y, 0)) end++;
+      return { start, end };
+    });
+
+    for (let cz = 0; cz < Math.ceil(this.nz / size); cz++) {
+      const baseZ = cz * size, endZ = Math.min(this.nz, baseZ + size);
+      for (let cy = 0; cy < Math.ceil(this.ny / size); cy++) {
+        const baseY = cy * size, endY = Math.min(this.ny, baseY + size);
+        for (let cx = 0; cx < Math.ceil(this.nx / size); cx++) {
+          const baseX = cx * size, endX = Math.min(this.nx, baseX + size);
+          const full = endX - baseX === size && endY - baseY === size && endZ - baseZ === size &&
+            rows.slice(baseY, endY).every(row => row.start <= baseX && row.end >= endX);
+          const data = new Uint8Array(size ** 3);
+          let solid = 0;
+          if (full) {
+            data.fill(1);
+            solid = size ** 3;
+          } else {
+            for (let z = baseZ; z < endZ; z++) for (let y = baseY; y < endY; y++) {
+              const row = rows[y];
+              const start = Math.max(baseX, row.start), end = Math.min(endX, row.end);
+              if (end <= start) continue;
+              const offset = ((z - baseZ) * size + y - baseY) * size;
+              data.fill(1, offset + start - baseX, offset + end - baseX);
+              solid += end - start;
+            }
+          }
+          if (!solid) continue;
+          this.chunks.set(chunkKey(cx, cy, cz), { cx, cy, cz, data, solid });
+          this.materialVoxels += solid;
+        }
+      }
+    }
+  }
+
+  insideStock(x, y, z) {
+    if (z < 0 || z >= this.nz || x < 0 || x >= this.nx || y < 0 || y >= this.ny) return false;
+    if (this.shape !== 'cylinder') return true;
+    const px = -this.width / 2 + (x + .5) * this.resolution;
+    const py = -this.length / 2 + (y + .5) * this.resolution;
+    return px * px + py * py <= (Math.min(this.width, this.length) / 2) ** 2;
+  }
+
+  coordinate(x, y, z) {
+    return [
+      -this.width / 2 + (x + .5) * this.resolution,
+      -this.length / 2 + (y + .5) * this.resolution,
+      -this.depth + (z + .5) * this.resolution,
+    ];
+  }
+
+  index(point) {
+    const [x, y, z] = point;
+    return [
+      Math.floor((x + this.width / 2) / this.resolution),
+      Math.floor((y + this.length / 2) / this.resolution),
+      Math.floor((z + this.depth) / this.resolution),
+    ];
+  }
+
+  localIndex(x, y, z) {
+    const s = this.chunkSize;
+    return ((z % s) * s + (y % s)) * s + (x % s);
+  }
+
+  chunkFor(x, y, z) {
+    return this.chunks.get(chunkKey(Math.floor(x / this.chunkSize), Math.floor(y / this.chunkSize), Math.floor(z / this.chunkSize)));
+  }
+
+  ensureChunkForVoxel(x, y, z) {
+    const cx = Math.floor(x / this.chunkSize), cy = Math.floor(y / this.chunkSize), cz = Math.floor(z / this.chunkSize);
+    const key = chunkKey(cx, cy, cz);
+    let chunk = this.chunks.get(key);
+    if (!chunk) {
+      chunk = { cx, cy, cz, data: new Uint8Array(this.chunkSize ** 3), solid: 0 };
+      this.chunks.set(key, chunk);
+    }
+    return chunk;
+  }
+
+  isSolidIndex(x, y, z) {
+    if (x < 0 || y < 0 || z < 0 || x >= this.nx || y >= this.ny || z >= this.nz) return false;
+    return !!this.chunkFor(x, y, z)?.data[this.localIndex(x, y, z)];
+  }
+
+  isSolidAt(point) {
+    const index = this.index(point);
+    return this.isSolidIndex(...index);
+  }
+
+  markDirty(cx, cy, cz) {
+    if (cx < 0 || cy < 0 || cz < 0) return;
+    this.dirtyChunks.add(chunkKey(cx, cy, cz));
+  }
+
+  markVoxelDirty(x, y, z) {
+    const cx = Math.floor(x / this.chunkSize), cy = Math.floor(y / this.chunkSize), cz = Math.floor(z / this.chunkSize);
+    this.markDirty(cx, cy, cz);
+    for (const [dx, dy, dz] of DIRECTIONS) this.markDirty(cx + dx, cy + dy, cz + dz);
+  }
+
+  markAllDirty() {
+    for (const chunk of this.chunks.values()) this.markDirty(chunk.cx, chunk.cy, chunk.cz);
+  }
+
+  removeIndex(x, y, z) {
+    if (!this.isSolidIndex(x, y, z)) return false;
+    const chunk = this.chunkFor(x, y, z);
+    const index = this.localIndex(x, y, z);
+    chunk.data[index] = 0;
+    chunk.solid = Math.max(0, chunk.solid - 1);
+    this.removedVoxels++;
+    this.materialVoxels--;
+    this.markVoxelDirty(x, y, z);
+    return true;
+  }
+
+  toolProfile(point, axis, geometry = {}) {
+    const [dx, dy, dz] = sub(point, geometry.tip || point);
+    return cutterContains(dx, dy, dz, ...axis, dx * axis[0] + dy * axis[1] + dz * axis[2], cutterProfile(geometry, this.resolution));
+  }
+
+  removeToolAt(tip, axis, geometry = {}) {
+    return this.removeCutter(...tip, ...normalize(axis), cutterProfile(geometry, this.resolution));
+  }
+
+  removeCutter(tx, ty, tz, ax, ay, az, profile) {
+    const size = this.chunkSize, stride = size * size, step = this.resolution;
+    const endX = tx + ax * profile.reach, endY = ty + ay * profile.reach, endZ = tz + az * profile.reach;
+    const originX = -this.width / 2, originY = -this.length / 2, originZ = -this.depth;
+    const bound = profile.boundRadius;
+    const minX = clamp(Math.floor((Math.min(tx, endX) - bound - originX) / step), 0, this.nx - 1);
+    const minY = clamp(Math.floor((Math.min(ty, endY) - bound - originY) / step), 0, this.ny - 1);
+    const minZ = clamp(Math.floor((Math.min(tz, endZ) - bound - originZ) / step), 0, this.nz - 1);
+    const maxX = clamp(Math.ceil((Math.max(tx, endX) + bound - originX) / step), 0, this.nx - 1);
+    const maxY = clamp(Math.ceil((Math.max(ty, endY) + bound - originY) / step), 0, this.ny - 1);
+    const maxZ = clamp(Math.ceil((Math.max(tz, endZ) + bound - originZ) / step), 0, this.nz - 1);
+    let removed = 0;
+    for (let cz = Math.floor(minZ / size); cz <= Math.floor(maxZ / size); cz++) {
+      const baseZ = cz * size;
+      for (let cy = Math.floor(minY / size); cy <= Math.floor(maxY / size); cy++) {
+        const baseY = cy * size;
+        for (let cx = Math.floor(minX / size); cx <= Math.floor(maxX / size); cx++) {
+          const key = chunkKey(cx, cy, cz), chunk = this.chunks.get(key);
+          if (!chunk?.solid) continue;
+          const baseX = cx * size, data = chunk.data;
+          let cut = 0, faces = 0;
+          // 块内连续读取占用，汇总边界标记，块内部的切削不会令相邻块失效。
+          for (let z = Math.max(minZ, baseZ); z <= Math.min(maxZ, baseZ + size - 1); z++) {
+            const localZ = z - baseZ, dz = originZ + (z + .5) * step - tz;
+            for (let y = Math.max(minY, baseY); y <= Math.min(maxY, baseY + size - 1); y++) {
+              const localY = y - baseY, dy = originY + (y + .5) * step - ty;
+              const row = localZ * stride + localY * size;
+              for (let x = Math.max(minX, baseX); x <= Math.min(maxX, baseX + size - 1); x++) {
+                const localX = x - baseX, index = row + localX;
+                if (data[index] === 0) continue;
+                const dx = originX + (x + .5) * step - tx;
+                const axial = dx * ax + dy * ay + dz * az;
+                if (!cutterContains(dx, dy, dz, ax, ay, az, axial, profile)) continue;
+                data[index] = 0;
+                cut++;
+                if (localX === 0) faces |= 1;
+                if (localX === size - 1) faces |= 2;
+                if (localY === 0) faces |= 4;
+                if (localY === size - 1) faces |= 8;
+                if (localZ === 0) faces |= 16;
+                if (localZ === size - 1) faces |= 32;
+              }
+            }
+          }
+          if (!cut) continue;
+          chunk.solid -= cut;
+          removed += cut;
+          this.dirtyChunks.add(key);
+          if (faces & 1) this.markDirty(cx - 1, cy, cz);
+          if (faces & 2) this.markDirty(cx + 1, cy, cz);
+          if (faces & 4) this.markDirty(cx, cy - 1, cz);
+          if (faces & 8) this.markDirty(cx, cy + 1, cz);
+          if (faces & 16) this.markDirty(cx, cy, cz - 1);
+          if (faces & 32) this.markDirty(cx, cy, cz + 1);
+          // 空块从稀疏索引中释放；脏块队列仍保留该键以删除显示网格。
+          if (chunk.solid === 0) this.chunks.delete(key);
+        }
+      }
+    }
+    this.removedVoxels += removed;
+    this.materialVoxels -= removed;
+    return removed > 0;
+  }
+
+  cutSegment(start, end, geometry = {}) {
+    const p0 = start.p || start;
+    const p1 = end.p || end;
+    const axis0 = start.axis || [0, 0, 1], axis1 = end.axis || [0, 0, 1];
+    const distance = Math.hypot(...sub(p1, p0));
+    const angle = Math.acos(clamp(dot(normalize(axis0), normalize(axis1)), -1, 1));
+    const steps = Math.max(1, Math.min(256, Math.ceil(distance / Math.max(.25, this.resolution * .65)) + Math.ceil(angle * 3)));
+    const profile = cutterProfile(geometry, this.resolution);
+    let changed = false;
+    for (let i = 0; i <= steps; i++) {
+      const t = i / steps;
+      const x = lerp(axis0[0], axis1[0], t), y = lerp(axis0[1], axis1[1], t), z = lerp(axis0[2], axis1[2], t);
+      const length = Math.hypot(x, y, z);
+      const ax = length < 1e-12 ? 0 : x / length, ay = length < 1e-12 ? 0 : y / length, az = length < 1e-12 ? 1 : z / length;
+      changed = this.removeCutter(lerp(p0[0], p1[0], t), lerp(p0[1], p1[1], t), lerp(p0[2], p1[2], t), ax, ay, az, profile) || changed;
+    }
+    this.cutSamples += steps + 1;
+    this.cutSegments++;
+    return changed;
+  }
+
+  consumeDirtyChunks(limit = Infinity) {
+    const maximum = Number.isFinite(limit) ? Math.max(0, Math.floor(limit)) : Infinity;
+    const dirty = [];
+    while (dirty.length < maximum) {
+      const update = this.consumeNextDirtyChunk();
+      if (!update) break;
+      dirty.push(update);
+    }
+    return dirty;
+  }
+
+  consumeNextDirtyChunk() {
+    const next = this.dirtyChunks.values().next();
+    if (next.done) return null;
+    const key = next.value;
+    this.dirtyChunks.delete(key);
+    return { key, geometry: this.chunkGeometry(key) };
+  }
+
+  chunkGeometry(key) {
+    const chunk = this.chunks.get(key);
+    if (!chunk || chunk.solid === 0) return null;
+    const size = this.chunkSize;
+    const fullChunk = size ** 3;
+    if (chunk.solid === fullChunk && DIRECTIONS.every(([dx, dy, dz]) =>
+      this.chunks.get(chunkKey(chunk.cx + dx, chunk.cy + dy, chunk.cz + dz))?.solid === fullChunk)) return null;
+    const positions = [], normals = [], indices = [];
+    const stride = size * size;
+    const startX = chunk.cx * size, startY = chunk.cy * size, startZ = chunk.cz * size;
+    const endX = Math.min(this.nx, startX + size), endY = Math.min(this.ny, startY + size), endZ = Math.min(this.nz, startZ + size);
+    const ranges = [[startX, endX], [startY, endY], [startZ, endZ]];
+    const origins = [-this.width / 2, -this.length / 2, -this.depth];
+    const addQuad = (axis, sign, plane, uAxis, vAxis, u0, u1, v0, v1) => {
+      const lower = [0, 0, 0], upper = [0, 0, 0];
+      lower[uAxis] = origins[uAxis] + (ranges[uAxis][0] + u0) * this.resolution;
+      upper[uAxis] = origins[uAxis] + (ranges[uAxis][0] + u1 + 1) * this.resolution;
+      lower[vAxis] = origins[vAxis] + (ranges[vAxis][0] + v0) * this.resolution;
+      upper[vAxis] = origins[vAxis] + (ranges[vAxis][0] + v1 + 1) * this.resolution;
+      const planeValue = origins[axis] + (plane + (sign > 0 ? 1 : 0)) * this.resolution;
+      const corners = [];
+      for (const [u, v] of [[lower[uAxis], lower[vAxis]], [upper[uAxis], lower[vAxis]], [upper[uAxis], upper[vAxis]], [lower[uAxis], upper[vAxis]]]) {
+        const point = [0, 0, 0]; point[axis] = planeValue; point[uAxis] = u; point[vAxis] = v; corners.push(point);
+      }
+      // x×z 指向 -Y，其余两个主平面按 u×v 为正；统一三角形绕序以保持外法向。
+      const orientation = axis === 1 ? -1 : 1;
+      if (sign * orientation < 0) [corners[1], corners[3]] = [corners[3], corners[1]];
+      const normal = [0, 0, 0]; normal[axis] = sign;
+      const offset = positions.length / 3;
+      for (const point of corners) {
+        positions.push(point[0], point[1], point[2]);
+        normals.push(normal[0], normal[1], normal[2]);
+      }
+      indices.push(offset, offset + 1, offset + 2, offset, offset + 2, offset + 3);
+    };
+    const faceAxes = [[1, 2], [0, 2], [0, 1]];
+    for (let axis = 0; axis < 3; axis++) for (const sign of [-1, 1]) {
+      const [uAxis, vAxis] = faceAxes[axis];
+      const uLength = ranges[uAxis][1] - ranges[uAxis][0], vLength = ranges[vAxis][1] - ranges[vAxis][0];
+      const mask = new Uint8Array(uLength * vLength);
+      for (let plane = ranges[axis][0]; plane < ranges[axis][1]; plane++) {
+        mask.fill(0);
+        for (let v = 0; v < vLength; v++) for (let u = 0; u < uLength; u++) {
+          const x = axis === 0 ? plane : uAxis === 0 ? startX + u : startX + v;
+          const y = axis === 1 ? plane : uAxis === 1 ? startY + u : startY + v;
+          const z = axis === 2 ? plane : uAxis === 2 ? startZ + u : startZ + v;
+          const localX = x - startX, localY = y - startY, localZ = z - startZ;
+          const localIndex = (localZ * size + localY) * size + localX;
+          if (!chunk.data[localIndex]) continue;
+          const nextX = x + (axis === 0 ? sign : 0);
+          const nextY = y + (axis === 1 ? sign : 0);
+          const nextZ = z + (axis === 2 ? sign : 0);
+          const inStock = nextX >= 0 && nextY >= 0 && nextZ >= 0 && nextX < this.nx && nextY < this.ny && nextZ < this.nz;
+          const inChunk = inStock && Math.floor(nextX / size) === chunk.cx && Math.floor(nextY / size) === chunk.cy && Math.floor(nextZ / size) === chunk.cz;
+          const neighborIndex = localIndex + sign * (axis === 0 ? 1 : axis === 1 ? size : stride);
+          const neighborSolid = inChunk ? !!chunk.data[neighborIndex] : inStock && this.isSolidIndex(nextX, nextY, nextZ);
+          if (!neighborSolid) mask[v * uLength + u] = 1;
+        }
+        for (let v = 0; v < vLength; v++) for (let u = 0; u < uLength; u++) {
+          const cell = v * uLength + u;
+          if (!mask[cell]) continue;
+          let width = 1;
+          while (u + width < uLength && mask[cell + width]) width++;
+          let height = 1;
+          outer: while (v + height < vLength) {
+            const row = (v + height) * uLength + u;
+            for (let x = 0; x < width; x++) if (!mask[row + x]) break outer;
+            height++;
+          }
+          addQuad(axis, sign, plane, uAxis, vAxis, u, u + width - 1, v, v + height - 1);
+          for (let y = 0; y < height; y++) mask.fill(0, (v + y) * uLength + u, (v + y) * uLength + u + width);
+        }
+      }
+    }
+    return positions.length ? { positions, normals, indices } : null;
+  }
+
+  stats() {
+    return {
+      resolutionMm: this.resolution,
+      chunkSize: this.chunkSize,
+      chunks: this.chunks.size,
+      removedVoxels: this.removedVoxels,
+      removedVolumeMm3: this.removedVoxels * this.resolution ** 3,
+      cutSegments: this.cutSegments,
+      cutSamples: this.cutSamples,
+      materialVoxels: this.materialVoxels,
+      dirtyChunks: this.dirtyChunks.size,
+    };
+  }
+}
+
+export const voxelToolGeometry = Object.freeze({
+  shape: 'flat', radius: 1, cornerRadius: 0, ballRadius: 1, taperAngle: 0, cuttingLength: 35,
+});

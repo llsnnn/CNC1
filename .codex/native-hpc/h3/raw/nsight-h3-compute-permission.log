@@ -1,0 +1,5 @@
+==PROF== Connected to process 73136 (D:\CNC1\.codex\native-hpc\h3\build\cuda-python-release\bo_replay.exe)
+==ERROR== ERR_NVGPUCTRPERM - The user does not have permission to access NVIDIA GPU Performance Counters on the target device 0. For instructions on enabling permissions and to get more information see https://developer.nvidia.com/ERR_NVGPUCTRPERM
+==PROF== Disconnected from process 73136
+{"backend":"native-cuda","batches":1,"stockVersion":1,"removedVoxels":10176,"remainingVoxels":81984,"dirtyChunksReported":56,"removedBytes":2432,"initializeMs":1088.193900,"computeCommitMs":3.219300,"prepareMs":3.000600,"commitMs":0.218500,"snapshotMs":0.052100,"matchesReference":true}
+EXIT 1

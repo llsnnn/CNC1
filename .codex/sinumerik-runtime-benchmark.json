@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-19T12:11:34.692Z",
+  "node": "v22.19.0",
+  "scenarios": [
+    {
+      "stage": "ROUGH",
+      "compared": {
+        "preview": {
+          "hash": "a50b5a3f7516293db5daf54d1bc09664a98ccc7df12b6fdac9ab1628bed71b26",
+          "points": 78526,
+          "blocks": 78525
+        },
+        "execution": {
+          "hash": "a2276c6c86aa418ce864eb51f467351c96a0a867a8b87d932ce2d3d2a5c38dff",
+          "points": 78526,
+          "blocks": 78525
+        }
+      },
+      "timings": {
+        "baseline": {
+          "preview": {
+            "values": [
+              680.8,
+              734.7,
+              721.7,
+              721,
+              743.3
+            ],
+            "median": 721.7
+          },
+          "execution": {
+            "values": [
+              708.7,
+              707.5,
+              715.2,
+              751.1,
+              705.3
+            ],
+            "median": 708.7
+          }
+        },
+        "revised": {
+          "preview": {
+            "values": [
+              406.4,
+              429.8,
+              392.4,
+              397.2,
+              427.6
+            ],
+            "median": 406.4
+          },
+          "execution": {
+            "values": [
+              414.7,
+              394,
+              423.5,
+              409,
+              396.2
+            ],
+            "median": 409
+          }
+        }
+      }
+    },
+    {
+      "stage": "FULL",
+      "compared": {
+        "preview": {
+          "hash": "09cad3aabfba82c8a556553f66170a36012cbf334f9626db4ebe729599ef8431",
+          "points": 287765,
+          "blocks": 287764
+        },
+        "execution": {
+          "hash": "576c7d21b91d66b2e80cb5a8b2b509258cf1be1492ae223882b52675b2cad142",
+          "points": 287765,
+          "blocks": 287764
+        }
+      },
+      "timings": {
+        "baseline": {
+          "preview": {
+            "values": [
+              2663.5,
+              2609.7,
+              2928.8,
+              2576,
+              2866
+            ],
+            "median": 2663.5
+          },
+          "execution": {
+            "values": [
+              2682.4,
+              2877.4,
+              2871,
+              2893.8,
+              2886.7
+            ],
+            "median": 2877.4
+          }
+        },
+        "revised": {
+          "preview": {
+            "values": [
+              1185.3,
+              1399.7,
+              1183,
+              1383.3,
+              1200.2
+            ],
+            "median": 1200.2
+          },
+          "execution": {
+            "values": [
+              1402.7,
+              1370.6,
+              1438.4,
+              1412.5,
+              1398.3
+            ],
+            "median": 1402.7
+          }
+        }
+      }
+    }
+  ]
+}

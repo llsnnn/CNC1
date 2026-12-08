@@ -1,0 +1,2084 @@
+{
+  "date": "2026-11-19",
+  "executor": "Codex",
+  "source": {
+    "file": "D:\\CNC1\\demo\\impeller_alternate_1.238",
+    "sha256": "8f8b4abef275a83f720c942e75d20e768ba50570e4c57532677bf9bbaddd9d1b",
+    "member": "iso_10303_28.xml",
+    "memberSha256": "916a3207b1c04dacd4a578909c0f5741c434e02baab7aabc314f8dad3d9aee90",
+    "memberBytes": 20004398,
+    "sourceUrl": "https://www.steptools.com/docs/stepncfiles/impeller/",
+    "rootWorkplan": "id144158"
+  },
+  "sourceIdentity": {
+    "memberType": "AP238 integrated_cnc_schema XML (ISO 10303-28) in ZIP",
+    "headerName": "impeller_alternate_1_mod2",
+    "headerTimestamp": "2009-02-13T18:13:45-05:00",
+    "author": "STEP-NC Maker 3.0",
+    "currentWebDownloadName": "impeller_alternate_1_20110120.238",
+    "localFileNotAutomaticallyReplaced": true
+  },
+  "statistics": {
+    "allWorkingsteps": 918,
+    "trajectorySteps": 134,
+    "cuttingSteps": 124,
+    "probingSteps": 784,
+    "expandedPaths": 2374,
+    "points": 255581,
+    "stages": {
+      "finishing": {
+        "trajectorySteps": 52,
+        "probingSteps": 0,
+        "paths": 996,
+        "points": 133512
+      },
+      "inspection": {
+        "trajectorySteps": 10,
+        "probingSteps": 784,
+        "paths": 26,
+        "points": 61
+      },
+      "roughing": {
+        "trajectorySteps": 44,
+        "probingSteps": 0,
+        "paths": 1020,
+        "points": 69968
+      },
+      "semi-finishing": {
+        "trajectorySteps": 28,
+        "probingSteps": 0,
+        "paths": 332,
+        "points": 52040
+      }
+    },
+    "trajectoryBoundsXYZ": [
+      [
+        -95.9794217870685,
+        95.9794217870685
+      ],
+      [
+        -95.9794217870685,
+        150.0
+      ],
+      [
+        -110.0688,
+        0.0
+      ]
+    ]
+  },
+  "checks": [
+    {
+      "name": "source-is-zip-ap238-part28",
+      "passed": true,
+      "evidence": {
+        "root": "iso_10303_28_terse",
+        "schema": "integrated_cnc_schema",
+        "xmlBytes": 20004398
+      }
+    },
+    {
+      "name": "all-workingsteps-ordered",
+      "passed": true,
+      "evidence": {
+        "allWorkingsteps": 918,
+        "trajectorySteps": 134,
+        "cuttingSteps": 124,
+        "probingSteps": 784,
+        "expandedPaths": 2374,
+        "points": 255581,
+        "stages": {
+          "finishing": {
+            "trajectorySteps": 52,
+            "probingSteps": 0,
+            "paths": 996,
+            "points": 133512
+          },
+          "inspection": {
+            "trajectorySteps": 10,
+            "probingSteps": 784,
+            "paths": 26,
+            "points": 61
+          },
+          "roughing": {
+            "trajectorySteps": 44,
+            "probingSteps": 0,
+            "paths": 1020,
+            "points": 69968
+          },
+          "semi-finishing": {
+            "trajectorySteps": 28,
+            "probingSteps": 0,
+            "paths": 332,
+            "points": 52040
+          }
+        },
+        "trajectoryBoundsXYZ": [
+          [
+            -95.9794217870685,
+            95.9794217870685
+          ],
+          [
+            -95.9794217870685,
+            150.0
+          ],
+          [
+            -110.0688,
+            0.0
+          ]
+        ]
+      }
+    },
+    {
+      "name": "cutting-inspection-separate",
+      "passed": true,
+      "evidence": {
+        "cutting": 124,
+        "probeMovements": 10,
+        "probing": 784
+      }
+    },
+    {
+      "name": "source-tools-preserved",
+      "passed": true,
+      "evidence": [
+        7,
+        9,
+        8,
+        10,
+        1
+      ]
+    },
+    {
+      "name": "paired-tcp-directions",
+      "passed": true,
+      "evidence": {
+        "paths": 2374,
+        "points": 255581
+      }
+    },
+    {
+      "name": "technology-no-missing-values",
+      "passed": true,
+      "evidence": {
+        "feedValues": [
+          0.0,
+          119.0,
+          250.0,
+          298.0,
+          383.91,
+          385.2,
+          430.0,
+          458.0,
+          535.0,
+          573.0,
+          637.0,
+          716.0,
+          1000.0,
+          1146.0,
+          3000.0,
+          60000.0
+        ],
+        "signedRpmValues": [
+          -4775.0,
+          -3183.0,
+          -3000.0,
+          -2387.0,
+          -1989.0,
+          -1910.0,
+          -995.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "unit-tool-directions",
+      "passed": true,
+      "evidence": {
+        "maxNormError": 3.3306690738754696e-16
+      }
+    },
+    {
+      "name": "workingstep-minus45-applied",
+      "passed": true,
+      "evidence": {
+        "workingstep": "id113096",
+        "sourcePoint": [
+          94.3683,
+          6.3676,
+          -78.454
+        ],
+        "expected": [
+          71.23103799892993,
+          -62.225891719163016,
+          -78.454
+        ],
+        "actual": [
+          71.23103799892998,
+          -62.22589171916296,
+          -78.454
+        ]
+      }
+    },
+    {
+      "name": "within-workingstep-path-continuity",
+      "passed": true,
+      "evidence": {
+        "thresholdMm": 0.001,
+        "thresholdDeg": 0.001,
+        "withinStepDiscontinuities": 0,
+        "betweenStepDiscontinuities": 120
+      }
+    },
+    {
+      "name": "input-preserved",
+      "passed": true,
+      "evidence": "8f8b4abef275a83f720c942e75d20e768ba50570e4c57532677bf9bbaddd9d1b"
+    },
+    {
+      "name": "security-planes-present",
+      "passed": true,
+      "evidence": {
+        "planePoints": [
+          [
+            0.0,
+            0.0,
+            10.0
+          ]
+        ]
+      }
+    }
+  ],
+  "checkSummary": {
+    "passed": 11,
+    "total": 11
+  },
+  "frames": {
+    "finished": {
+      "product": "id25301",
+      "shape": "id25308",
+      "localBrep": "id6359",
+      "occurrence": "id126738",
+      "transformation": "id126742",
+      "sourcePlacement": "id126743",
+      "targetPlacement": "id126744",
+      "sourceOrigin": [
+        0,
+        0,
+        0
+      ],
+      "targetOrigin": [
+        0,
+        0,
+        0
+      ],
+      "vertexZ": [
+        -130.148899254,
+        -38.148899254016
+      ],
+      "zminEvidence": [
+        "id24934",
+        "id24935"
+      ],
+      "zmaxEvidence": [
+        "id23903",
+        "id23904"
+      ]
+    },
+    "blank": {
+      "product": "id25923",
+      "shape": "id25926",
+      "localBrep": "id25320",
+      "occurrence": "id126745",
+      "transformation": "id126749",
+      "sourcePlacement": "id126750",
+      "targetPlacement": "id126751",
+      "sourceOrigin": [
+        0,
+        0,
+        0
+      ],
+      "targetOrigin": [
+        0,
+        0,
+        -76.3
+      ],
+      "vertexZ": [
+        -91.999999999984,
+        0
+      ],
+      "zminEvidence": [
+        "id25584",
+        "id25585"
+      ],
+      "zmaxEvidence": [
+        "id25545",
+        "id25546"
+      ],
+      "additionalStandaloneBrepAxis": "id25918",
+      "additionalAxisLocation": [
+        0,
+        0,
+        38.14889925433
+      ]
+    },
+    "feature": {
+      "machiningFeature": "id122869",
+      "ofShape": "id25302",
+      "orientation": "id122873",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "refDirection": [
+        1,
+        0,
+        0
+      ]
+    },
+    "status": "源blank与finished的装配关系不能得到互相包含的同一毛坯包络。不得假称其原装配已正确对齐。",
+    "simulationAdaptation": {
+      "stock": "替代圆柱包络，直径160 mm、高92 mm",
+      "globalZShiftMm": 38.148899254016,
+      "rule": "仅由成品实体顶部归零决定。CL轨迹、成品几何和工作坐标共同应用该平移；不宣称源blank placement准确。"
+    }
+  },
+  "pathDiscontinuities": [
+    {
+      "fromStep": "id113066",
+      "toStep": "id113080",
+      "fromPath": "id35583",
+      "toPath": "id35601",
+      "distanceMm": 122.88593284281973,
+      "directionDifferenceDeg": 25.424637721088125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113080",
+      "toStep": "id113096",
+      "fromPath": "id41490",
+      "toPath": "id35601",
+      "distanceMm": 122.88593284281973,
+      "directionDifferenceDeg": 25.424637721088125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113096",
+      "toStep": "id113112",
+      "fromPath": "id41490",
+      "toPath": "id35601",
+      "distanceMm": 122.88593284281973,
+      "directionDifferenceDeg": 25.424637721088125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113112",
+      "toStep": "id113128",
+      "fromPath": "id41490",
+      "toPath": "id35601",
+      "distanceMm": 122.88593284281973,
+      "directionDifferenceDeg": 25.424637721088125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113128",
+      "toStep": "id113144",
+      "fromPath": "id41490",
+      "toPath": "id35601",
+      "distanceMm": 122.88593284281973,
+      "directionDifferenceDeg": 25.424637721088125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113144",
+      "toStep": "id113160",
+      "fromPath": "id41490",
+      "toPath": "id35601",
+      "distanceMm": 122.88593284281973,
+      "directionDifferenceDeg": 25.424637721088125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113160",
+      "toStep": "id113176",
+      "fromPath": "id41490",
+      "toPath": "id35601",
+      "distanceMm": 122.88593284281973,
+      "directionDifferenceDeg": 25.424637721088125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113176",
+      "toStep": "id113192",
+      "fromPath": "id41490",
+      "toPath": "id35601",
+      "distanceMm": 122.88593284281973,
+      "directionDifferenceDeg": 25.424637721088125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113192",
+      "toStep": "id113208",
+      "fromPath": "id41490",
+      "toPath": "id41503",
+      "distanceMm": 108.53745118736666,
+      "directionDifferenceDeg": 31.03491513484301,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113208",
+      "toStep": "id113220",
+      "fromPath": "id44820",
+      "toPath": "id41503",
+      "distanceMm": 108.53745118736666,
+      "directionDifferenceDeg": 31.03491513484301,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113220",
+      "toStep": "id113232",
+      "fromPath": "id44820",
+      "toPath": "id41503",
+      "distanceMm": 108.53745118736666,
+      "directionDifferenceDeg": 31.03491513484301,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113232",
+      "toStep": "id113244",
+      "fromPath": "id44820",
+      "toPath": "id41503",
+      "distanceMm": 108.53745118736666,
+      "directionDifferenceDeg": 31.03491513484301,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113244",
+      "toStep": "id113256",
+      "fromPath": "id44820",
+      "toPath": "id41503",
+      "distanceMm": 108.53745118736666,
+      "directionDifferenceDeg": 31.03491513484301,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113256",
+      "toStep": "id113268",
+      "fromPath": "id44820",
+      "toPath": "id41503",
+      "distanceMm": 108.53745118736666,
+      "directionDifferenceDeg": 31.03491513484301,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113268",
+      "toStep": "id113280",
+      "fromPath": "id44820",
+      "toPath": "id41503",
+      "distanceMm": 108.53745118736666,
+      "directionDifferenceDeg": 31.03491513484301,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113280",
+      "toStep": "id113292",
+      "fromPath": "id44820",
+      "toPath": "id41503",
+      "distanceMm": 108.53745118736666,
+      "directionDifferenceDeg": 31.03491513484301,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113292",
+      "toStep": "id113304",
+      "fromPath": "id44820",
+      "toPath": "id44833",
+      "distanceMm": 91.24423231580175,
+      "directionDifferenceDeg": 95.7184413874125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113304",
+      "toStep": "id113316",
+      "fromPath": "id49942",
+      "toPath": "id44833",
+      "distanceMm": 91.24423231580175,
+      "directionDifferenceDeg": 95.7184413874125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113316",
+      "toStep": "id113328",
+      "fromPath": "id49942",
+      "toPath": "id44833",
+      "distanceMm": 91.24423231580175,
+      "directionDifferenceDeg": 95.7184413874125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113328",
+      "toStep": "id113340",
+      "fromPath": "id49942",
+      "toPath": "id44833",
+      "distanceMm": 91.24423231580175,
+      "directionDifferenceDeg": 95.7184413874125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113340",
+      "toStep": "id113352",
+      "fromPath": "id49942",
+      "toPath": "id44833",
+      "distanceMm": 91.24423231580175,
+      "directionDifferenceDeg": 95.7184413874125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113352",
+      "toStep": "id113364",
+      "fromPath": "id49942",
+      "toPath": "id44833",
+      "distanceMm": 91.24423231580175,
+      "directionDifferenceDeg": 95.7184413874125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113364",
+      "toStep": "id113376",
+      "fromPath": "id49942",
+      "toPath": "id44833",
+      "distanceMm": 91.24423231580175,
+      "directionDifferenceDeg": 95.7184413874125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113376",
+      "toStep": "id113388",
+      "fromPath": "id49942",
+      "toPath": "id44833",
+      "distanceMm": 91.24423231580175,
+      "directionDifferenceDeg": 95.7184413874125,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113409",
+      "toStep": "id113418",
+      "fromPath": "id49966",
+      "toPath": "id49978",
+      "distanceMm": 111.34366310289059,
+      "directionDifferenceDeg": 29.051177374332276,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113418",
+      "toStep": "id113430",
+      "fromPath": "id52007",
+      "toPath": "id49978",
+      "distanceMm": 111.3436631028906,
+      "directionDifferenceDeg": 29.051177374332276,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113430",
+      "toStep": "id113442",
+      "fromPath": "id52007",
+      "toPath": "id49978",
+      "distanceMm": 111.34366310289059,
+      "directionDifferenceDeg": 29.051177374332276,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113442",
+      "toStep": "id113454",
+      "fromPath": "id52007",
+      "toPath": "id49978",
+      "distanceMm": 111.3436631028906,
+      "directionDifferenceDeg": 29.051177374332276,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113454",
+      "toStep": "id113466",
+      "fromPath": "id52007",
+      "toPath": "id49978",
+      "distanceMm": 111.34366310289059,
+      "directionDifferenceDeg": 29.051177374332276,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113466",
+      "toStep": "id113478",
+      "fromPath": "id52007",
+      "toPath": "id49978",
+      "distanceMm": 111.3436631028906,
+      "directionDifferenceDeg": 29.051177374332276,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113478",
+      "toStep": "id113490",
+      "fromPath": "id52007",
+      "toPath": "id49978",
+      "distanceMm": 111.3436631028906,
+      "directionDifferenceDeg": 29.051177374332276,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113490",
+      "toStep": "id113502",
+      "fromPath": "id52007",
+      "toPath": "id49978",
+      "distanceMm": 111.3436631028906,
+      "directionDifferenceDeg": 29.051177374332276,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113502",
+      "toStep": "id113514",
+      "fromPath": "id52007",
+      "toPath": "id52020",
+      "distanceMm": 110.73487089372524,
+      "directionDifferenceDeg": 25.67510669086618,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113514",
+      "toStep": "id113526",
+      "fromPath": "id54037",
+      "toPath": "id52020",
+      "distanceMm": 110.73487089372526,
+      "directionDifferenceDeg": 25.67510669086618,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113526",
+      "toStep": "id113538",
+      "fromPath": "id54037",
+      "toPath": "id52020",
+      "distanceMm": 110.73487089372524,
+      "directionDifferenceDeg": 25.67510669086618,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113538",
+      "toStep": "id113550",
+      "fromPath": "id54037",
+      "toPath": "id52020",
+      "distanceMm": 110.73487089372526,
+      "directionDifferenceDeg": 25.67510669086618,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113550",
+      "toStep": "id113562",
+      "fromPath": "id54037",
+      "toPath": "id52020",
+      "distanceMm": 110.73487089372524,
+      "directionDifferenceDeg": 25.67510669086618,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113562",
+      "toStep": "id113574",
+      "fromPath": "id54037",
+      "toPath": "id52020",
+      "distanceMm": 110.73487089372526,
+      "directionDifferenceDeg": 25.67510669086618,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113574",
+      "toStep": "id113586",
+      "fromPath": "id54037",
+      "toPath": "id52020",
+      "distanceMm": 110.73487089372524,
+      "directionDifferenceDeg": 25.67510669086618,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113586",
+      "toStep": "id113598",
+      "fromPath": "id54037",
+      "toPath": "id52020",
+      "distanceMm": 110.73487089372526,
+      "directionDifferenceDeg": 25.67510669086618,
+      "stage": "roughing"
+    },
+    {
+      "fromStep": "id113619",
+      "toStep": "id113628",
+      "fromPath": "id54061",
+      "toPath": "id54073",
+      "distanceMm": 124.56326301654914,
+      "directionDifferenceDeg": 21.924931823937627,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113628",
+      "toStep": "id113640",
+      "fromPath": "id55607",
+      "toPath": "id54073",
+      "distanceMm": 124.56326301654916,
+      "directionDifferenceDeg": 21.924931823937627,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113640",
+      "toStep": "id113652",
+      "fromPath": "id55607",
+      "toPath": "id54073",
+      "distanceMm": 124.56326301654914,
+      "directionDifferenceDeg": 21.924931823937662,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113652",
+      "toStep": "id113664",
+      "fromPath": "id55607",
+      "toPath": "id54073",
+      "distanceMm": 124.56326301654916,
+      "directionDifferenceDeg": 21.924931823937627,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113664",
+      "toStep": "id113676",
+      "fromPath": "id55607",
+      "toPath": "id54073",
+      "distanceMm": 124.56326301654914,
+      "directionDifferenceDeg": 21.924931823937627,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113676",
+      "toStep": "id113688",
+      "fromPath": "id55607",
+      "toPath": "id54073",
+      "distanceMm": 124.56326301654916,
+      "directionDifferenceDeg": 21.924931823937627,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113688",
+      "toStep": "id113700",
+      "fromPath": "id55607",
+      "toPath": "id54073",
+      "distanceMm": 124.56326301654914,
+      "directionDifferenceDeg": 21.924931823937627,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113700",
+      "toStep": "id113712",
+      "fromPath": "id55607",
+      "toPath": "id54073",
+      "distanceMm": 124.56326301654916,
+      "directionDifferenceDeg": 21.924931823937627,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113733",
+      "toStep": "id113742",
+      "fromPath": "id55631",
+      "toPath": "id55643",
+      "distanceMm": 123.41443262329572,
+      "directionDifferenceDeg": 19.5695704843939,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113742",
+      "toStep": "id113754",
+      "fromPath": "id57436",
+      "toPath": "id55643",
+      "distanceMm": 123.41443262329572,
+      "directionDifferenceDeg": 19.5695704843939,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113754",
+      "toStep": "id113766",
+      "fromPath": "id57436",
+      "toPath": "id55643",
+      "distanceMm": 123.41443262329572,
+      "directionDifferenceDeg": 19.5695704843939,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113766",
+      "toStep": "id113778",
+      "fromPath": "id57436",
+      "toPath": "id55643",
+      "distanceMm": 123.41443262329572,
+      "directionDifferenceDeg": 19.5695704843939,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113778",
+      "toStep": "id113790",
+      "fromPath": "id57436",
+      "toPath": "id55643",
+      "distanceMm": 123.41443262329572,
+      "directionDifferenceDeg": 19.5695704843939,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113790",
+      "toStep": "id113802",
+      "fromPath": "id57436",
+      "toPath": "id55643",
+      "distanceMm": 123.41443262329572,
+      "directionDifferenceDeg": 19.5695704843939,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113802",
+      "toStep": "id113814",
+      "fromPath": "id57436",
+      "toPath": "id55643",
+      "distanceMm": 123.41443262329572,
+      "directionDifferenceDeg": 19.5695704843939,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113814",
+      "toStep": "id113826",
+      "fromPath": "id57436",
+      "toPath": "id55643",
+      "distanceMm": 123.41443262329572,
+      "directionDifferenceDeg": 19.5695704843939,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113826",
+      "toStep": "id113838",
+      "fromPath": "id57436",
+      "toPath": "id57449",
+      "distanceMm": 119.9535427135439,
+      "directionDifferenceDeg": 19.450943416078786,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113838",
+      "toStep": "id113850",
+      "fromPath": "id67356",
+      "toPath": "id57449",
+      "distanceMm": 119.9535427135439,
+      "directionDifferenceDeg": 19.450943416078786,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113850",
+      "toStep": "id113862",
+      "fromPath": "id67356",
+      "toPath": "id57449",
+      "distanceMm": 119.9535427135439,
+      "directionDifferenceDeg": 19.450943416078786,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113862",
+      "toStep": "id113874",
+      "fromPath": "id67356",
+      "toPath": "id57449",
+      "distanceMm": 119.9535427135439,
+      "directionDifferenceDeg": 19.450943416078786,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113874",
+      "toStep": "id113886",
+      "fromPath": "id67356",
+      "toPath": "id57449",
+      "distanceMm": 119.9535427135439,
+      "directionDifferenceDeg": 19.450943416078786,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113886",
+      "toStep": "id113898",
+      "fromPath": "id67356",
+      "toPath": "id57449",
+      "distanceMm": 119.9535427135439,
+      "directionDifferenceDeg": 19.450943416078786,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113898",
+      "toStep": "id113910",
+      "fromPath": "id67356",
+      "toPath": "id57449",
+      "distanceMm": 119.9535427135439,
+      "directionDifferenceDeg": 19.450943416078786,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113910",
+      "toStep": "id113922",
+      "fromPath": "id67356",
+      "toPath": "id57449",
+      "distanceMm": 119.9535427135439,
+      "directionDifferenceDeg": 19.450943416078786,
+      "stage": "semi-finishing"
+    },
+    {
+      "fromStep": "id113943",
+      "toStep": "id113952",
+      "fromPath": "id67380",
+      "toPath": "id67392",
+      "distanceMm": 99.7816770643288,
+      "directionDifferenceDeg": 93.67598275918103,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id113952",
+      "toStep": "id113964",
+      "fromPath": "id69247",
+      "toPath": "id67392",
+      "distanceMm": 99.7816770643288,
+      "directionDifferenceDeg": 93.67598275918103,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id113964",
+      "toStep": "id113976",
+      "fromPath": "id69247",
+      "toPath": "id67392",
+      "distanceMm": 99.7816770643288,
+      "directionDifferenceDeg": 93.67598275918103,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id113976",
+      "toStep": "id113988",
+      "fromPath": "id69247",
+      "toPath": "id67392",
+      "distanceMm": 99.7816770643288,
+      "directionDifferenceDeg": 93.67598275918103,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id113988",
+      "toStep": "id114000",
+      "fromPath": "id69247",
+      "toPath": "id67392",
+      "distanceMm": 99.7816770643288,
+      "directionDifferenceDeg": 93.67598275918103,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114000",
+      "toStep": "id114012",
+      "fromPath": "id69247",
+      "toPath": "id67392",
+      "distanceMm": 99.7816770643288,
+      "directionDifferenceDeg": 93.67598275918103,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114012",
+      "toStep": "id114024",
+      "fromPath": "id69247",
+      "toPath": "id67392",
+      "distanceMm": 99.7816770643288,
+      "directionDifferenceDeg": 93.67598275918103,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114024",
+      "toStep": "id114036",
+      "fromPath": "id69247",
+      "toPath": "id67392",
+      "distanceMm": 99.7816770643288,
+      "directionDifferenceDeg": 93.67598275918103,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114036",
+      "toStep": "id114048",
+      "fromPath": "id69247",
+      "toPath": "id69260",
+      "distanceMm": 104.02304001008622,
+      "directionDifferenceDeg": 69.28321338568352,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114048",
+      "toStep": "id114060",
+      "fromPath": "id71134",
+      "toPath": "id69260",
+      "distanceMm": 104.02304001008622,
+      "directionDifferenceDeg": 69.28321338568352,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114060",
+      "toStep": "id114072",
+      "fromPath": "id71134",
+      "toPath": "id69260",
+      "distanceMm": 104.02304001008622,
+      "directionDifferenceDeg": 69.28321338568352,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114072",
+      "toStep": "id114084",
+      "fromPath": "id71134",
+      "toPath": "id69260",
+      "distanceMm": 104.02304001008622,
+      "directionDifferenceDeg": 69.28321338568352,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114084",
+      "toStep": "id114096",
+      "fromPath": "id71134",
+      "toPath": "id69260",
+      "distanceMm": 104.02304001008622,
+      "directionDifferenceDeg": 69.28321338568352,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114096",
+      "toStep": "id114108",
+      "fromPath": "id71134",
+      "toPath": "id69260",
+      "distanceMm": 104.02304001008622,
+      "directionDifferenceDeg": 69.28321338568352,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114108",
+      "toStep": "id114120",
+      "fromPath": "id71134",
+      "toPath": "id69260",
+      "distanceMm": 104.02304001008622,
+      "directionDifferenceDeg": 69.28321338568352,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114120",
+      "toStep": "id114132",
+      "fromPath": "id71134",
+      "toPath": "id69260",
+      "distanceMm": 104.02304001008622,
+      "directionDifferenceDeg": 69.28321338568352,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114132",
+      "toStep": "id114144",
+      "fromPath": "id71134",
+      "toPath": "id71147",
+      "distanceMm": 110.3473814894581,
+      "directionDifferenceDeg": 11.418796050093531,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114144",
+      "toStep": "id114156",
+      "fromPath": "id95202",
+      "toPath": "id71147",
+      "distanceMm": 110.3473814894581,
+      "directionDifferenceDeg": 11.418796050093531,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114156",
+      "toStep": "id114168",
+      "fromPath": "id95202",
+      "toPath": "id71147",
+      "distanceMm": 110.3473814894581,
+      "directionDifferenceDeg": 11.418796050093531,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114168",
+      "toStep": "id114180",
+      "fromPath": "id95202",
+      "toPath": "id71147",
+      "distanceMm": 110.3473814894581,
+      "directionDifferenceDeg": 11.418796050093531,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114180",
+      "toStep": "id114192",
+      "fromPath": "id95202",
+      "toPath": "id71147",
+      "distanceMm": 110.3473814894581,
+      "directionDifferenceDeg": 11.418796050093531,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114192",
+      "toStep": "id114204",
+      "fromPath": "id95202",
+      "toPath": "id71147",
+      "distanceMm": 110.3473814894581,
+      "directionDifferenceDeg": 11.418796050093531,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114204",
+      "toStep": "id114216",
+      "fromPath": "id95202",
+      "toPath": "id71147",
+      "distanceMm": 110.3473814894581,
+      "directionDifferenceDeg": 11.418796050093531,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114216",
+      "toStep": "id114228",
+      "fromPath": "id95202",
+      "toPath": "id71147",
+      "distanceMm": 110.3473814894581,
+      "directionDifferenceDeg": 11.418796050093531,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114228",
+      "toStep": "id114240",
+      "fromPath": "id95202",
+      "toPath": "id95215",
+      "distanceMm": 106.9835871049854,
+      "directionDifferenceDeg": 19.287181299440658,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114240",
+      "toStep": "id114252",
+      "fromPath": "id96714",
+      "toPath": "id95215",
+      "distanceMm": 106.9835871049854,
+      "directionDifferenceDeg": 19.287181299440658,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114252",
+      "toStep": "id114264",
+      "fromPath": "id96714",
+      "toPath": "id95215",
+      "distanceMm": 106.9835871049854,
+      "directionDifferenceDeg": 19.287181299440658,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114264",
+      "toStep": "id114276",
+      "fromPath": "id96714",
+      "toPath": "id95215",
+      "distanceMm": 106.9835871049854,
+      "directionDifferenceDeg": 19.287181299440658,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114276",
+      "toStep": "id114288",
+      "fromPath": "id96714",
+      "toPath": "id95215",
+      "distanceMm": 106.9835871049854,
+      "directionDifferenceDeg": 19.287181299440658,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114288",
+      "toStep": "id114300",
+      "fromPath": "id96714",
+      "toPath": "id95215",
+      "distanceMm": 106.9835871049854,
+      "directionDifferenceDeg": 19.287181299440658,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114300",
+      "toStep": "id114312",
+      "fromPath": "id96714",
+      "toPath": "id95215",
+      "distanceMm": 106.9835871049854,
+      "directionDifferenceDeg": 19.287181299440658,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114312",
+      "toStep": "id114324",
+      "fromPath": "id96714",
+      "toPath": "id95215",
+      "distanceMm": 106.9835871049854,
+      "directionDifferenceDeg": 19.287181299440658,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114345",
+      "toStep": "id114354",
+      "fromPath": "id96738",
+      "toPath": "id96750",
+      "distanceMm": 118.48351291660794,
+      "directionDifferenceDeg": 26.974443636527194,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114354",
+      "toStep": "id114366",
+      "fromPath": "id99403",
+      "toPath": "id96750",
+      "distanceMm": 118.48351291660794,
+      "directionDifferenceDeg": 26.974443636527194,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114366",
+      "toStep": "id114378",
+      "fromPath": "id99403",
+      "toPath": "id96750",
+      "distanceMm": 118.48351291660794,
+      "directionDifferenceDeg": 26.974443636527194,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114378",
+      "toStep": "id114390",
+      "fromPath": "id99403",
+      "toPath": "id96750",
+      "distanceMm": 118.48351291660794,
+      "directionDifferenceDeg": 26.974443636527194,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114390",
+      "toStep": "id114402",
+      "fromPath": "id99403",
+      "toPath": "id96750",
+      "distanceMm": 118.48351291660794,
+      "directionDifferenceDeg": 26.974443636527194,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114402",
+      "toStep": "id114414",
+      "fromPath": "id99403",
+      "toPath": "id96750",
+      "distanceMm": 118.48351291660794,
+      "directionDifferenceDeg": 26.974443636527194,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114414",
+      "toStep": "id114426",
+      "fromPath": "id99403",
+      "toPath": "id96750",
+      "distanceMm": 118.48351291660795,
+      "directionDifferenceDeg": 26.974443636527194,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114426",
+      "toStep": "id114438",
+      "fromPath": "id99403",
+      "toPath": "id96750",
+      "distanceMm": 118.48351291660794,
+      "directionDifferenceDeg": 26.974443636527194,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114438",
+      "toStep": "id114450",
+      "fromPath": "id99403",
+      "toPath": "id99416",
+      "distanceMm": 118.39878254074236,
+      "directionDifferenceDeg": 26.37983895423265,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114450",
+      "toStep": "id114462",
+      "fromPath": "id101301",
+      "toPath": "id99416",
+      "distanceMm": 118.39878254074236,
+      "directionDifferenceDeg": 26.37983895423265,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114462",
+      "toStep": "id114474",
+      "fromPath": "id101301",
+      "toPath": "id99416",
+      "distanceMm": 118.39878254074236,
+      "directionDifferenceDeg": 26.37983895423265,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114474",
+      "toStep": "id114486",
+      "fromPath": "id101301",
+      "toPath": "id99416",
+      "distanceMm": 118.39878254074236,
+      "directionDifferenceDeg": 26.37983895423265,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114486",
+      "toStep": "id114498",
+      "fromPath": "id101301",
+      "toPath": "id99416",
+      "distanceMm": 118.39878254074236,
+      "directionDifferenceDeg": 26.37983895423265,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114498",
+      "toStep": "id114510",
+      "fromPath": "id101301",
+      "toPath": "id99416",
+      "distanceMm": 118.39878254074236,
+      "directionDifferenceDeg": 26.37983895423265,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114510",
+      "toStep": "id114522",
+      "fromPath": "id101301",
+      "toPath": "id99416",
+      "distanceMm": 118.39878254074236,
+      "directionDifferenceDeg": 26.37983895423265,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114522",
+      "toStep": "id114534",
+      "fromPath": "id101301",
+      "toPath": "id99416",
+      "distanceMm": 118.39878254074236,
+      "directionDifferenceDeg": 26.37983895423265,
+      "stage": "finishing"
+    },
+    {
+      "fromStep": "id114555",
+      "toStep": "id115446",
+      "fromPath": "id101325",
+      "toPath": "id102700",
+      "distanceMm": 128.8812839261776,
+      "directionDifferenceDeg": 18.582413797274924,
+      "stage": "inspection"
+    },
+    {
+      "fromStep": "id115446",
+      "toStep": "id116337",
+      "fromPath": "id102722",
+      "toPath": "id104097",
+      "distanceMm": 128.8812839261776,
+      "directionDifferenceDeg": 18.582413797274924,
+      "stage": "inspection"
+    },
+    {
+      "fromStep": "id116337",
+      "toStep": "id117228",
+      "fromPath": "id104119",
+      "toPath": "id105494",
+      "distanceMm": 128.8812839261776,
+      "directionDifferenceDeg": 18.582413797274924,
+      "stage": "inspection"
+    },
+    {
+      "fromStep": "id117228",
+      "toStep": "id118119",
+      "fromPath": "id105516",
+      "toPath": "id106891",
+      "distanceMm": 128.8812839261776,
+      "directionDifferenceDeg": 18.582413797274924,
+      "stage": "inspection"
+    },
+    {
+      "fromStep": "id118119",
+      "toStep": "id119010",
+      "fromPath": "id106913",
+      "toPath": "id108288",
+      "distanceMm": 128.8812839261776,
+      "directionDifferenceDeg": 18.582413797274924,
+      "stage": "inspection"
+    },
+    {
+      "fromStep": "id119010",
+      "toStep": "id119901",
+      "fromPath": "id108310",
+      "toPath": "id109685",
+      "distanceMm": 128.8812839261776,
+      "directionDifferenceDeg": 18.582413797274924,
+      "stage": "inspection"
+    },
+    {
+      "fromStep": "id119901",
+      "toStep": "id120792",
+      "fromPath": "id109707",
+      "toPath": "id111082",
+      "distanceMm": 128.8812839261776,
+      "directionDifferenceDeg": 18.582413797274924,
+      "stage": "inspection"
+    },
+    {
+      "fromStep": "id120792",
+      "toStep": "id121683",
+      "fromPath": "id111104",
+      "toPath": "id112479",
+      "distanceMm": 128.8812839261776,
+      "directionDifferenceDeg": 18.582413797274924,
+      "stage": "inspection"
+    }
+  ],
+  "referencePoint": {
+    "sourceTerm": "cutter location trajectory",
+    "explicitTipBallCenterOrGaugeDefinitionFound": false,
+    "extractionBehavior": "保留源CL点与刀轴，未自动增加/扣除球半径、刀长或刀心补偿。",
+    "simulationConvention": "下游仿真将源CL映射为刀尖，属于显式适配约定，尚未得到原CAM后处理定义验证。"
+  },
+  "technology": {
+    "signedRpmRetained": true,
+    "maxFeedMmPerMin": 60000,
+    "explicitRapidPaths": 10,
+    "zeroFeedPaths": [
+      {
+        "step": "id113066",
+        "path": "id35583",
+        "rapid": true
+      }
+    ]
+  },
+  "tools": [
+    {
+      "id": "id126563",
+      "number": 7,
+      "description": "user defined milling tool",
+      "operations": [
+        "id112588",
+        "id112592",
+        "id112618",
+        "id112636",
+        "id112694",
+        "id112746",
+        "id112750",
+        "id112758"
+      ],
+      "parameters": {
+        "corner radius": {
+          "id": "id126567",
+          "value": 2.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "overall assembly length": {
+          "id": "id126571",
+          "value": 100.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121963",
+            "type": "complexEntity",
+            "name": "inch",
+            "conversion": {
+              "id": "id121965",
+              "value": 25.4,
+              "measureType": "Length_measure-wrapper",
+              "unit": {
+                "id": "id122001",
+                "type": "complexEntity",
+                "name": "metre",
+                "prefix": "milli"
+              }
+            }
+          }
+        },
+        "tip outer angle": {
+          "id": "id126575",
+          "value": 0.0,
+          "measureType": "Plane_angle_measure-wrapper",
+          "unit": {
+            "id": "id121972",
+            "type": "complexEntity",
+            "name": "degree",
+            "conversion": {
+              "id": "id121974",
+              "value": 0.01745329252,
+              "measureType": "Plane_angle_measure-wrapper",
+              "unit": {
+                "id": "id121984",
+                "type": "complexEntity",
+                "name": "radian"
+              }
+            }
+          }
+        },
+        "maximum depth of cut": {
+          "id": "id126580",
+          "value": 0.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "corner radius center vertical": {
+          "id": "id126584",
+          "value": 2.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "taper angle": {
+          "id": "id126588",
+          "value": 0.0,
+          "measureType": "Plane_angle_measure-wrapper",
+          "unit": {
+            "id": "id121972",
+            "type": "complexEntity",
+            "name": "degree",
+            "conversion": {
+              "id": "id121974",
+              "value": 0.01745329252,
+              "measureType": "Plane_angle_measure-wrapper",
+              "unit": {
+                "id": "id121984",
+                "type": "complexEntity",
+                "name": "radian"
+              }
+            }
+          }
+        },
+        "corner radius center horizontal": {
+          "id": "id126592",
+          "value": 3.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "effective cutting diameter": {
+          "id": "id126596",
+          "value": 10.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        }
+      }
+    },
+    {
+      "id": "id126598",
+      "number": 9,
+      "description": "user defined milling tool",
+      "operations": [
+        "id112698",
+        "id112702",
+        "id112722",
+        "id112742"
+      ],
+      "parameters": {
+        "corner radius": {
+          "id": "id126602",
+          "value": 2.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "overall assembly length": {
+          "id": "id126606",
+          "value": 100.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id145191",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "tip outer angle": {
+          "id": "id126610",
+          "value": 0.0,
+          "measureType": "Plane_angle_measure-wrapper",
+          "unit": {
+            "id": "id121972",
+            "type": "complexEntity",
+            "name": "degree",
+            "conversion": {
+              "id": "id121974",
+              "value": 0.01745329252,
+              "measureType": "Plane_angle_measure-wrapper",
+              "unit": {
+                "id": "id121984",
+                "type": "complexEntity",
+                "name": "radian"
+              }
+            }
+          }
+        },
+        "maximum depth of cut": {
+          "id": "id126615",
+          "value": 0.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "corner radius center vertical": {
+          "id": "id126619",
+          "value": 2.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "taper angle": {
+          "id": "id126623",
+          "value": 0.0,
+          "measureType": "Plane_angle_measure-wrapper",
+          "unit": {
+            "id": "id121972",
+            "type": "complexEntity",
+            "name": "degree",
+            "conversion": {
+              "id": "id121974",
+              "value": 0.01745329252,
+              "measureType": "Plane_angle_measure-wrapper",
+              "unit": {
+                "id": "id121984",
+                "type": "complexEntity",
+                "name": "radian"
+              }
+            }
+          }
+        },
+        "corner radius center horizontal": {
+          "id": "id126627",
+          "value": 2.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "effective cutting diameter": {
+          "id": "id126631",
+          "value": 8.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        }
+      }
+    },
+    {
+      "id": "id126633",
+      "number": 8,
+      "description": "user defined milling tool",
+      "operations": [
+        "id112762",
+        "id112766",
+        "id112774",
+        "id112808",
+        "id112812",
+        "id112816",
+        "id112842",
+        "id112868",
+        "id112930",
+        "id112938"
+      ],
+      "parameters": {
+        "corner radius": {
+          "id": "id126637",
+          "value": 4.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "overall assembly length": {
+          "id": "id126641",
+          "value": 100.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id145191",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "tip outer angle": {
+          "id": "id126645",
+          "value": 0.0,
+          "measureType": "Plane_angle_measure-wrapper",
+          "unit": {
+            "id": "id121972",
+            "type": "complexEntity",
+            "name": "degree",
+            "conversion": {
+              "id": "id121974",
+              "value": 0.01745329252,
+              "measureType": "Plane_angle_measure-wrapper",
+              "unit": {
+                "id": "id121984",
+                "type": "complexEntity",
+                "name": "radian"
+              }
+            }
+          }
+        },
+        "maximum depth of cut": {
+          "id": "id126650",
+          "value": 0.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "corner radius center vertical": {
+          "id": "id126654",
+          "value": 4.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "taper angle": {
+          "id": "id126658",
+          "value": 3.0,
+          "measureType": "Plane_angle_measure-wrapper",
+          "unit": {
+            "id": "id121972",
+            "type": "complexEntity",
+            "name": "degree",
+            "conversion": {
+              "id": "id121974",
+              "value": 0.01745329252,
+              "measureType": "Plane_angle_measure-wrapper",
+              "unit": {
+                "id": "id121984",
+                "type": "complexEntity",
+                "name": "radian"
+              }
+            }
+          }
+        },
+        "corner radius center horizontal": {
+          "id": "id126662",
+          "value": 0.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "effective cutting diameter": {
+          "id": "id126666",
+          "value": 7.591717,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        }
+      }
+    },
+    {
+      "id": "id126668",
+      "number": 10,
+      "description": "user defined milling tool",
+      "operations": [
+        "id112942",
+        "id112946",
+        "id112956",
+        "id112966"
+      ],
+      "parameters": {
+        "corner radius": {
+          "id": "id126672",
+          "value": 3.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "overall assembly length": {
+          "id": "id126676",
+          "value": 100.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id145191",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "tip outer angle": {
+          "id": "id126680",
+          "value": 0.0,
+          "measureType": "Plane_angle_measure-wrapper",
+          "unit": {
+            "id": "id121972",
+            "type": "complexEntity",
+            "name": "degree",
+            "conversion": {
+              "id": "id121974",
+              "value": 0.01745329252,
+              "measureType": "Plane_angle_measure-wrapper",
+              "unit": {
+                "id": "id121984",
+                "type": "complexEntity",
+                "name": "radian"
+              }
+            }
+          }
+        },
+        "maximum depth of cut": {
+          "id": "id126685",
+          "value": 0.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "corner radius center vertical": {
+          "id": "id126689",
+          "value": 3.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "taper angle": {
+          "id": "id126693",
+          "value": 3.0,
+          "measureType": "Plane_angle_measure-wrapper",
+          "unit": {
+            "id": "id121972",
+            "type": "complexEntity",
+            "name": "degree",
+            "conversion": {
+              "id": "id121974",
+              "value": 0.01745329252,
+              "measureType": "Plane_angle_measure-wrapper",
+              "unit": {
+                "id": "id121984",
+                "type": "complexEntity",
+                "name": "radian"
+              }
+            }
+          }
+        },
+        "corner radius center horizontal": {
+          "id": "id126697",
+          "value": 0.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "effective cutting diameter": {
+          "id": "id126701",
+          "value": 5.693787,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        }
+      }
+    },
+    {
+      "id": "id126703",
+      "number": 1,
+      "description": "user defined milling tool",
+      "operations": [
+        "id112970",
+        "id112974",
+        "id112980",
+        "id112986",
+        "id112992",
+        "id112998",
+        "id113004",
+        "id113010",
+        "id113016",
+        "id113022"
+      ],
+      "parameters": {
+        "corner radius": {
+          "id": "id126707",
+          "value": 0.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "overall assembly length": {
+          "id": "id126711",
+          "value": 100.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id145191",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "tip outer angle": {
+          "id": "id126715",
+          "value": 0.0,
+          "measureType": "Plane_angle_measure-wrapper",
+          "unit": {
+            "id": "id121972",
+            "type": "complexEntity",
+            "name": "degree",
+            "conversion": {
+              "id": "id121974",
+              "value": 0.01745329252,
+              "measureType": "Plane_angle_measure-wrapper",
+              "unit": {
+                "id": "id121984",
+                "type": "complexEntity",
+                "name": "radian"
+              }
+            }
+          }
+        },
+        "maximum depth of cut": {
+          "id": "id126720",
+          "value": 0.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "corner radius center vertical": {
+          "id": "id126724",
+          "value": 0.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "taper angle": {
+          "id": "id126728",
+          "value": 0.0,
+          "measureType": "Plane_angle_measure-wrapper",
+          "unit": {
+            "id": "id121972",
+            "type": "complexEntity",
+            "name": "degree",
+            "conversion": {
+              "id": "id121974",
+              "value": 0.01745329252,
+              "measureType": "Plane_angle_measure-wrapper",
+              "unit": {
+                "id": "id121984",
+                "type": "complexEntity",
+                "name": "radian"
+              }
+            }
+          }
+        },
+        "corner radius center horizontal": {
+          "id": "id126732",
+          "value": 0.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        },
+        "effective cutting diameter": {
+          "id": "id126736",
+          "value": 4.0,
+          "measureType": "Length_measure-wrapper",
+          "unit": {
+            "id": "id121998",
+            "type": "complexEntity",
+            "name": "metre",
+            "prefix": "milli"
+          }
+        }
+      }
+    }
+  ],
+  "warnings": [
+    "T7 overall assembly length 原值以 inch 标注；不能将原值100直接视为100 mm，请按实测装夹设定仿真刀长。"
+  ],
+  "toolsUnavailable": [
+    "sequential-thinking",
+    "shrimp-task-manager",
+    "code-index"
+  ],
+  "fallback": "使用本地Python标准库和rg，未虚构不可用工具调用。",
+  "scope": "仅提取器与本审计报告；MPF后处理、机床联动与浏览器验证由主代理完成。"
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "suite": "sinumerik-arc-stock",
+    "code": 0,
+    "seconds": 37.1
+  },
+  {
+    "suite": "machine-models",
+    "code": 0,
+    "seconds": 24.3
+  },
+  {
+    "suite": "teaching",
+    "code": 0,
+    "seconds": 158.8
+  },
+  {
+    "suite": "live-machining",
+    "code": 0,
+    "seconds": 125.3
+  },
+  {
+    "suite": "ui-flicker",
+    "code": 0,
+    "seconds": 301.0
+  },
+  {
+    "suite": "cnc-scroll",
+    "code": 0,
+    "seconds": 16.9
+  },
+  {
+    "suite": "independent-controls-smoke",
+    "code": 0,
+    "seconds": 26.9
+  },
+  {
+    "suite": "ui",
+    "code": 0,
+    "seconds": null,
+    "result": "23 通过，0 失败，控制台错误 0；使用 http://127.0.0.1:8765/ 的本轮本地服务复跑"
+  }
+]

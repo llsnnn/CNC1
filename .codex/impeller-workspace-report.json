@@ -1,0 +1,70 @@
+{
+  "errors": [],
+  "directory": [
+    {
+      "number": 1,
+      "large": false,
+      "loaded": true,
+      "issue": null
+    },
+    {
+      "number": 2,
+      "large": true,
+      "loaded": true,
+      "issue": null
+    },
+    {
+      "number": 3,
+      "large": false,
+      "loaded": true,
+      "issue": null
+    }
+  ],
+  "toolSyntax": [
+    {
+      "command": "T8",
+      "running": false,
+      "alarm": "叶轮仿真装夹参数不符：T8 的源刀具形状、尺寸、刃长及仿真刀长差",
+      "next": "先打开“项目 → STEP-NC 叶轮 → DMU 75 · 叶轮半精加工”工作区，自动配置毛坯、G54 和刀表，再上电、使能伺服并回参考点后运行。"
+    },
+    {
+      "command": "N100 T8",
+      "running": false,
+      "alarm": "叶轮仿真装夹参数不符：T8 的源刀具形状、尺寸、刃长及仿真刀长差",
+      "next": "先打开“项目 → STEP-NC 叶轮 → DMU 75 · 叶轮半精加工”工作区，自动配置毛坯、G54 和刀表，再上电、使能伺服并回参考点后运行。"
+    },
+    {
+      "command": "T8 M6",
+      "running": false,
+      "alarm": "叶轮仿真装夹参数不符：T8 的源刀具形状、尺寸、刃长及仿真刀长差",
+      "next": "先打开“项目 → STEP-NC 叶轮 → DMU 75 · 叶轮半精加工”工作区，自动配置毛坯、G54 和刀表，再上电、使能伺服并回参考点后运行。"
+    },
+    {
+      "command": "T=8 ; source tool",
+      "running": false,
+      "alarm": "叶轮仿真装夹参数不符：T8 的源刀具形状、尺寸、刃长及仿真刀长差",
+      "next": "先打开“项目 → STEP-NC 叶轮 → DMU 75 · 叶轮半精加工”工作区，自动配置毛坯、G54 和刀表，再上电、使能伺服并回参考点后运行。"
+    },
+    {
+      "command": "T=\"T8\"",
+      "running": false,
+      "alarm": "叶轮仿真装夹参数不符：T8 的源刀具形状、尺寸、刃长及仿真刀长差",
+      "next": "先打开“项目 → STEP-NC 叶轮 → DMU 75 · 叶轮半精加工”工作区，自动配置毛坯、G54 和刀表，再上电、使能伺服并回参考点后运行。"
+    }
+  ],
+  "export": {
+    "name": "SESSION_B.MPF",
+    "currentBytes": 600034,
+    "otherBytes": 600034,
+    "duplicated": false
+  },
+  "quota": {
+    "loaded": true,
+    "restored": false,
+    "persisted": false,
+    "modelId": "dmg75-sinumerik-5x",
+    "modelError": "已切换为DMG MORI DMU 75 monoBLOCK（五轴），但模型选择未能保存：本地测试配额已满。",
+    "name": "QUOTA.MPF",
+    "issue": null
+  }
+}

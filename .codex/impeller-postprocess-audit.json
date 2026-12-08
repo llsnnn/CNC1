@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-19",
+  "reviewer": "Codex independent STEP-NC audit subagent",
+  "reviewedFile": "D:\\CNC1\\tools\\postprocess_impeller.py",
+  "reviewedFileSha256": "7bb147d25c4e5807196f837a7dd13d98385b8ad102bbdf9b757aa5957752f836",
+  "scope": [
+    "Z原点归一",
+    "两个独立轴心的正逆链",
+    "A正负反解和C连续展开",
+    "源端点保留及插补",
+    "工步间非切削桥接",
+    "全量与阶段数量和结束状态",
+    "当前解释器编译与转轴显示限位"
+  ],
+  "testCommand": "node --test tests/impeller.test.mjs",
+  "testExitCode": 0,
+  "testsPassed": 6,
+  "testsTotal": 6,
+  "validation": {
+    "referenceMethod": "Three.js Vector3.applyAxisAngle按dmg75-model.js场景逆链独立核验，未导入Python后处理数学函数",
+    "fullSourceEndpoints": 255520,
+    "roughingSourceEndpoints": 69968,
+    "semifinishingSourceEndpoints": 52040,
+    "finishingSourceEndpoints": 133512,
+    "workingsteps": [
+      124,
+      44,
+      28,
+      52
+    ],
+    "endpointPositionThresholdMm": 1e-05,
+    "endpointDirectionVectorThreshold": 1e-07,
+    "independentInterpolationSamples": [
+      0.37,
+      0.63
+    ],
+    "interpolationPositionThresholdMm": 0.0101,
+    "interpolationDirectionThresholdDeg": 0.0201,
+    "allProgramsCompile": true,
+    "allProgramsEndWithM30": true,
+    "rotaryDisplayLimits": {
+      "A": [
+        -110,
+        110
+      ],
+      "C": [
+        -360,
+        360
+      ]
+    },
+    "allByteHashesMatch": true,
+    "workspaceTextMatchesMpfBytes": true
+  },
+  "resolvedFindings": [
+    {
+      "issue": "报告SHA按LF字符串计算而Windows默认write_text曾落盘CRLF，文件哈希与workspace文本不一致",
+      "resolution": "主代理改用newline=LF；独立测试复核通过"
+    },
+    {
+      "issue": "分阶段文件曾固定声称124切削工步",
+      "resolution": "主代理调整header，分阶段按实际44/28/52说明"
+    },
+    {
+      "issue": "原生840D生成程序中曾含FANUC式G49取消刀长",
+      "resolution": "主代理移除；测试拒绝TRAORI/CYCLE800/G49未实现或不适用指令"
+    }
+  ],
+  "remainingLimitations": [
+    "源S负值映射M4仅为明确仿真约定，未取得AP238转向符号定义证据",
+    "源CL未标明tip/ball-center/gauge参考点；未增加球半径或刀长位移",
+    "原blank与finished装配映射未解决；使用明确替代160x92圆柱包络并统一Z+38.148899254016",
+    "插补误差为离散采样验证，不是连续误差形式证明",
+    "未做WebGL界面验证、厂家行程或真实机床碰撞认证"
+  ],
+  "linearSupportGeometryCheck": {
+    "supportXYZMm": [
+      [
+        -436.75,
+        352.75
+      ],
+      [
+        -342.25,
+        355.25
+      ],
+      [
+        -6.75,
+        573.25
+      ]
+    ],
+    "zDisplacementOffsetMm": 131.04761904761904,
+    "minimumCuttingDisplacementMm": 3.08284404761904,
+    "retractZ300DisplacementMm": 431.04761904761904,
+    "toolchangeLiftedDisplacementMm": 476.76190476190476,
+    "manufacturerTravelVerified": false
+  },
+  "recommendation": "通过当前BO CNC仿真范围审查；未解决项不得宣称实机或体积加工认证。",
+  "finalReviewedFileSha256": "7bb147d25c4e5807196f837a7dd13d98385b8ad102bbdf9b757aa5957752f836",
+  "finalReviewNote": "后续仅更新旋向约定注释；最终7项测试含显示刀型去料边界通过。",
+  "finalTestsPassed": 7
+}

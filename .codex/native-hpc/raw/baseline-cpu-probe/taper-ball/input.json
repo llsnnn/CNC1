@@ -1,0 +1,25 @@
+{
+  "options": {
+    "width": 20,
+    "length": 12,
+    "depth": 6,
+    "resolution": 0.25,
+    "chunkSize": 8
+  },
+  "stats": {
+    "resolutionMm": 0.25,
+    "chunkSize": 8,
+    "chunks": 180,
+    "removedVoxels": 9304,
+    "removedVolumeMm3": 145.375,
+    "cutSegments": 1,
+    "cutSamples": 81,
+    "materialVoxels": 82856,
+    "dirtyChunks": 48
+  },
+  "baseSignature": "b2-180-bc551bef-39bd1cab",
+  "motionSha256": "ddf3af5ad32bb7243e89d4ca976256b2ae4d0938cfbec4550b711797f434b78b",
+  "baseSha256": "12819cb3d5e247a7a77e3c55099419e40ad03425256495b92272c3fd49af1486",
+  "removedSha256": "e7d11f5b9923432a623f2c52aff883721d5f43c98b795e7e628c186f29e23473",
+  "batchSize": 1
+}

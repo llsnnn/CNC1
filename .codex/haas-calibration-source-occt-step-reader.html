@@ -1,0 +1,2085 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.17.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Open CASCADE Technology Reference Manual: STEPCAFControl_Reader Class Reference</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+
+<meta name="description" content="Open CASCADE Technology 8.0.1 API reference: STEPCAFControl_Reader Class Reference."/>
+<meta data-pagefind-meta="title[content]" content="STEPCAFControl_Reader Class Reference"/>
+<meta data-pagefind-meta="collection[content]" content="API reference"/>
+<meta name="robots" content="index,follow,max-image-preview:large"/>
+<meta name="referrer" content="strict-origin-when-cross-origin"/>
+<meta name="theme-color" content="#02111d"/>
+<link rel="canonical" href="https://occt3d.com/dev/doc/refman/html/class_s_t_e_p_c_a_f_control___reader.html"/>
+<link rel="icon" href="/favicon.ico"/>
+<link href="/dev/doc/site-header.css" rel="stylesheet" type="text/css"/>
+<script type="module" src="/dev/doc/site-header.js"></script>
+<link href="/dev/doc/occt3d-doc.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+<div id="top">
+<header class="site-header site-header--dark"><div class="header-inner container"><a class="brand" href="/" aria-label="OCCT3D home"><img class="brand-logo brand-logo--on-dark" src="/brand/occt3d-on-dark.svg" alt="" width="150" height="49"><img class="brand-logo brand-logo--on-light" src="/brand/occt3d-on-light.svg" alt="" width="150" height="49"></a><button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span class="sr-only menu-label">Open navigation</span><span></span><span></span><span></span></button><nav id="site-navigation" class="navigation" aria-label="Main navigation"><div class="nav-group" data-nav-group><div class="nav-entry"><button type="button" aria-expanded="false" aria-controls="development-tools-menu" aria-label="Open Development Tools menu" data-nav-disclosure data-label="Development Tools">Development Tools<span aria-hidden="true"></span></button></div><div class="nav-menu nav-menu--wide nav-menu--components" id="development-tools-menu" hidden><section class="nav-section" aria-label="Explore &amp; integrate"><p class="nav-section-title">Explore &amp; integrate</p><a href="/components/">All components &amp; SDKs</a><a href="/data-exchange-formats/">Supported file formats</a><a href="/conversions/">Conversion guides</a><a href="/blog/">Technical articles</a><a href="/use-cases/">Engineering use cases</a></section><section class="nav-section" aria-label="Data exchange &amp; wrappers"><p class="nav-section-title">Data exchange &amp; wrappers</p><a href="/components/acis-exchange/">ACIS Import-Export</a><a href="/components/assimp-import/">Assimp Import</a><a href="/components/csharp-wrapper/">C# Wrapper</a><a href="/components/dxf-exchange/">DXF Import-Export</a><a href="/components/jt-exchange/">JT Import-Export</a><a href="/components/wrappers/">Language Wrappers</a><a href="/components/parasolid-import/">Parasolid Import</a><a href="/components/step-xml-exchange/">STEP XML Reader &amp; Writer</a><a href="/components/usd-exchange/">USD Import &amp; Export</a></section><section class="nav-section" aria-label="Modeling &amp; meshing"><p class="nav-section-title">Modeling &amp; meshing</p><a href="/components/advanced-fillets-chamfers/">Advanced Fillets &amp; Chamfers</a><a href="/components/advanced-hlr/">Advanced HLR</a><a href="/components/advanced-mesher/">Advanced Mesher</a><a href="/components/best-fit/">BestFit</a><a href="/components/feature-recognition/">Catalog-Based Feature Recognition</a><a href="/components/clearance-analysis/">Distance &amp; Clearance Analysis</a><a href="/components/express-mesh/">Express Mesh</a><a href="/components/implicit-geometry/">Implicit Geometry</a><a href="/components/mesh-framework/">Mesh Framework</a><a href="/components/parametric-sketcher/">Parametric Sketcher</a><a href="/components/shape-healing/">Shape Healing &amp; Validation</a><a href="/components/surface-from-scattered-points/">Surface from Scattered Points</a><a href="/components/surface-wrapping/">Surface Wrapping</a><a href="/components/sheet-metal-operations/">Unfolding</a></section><section class="nav-section" aria-label="Automation &amp; visualization"><p class="nav-section-title">Automation &amp; visualization</p><a href="/components/samples/">Advanced Samples</a><a href="/components/cam-library/">CAM Library</a><a href="/components/canonical-recognition/">Canonical Recognition</a><a href="/components/collision-detection/">Collision Detection</a><a href="/components/light-web-viewer/">Light Web Viewer</a><a href="/components/pmi-editor/">PMI Editor</a><a href="/components/pmi-visualization/">PMI View</a><a href="/components/volume-rendering/">Volume Rendering</a></section></div></div><div class="nav-group" data-nav-group><div class="nav-entry"><button type="button" aria-expanded="false" aria-controls="services-menu" aria-label="Open Services menu" data-nav-disclosure data-label="Services">Services<span aria-hidden="true"></span></button></div><div class="nav-menu nav-menu--wide" id="services-menu" hidden><section class="nav-section" aria-label="Commercial services"><p class="nav-section-title">Commercial services</p><a href="/custom-software-development-services/">Custom development overview</a><a href="/technology-support/">Support packages &amp; pricing</a><a href="/training-programs/">Training &amp; e-learning</a><a href="/product-maintenance/">Product maintenance</a></section><section class="nav-section" aria-label="Work with our engineers"><p class="nav-section-title">Work with our engineers</p><a href="/services/technical-support/">Technical assistance</a><a href="/services/expert-consulting/">Architecture &amp; consulting</a><a href="/services/bug-corrections-and-improvements/">Bug fixes &amp; performance</a><a href="/services/integrated_software_solutions/">CAD integration</a><a href="/services/custom-software-development/">Software development</a><a href="/services/software-customization/">Software customization</a></section></div></div><div class="nav-group" data-nav-group><div class="nav-entry"><button class="active" type="button" aria-expanded="false" aria-controls="open-source-menu" aria-label="Open Open Source menu" data-nav-disclosure data-label="Open Source">Open Source<span aria-hidden="true"></span></button></div><div class="nav-menu nav-menu--wide" id="open-source-menu" hidden><section class="nav-section" aria-label="OCCT &amp; documentation"><p class="nav-section-title">OCCT &amp; documentation</p><a href="/open-cascade-technology/">Open CASCADE Technology</a><a href="/documentation/">Documentation overview</a><a href="/dev/doc/overview/html/index.html">Getting started &amp; guides</a><a href="/dev/doc/overview/html/user_guides.html">User guides</a><a href="/dev/doc/refman/html/index.html">C++ API reference</a><a href="/dev/doc/overview/html/occt__upgrade.html">Upgrade guides</a><a href="/dev/doc/overview/html/contribution.html">Contribution guide</a></section><section class="nav-section" aria-label="Community archives"><p class="nav-section-title">Community archives</p><a href="/dev/">Developer archive overview</a><a href="/dev/#forum-directory-title">Forum archive</a><a href="/dev/tickets/">Tickets archive</a></section></div></div><div class="nav-group nav-group--right" data-nav-group><div class="nav-entry"><button type="button" aria-expanded="false" aria-controls="applications-menu" aria-label="Open Applications menu" data-nav-disclosure data-label="Applications">Applications<span aria-hidden="true"></span></button></div><div class="nav-menu" id="applications-menu" hidden><section class="nav-section" aria-label="Explore applications"><p class="nav-section-title">Explore applications</p><a href="/applications/">Applications overview</a><a href="/cascadescope/">CascadeScope</a><a href="/products/">End-user applications</a><a href="/products/cad-rays/">CADRays</a><a href="/products/cad-processor/">CAD Processor</a><a href="/products/cad-assistant/">CAD Assistant</a><a href="/products/cad-builder/">CAD Builder</a></section></div></div><div class="nav-group nav-group--right" data-nav-group><div class="nav-entry"><button type="button" aria-expanded="false" aria-controls="company-menu" aria-label="Open Company menu" data-nav-disclosure data-label="Company">Company<span aria-hidden="true"></span></button></div><div class="nav-menu" id="company-menu" hidden><section class="nav-section" aria-label="About OCCT3D"><p class="nav-section-title">About OCCT3D</p><a href="/about-us/">Company overview</a><a href="/industries/">Industries</a><a href="/success-stories/">Customer stories</a><a href="/customers-and-partners/">Customers &amp; partners</a><a href="/news/">News</a><a href="/careers/">Careers</a><a href="/contact/?topic=general">Contact OCCT3D</a></section></div></div><a class="header-search" href="/search/" aria-label="Search website"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg><span>Search</span></a><a class="header-cta" href="/contact/?topic=general">Contact us</a></nav></div></header>
+<div class="occt-doc-bar">
+  <div class="occt-doc-brand-group">
+    <span>OCCT 8.0.1</span>
+  </div>
+  <nav class="occt-doc-collections" aria-label="Documentation collections">
+    
+    <a href="/dev/doc/overview/html/index.html">Guides</a>
+    <a href="/dev/doc/refman/html/index.html" aria-label="API reference" aria-current="page"><span class="occt-doc-label-wide">API reference</span><span class="occt-doc-label-short" aria-hidden="true">API</span></a>
+  </nav>
+  <button class="occt-doc-search-open" type="button" data-occt-doc-search-open><span class="occt-doc-search-icon" aria-hidden="true"></span><span>Search</span></button>
+</div>
+<dialog class="occt-doc-search-dialog" aria-labelledby="occt-doc-search-title" data-occt-doc-search-dialog>
+  <div class="occt-doc-search-panel">
+    <div class="occt-doc-search-heading">
+      <div><span>OCCT documentation</span><h2 id="occt-doc-search-title">Search guides and API reference</h2></div>
+      <button type="button" aria-label="Close documentation search" data-occt-doc-search-close>&times;</button>
+    </div>
+    <form role="search" data-occt-doc-search-form>
+      <label for="occt-doc-search-input">Search by concept, package, class, or method</label>
+      <input id="occt-doc-search-input" type="search" autocomplete="off" spellcheck="false" data-occt-doc-search-input/>
+    </form>
+    <p class="occt-doc-search-status" role="status" aria-live="polite" data-occt-doc-search-status>Enter at least two characters.</p>
+    <ol class="occt-doc-search-results" data-occt-doc-search-results></ol>
+  </div>
+</dialog>
+<button class="occt-doc-tree-backdrop" type="button" aria-label="Close documentation pages" data-occt-doc-tree-backdrop hidden></button><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="occ_logo.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">Open CASCADE Technology Reference Manual<span id="projectnumber">&#160;8.0.1</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generated by Doxygen 1.17.0 -->
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', () => {
+  initMenu('',true);
+});
+</script>
+<div id="main-nav-mobile">
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2" style="float:right">
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_s_t_e_p_c_a_f_control___reader.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">STEPCAFControl_Reader Class Reference</div></div>
+</div><!--header-->
+<div class="contents" data-pagefind-body>
+
+<p>Provides a tool to read STEP file and put it into DECAF document. Besides transfer of shapes (including assemblies) provided by STEPControl, supports also colors and part names.  
+ <a href="#details">More...</a></p>
+
+<p><code>#include &lt;STEPCAFControl_Reader.hxx&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public Member Functions</h2></td></tr>
+<tr class="memitem:a5dcef9fac5af4e86ccde80010b113ea8" id="r_a5dcef9fac5af4e86ccde80010b113ea8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5dcef9fac5af4e86ccde80010b113ea8">STEPCAFControl_Reader</a> ()</td></tr>
+<tr class="memdesc:a5dcef9fac5af4e86ccde80010b113ea8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a reader with an empty STEP model and sets ColorMode, LayerMode, NameMode and PropsMode to true.  <br /></td></tr>
+<tr class="memitem:aab51f873dd725c64c77f359fb9c0a5e1" id="r_aab51f873dd725c64c77f359fb9c0a5e1"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aab51f873dd725c64c77f359fb9c0a5e1">STEPCAFControl_Reader</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;WS, const bool scratch=true)</td></tr>
+<tr class="memdesc:aab51f873dd725c64c77f359fb9c0a5e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates a reader tool and attaches it to an already existing Session Clears the session if it was not yet set for STEP.  <br /></td></tr>
+<tr class="memitem:aadecfc3088729991a23f9ff510f82598" id="r_aadecfc3088729991a23f9ff510f82598"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#aadecfc3088729991a23f9ff510f82598">~STEPCAFControl_Reader</a> ()</td></tr>
+<tr class="memdesc:aadecfc3088729991a23f9ff510f82598"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destructor.  <br /></td></tr>
+<tr class="memitem:af63625a4a930b0e543babf65246f68ca" id="r_af63625a4a930b0e543babf65246f68ca"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#af63625a4a930b0e543babf65246f68ca">Init</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;WS, const bool scratch=true)</td></tr>
+<tr class="memdesc:af63625a4a930b0e543babf65246f68ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Clears the internal data structures and attaches to a new session Clears the session if it was not yet set for STEP.  <br /></td></tr>
+<tr class="memitem:aeab2eb9ff96bf3d261b6a1862c8e79d0" id="r_aeab2eb9ff96bf3d261b6a1862c8e79d0"><td class="memItemLeft"><a class="el" href="_i_f_select___return_status_8hxx.html#a751547ba469d1e63c4b90ba3371e7e7b">IFSelect_ReturnStatus</a>&#160;</td><td class="memItemRight"><a class="el" href="#aeab2eb9ff96bf3d261b6a1862c8e79d0">ReadFile</a> (const char *const theFileName)</td></tr>
+<tr class="memdesc:aeab2eb9ff96bf3d261b6a1862c8e79d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a file and returns the read status Provided for use like single-file reader.  <br /></td></tr>
+<tr class="memitem:a15d55dd870e49996471c683849925f36" id="r_a15d55dd870e49996471c683849925f36"><td class="memItemLeft"><a class="el" href="_i_f_select___return_status_8hxx.html#a751547ba469d1e63c4b90ba3371e7e7b">IFSelect_ReturnStatus</a>&#160;</td><td class="memItemRight"><a class="el" href="#a15d55dd870e49996471c683849925f36">ReadFile</a> (const char *const theFileName, const <a class="el" href="class_d_e_s_t_e_p___parameters.html">DESTEP_Parameters</a> &amp;theParams)</td></tr>
+<tr class="memdesc:a15d55dd870e49996471c683849925f36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a file and returns the read status Provided for use like single-file reader.  <br /></td></tr>
+<tr class="memitem:a60232ce5c72478fc13fbc637788dd966" id="r_a60232ce5c72478fc13fbc637788dd966"><td class="memItemLeft"><a class="el" href="_i_f_select___return_status_8hxx.html#a751547ba469d1e63c4b90ba3371e7e7b">IFSelect_ReturnStatus</a>&#160;</td><td class="memItemRight"><a class="el" href="#a60232ce5c72478fc13fbc637788dd966">ReadStream</a> (const char *const theName, std::istream &amp;theIStream)</td></tr>
+<tr class="memdesc:a60232ce5c72478fc13fbc637788dd966"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads a file from stream and returns the read status.  <br /></td></tr>
+<tr class="memitem:a49589cb2328ad3bb2a457b2108a66347" id="r_a49589cb2328ad3bb2a457b2108a66347"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a49589cb2328ad3bb2a457b2108a66347">NbRootsForTransfer</a> ()</td></tr>
+<tr class="memdesc:a49589cb2328ad3bb2a457b2108a66347"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns number of roots recognized for transfer Shortcut for <a class="el" href="#aa16543aaa254b88653b9b805ab979e41" title="Returns basic reader as const.">Reader()</a>.<a class="el" href="#a49589cb2328ad3bb2a457b2108a66347" title="Returns number of roots recognized for transfer Shortcut for Reader().NbRootsForTransfer().">NbRootsForTransfer()</a>.  <br /></td></tr>
+<tr class="memitem:ab5c0218fa72e76d418b73b913eb6e97f" id="r_ab5c0218fa72e76d418b73b913eb6e97f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ab5c0218fa72e76d418b73b913eb6e97f">TransferOneRoot</a> (const int num<a class="el" href="_open_gl__glext_8h.html#abb50fc1ead3a02a46fb52daa2045f95c">num</a>, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;theProgress=<a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>())</td></tr>
+<tr class="memdesc:ab5c0218fa72e76d418b73b913eb6e97f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Translates currently loaded STEP file into the document Returns True if succeeded, and False in case of fail Provided for use like single-file reader.  <br /></td></tr>
+<tr class="memitem:a830fd81342b4c95a5b17da0b40ae19cd" id="r_a830fd81342b4c95a5b17da0b40ae19cd"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a830fd81342b4c95a5b17da0b40ae19cd">Transfer</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;theProgress=<a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>())</td></tr>
+<tr class="memdesc:a830fd81342b4c95a5b17da0b40ae19cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Translates currently loaded STEP file into the document Returns True if succeeded, and False in case of fail Provided for use like single-file reader.  <br /></td></tr>
+<tr class="memitem:a56e14ac7b8f65bf905bcbf977ef7b9af" id="r_a56e14ac7b8f65bf905bcbf977ef7b9af"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a56e14ac7b8f65bf905bcbf977ef7b9af">Perform</a> (const <a class="el" href="class_t_collection___ascii_string.html">TCollection_AsciiString</a> &amp;filename, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;theProgress=<a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>())</td></tr>
+<tr class="memitem:a5a337e87ae5996bcc1ad11efca13af4d" id="r_a5a337e87ae5996bcc1ad11efca13af4d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5a337e87ae5996bcc1ad11efca13af4d">Perform</a> (const <a class="el" href="class_t_collection___ascii_string.html">TCollection_AsciiString</a> &amp;filename, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="class_d_e_s_t_e_p___parameters.html">DESTEP_Parameters</a> &amp;theParams, const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;theProgress=<a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>())</td></tr>
+<tr class="memitem:a042727dfca71998a55902d24f3ef1b60" id="r_a042727dfca71998a55902d24f3ef1b60"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a042727dfca71998a55902d24f3ef1b60">Perform</a> (const char *const filename, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;theProgress=<a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>())</td></tr>
+<tr class="memdesc:a042727dfca71998a55902d24f3ef1b60"><td class="mdescLeft">&#160;</td><td class="mdescRight">Translate STEP file given by filename into the document Return True if succeeded, and False in case of fail.  <br /></td></tr>
+<tr class="memitem:a5a753393b19d244884663f2ed716956a" id="r_a5a753393b19d244884663f2ed716956a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5a753393b19d244884663f2ed716956a">Perform</a> (const char *const filename, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="class_d_e_s_t_e_p___parameters.html">DESTEP_Parameters</a> &amp;theParams, const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;theProgress=<a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>())</td></tr>
+<tr class="memdesc:a5a753393b19d244884663f2ed716956a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Translate STEP file given by filename into the document Return True if succeeded, and False in case of fail.  <br /></td></tr>
+<tr class="memitem:a784dfb584ff16c86e25484f84d9c515e" id="r_a784dfb584ff16c86e25484f84d9c515e"><td class="memItemLeft">const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="class_t_collection___ascii_string.html">TCollection_AsciiString</a>, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a784dfb584ff16c86e25484f84d9c515e">ExternFiles</a> () const</td></tr>
+<tr class="memdesc:a784dfb584ff16c86e25484f84d9c515e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns data on external files Returns Null handle if no external files are read.  <br /></td></tr>
+<tr class="memitem:a70ab30e72373c227906d3e7b9032a8f0" id="r_a70ab30e72373c227906d3e7b9032a8f0"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a70ab30e72373c227906d3e7b9032a8f0">ExternFile</a> (const char *const name<a class="el" href="_open_gl__glext_8h.html#ad977737dfc9a274a62741b9500c49a32">name</a>, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; &amp;ef) const</td></tr>
+<tr class="memdesc:a70ab30e72373c227906d3e7b9032a8f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns data on external file by its name Returns False if no external file with given name is read.  <br /></td></tr>
+<tr class="memitem:a44e20a6d569ed0ef4c5efb3b4bd04ce8" id="r_a44e20a6d569ed0ef4c5efb3b4bd04ce8"><td class="memItemLeft"><a class="el" href="class_s_t_e_p_control___reader.html">STEPControl_Reader</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a44e20a6d569ed0ef4c5efb3b4bd04ce8">ChangeReader</a> ()</td></tr>
+<tr class="memdesc:a44e20a6d569ed0ef4c5efb3b4bd04ce8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns basic reader.  <br /></td></tr>
+<tr class="memitem:aa16543aaa254b88653b9b805ab979e41" id="r_aa16543aaa254b88653b9b805ab979e41"><td class="memItemLeft">const <a class="el" href="class_s_t_e_p_control___reader.html">STEPControl_Reader</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#aa16543aaa254b88653b9b805ab979e41">Reader</a> () const</td></tr>
+<tr class="memdesc:aa16543aaa254b88653b9b805ab979e41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns basic reader as const.  <br /></td></tr>
+<tr class="memitem:a2d28e5aaae9eeae7eb179a17de66848b" id="r_a2d28e5aaae9eeae7eb179a17de66848b"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#a2d28e5aaae9eeae7eb179a17de66848b">SetColorMode</a> (const bool colormode)</td></tr>
+<tr class="memdesc:a2d28e5aaae9eeae7eb179a17de66848b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set ColorMode for indicate read Colors or not.  <br /></td></tr>
+<tr class="memitem:ac14e004e52c8a4e63b7d134f421c2a1f" id="r_ac14e004e52c8a4e63b7d134f421c2a1f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ac14e004e52c8a4e63b7d134f421c2a1f">GetColorMode</a> () const</td></tr>
+<tr class="memitem:aaab8cb6c12f2449e8d0460398f4caee3" id="r_aaab8cb6c12f2449e8d0460398f4caee3"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#aaab8cb6c12f2449e8d0460398f4caee3">SetNameMode</a> (const bool namemode)</td></tr>
+<tr class="memdesc:aaab8cb6c12f2449e8d0460398f4caee3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set NameMode for indicate read Name or not.  <br /></td></tr>
+<tr class="memitem:ad9437cc90cabbfc49cc6925932fd6edb" id="r_ad9437cc90cabbfc49cc6925932fd6edb"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad9437cc90cabbfc49cc6925932fd6edb">GetNameMode</a> () const</td></tr>
+<tr class="memitem:ae555c96d7a3649151aa67ed23e171c9a" id="r_ae555c96d7a3649151aa67ed23e171c9a"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae555c96d7a3649151aa67ed23e171c9a">SetLayerMode</a> (const bool layermode)</td></tr>
+<tr class="memdesc:ae555c96d7a3649151aa67ed23e171c9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set LayerMode for indicate read Layers or not.  <br /></td></tr>
+<tr class="memitem:ad1d2e4d7b68e3fa4dcd9b3f8189b769d" id="r_ad1d2e4d7b68e3fa4dcd9b3f8189b769d"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad1d2e4d7b68e3fa4dcd9b3f8189b769d">GetLayerMode</a> () const</td></tr>
+<tr class="memitem:a1deaf80fe96c7b0dd8efec38224e7d3a" id="r_a1deaf80fe96c7b0dd8efec38224e7d3a"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1deaf80fe96c7b0dd8efec38224e7d3a">SetPropsMode</a> (const bool propsmode)</td></tr>
+<tr class="memdesc:a1deaf80fe96c7b0dd8efec38224e7d3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">PropsMode for indicate read Validation properties or not.  <br /></td></tr>
+<tr class="memitem:ab93e6a587eb8591b810c052912b4238b" id="r_ab93e6a587eb8591b810c052912b4238b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ab93e6a587eb8591b810c052912b4238b">GetPropsMode</a> () const</td></tr>
+<tr class="memitem:ac9f737eba85200d91048b4a022d810d2" id="r_ac9f737eba85200d91048b4a022d810d2"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#ac9f737eba85200d91048b4a022d810d2">SetMetaMode</a> (const bool theMetaMode)</td></tr>
+<tr class="memdesc:ac9f737eba85200d91048b4a022d810d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">MetaMode for indicate read Metadata or not.  <br /></td></tr>
+<tr class="memitem:a6ba6a185636c166bddaf941c84fb4e94" id="r_a6ba6a185636c166bddaf941c84fb4e94"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6ba6a185636c166bddaf941c84fb4e94">GetMetaMode</a> () const</td></tr>
+<tr class="memitem:a7c916b0aa5a4fdccc534ab3413295638" id="r_a7c916b0aa5a4fdccc534ab3413295638"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7c916b0aa5a4fdccc534ab3413295638">SetProductMetaMode</a> (const bool theProductMetaMode)</td></tr>
+<tr class="memdesc:a7c916b0aa5a4fdccc534ab3413295638"><td class="mdescLeft">&#160;</td><td class="mdescRight">MetaMode for indicate whether to read Product Metadata or not.  <br /></td></tr>
+<tr class="memitem:a6ff63e5aab15aa947647d05c30dbd2ca" id="r_a6ff63e5aab15aa947647d05c30dbd2ca"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6ff63e5aab15aa947647d05c30dbd2ca">GetProductMetaMode</a> () const</td></tr>
+<tr class="memitem:ada4b1314977a4453017db4a0a09c81b9" id="r_ada4b1314977a4453017db4a0a09c81b9"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#ada4b1314977a4453017db4a0a09c81b9">SetSHUOMode</a> (const bool shuomode)</td></tr>
+<tr class="memdesc:ada4b1314977a4453017db4a0a09c81b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set SHUO mode for indicate write SHUO or not.  <br /></td></tr>
+<tr class="memitem:a422336326ff720871ff7d363503a14f8" id="r_a422336326ff720871ff7d363503a14f8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a422336326ff720871ff7d363503a14f8">GetSHUOMode</a> () const</td></tr>
+<tr class="memitem:a4b59f7157f9bb3bae088e796ec1f915d" id="r_a4b59f7157f9bb3bae088e796ec1f915d"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4b59f7157f9bb3bae088e796ec1f915d">SetGDTMode</a> (const bool gdtmode)</td></tr>
+<tr class="memdesc:a4b59f7157f9bb3bae088e796ec1f915d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set GDT mode for indicate write GDT or not.  <br /></td></tr>
+<tr class="memitem:af89119804cb96b4ee342d0d9e1296476" id="r_af89119804cb96b4ee342d0d9e1296476"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af89119804cb96b4ee342d0d9e1296476">GetGDTMode</a> () const</td></tr>
+<tr class="memitem:aa4f642b57aa9864547569f072ddf7a5c" id="r_aa4f642b57aa9864547569f072ddf7a5c"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#aa4f642b57aa9864547569f072ddf7a5c">SetMatMode</a> (const bool matmode)</td></tr>
+<tr class="memdesc:aa4f642b57aa9864547569f072ddf7a5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set Material mode.  <br /></td></tr>
+<tr class="memitem:a31913aa8df71d1a3b6132d2c76c1cb0a" id="r_a31913aa8df71d1a3b6132d2c76c1cb0a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a31913aa8df71d1a3b6132d2c76c1cb0a">GetMatMode</a> () const</td></tr>
+<tr class="memitem:a90fe6658b82d1e7a3144d554a84994bd" id="r_a90fe6658b82d1e7a3144d554a84994bd"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#a90fe6658b82d1e7a3144d554a84994bd">SetViewMode</a> (const bool viewmode)</td></tr>
+<tr class="memdesc:a90fe6658b82d1e7a3144d554a84994bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set View mode.  <br /></td></tr>
+<tr class="memitem:abf92433a820cd6f0f7be3d654bc6de02" id="r_abf92433a820cd6f0f7be3d654bc6de02"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#abf92433a820cd6f0f7be3d654bc6de02">GetViewMode</a> () const</td></tr>
+<tr class="memdesc:abf92433a820cd6f0f7be3d654bc6de02"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get View mode.  <br /></td></tr>
+<tr class="memitem:a4a1737468e0c9bc9db43794759caec02" id="r_a4a1737468e0c9bc9db43794759caec02"><td class="memItemLeft">const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="class_topo_d_s___shape.html">TopoDS_Shape</a>, <a class="el" href="class_t_d_f___label.html">TDF_Label</a>, <a class="el" href="class_top_tools___shape_map_hasher.html">TopTools_ShapeMapHasher</a> &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a4a1737468e0c9bc9db43794759caec02">GetShapeLabelMap</a> () const</td></tr>
+<tr class="memitem:a06478cb059131e4539fe282fa350f7a1" id="r_a06478cb059131e4539fe282fa350f7a1"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#a06478cb059131e4539fe282fa350f7a1">SetShapeFixParameters</a> (const <a class="el" href="class_x_s_algo___shape_processor.html#aefcacc664a739813bd2e83dc170d6b54">XSAlgo_ShapeProcessor::ParameterMap</a> &amp;theParameters)</td></tr>
+<tr class="memdesc:a06478cb059131e4539fe282fa350f7a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets parameters for shape processing.  <br /></td></tr>
+<tr class="memitem:a8be0a8eaf5979fed2e8acf91b65d0848" id="r_a8be0a8eaf5979fed2e8acf91b65d0848"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8be0a8eaf5979fed2e8acf91b65d0848">SetShapeFixParameters</a> (<a class="el" href="class_x_s_algo___shape_processor.html#aefcacc664a739813bd2e83dc170d6b54">XSAlgo_ShapeProcessor::ParameterMap</a> &amp;&amp;theParameters)</td></tr>
+<tr class="memdesc:a8be0a8eaf5979fed2e8acf91b65d0848"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets parameters for shape processing. Parameters are moved from the input map.  <br /></td></tr>
+<tr class="memitem:ad118e065c1459d5a26ca7e9a7c9383b4" id="r_ad118e065c1459d5a26ca7e9a7c9383b4"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#ad118e065c1459d5a26ca7e9a7c9383b4">SetShapeFixParameters</a> (const <a class="el" href="struct_d_e___shape_fix_parameters.html">DE_ShapeFixParameters</a> &amp;theParameters, const <a class="el" href="class_x_s_algo___shape_processor.html#aefcacc664a739813bd2e83dc170d6b54">XSAlgo_ShapeProcessor::ParameterMap</a> &amp;theAdditionalParameters={})</td></tr>
+<tr class="memdesc:ad118e065c1459d5a26ca7e9a7c9383b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets parameters for shape processing. Parameters from <code class="param">theParameters</code> are copied to the internal map. Parameters from <code class="param">theAdditionalParameters</code> are copied to the internal map if they are not present in <code class="param">theParameters</code>.  <br /></td></tr>
+<tr class="memitem:a3ac72cec69cf87f727a0690eefdc9561" id="r_a3ac72cec69cf87f727a0690eefdc9561"><td class="memItemLeft">const <a class="el" href="class_x_s_algo___shape_processor.html#aefcacc664a739813bd2e83dc170d6b54">XSAlgo_ShapeProcessor::ParameterMap</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a3ac72cec69cf87f727a0690eefdc9561">GetShapeFixParameters</a> () const</td></tr>
+<tr class="memdesc:a3ac72cec69cf87f727a0690eefdc9561"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns parameters for shape processing that was set by SetParameters() method.  <br /></td></tr>
+<tr class="memitem:a402f4d5f97d9476c22952f0f2383a10e" id="r_a402f4d5f97d9476c22952f0f2383a10e"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#a402f4d5f97d9476c22952f0f2383a10e">SetShapeProcessFlags</a> (const <a class="el" href="class_shape_process.html#acc4663d66c729ab2ac022b0fb3c41503">ShapeProcess::OperationsFlags</a> &amp;theFlags)</td></tr>
+<tr class="memdesc:a402f4d5f97d9476c22952f0f2383a10e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets flags defining operations to be performed on shapes.  <br /></td></tr>
+<tr class="memitem:a16e4ab815174edf1f1767c833d580213" id="r_a16e4ab815174edf1f1767c833d580213"><td class="memItemLeft">const <a class="el" href="class_x_s_algo___shape_processor.html#a1d9d506a9441fadea1b2e55f59344097">XSAlgo_ShapeProcessor::ProcessingFlags</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a16e4ab815174edf1f1767c833d580213">GetShapeProcessFlags</a> () const</td></tr>
+<tr class="memdesc:a16e4ab815174edf1f1767c833d580213"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns flags defining operations to be performed on shapes.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a8088c56873ccb147b74000b047d46a91" id="r_a8088c56873ccb147b74000b047d46a91"><td class="memItemLeft">static <a class="el" href="class_t_d_f___label.html">TDF_Label</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8088c56873ccb147b74000b047d46a91">FindInstance</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_repr___next_assembly_usage_occurrence.html">StepRepr_NextAssemblyUsageOccurrence</a> &gt; &amp;NAUO, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;STool, const <a class="el" href="class_s_t_e_p_construct___tool.html">STEPConstruct_Tool</a> &amp;Tool, const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="class_topo_d_s___shape.html">TopoDS_Shape</a>, <a class="el" href="class_t_d_f___label.html">TDF_Label</a>, <a class="el" href="class_top_tools___shape_map_hasher.html">TopTools_ShapeMapHasher</a> &gt; &amp;ShapeLabelMap)</td></tr>
+<tr class="memdesc:a8088c56873ccb147b74000b047d46a91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns label of instance of an assembly component corresponding to a given NAUO.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a8d65043ec5343e136fcec60e78c54e34" id="r_a8d65043ec5343e136fcec60e78c54e34"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8d65043ec5343e136fcec60e78c54e34">Transfer</a> (<a class="el" href="class_s_t_e_p_control___reader.html">STEPControl_Reader</a> &amp;rd, const int num<a class="el" href="_open_gl__glext_8h.html#abb50fc1ead3a02a46fb52daa2045f95c">num</a>, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, <a class="el" href="class_n_collection___sequence.html">NCollection_Sequence</a>&lt; <a class="el" href="class_t_d_f___label.html">TDF_Label</a> &gt; &amp;Lseq, const bool asOne=false, const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;theProgress=<a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>())</td></tr>
+<tr class="memdesc:a8d65043ec5343e136fcec60e78c54e34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Translates STEP file already loaded into the reader into the document If num==0, translates all roots, else only root number num Returns True if succeeded, and False in case of fail If asOne is True, in case of multiple results composes them into assembly. Fills sequence of produced labels.  <br /></td></tr>
+<tr class="memitem:a82689fe91b28ad0007d180f067576c90" id="r_a82689fe91b28ad0007d180f067576c90"><td class="memItemLeft"><a class="el" href="class_t_d_f___label.html">TDF_Label</a>&#160;</td><td class="memItemRight"><a class="el" href="#a82689fe91b28ad0007d180f067576c90">AddShape</a> (const <a class="el" href="class_topo_d_s___shape.html">TopoDS_Shape</a> &amp;S, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;STool, const <a class="el" href="class_n_collection___map.html">NCollection_Map</a>&lt; <a class="el" href="class_topo_d_s___shape.html">TopoDS_Shape</a>, <a class="el" href="class_top_tools___shape_map_hasher.html">TopTools_ShapeMapHasher</a> &gt; &amp;NewShapesMap, const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="class_topo_d_s___shape.html">TopoDS_Shape</a>, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_basic___product_definition.html">StepBasic_ProductDefinition</a> &gt;, <a class="el" href="class_top_tools___shape_map_hasher.html">TopTools_ShapeMapHasher</a> &gt; &amp;ShapePDMap, const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_basic___product_definition.html">StepBasic_ProductDefinition</a> &gt;, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; &gt; &amp;PDFileMap)</td></tr>
+<tr class="memdesc:a82689fe91b28ad0007d180f067576c90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Add a shape to a document Depending on a case, this shape can be added as one, or as assembly, or (in case if it is associated with external reference) taken as that referred shape.  <br /></td></tr>
+<tr class="memitem:a09f106427176cafeda80c331bfa631ad" id="r_a09f106427176cafeda80c331bfa631ad"><td class="memItemLeft"><a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a09f106427176cafeda80c331bfa631ad">ReadExternFile</a> (const char *const file, const char *const fullpath, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;theProgress=<a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>())</td></tr>
+<tr class="memdesc:a09f106427176cafeda80c331bfa631ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads (or if returns already read) extern file with given name.  <br /></td></tr>
+<tr class="memitem:a4240174f52264ad9d6f58e6ea39d92c1" id="r_a4240174f52264ad9d6f58e6ea39d92c1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a4240174f52264ad9d6f58e6ea39d92c1">ReadColors</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;WS, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="class_step_data___factors.html">StepData_Factors</a> &amp;theLocalFactors=<a class="el" href="class_step_data___factors.html">StepData_Factors</a>()) const</td></tr>
+<tr class="memdesc:a4240174f52264ad9d6f58e6ea39d92c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads style assignments from STEP model and sets corresponding color assignments in the DECAF document.  <br /></td></tr>
+<tr class="memitem:a2edac9df3477692970d6b57c25432f61" id="r_a2edac9df3477692970d6b57c25432f61"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2edac9df3477692970d6b57c25432f61">ReadNames</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;WS, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_basic___product_definition.html">StepBasic_ProductDefinition</a> &gt;, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; &gt; &amp;PDFileMap) const</td></tr>
+<tr class="memdesc:a2edac9df3477692970d6b57c25432f61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads names of parts defined in the STEP model and assigns them to corresponding labels in the DECAF document.  <br /></td></tr>
+<tr class="memitem:a1b38adf0bf34472e6b98685f377aa620" id="r_a1b38adf0bf34472e6b98685f377aa620"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a1b38adf0bf34472e6b98685f377aa620">ReadValProps</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;WS, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_basic___product_definition.html">StepBasic_ProductDefinition</a> &gt;, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; &gt; &amp;PDFileMap, const <a class="el" href="class_step_data___factors.html">StepData_Factors</a> &amp;theLocalFactors=<a class="el" href="class_step_data___factors.html">StepData_Factors</a>()) const</td></tr>
+<tr class="memdesc:a1b38adf0bf34472e6b98685f377aa620"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads validation properties assigned to shapes in the STEP model and assigns them to corresponding labels in the DECAF document.  <br /></td></tr>
+<tr class="memitem:a57e07923c638b3c832a7486a4b4ba684" id="r_a57e07923c638b3c832a7486a4b4ba684"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a57e07923c638b3c832a7486a4b4ba684">ReadMetadata</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;theWS, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;theDoc, const <a class="el" href="class_step_data___factors.html">StepData_Factors</a> &amp;theLocalFactors=<a class="el" href="class_step_data___factors.html">StepData_Factors</a>()) const</td></tr>
+<tr class="memdesc:a57e07923c638b3c832a7486a4b4ba684"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads metadata assigned to shapes in the STEP model and assigns them to corresponding labels in the DECAF document.  <br /></td></tr>
+<tr class="memitem:ad2d9fbfc09a20b3cdc6950acdb93e742" id="r_ad2d9fbfc09a20b3cdc6950acdb93e742"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad2d9fbfc09a20b3cdc6950acdb93e742">ReadProductMetadata</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;theWS, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;theDoc) const</td></tr>
+<tr class="memitem:a0b2c64df1b9b1da43ba6b5ec8d93f85f" id="r_a0b2c64df1b9b1da43ba6b5ec8d93f85f"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0b2c64df1b9b1da43ba6b5ec8d93f85f">ReadLayers</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;WS, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc) const</td></tr>
+<tr class="memdesc:a0b2c64df1b9b1da43ba6b5ec8d93f85f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads layers of parts defined in the STEP model and set reference between shape and layers in the DECAF document.  <br /></td></tr>
+<tr class="memitem:a626b113ded404f7e772ad521344d105b" id="r_a626b113ded404f7e772ad521344d105b"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a626b113ded404f7e772ad521344d105b">ReadSHUOs</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;WS, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_basic___product_definition.html">StepBasic_ProductDefinition</a> &gt;, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; &gt; &amp;PDFileMap) const</td></tr>
+<tr class="memdesc:a626b113ded404f7e772ad521344d105b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads SHUO for instances defined in the STEP model and set reference between shape instances from different assemblyes.  <br /></td></tr>
+<tr class="memitem:a5ab1b65c5f60aef39745d5126339c7f8" id="r_a5ab1b65c5f60aef39745d5126339c7f8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a5ab1b65c5f60aef39745d5126339c7f8">ReadGDTs</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;WS, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="class_step_data___factors.html">StepData_Factors</a> &amp;theLocalFactors=<a class="el" href="class_step_data___factors.html">StepData_Factors</a>())</td></tr>
+<tr class="memdesc:a5ab1b65c5f60aef39745d5126339c7f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads D&amp;GT for instances defined in the STEP model and set reference between shape instances from different assemblyes.  <br /></td></tr>
+<tr class="memitem:a8863b7bcb4c21576edb62884ea9f58c5" id="r_a8863b7bcb4c21576edb62884ea9f58c5"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a8863b7bcb4c21576edb62884ea9f58c5">ReadMaterials</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;WS, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;doc, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_n_collection___h_sequence.html">NCollection_HSequence</a>&lt; <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_standard___transient.html">Standard_Transient</a> &gt; &gt; &gt; &amp;SeqPDS, const <a class="el" href="class_step_data___factors.html">StepData_Factors</a> &amp;theLocalFactors=<a class="el" href="class_step_data___factors.html">StepData_Factors</a>()) const</td></tr>
+<tr class="memdesc:a8863b7bcb4c21576edb62884ea9f58c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads materials for instances defined in the STEP model and set reference between shape instances from different assemblyes.  <br /></td></tr>
+<tr class="memitem:a0fbaed783168208c8ee4235d6008f7c1" id="r_a0fbaed783168208c8ee4235d6008f7c1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a0fbaed783168208c8ee4235d6008f7c1">ReadViews</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;theWS, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;theDoc, const <a class="el" href="class_step_data___factors.html">StepData_Factors</a> &amp;theLocalFactors=<a class="el" href="class_step_data___factors.html">StepData_Factors</a>()) const</td></tr>
+<tr class="memdesc:a0fbaed783168208c8ee4235d6008f7c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads Views for instances defined in the STEP model.  <br /></td></tr>
+<tr class="memitem:aac67b2d13e4e90562c89f7028c9d02e3" id="r_aac67b2d13e4e90562c89f7028c9d02e3"><td class="memItemLeft"><a class="el" href="class_t_d_f___label.html">TDF_Label</a>&#160;</td><td class="memItemRight"><a class="el" href="#aac67b2d13e4e90562c89f7028c9d02e3">SettleShapeData</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_repr___representation_item.html">StepRepr_RepresentationItem</a> &gt; &amp;theItem, const <a class="el" href="class_t_d_f___label.html">TDF_Label</a> &amp;theLab, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;theShapeTool, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_transfer___transient_process.html">Transfer_TransientProcess</a> &gt; &amp;theTP) const</td></tr>
+<tr class="memdesc:aac67b2d13e4e90562c89f7028c9d02e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Populates the sub-Label of the passed <a class="el" href="class_t_d_f.html" title="This package provides data framework for binding features and data structures.">TDF</a> Label with shape data associated with the given STEP Representation Item, including naming and topological information.  <br /></td></tr>
+<tr class="memitem:a358c047a503d6d46bedf13af85a8e37b" id="r_a358c047a503d6d46bedf13af85a8e37b"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#a358c047a503d6d46bedf13af85a8e37b">ExpandSubShapes</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;theShapeTool, const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="class_topo_d_s___shape.html">TopoDS_Shape</a>, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_basic___product_definition.html">StepBasic_ProductDefinition</a> &gt;, <a class="el" href="class_top_tools___shape_map_hasher.html">TopTools_ShapeMapHasher</a> &gt; &amp;theShapePDMap) const</td></tr>
+<tr class="memdesc:a358c047a503d6d46bedf13af85a8e37b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Given the maps of already translated shapes, this method expands their correspondent Labels in XDE Document so that to have a dedicated sub-Label for each sub-shape coming with associated name in its STEP Representation Item.  <br /></td></tr>
+<tr class="memitem:a4659deb788113a6837e211616fdeb8cd" id="r_a4659deb788113a6837e211616fdeb8cd"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4659deb788113a6837e211616fdeb8cd">ExpandManifoldSolidBrep</a> (<a class="el" href="class_t_d_f___label.html">TDF_Label</a> &amp;theLab, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_repr___representation_item.html">StepRepr_RepresentationItem</a> &gt; &amp;theItem, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_transfer___transient_process.html">Transfer_TransientProcess</a> &gt; &amp;theTP, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;theShapeTool) const</td></tr>
+<tr class="memdesc:a4659deb788113a6837e211616fdeb8cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expands the topological structure of Manifold Solid BRep STEP entity to OCAF sub-tree. Entities having no names associated via their Representation Items are skipped.  <br /></td></tr>
+<tr class="memitem:aff06ba56711d20f494ddac5b54a5935e" id="r_aff06ba56711d20f494ddac5b54a5935e"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#aff06ba56711d20f494ddac5b54a5935e">ExpandSBSM</a> (<a class="el" href="class_t_d_f___label.html">TDF_Label</a> &amp;theLab, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_repr___representation_item.html">StepRepr_RepresentationItem</a> &gt; &amp;theItem, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_transfer___transient_process.html">Transfer_TransientProcess</a> &gt; &amp;theTP, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;theShapeTool) const</td></tr>
+<tr class="memdesc:aff06ba56711d20f494ddac5b54a5935e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expands the topological structure of Shell-Based Surface Model STEP entity to OCAF sub-tree. Entities having no names associated via their Representation Items are skipped.  <br /></td></tr>
+<tr class="memitem:a7d303225c2f551d0cb3937b0e72d9d6d" id="r_a7d303225c2f551d0cb3937b0e72d9d6d"><td class="memItemLeft"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a>&#160;</td><td class="memItemRight"><a class="el" href="#a7d303225c2f551d0cb3937b0e72d9d6d">ExpandShell</a> (const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_shape___connected_face_set.html">StepShape_ConnectedFaceSet</a> &gt; &amp;theShell, <a class="el" href="class_t_d_f___label.html">TDF_Label</a> &amp;theLab, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_transfer___transient_process.html">Transfer_TransientProcess</a> &gt; &amp;theTP, const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;theShapeTool) const</td></tr>
+<tr class="memdesc:a7d303225c2f551d0cb3937b0e72d9d6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Expands STEP Shell structure to OCAF sub-tree. Entities having no names associated via their Representation Items are skipped.  <br /></td></tr>
+<tr class="memitem:a9066c95508606a3c000c303a7e588eda" id="r_a9066c95508606a3c000c303a7e588eda"><td class="memItemLeft">virtual <a class="el" href="class_t_collection___extended_string.html">TCollection_ExtendedString</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9066c95508606a3c000c303a7e588eda">convertName</a> (const <a class="el" href="class_t_collection___ascii_string.html">TCollection_AsciiString</a> &amp;theName) const</td></tr>
+<tr class="memdesc:a9066c95508606a3c000c303a7e588eda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert name into UNICODE text.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Provides a tool to read STEP file and put it into DECAF document. Besides transfer of shapes (including assemblies) provided by STEPControl, supports also colors and part names. </p>
+<p>This reader supports reading files with external references i.e. multifile reading It behaves as usual Reader (from STEPControl) for the main file (e.g. if it is single file) Results of reading other files can be accessed by name of the file or by iterating on a readers </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="a5dcef9fac5af4e86ccde80010b113ea8" name="a5dcef9fac5af4e86ccde80010b113ea8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5dcef9fac5af4e86ccde80010b113ea8">&#9670;&#160;</a></span>STEPCAFControl_Reader() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">STEPCAFControl_Reader::STEPCAFControl_Reader </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates a reader with an empty STEP model and sets ColorMode, LayerMode, NameMode and PropsMode to true. </p>
+
+</div>
+</div>
+<a id="aab51f873dd725c64c77f359fb9c0a5e1" name="aab51f873dd725c64c77f359fb9c0a5e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab51f873dd725c64c77f359fb9c0a5e1">&#9670;&#160;</a></span>STEPCAFControl_Reader() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">STEPCAFControl_Reader::STEPCAFControl_Reader </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>WS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>scratch</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Creates a reader tool and attaches it to an already existing Session Clears the session if it was not yet set for STEP. </p>
+
+</div>
+</div>
+<a id="aadecfc3088729991a23f9ff510f82598" name="aadecfc3088729991a23f9ff510f82598"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aadecfc3088729991a23f9ff510f82598">&#9670;&#160;</a></span>~STEPCAFControl_Reader()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual STEPCAFControl_Reader::~STEPCAFControl_Reader </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Destructor. </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a82689fe91b28ad0007d180f067576c90" name="a82689fe91b28ad0007d180f067576c90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82689fe91b28ad0007d180f067576c90">&#9670;&#160;</a></span>AddShape()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_t_d_f___label.html">TDF_Label</a> STEPCAFControl_Reader::AddShape </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_topo_d_s___shape.html">TopoDS_Shape</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>S</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>STool</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_n_collection___map.html">NCollection_Map</a>&lt; <a class="el" href="class_topo_d_s___shape.html">TopoDS_Shape</a>, <a class="el" href="class_top_tools___shape_map_hasher.html">TopTools_ShapeMapHasher</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>NewShapesMap</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="class_topo_d_s___shape.html">TopoDS_Shape</a>, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_basic___product_definition.html">StepBasic_ProductDefinition</a> &gt;, <a class="el" href="class_top_tools___shape_map_hasher.html">TopTools_ShapeMapHasher</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ShapePDMap</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_basic___product_definition.html">StepBasic_ProductDefinition</a> &gt;, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>PDFileMap</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add a shape to a document Depending on a case, this shape can be added as one, or as assembly, or (in case if it is associated with external reference) taken as that referred shape. </p>
+
+</div>
+</div>
+<a id="a44e20a6d569ed0ef4c5efb3b4bd04ce8" name="a44e20a6d569ed0ef4c5efb3b4bd04ce8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44e20a6d569ed0ef4c5efb3b4bd04ce8">&#9670;&#160;</a></span>ChangeReader()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_s_t_e_p_control___reader.html">STEPControl_Reader</a> &amp; STEPCAFControl_Reader::ChangeReader </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns basic reader. </p>
+
+</div>
+</div>
+<a id="a9066c95508606a3c000c303a7e588eda" name="a9066c95508606a3c000c303a7e588eda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9066c95508606a3c000c303a7e588eda">&#9670;&#160;</a></span>convertName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="class_t_collection___extended_string.html">TCollection_ExtendedString</a> STEPCAFControl_Reader::convertName </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_t_collection___ascii_string.html">TCollection_AsciiString</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theName</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert name into UNICODE text. </p>
+
+</div>
+</div>
+<a id="a4659deb788113a6837e211616fdeb8cd" name="a4659deb788113a6837e211616fdeb8cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4659deb788113a6837e211616fdeb8cd">&#9670;&#160;</a></span>ExpandManifoldSolidBrep()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::ExpandManifoldSolidBrep </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_t_d_f___label.html">TDF_Label</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theLab</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_repr___representation_item.html">StepRepr_RepresentationItem</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theItem</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_transfer___transient_process.html">Transfer_TransientProcess</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theTP</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theShapeTool</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Expands the topological structure of Manifold Solid BRep STEP entity to OCAF sub-tree. Entities having no names associated via their Representation Items are skipped. </p>
+
+</div>
+</div>
+<a id="aff06ba56711d20f494ddac5b54a5935e" name="aff06ba56711d20f494ddac5b54a5935e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff06ba56711d20f494ddac5b54a5935e">&#9670;&#160;</a></span>ExpandSBSM()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::ExpandSBSM </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_t_d_f___label.html">TDF_Label</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theLab</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_repr___representation_item.html">StepRepr_RepresentationItem</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theItem</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_transfer___transient_process.html">Transfer_TransientProcess</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theTP</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theShapeTool</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Expands the topological structure of Shell-Based Surface Model STEP entity to OCAF sub-tree. Entities having no names associated via their Representation Items are skipped. </p>
+
+</div>
+</div>
+<a id="a7d303225c2f551d0cb3937b0e72d9d6d" name="a7d303225c2f551d0cb3937b0e72d9d6d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d303225c2f551d0cb3937b0e72d9d6d">&#9670;&#160;</a></span>ExpandShell()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::ExpandShell </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_shape___connected_face_set.html">StepShape_ConnectedFaceSet</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theShell</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_t_d_f___label.html">TDF_Label</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theLab</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_transfer___transient_process.html">Transfer_TransientProcess</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theTP</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theShapeTool</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Expands STEP Shell structure to OCAF sub-tree. Entities having no names associated via their Representation Items are skipped. </p>
+
+</div>
+</div>
+<a id="a358c047a503d6d46bedf13af85a8e37b" name="a358c047a503d6d46bedf13af85a8e37b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a358c047a503d6d46bedf13af85a8e37b">&#9670;&#160;</a></span>ExpandSubShapes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::ExpandSubShapes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theShapeTool</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="class_topo_d_s___shape.html">TopoDS_Shape</a>, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_basic___product_definition.html">StepBasic_ProductDefinition</a> &gt;, <a class="el" href="class_top_tools___shape_map_hasher.html">TopTools_ShapeMapHasher</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theShapePDMap</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Given the maps of already translated shapes, this method expands their correspondent Labels in XDE Document so that to have a dedicated sub-Label for each sub-shape coming with associated name in its STEP Representation Item. </p>
+
+</div>
+</div>
+<a id="a70ab30e72373c227906d3e7b9032a8f0" name="a70ab30e72373c227906d3e7b9032a8f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70ab30e72373c227906d3e7b9032a8f0">&#9670;&#160;</a></span>ExternFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::ExternFile </td>
+          <td>(</td>
+          <td class="paramtype">const char *const</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ef</em></span>&#160;) const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns data on external file by its name Returns False if no external file with given name is read. </p>
+
+</div>
+</div>
+<a id="a784dfb584ff16c86e25484f84d9c515e" name="a784dfb584ff16c86e25484f84d9c515e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a784dfb584ff16c86e25484f84d9c515e">&#9670;&#160;</a></span>ExternFiles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="class_t_collection___ascii_string.html">TCollection_AsciiString</a>, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; &gt; &amp; STEPCAFControl_Reader::ExternFiles </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns data on external files Returns Null handle if no external files are read. </p>
+
+</div>
+</div>
+<a id="a8088c56873ccb147b74000b047d46a91" name="a8088c56873ccb147b74000b047d46a91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8088c56873ccb147b74000b047d46a91">&#9670;&#160;</a></span>FindInstance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_t_d_f___label.html">TDF_Label</a> STEPCAFControl_Reader::FindInstance </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_repr___next_assembly_usage_occurrence.html">StepRepr_NextAssemblyUsageOccurrence</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>NAUO</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>STool</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_s_t_e_p_construct___tool.html">STEPConstruct_Tool</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>Tool</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="class_topo_d_s___shape.html">TopoDS_Shape</a>, <a class="el" href="class_t_d_f___label.html">TDF_Label</a>, <a class="el" href="class_top_tools___shape_map_hasher.html">TopTools_ShapeMapHasher</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>ShapeLabelMap</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Returns label of instance of an assembly component corresponding to a given NAUO. </p>
+
+</div>
+</div>
+<a id="ac14e004e52c8a4e63b7d134f421c2a1f" name="ac14e004e52c8a4e63b7d134f421c2a1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac14e004e52c8a4e63b7d134f421c2a1f">&#9670;&#160;</a></span>GetColorMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::GetColorMode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af89119804cb96b4ee342d0d9e1296476" name="af89119804cb96b4ee342d0d9e1296476"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af89119804cb96b4ee342d0d9e1296476">&#9670;&#160;</a></span>GetGDTMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::GetGDTMode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad1d2e4d7b68e3fa4dcd9b3f8189b769d" name="ad1d2e4d7b68e3fa4dcd9b3f8189b769d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1d2e4d7b68e3fa4dcd9b3f8189b769d">&#9670;&#160;</a></span>GetLayerMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::GetLayerMode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a31913aa8df71d1a3b6132d2c76c1cb0a" name="a31913aa8df71d1a3b6132d2c76c1cb0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31913aa8df71d1a3b6132d2c76c1cb0a">&#9670;&#160;</a></span>GetMatMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::GetMatMode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6ba6a185636c166bddaf941c84fb4e94" name="a6ba6a185636c166bddaf941c84fb4e94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ba6a185636c166bddaf941c84fb4e94">&#9670;&#160;</a></span>GetMetaMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::GetMetaMode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad9437cc90cabbfc49cc6925932fd6edb" name="ad9437cc90cabbfc49cc6925932fd6edb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9437cc90cabbfc49cc6925932fd6edb">&#9670;&#160;</a></span>GetNameMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::GetNameMode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6ff63e5aab15aa947647d05c30dbd2ca" name="a6ff63e5aab15aa947647d05c30dbd2ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ff63e5aab15aa947647d05c30dbd2ca">&#9670;&#160;</a></span>GetProductMetaMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::GetProductMetaMode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab93e6a587eb8591b810c052912b4238b" name="ab93e6a587eb8591b810c052912b4238b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab93e6a587eb8591b810c052912b4238b">&#9670;&#160;</a></span>GetPropsMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::GetPropsMode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3ac72cec69cf87f727a0690eefdc9561" name="a3ac72cec69cf87f727a0690eefdc9561"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ac72cec69cf87f727a0690eefdc9561">&#9670;&#160;</a></span>GetShapeFixParameters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="class_x_s_algo___shape_processor.html#aefcacc664a739813bd2e83dc170d6b54">XSAlgo_ShapeProcessor::ParameterMap</a> &amp; STEPCAFControl_Reader::GetShapeFixParameters </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns parameters for shape processing that was set by SetParameters() method. </p>
+<dl class="section return"><dt>Returns</dt><dd>the parameters for shape processing. Empty map if no parameters were set. </dd></dl>
+
+</div>
+</div>
+<a id="a4a1737468e0c9bc9db43794759caec02" name="a4a1737468e0c9bc9db43794759caec02"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a1737468e0c9bc9db43794759caec02">&#9670;&#160;</a></span>GetShapeLabelMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="class_topo_d_s___shape.html">TopoDS_Shape</a>, <a class="el" href="class_t_d_f___label.html">TDF_Label</a>, <a class="el" href="class_top_tools___shape_map_hasher.html">TopTools_ShapeMapHasher</a> &gt; &amp; STEPCAFControl_Reader::GetShapeLabelMap </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a16e4ab815174edf1f1767c833d580213" name="a16e4ab815174edf1f1767c833d580213"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a16e4ab815174edf1f1767c833d580213">&#9670;&#160;</a></span>GetShapeProcessFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="class_x_s_algo___shape_processor.html#a1d9d506a9441fadea1b2e55f59344097">XSAlgo_ShapeProcessor::ProcessingFlags</a> &amp; STEPCAFControl_Reader::GetShapeProcessFlags </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns flags defining operations to be performed on shapes. </p>
+<dl class="section return"><dt>Returns</dt><dd>Pair of values defining operations to be performed on shapes and a boolean value that indicates whether the flags were set. </dd></dl>
+
+</div>
+</div>
+<a id="a422336326ff720871ff7d363503a14f8" name="a422336326ff720871ff7d363503a14f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a422336326ff720871ff7d363503a14f8">&#9670;&#160;</a></span>GetSHUOMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::GetSHUOMode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abf92433a820cd6f0f7be3d654bc6de02" name="abf92433a820cd6f0f7be3d654bc6de02"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf92433a820cd6f0f7be3d654bc6de02">&#9670;&#160;</a></span>GetViewMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::GetViewMode </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get View mode. </p>
+
+</div>
+</div>
+<a id="af63625a4a930b0e543babf65246f68ca" name="af63625a4a930b0e543babf65246f68ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af63625a4a930b0e543babf65246f68ca">&#9670;&#160;</a></span>Init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::Init </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>WS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>scratch</em></span><span class="paramdefsep"> = </span><span class="paramdefval">true</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Clears the internal data structures and attaches to a new session Clears the session if it was not yet set for STEP. </p>
+
+</div>
+</div>
+<a id="a49589cb2328ad3bb2a457b2108a66347" name="a49589cb2328ad3bb2a457b2108a66347"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49589cb2328ad3bb2a457b2108a66347">&#9670;&#160;</a></span>NbRootsForTransfer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int STEPCAFControl_Reader::NbRootsForTransfer </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns number of roots recognized for transfer Shortcut for <a class="el" href="#aa16543aaa254b88653b9b805ab979e41" title="Returns basic reader as const.">Reader()</a>.<a class="el" href="#a49589cb2328ad3bb2a457b2108a66347" title="Returns number of roots recognized for transfer Shortcut for Reader().NbRootsForTransfer().">NbRootsForTransfer()</a>. </p>
+
+</div>
+</div>
+<a id="a5a753393b19d244884663f2ed716956a" name="a5a753393b19d244884663f2ed716956a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a753393b19d244884663f2ed716956a">&#9670;&#160;</a></span>Perform() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::Perform </td>
+          <td>(</td>
+          <td class="paramtype">const char *const</td>          <td class="paramname"><span class="paramname"><em>filename</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_d_e_s_t_e_p___parameters.html">DESTEP_Parameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theParams</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theProgress</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>()</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Translate STEP file given by filename into the document Return True if succeeded, and False in case of fail. </p>
+
+</div>
+</div>
+<a id="a042727dfca71998a55902d24f3ef1b60" name="a042727dfca71998a55902d24f3ef1b60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a042727dfca71998a55902d24f3ef1b60">&#9670;&#160;</a></span>Perform() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::Perform </td>
+          <td>(</td>
+          <td class="paramtype">const char *const</td>          <td class="paramname"><span class="paramname"><em>filename</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theProgress</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>()</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Translate STEP file given by filename into the document Return True if succeeded, and False in case of fail. </p>
+
+</div>
+</div>
+<a id="a5a337e87ae5996bcc1ad11efca13af4d" name="a5a337e87ae5996bcc1ad11efca13af4d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a337e87ae5996bcc1ad11efca13af4d">&#9670;&#160;</a></span>Perform() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::Perform </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_t_collection___ascii_string.html">TCollection_AsciiString</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filename</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_d_e_s_t_e_p___parameters.html">DESTEP_Parameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theParams</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theProgress</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>()</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a56e14ac7b8f65bf905bcbf977ef7b9af" name="a56e14ac7b8f65bf905bcbf977ef7b9af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56e14ac7b8f65bf905bcbf977ef7b9af">&#9670;&#160;</a></span>Perform() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::Perform </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_t_collection___ascii_string.html">TCollection_AsciiString</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>filename</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theProgress</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>()</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4240174f52264ad9d6f58e6ea39d92c1" name="a4240174f52264ad9d6f58e6ea39d92c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4240174f52264ad9d6f58e6ea39d92c1">&#9670;&#160;</a></span>ReadColors()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::ReadColors </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>WS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_step_data___factors.html">StepData_Factors</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theLocalFactors</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_step_data___factors.html">StepData_Factors</a>()</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads style assignments from STEP model and sets corresponding color assignments in the DECAF document. </p>
+
+</div>
+</div>
+<a id="aa16543aaa254b88653b9b805ab979e41" name="aa16543aaa254b88653b9b805ab979e41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa16543aaa254b88653b9b805ab979e41">&#9670;&#160;</a></span>Reader()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="class_s_t_e_p_control___reader.html">STEPControl_Reader</a> &amp; STEPCAFControl_Reader::Reader </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Returns basic reader as const. </p>
+
+</div>
+</div>
+<a id="a09f106427176cafeda80c331bfa631ad" name="a09f106427176cafeda80c331bfa631ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09f106427176cafeda80c331bfa631ad">&#9670;&#160;</a></span>ReadExternFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; STEPCAFControl_Reader::ReadExternFile </td>
+          <td>(</td>
+          <td class="paramtype">const char *const</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *const</td>          <td class="paramname"><span class="paramname"><em>fullpath</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theProgress</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>()</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads (or if returns already read) extern file with given name. </p>
+
+</div>
+</div>
+<a id="aeab2eb9ff96bf3d261b6a1862c8e79d0" name="aeab2eb9ff96bf3d261b6a1862c8e79d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeab2eb9ff96bf3d261b6a1862c8e79d0">&#9670;&#160;</a></span>ReadFile() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_i_f_select___return_status_8hxx.html#a751547ba469d1e63c4b90ba3371e7e7b">IFSelect_ReturnStatus</a> STEPCAFControl_Reader::ReadFile </td>
+          <td>(</td>
+          <td class="paramtype">const char *const</td>          <td class="paramname"><span class="paramname"><em>theFileName</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Loads a file and returns the read status Provided for use like single-file reader. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">theFileName</td><td>file to open </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>read status </dd></dl>
+
+</div>
+</div>
+<a id="a15d55dd870e49996471c683849925f36" name="a15d55dd870e49996471c683849925f36"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15d55dd870e49996471c683849925f36">&#9670;&#160;</a></span>ReadFile() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_i_f_select___return_status_8hxx.html#a751547ba469d1e63c4b90ba3371e7e7b">IFSelect_ReturnStatus</a> STEPCAFControl_Reader::ReadFile </td>
+          <td>(</td>
+          <td class="paramtype">const char *const</td>          <td class="paramname"><span class="paramname"><em>theFileName</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_d_e_s_t_e_p___parameters.html">DESTEP_Parameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theParams</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Loads a file and returns the read status Provided for use like single-file reader. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">theFileName</td><td>file to open </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">theParams</td><td>default configuration parameters </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>read status </dd></dl>
+
+</div>
+</div>
+<a id="a5ab1b65c5f60aef39745d5126339c7f8" name="a5ab1b65c5f60aef39745d5126339c7f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ab1b65c5f60aef39745d5126339c7f8">&#9670;&#160;</a></span>ReadGDTs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::ReadGDTs </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>WS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_step_data___factors.html">StepData_Factors</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theLocalFactors</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_step_data___factors.html">StepData_Factors</a>()</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads D&amp;GT for instances defined in the STEP model and set reference between shape instances from different assemblyes. </p>
+
+</div>
+</div>
+<a id="a0b2c64df1b9b1da43ba6b5ec8d93f85f" name="a0b2c64df1b9b1da43ba6b5ec8d93f85f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b2c64df1b9b1da43ba6b5ec8d93f85f">&#9670;&#160;</a></span>ReadLayers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::ReadLayers </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>WS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads layers of parts defined in the STEP model and set reference between shape and layers in the DECAF document. </p>
+
+</div>
+</div>
+<a id="a8863b7bcb4c21576edb62884ea9f58c5" name="a8863b7bcb4c21576edb62884ea9f58c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8863b7bcb4c21576edb62884ea9f58c5">&#9670;&#160;</a></span>ReadMaterials()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::ReadMaterials </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>WS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_n_collection___h_sequence.html">NCollection_HSequence</a>&lt; <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_standard___transient.html">Standard_Transient</a> &gt; &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>SeqPDS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_step_data___factors.html">StepData_Factors</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theLocalFactors</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_step_data___factors.html">StepData_Factors</a>()</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads materials for instances defined in the STEP model and set reference between shape instances from different assemblyes. </p>
+
+</div>
+</div>
+<a id="a57e07923c638b3c832a7486a4b4ba684" name="a57e07923c638b3c832a7486a4b4ba684"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57e07923c638b3c832a7486a4b4ba684">&#9670;&#160;</a></span>ReadMetadata()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::ReadMetadata </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theWS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theDoc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_step_data___factors.html">StepData_Factors</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theLocalFactors</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_step_data___factors.html">StepData_Factors</a>()</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads metadata assigned to shapes in the STEP model and assigns them to corresponding labels in the DECAF document. </p>
+
+</div>
+</div>
+<a id="a2edac9df3477692970d6b57c25432f61" name="a2edac9df3477692970d6b57c25432f61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2edac9df3477692970d6b57c25432f61">&#9670;&#160;</a></span>ReadNames()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::ReadNames </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>WS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_basic___product_definition.html">StepBasic_ProductDefinition</a> &gt;, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>PDFileMap</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads names of parts defined in the STEP model and assigns them to corresponding labels in the DECAF document. </p>
+
+</div>
+</div>
+<a id="ad2d9fbfc09a20b3cdc6950acdb93e742" name="ad2d9fbfc09a20b3cdc6950acdb93e742"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2d9fbfc09a20b3cdc6950acdb93e742">&#9670;&#160;</a></span>ReadProductMetadata()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::ReadProductMetadata </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theWS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theDoc</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a626b113ded404f7e772ad521344d105b" name="a626b113ded404f7e772ad521344d105b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a626b113ded404f7e772ad521344d105b">&#9670;&#160;</a></span>ReadSHUOs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::ReadSHUOs </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>WS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_basic___product_definition.html">StepBasic_ProductDefinition</a> &gt;, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>PDFileMap</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads SHUO for instances defined in the STEP model and set reference between shape instances from different assemblyes. </p>
+
+</div>
+</div>
+<a id="a60232ce5c72478fc13fbc637788dd966" name="a60232ce5c72478fc13fbc637788dd966"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60232ce5c72478fc13fbc637788dd966">&#9670;&#160;</a></span>ReadStream()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_i_f_select___return_status_8hxx.html#a751547ba469d1e63c4b90ba3371e7e7b">IFSelect_ReturnStatus</a> STEPCAFControl_Reader::ReadStream </td>
+          <td>(</td>
+          <td class="paramtype">const char *const</td>          <td class="paramname"><span class="paramname"><em>theName</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::istream &amp;</td>          <td class="paramname"><span class="paramname"><em>theIStream</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Loads a file from stream and returns the read status. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">theName</td><td>auxiliary stream name </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">theIStream</td><td>stream to read from </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>read status </dd></dl>
+
+</div>
+</div>
+<a id="a1b38adf0bf34472e6b98685f377aa620" name="a1b38adf0bf34472e6b98685f377aa620"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b38adf0bf34472e6b98685f377aa620">&#9670;&#160;</a></span>ReadValProps()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::ReadValProps </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>WS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_n_collection___data_map.html">NCollection_DataMap</a>&lt; <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_basic___product_definition.html">StepBasic_ProductDefinition</a> &gt;, <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_s_t_e_p_c_a_f_control___extern_file.html">STEPCAFControl_ExternFile</a> &gt; &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>PDFileMap</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_step_data___factors.html">StepData_Factors</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theLocalFactors</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_step_data___factors.html">StepData_Factors</a>()</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads validation properties assigned to shapes in the STEP model and assigns them to corresponding labels in the DECAF document. </p>
+
+</div>
+</div>
+<a id="a0fbaed783168208c8ee4235d6008f7c1" name="a0fbaed783168208c8ee4235d6008f7c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0fbaed783168208c8ee4235d6008f7c1">&#9670;&#160;</a></span>ReadViews()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::ReadViews </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_s_control___work_session.html">XSControl_WorkSession</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theWS</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theDoc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_step_data___factors.html">StepData_Factors</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theLocalFactors</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_step_data___factors.html">StepData_Factors</a>()</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reads Views for instances defined in the STEP model. </p>
+
+</div>
+</div>
+<a id="a2d28e5aaae9eeae7eb179a17de66848b" name="a2d28e5aaae9eeae7eb179a17de66848b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d28e5aaae9eeae7eb179a17de66848b">&#9670;&#160;</a></span>SetColorMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetColorMode </td>
+          <td>(</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>colormode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set ColorMode for indicate read Colors or not. </p>
+
+</div>
+</div>
+<a id="a4b59f7157f9bb3bae088e796ec1f915d" name="a4b59f7157f9bb3bae088e796ec1f915d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b59f7157f9bb3bae088e796ec1f915d">&#9670;&#160;</a></span>SetGDTMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetGDTMode </td>
+          <td>(</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>gdtmode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set GDT mode for indicate write GDT or not. </p>
+
+</div>
+</div>
+<a id="ae555c96d7a3649151aa67ed23e171c9a" name="ae555c96d7a3649151aa67ed23e171c9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae555c96d7a3649151aa67ed23e171c9a">&#9670;&#160;</a></span>SetLayerMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetLayerMode </td>
+          <td>(</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>layermode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set LayerMode for indicate read Layers or not. </p>
+
+</div>
+</div>
+<a id="aa4f642b57aa9864547569f072ddf7a5c" name="aa4f642b57aa9864547569f072ddf7a5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4f642b57aa9864547569f072ddf7a5c">&#9670;&#160;</a></span>SetMatMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetMatMode </td>
+          <td>(</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>matmode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set Material mode. </p>
+
+</div>
+</div>
+<a id="ac9f737eba85200d91048b4a022d810d2" name="ac9f737eba85200d91048b4a022d810d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9f737eba85200d91048b4a022d810d2">&#9670;&#160;</a></span>SetMetaMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetMetaMode </td>
+          <td>(</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>theMetaMode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>MetaMode for indicate read Metadata or not. </p>
+
+</div>
+</div>
+<a id="aaab8cb6c12f2449e8d0460398f4caee3" name="aaab8cb6c12f2449e8d0460398f4caee3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaab8cb6c12f2449e8d0460398f4caee3">&#9670;&#160;</a></span>SetNameMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetNameMode </td>
+          <td>(</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>namemode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set NameMode for indicate read Name or not. </p>
+
+</div>
+</div>
+<a id="a7c916b0aa5a4fdccc534ab3413295638" name="a7c916b0aa5a4fdccc534ab3413295638"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c916b0aa5a4fdccc534ab3413295638">&#9670;&#160;</a></span>SetProductMetaMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetProductMetaMode </td>
+          <td>(</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>theProductMetaMode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>MetaMode for indicate whether to read Product Metadata or not. </p>
+
+</div>
+</div>
+<a id="a1deaf80fe96c7b0dd8efec38224e7d3a" name="a1deaf80fe96c7b0dd8efec38224e7d3a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1deaf80fe96c7b0dd8efec38224e7d3a">&#9670;&#160;</a></span>SetPropsMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetPropsMode </td>
+          <td>(</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>propsmode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>PropsMode for indicate read Validation properties or not. </p>
+
+</div>
+</div>
+<a id="ad118e065c1459d5a26ca7e9a7c9383b4" name="ad118e065c1459d5a26ca7e9a7c9383b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad118e065c1459d5a26ca7e9a7c9383b4">&#9670;&#160;</a></span>SetShapeFixParameters() <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetShapeFixParameters </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_d_e___shape_fix_parameters.html">DE_ShapeFixParameters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theParameters</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_x_s_algo___shape_processor.html#aefcacc664a739813bd2e83dc170d6b54">XSAlgo_ShapeProcessor::ParameterMap</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theAdditionalParameters</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets parameters for shape processing. Parameters from <code class="param">theParameters</code> are copied to the internal map. Parameters from <code class="param">theAdditionalParameters</code> are copied to the internal map if they are not present in <code class="param">theParameters</code>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">theParameters</td><td>the parameters for shape processing. </td></tr>
+    <tr><td class="paramname">theAdditionalParameters</td><td>the additional parameters for shape processing. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a06478cb059131e4539fe282fa350f7a1" name="a06478cb059131e4539fe282fa350f7a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06478cb059131e4539fe282fa350f7a1">&#9670;&#160;</a></span>SetShapeFixParameters() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetShapeFixParameters </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_x_s_algo___shape_processor.html#aefcacc664a739813bd2e83dc170d6b54">XSAlgo_ShapeProcessor::ParameterMap</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theParameters</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets parameters for shape processing. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">theParameters</td><td>the parameters for shape processing. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a8be0a8eaf5979fed2e8acf91b65d0848" name="a8be0a8eaf5979fed2e8acf91b65d0848"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8be0a8eaf5979fed2e8acf91b65d0848">&#9670;&#160;</a></span>SetShapeFixParameters() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetShapeFixParameters </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_x_s_algo___shape_processor.html#aefcacc664a739813bd2e83dc170d6b54">XSAlgo_ShapeProcessor::ParameterMap</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>theParameters</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets parameters for shape processing. Parameters are moved from the input map. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">theParameters</td><td>the parameters for shape processing. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a402f4d5f97d9476c22952f0f2383a10e" name="a402f4d5f97d9476c22952f0f2383a10e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a402f4d5f97d9476c22952f0f2383a10e">&#9670;&#160;</a></span>SetShapeProcessFlags()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetShapeProcessFlags </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_shape_process.html#acc4663d66c729ab2ac022b0fb3c41503">ShapeProcess::OperationsFlags</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theFlags</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sets flags defining operations to be performed on shapes. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">theFlags</td><td>The flags defining operations to be performed on shapes. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ada4b1314977a4453017db4a0a09c81b9" name="ada4b1314977a4453017db4a0a09c81b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada4b1314977a4453017db4a0a09c81b9">&#9670;&#160;</a></span>SetSHUOMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetSHUOMode </td>
+          <td>(</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>shuomode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set SHUO mode for indicate write SHUO or not. </p>
+
+</div>
+</div>
+<a id="aac67b2d13e4e90562c89f7028c9d02e3" name="aac67b2d13e4e90562c89f7028c9d02e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac67b2d13e4e90562c89f7028c9d02e3">&#9670;&#160;</a></span>SettleShapeData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_t_d_f___label.html">TDF_Label</a> STEPCAFControl_Reader::SettleShapeData </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_step_repr___representation_item.html">StepRepr_RepresentationItem</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theItem</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_t_d_f___label.html">TDF_Label</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theLab</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_x_c_a_f_doc___shape_tool.html">XCAFDoc_ShapeTool</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theShapeTool</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_transfer___transient_process.html">Transfer_TransientProcess</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>theTP</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Populates the sub-Label of the passed <a class="el" href="class_t_d_f.html" title="This package provides data framework for binding features and data structures.">TDF</a> Label with shape data associated with the given STEP Representation Item, including naming and topological information. </p>
+
+</div>
+</div>
+<a id="a90fe6658b82d1e7a3144d554a84994bd" name="a90fe6658b82d1e7a3144d554a84994bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a90fe6658b82d1e7a3144d554a84994bd">&#9670;&#160;</a></span>SetViewMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="_open_gl__glext_8h.html#a46df6112013cf583e82b25cebd5cb499">void</a> STEPCAFControl_Reader::SetViewMode </td>
+          <td>(</td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>viewmode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set View mode. </p>
+
+</div>
+</div>
+<a id="a830fd81342b4c95a5b17da0b40ae19cd" name="a830fd81342b4c95a5b17da0b40ae19cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a830fd81342b4c95a5b17da0b40ae19cd">&#9670;&#160;</a></span>Transfer() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::Transfer </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theProgress</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>()</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Translates currently loaded STEP file into the document Returns True if succeeded, and False in case of fail Provided for use like single-file reader. </p>
+
+</div>
+</div>
+<a id="a8d65043ec5343e136fcec60e78c54e34" name="a8d65043ec5343e136fcec60e78c54e34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d65043ec5343e136fcec60e78c54e34">&#9670;&#160;</a></span>Transfer() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::Transfer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_s_t_e_p_control___reader.html">STEPControl_Reader</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>rd</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const int</td>          <td class="paramname"><span class="paramname"><em>num</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_n_collection___sequence.html">NCollection_Sequence</a>&lt; <a class="el" href="class_t_d_f___label.html">TDF_Label</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>Lseq</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const bool</td>          <td class="paramname"><span class="paramname"><em>asOne</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theProgress</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>()</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Translates STEP file already loaded into the reader into the document If num==0, translates all roots, else only root number num Returns True if succeeded, and False in case of fail If asOne is True, in case of multiple results composes them into assembly. Fills sequence of produced labels. </p>
+
+</div>
+</div>
+<a id="ab5c0218fa72e76d418b73b913eb6e97f" name="ab5c0218fa72e76d418b73b913eb6e97f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5c0218fa72e76d418b73b913eb6e97f">&#9670;&#160;</a></span>TransferOneRoot()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool STEPCAFControl_Reader::TransferOneRoot </td>
+          <td>(</td>
+          <td class="paramtype">const int</td>          <td class="paramname"><span class="paramname"><em>num</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespaceocc.html#a81ce2e6346987102b4a463093552712b">occ::handle</a>&lt; <a class="el" href="class_t_doc_std___document.html">TDocStd_Document</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>doc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_message___progress_range.html">Message_ProgressRange</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>theProgress</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="class_message___progress_range.html">Message_ProgressRange</a>()</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Translates currently loaded STEP file into the document Returns True if succeeded, and False in case of fail Provided for use like single-file reader. </p>
+
+</div>
+</div>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li><a class="el" href="_s_t_e_p_c_a_f_control___reader_8hxx.html">STEPCAFControl_Reader.hxx</a></li>
+</ul>
+</div><!-- contents -->
+
+<footer class="occt-doc-footer">
+  <div class="occt-doc-footer-main">
+    <div class="occt-doc-footer-identity">
+      <a href="/" aria-label="OCCT3D home"><img src="/brand/occt3d-on-dark.svg" alt="OCCT3D" width="138" height="45"/></a>
+      <p>Open CASCADE Technology 8.0.1 documentation</p>
+    </div>
+    <div class="occt-doc-footer-groups">
+      <div class="occt-doc-footer-group">
+        <strong>Documentation</strong>
+        <nav aria-label="Documentation links">
+          <a href="/documentation/">Overview</a>
+          <a href="/dev/doc/overview/html/index.html">Guides</a>
+          <a href="/dev/doc/refman/html/index.html">API reference</a>
+        </nav>
+      </div>
+      <div class="occt-doc-footer-group">
+        <strong>OCCT3D</strong>
+        <nav aria-label="OCCT3D links">
+          <a href="/">Website home</a>
+          <a href="/dev/">Developer archive</a>
+          <a href="/contact/?topic=general">Contact us</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="occt-doc-footer-legal">
+    <span>© 2026 Open Cascade. Part of Capgemini.</span>
+    <nav aria-label="Legal">
+      <a href="/privacy-policy/">Privacy Policy</a>
+      <a href="/terms-of-use/">Terms</a>
+      <a href="/cookie-policy/">Cookie Policy</a>
+      <a href="/open-source-components/">Third-party notices</a>
+    </nav>
+  </div>
+</footer>
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_s_t_e_p_c_a_f_control___reader.html">STEPCAFControl_Reader</a></li>
+    <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.17.0 </li>
+  </ul>
+</div>
+<script>
+(() => {
+  const toggle = document.querySelector('[data-occt-doc-tree-toggle]');
+  const backdrop = document.querySelector('[data-occt-doc-tree-backdrop]');
+  const sideNav = document.getElementById('side-nav');
+  if (!toggle || !backdrop || !sideNav) return;
+
+  sideNav.setAttribute('aria-label', 'Documentation pages');
+  const panelHead = document.createElement('div');
+  panelHead.className = 'occt-doc-tree-panel-head';
+  panelHead.innerHTML = '<strong>Browse pages</strong><button class="occt-doc-tree-close" type="button" aria-label="Close documentation pages">&times;</button>';
+  sideNav.prepend(panelHead);
+  const closeButton = panelHead.querySelector('button');
+  const mobile = window.matchMedia('(max-width: 760px)');
+
+  const setOpen = (open, returnFocus = false) => {
+    const next = Boolean(open && mobile.matches);
+    document.body.classList.toggle('occt-doc-tree-open', next);
+    toggle.setAttribute('aria-expanded', String(next));
+    backdrop.hidden = !next;
+    if (mobile.matches) sideNav.setAttribute('aria-hidden', String(!next));
+    else sideNav.removeAttribute('aria-hidden');
+    if (next) closeButton.focus();
+    else if (returnFocus) toggle.focus();
+  };
+
+  toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+  closeButton.addEventListener('click', () => setOpen(false, true));
+  backdrop.addEventListener('click', () => setOpen(false, true));
+  sideNav.addEventListener('click', (event) => {
+    if (event.target.closest('a')) setOpen(false);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && document.body.classList.contains('occt-doc-tree-open')) setOpen(false, true);
+  });
+  mobile.addEventListener('change', () => setOpen(false));
+  setOpen(false);
+})();
+</script>
+<script type="module" src="/dev/doc/occt3d-doc-search.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+AssertionError [ERR_ASSERTION]: 本机 CUDA 返回实际计算结果
+
+429 !== 200
+
+    at releaseGpuResponse (D:\CNC1\.codex\native-hpc\raw\ui-h0-default\lifecycle\tests\voxel-lifecycle.cjs:155:10)
+    at async D:\CNC1\.codex\native-hpc\raw\ui-h0-default\lifecycle\tests\voxel-lifecycle.cjs:248:5

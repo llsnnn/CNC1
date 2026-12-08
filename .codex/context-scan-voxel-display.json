@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-21",
+  "executor": "Codex",
+  "workspace": "D:\\CNC1",
+  "location": {
+    "settings": "app.js: defaultSettings, voxelSettings, showStock, stockOptions",
+    "machine": "scene.js: MachineScene.makeStock, voxelGpu, rebuildVoxelStock",
+    "material_and_mesh": "sparse-voxel.js: SparseVoxelStock, chunkGeometry, consumeNextDirtyChunk"
+  },
+  "current_state": {
+    "backend": "CUDA tool sweep mask on five-axis 0.5 mm runs; CPU fallback remains supported.",
+    "material": "Sparse chunk Uint8Array occupancy with a derived Three.js surface mesh.",
+    "similar_patterns": [
+      "Dirty-chunk updates rebuild only changed display geometry.",
+      "Material checkpoints store removed occupancy masks and a base-stock signature.",
+      "Existing mesh geometry merges coplanar voxel faces and preserves cut-face tags."
+    ]
+  },
+  "stack": ["Native ES modules", "Three.js", "Node test runner", "Playwright", "PySide6 local browser host", "CUDA/CuPy service"],
+  "tests": [
+    "tests/sparse-voxel.test.mjs",
+    "tests/voxel-cuda.test.mjs",
+    "tests/voxel-lifecycle.cjs",
+    "tests/impeller-interface.cjs",
+    "tests/impeller-simulation.cjs",
+    "tests/ui.cjs"
+  ],
+  "observations": [
+    "Existing local settings could keep the former 1 mm/16-chunk defaults after a code default change.",
+    "A surface test compared lighting normals to exact geometric normals, which is invalid after smooth shading is enabled.",
+    "Source workspace JSON explicitly sets 1 mm and remains an intentional reproducible project configuration."
+  ],
+  "tool_fallback": "sequential-thinking, shrimp-task-manager, and code-index MCP tools are not present in this runtime; local source inspection and automated tests are used instead."
+}

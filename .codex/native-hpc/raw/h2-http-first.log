@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\CNC1\tests\native_voxel_http.py", line 148, in <module>
+    main()
+  File "D:\CNC1\tests\native_voxel_http.py", line 130, in main
+    assert status == 200 and capabilities["cpu"], capabilities
+KeyError: 'cpu'

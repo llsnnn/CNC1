@@ -1,0 +1,255 @@
+{
+  "errors": [],
+  "stages": [
+    {
+      "name": "DMU75_IMPELLER_ROUGH_SIM.MPF",
+      "issue": null,
+      "points": 78526,
+      "guides": null,
+      "shape": "impeller-preform",
+      "removal": {
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 1,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 0,
+        "removedVolumeMm3": 0,
+        "displayedRemovedVoxels": 0,
+        "displayedRemovedVolumeMm3": 0,
+        "displayedProgress": 0,
+        "meshPending": 336,
+        "dirtyChunks": 329,
+        "cutSegments": 0,
+        "cutSamples": 0,
+        "materialVoxels": 812936,
+        "cutProgress": 0,
+        "targetProgress": 0,
+        "cutWorkMs": 0,
+        "meshWorkMs": 16.30000001192093,
+        "gpuAvailable": false,
+        "gpuError": null,
+        "gpuDevice": null,
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      "settings": {
+        "stock": [
+          161,
+          161,
+          92
+        ],
+        "stockShape": "impeller-preform",
+        "sweepOnly": false,
+        "fixtureBoxes": [],
+        "voxelMode": "sparse",
+        "voxelResolutionMm": 1,
+        "voxelChunkSize": 16,
+        "voxelMaxUpdates": 40000,
+        "voxelDisplaySmooth": true,
+        "turnStock": [
+          80,
+          160
+        ],
+        "tool": 1,
+        "material": "Ti6Al4V",
+        "shadows": true,
+        "machineAxisLimits": {},
+        "machineModels": {
+          "mill": "mill-original",
+          "turn": "turn-original",
+          "five-axis": "dmg75-sinumerik-5x"
+        }
+      }
+    },
+    {
+      "name": "DMU75_IMPELLER_SEMI_SIM.MPF",
+      "issue": null,
+      "points": 55506,
+      "guides": null,
+      "shape": "impeller-preform",
+      "removal": {
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 1,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 0,
+        "removedVolumeMm3": 0,
+        "displayedRemovedVoxels": 0,
+        "displayedRemovedVolumeMm3": 0,
+        "displayedProgress": 0,
+        "meshPending": 336,
+        "dirtyChunks": 290,
+        "cutSegments": 0,
+        "cutSamples": 0,
+        "materialVoxels": 812936,
+        "cutProgress": 0,
+        "targetProgress": 0,
+        "cutWorkMs": 2.5,
+        "meshWorkMs": 3.399999976158142,
+        "gpuAvailable": false,
+        "gpuError": null,
+        "gpuDevice": null,
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      "settings": {
+        "stock": [
+          161,
+          161,
+          92
+        ],
+        "stockShape": "impeller-preform",
+        "sweepOnly": false,
+        "fixtureBoxes": [],
+        "voxelMode": "sparse",
+        "voxelResolutionMm": 1,
+        "voxelChunkSize": 16,
+        "voxelMaxUpdates": 40000,
+        "voxelDisplaySmooth": true,
+        "turnStock": [
+          80,
+          160
+        ],
+        "tool": 1,
+        "material": "Ti6Al4V",
+        "shadows": true,
+        "machineAxisLimits": {},
+        "machineModels": {
+          "mill": "mill-original",
+          "turn": "turn-original",
+          "five-axis": "dmg75-sinumerik-5x"
+        }
+      }
+    },
+    {
+      "name": "DMU75_IMPELLER_FINISH_SIM.MPF",
+      "issue": null,
+      "points": 153750,
+      "guides": null,
+      "shape": "impeller-preform",
+      "removal": {
+        "shape": "impeller-preform",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 1,
+        "voxelChunkSize": 16,
+        "stockFitsPath": false,
+        "removedVoxels": 0,
+        "removedVolumeMm3": 0,
+        "displayedRemovedVoxels": 0,
+        "displayedRemovedVolumeMm3": 0,
+        "displayedProgress": 0,
+        "meshPending": 336,
+        "dirtyChunks": 285,
+        "cutSegments": 0,
+        "cutSamples": 0,
+        "materialVoxels": 812936,
+        "cutProgress": 0,
+        "targetProgress": 0,
+        "cutWorkMs": 2.5,
+        "meshWorkMs": 3.300000011920929,
+        "gpuAvailable": false,
+        "gpuError": null,
+        "gpuDevice": null,
+        "gpuPending": false,
+        "gpuBatches": 0,
+        "gpuMilliseconds": 0,
+        "pendingSegments": 0
+      },
+      "settings": {
+        "stock": [
+          161,
+          161,
+          92
+        ],
+        "stockShape": "impeller-preform",
+        "sweepOnly": false,
+        "fixtureBoxes": [],
+        "voxelMode": "sparse",
+        "voxelResolutionMm": 1,
+        "voxelChunkSize": 16,
+        "voxelMaxUpdates": 40000,
+        "voxelDisplaySmooth": true,
+        "turnStock": [
+          80,
+          160
+        ],
+        "tool": 1,
+        "material": "Ti6Al4V",
+        "shadows": true,
+        "machineAxisLimits": {},
+        "machineModels": {
+          "mill": "mill-original",
+          "turn": "turn-original",
+          "five-axis": "dmg75-sinumerik-5x"
+        }
+      }
+    }
+  ],
+  "firstCut": {
+    "firstCut": 54,
+    "elapsedMs": 1132.699999988079,
+    "stats": {
+      "shape": "impeller-preform",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 1,
+      "voxelChunkSize": 16,
+      "stockFitsPath": false,
+      "removedVoxels": 317,
+      "removedVolumeMm3": 317,
+      "displayedRemovedVoxels": 317,
+      "displayedRemovedVolumeMm3": 317,
+      "displayedProgress": 0.0007386182744348933,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 36,
+      "cutSamples": 148,
+      "materialVoxels": 812619,
+      "cutProgress": 0.0007386182744348933,
+      "targetProgress": 0.0007386182744348933,
+      "cutWorkMs": 2.5,
+      "meshWorkMs": 2.5,
+      "gpuAvailable": false,
+      "gpuError": null,
+      "gpuDevice": null,
+      "gpuPending": false,
+      "gpuBatches": 0,
+      "gpuMilliseconds": 0,
+      "pendingSegments": 0
+    }
+  },
+  "blocked": {
+    "running": false,
+    "recovery": {
+      "alarm": "叶轮仿真装夹参数不符：G54 的 X、Y、Z 均为 0",
+      "next": "请先配置精加工叶轮所需的预成形毛坯、G54 原点和 T7/T9/T8/T10 刀表，再上电、使能伺服并回参考点后运行。"
+    }
+  },
+  "cancelled": {
+    "preparing": true,
+    "cancelled": true
+  },
+  "pose": {
+    "p": [
+      6.799223,
+      78.708104,
+      97.624247
+    ],
+    "rotary": {
+      "A": -93.675983,
+      "B": 0,
+      "C": 46.018404
+    },
+    "tool": 8,
+    "mountGap": 0
+  }
+}

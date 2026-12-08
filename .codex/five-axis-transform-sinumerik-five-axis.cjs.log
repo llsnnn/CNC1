@@ -1,0 +1,6 @@
+PASS 五轴入口加载 SINUMERIK profile 与 DMG75 CAD 资源
+PASS 总装实体跟随 Y/X/Z 滑座和 A/C 转心，刀柄实际上端与主轴底面重合
+PASS 840D sl 操作区、五轴实际值与总装舱门开合
+PASS 六刀 NC 执行完成六次换刀且状态回到 T1
+PASS A/C 轨迹把 CAD 台面、毛坯和刀路同步到同一姿态
+RESULT 5/5; errors=0; exit=0

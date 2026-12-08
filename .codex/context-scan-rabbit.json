@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-21",
+  "owner": "Codex",
+  "baseline": {"sourceLines": 608779, "sourceEncoding": "GBK", "errorLine": 6, "firstRejectedBlock": "N60 DEF REAL _camtolerance", "git": false},
+  "existingPathsReused": ["tools/postprocess_r50.py", "tools/postprocess_impeller.py", "demo/DMU75_IMPELLER_ROUGH_SIM.bo-cnc.json", "kinematics.js", "sinumerik.js", "tests/operate-actions.cjs"],
+  "resolved": {"input": "固定源指纹的 55 道工序", "outputs": "独立 UTF-8 程序、含初始数据的工作区、源行和输出行索引", "rotaryEvidence": "比较源 AROT 倾斜法向与装配逆变换刀轴", "validation": "单元测试、真实文件导入、全程序装配行程预检、前段材料检查"},
+  "unresolved": ["五道工序的 C 轴截断值无法还原", "实机参数、刀长、夹具和毛坯原始数据缺失", "整件加工及成品轮廓未逐段回放核验"],
+  "toolFallback": "本会话未提供 sequential-thinking、shrimp-task-manager、code-index、exa；使用本地分析、rg、计划分解和自动化验证。"
+}

@@ -1,0 +1,149 @@
+{
+  "tools": {
+    "mill": {
+      "tool": {
+        "length": 7.75,
+        "lengthWear": 0,
+        "radius": 1.25,
+        "radiusWear": 0,
+        "geometryX": 0,
+        "geometryZ": 0,
+        "wearX": 0,
+        "wearZ": 0,
+        "orientation": 3,
+        "physicalLength": 4.25,
+        "physicalX": 0,
+        "physicalZ": 0,
+        "name": "mill 试刀",
+        "shape": "ball"
+      },
+      "mounted": 12,
+      "shape": "mill-ball-tip",
+      "modal": 12
+    },
+    "turn": {
+      "tool": {
+        "length": 0,
+        "lengthWear": 0,
+        "radius": 2.25,
+        "radiusWear": 0,
+        "geometryX": 4.25,
+        "geometryZ": 0,
+        "wearX": 0,
+        "wearZ": 0,
+        "orientation": 3,
+        "physicalLength": 0,
+        "physicalX": 0,
+        "physicalZ": 0,
+        "name": "turn 试刀"
+      },
+      "mounted": 12,
+      "shape": null,
+      "modal": 12
+    },
+    "five-axis": {
+      "tool": {
+        "length": 0,
+        "lengthWear": 0,
+        "radius": 3.25,
+        "radiusWear": 0,
+        "geometryX": 0,
+        "geometryZ": 0,
+        "wearX": 0,
+        "wearZ": 0,
+        "orientation": 3,
+        "physicalLength": 4.25,
+        "physicalX": 0,
+        "physicalZ": 0,
+        "name": "five-axis 试刀",
+        "shape": "ball"
+      },
+      "mounted": 12,
+      "shape": "mill-ball-tip",
+      "modal": 12
+    }
+  },
+  "spindle": {
+    "forward": {
+      "first": {
+        "angle": 0,
+        "tool": 0,
+        "housing": 0,
+        "rpm": 800,
+        "marker": true
+      },
+      "mid": {
+        "angle": -1.8923475748682048,
+        "tool": -1.8923475748682048,
+        "housing": 0,
+        "rpm": 800,
+        "marker": true
+      },
+      "stopped": {
+        "angle": -5.6334300265900765,
+        "tool": -5.6334300265900765,
+        "housing": 0,
+        "rpm": 800,
+        "marker": true
+      }
+    },
+    "reverse": {
+      "first": {
+        "angle": -5.6334300265900765,
+        "tool": -5.6334300265900765,
+        "housing": 0,
+        "rpm": 800,
+        "marker": true
+      },
+      "mid": {
+        "angle": -5.498895941189285,
+        "tool": -5.498895941189285,
+        "housing": 0,
+        "rpm": 800,
+        "marker": true
+      },
+      "stopped": {
+        "angle": -1.8029045840248221,
+        "tool": -1.8029045840248221,
+        "housing": 0,
+        "rpm": 800,
+        "marker": true
+      }
+    }
+  },
+  "programs": {
+    "AIR": {
+      "issue": null,
+      "trajectoryPoints": 1764,
+      "maxTip": 0.0000012870131257477323,
+      "maxAxis": 7.609526019019705e-8,
+      "frames": 3243,
+      "peak": 3000,
+      "alarm": "",
+      "progress": 1,
+      "active": false,
+      "tool": 2,
+      "removedVertices": 0,
+      "depth": 0,
+      "center": 0,
+      "flank": 0
+    },
+    "FIN": {
+      "issue": null,
+      "trajectoryPoints": 1764,
+      "maxTip": 0.000001357982577246518,
+      "maxAxis": 7.609526019019705e-8,
+      "frames": 3261,
+      "peak": 3000,
+      "alarm": "",
+      "progress": 1,
+      "active": false,
+      "tool": 2,
+      "removedVertices": 4320,
+      "depth": 2.150824898895915,
+      "center": -0.00004214913133182563,
+      "flank": -1.2968220710754395
+    }
+  },
+  "errors": []
+}

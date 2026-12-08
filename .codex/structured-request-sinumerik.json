@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-18",
+  "executor": "Codex",
+  "root": "D:\\CNC1",
+  "objective": "在现有仿真应用中增加 SINUMERIK 840D sl 与 DMG MORI DMU 75 五轴显示预览，并提供六次连续 M6 的可运行示例；先静态分析本机 SinuTrain Workbench，回答其反编译证据边界。",
+  "deliverables": [
+    "SinuTrain Workbench 只读 PE/CLR 分诊与托管程序集导出证据",
+    "SINUMERIK 840D sl 预览 profile 和 DMG75 CAD/运动学配置接线",
+    "包含 XYZ/A/C 姿态与换刀事件的可回放轨迹",
+    "六次 M6 示例程序与刀库显示槽位数量说明",
+    "本地 Node 与浏览器回归记录"
+  ],
+  "constraints": [
+    "不修改 Siemens 安装目录，不运行 SinuTrain 目标",
+    "仅陈述导出证据实际覆盖的托管代码，不把 mixed-mode 包装当作原始源码",
+    "厂家轴方向、轴心、行程与 RTCP 未确认时不宣称厂家级运动学",
+    "本地自动验证，不接入 CI"
+  ]
+}

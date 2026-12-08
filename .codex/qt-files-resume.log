@@ -1,0 +1,6 @@
+PASS Qt 载入 utf-8-sig 的中文 NC
+PASS Qt 载入 gb18030 的中文 NC
+PASS 网页导出 UTF-8 NC 并覆盖所选文件
+PASS 网页导出工作区与页面序列化结果逐字节一致
+PASS 取消不新增或覆盖导出文件
+PASS 目标不可写时按 WebEngine 的终态反馈失败

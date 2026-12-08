@@ -1,0 +1,482 @@
+{
+  "date": "2026-11-19T15:51:49.405Z",
+  "method": "initial AP238 preform, centerline radial samples every 0.5mm and circumference <=0.5mm spacing; voxel resolution 1mm",
+  "resolution": 1,
+  "initialMaterialVoxels": 812936,
+  "cuttingPoints": 286882,
+  "samples": [
+    {
+      "line": 40,
+      "tool": 7,
+      "position": [
+        78.12389,
+        -49.231617,
+        14.410132
+      ],
+      "rotary": {
+        "A": -25.424638,
+        "C": -38.171926
+      },
+      "tipInStock": [
+        94.36829957893421,
+        6.367601136467302,
+        -40.30510155137578
+      ],
+      "axisInStock": [
+        0.2653319359884482,
+        -0.3375169127492835,
+        0.9031507611427977
+      ],
+      "closestSourcePointDeviationMm": 0.0000014553405562517128,
+      "closestSourceAxisError": 6.054321350871477e-9,
+      "shank": {
+        "axialRangeMm": [
+          35.5,
+          59
+        ],
+        "radiusMm": 4.5,
+        "contacts": 0,
+        "first": null
+      },
+      "holder": {
+        "axialRangeMm": [
+          90,
+          145
+        ],
+        "radiusMm": 12.857142857142856,
+        "contacts": 0,
+        "first": null
+      }
+    },
+    {
+      "line": 329,
+      "tool": 7,
+      "position": [
+        27.764237,
+        40.088129,
+        121.672535
+      ],
+      "rotary": {
+        "A": -77.030873,
+        "C": -34.448445
+      },
+      "tipInStock": [
+        66.29349957882451,
+        -47.56129993822686,
+        -18.905001277421405
+      ],
+      "axisInStock": [
+        0.5512349970225521,
+        -0.8035999938640384,
+        0.22442599653174058
+      ],
+      "closestSourcePointDeviationMm": 6.811492247022865e-7,
+      "closestSourceAxisError": 2.1246640001822713e-9,
+      "shank": {
+        "axialRangeMm": [
+          35.5,
+          59
+        ],
+        "radiusMm": 4.5,
+        "contacts": 0,
+        "first": null
+      },
+      "holder": {
+        "axialRangeMm": [
+          90,
+          145
+        ],
+        "radiusMm": 12.857142857142856,
+        "contacts": 0,
+        "first": null
+      }
+    },
+    {
+      "line": 2929,
+      "tool": 7,
+      "position": [
+        8.359662,
+        32.705814,
+        81.384409
+      ],
+      "rotary": {
+        "A": -73.978439,
+        "C": -24.937677
+      },
+      "tipInStock": [
+        24.302999694033794,
+        -32.43939968588754,
+        -29.31160095348225
+      ],
+      "axisInStock": [
+        0.4052551049783152,
+        -0.8715462200840837,
+        0.27599906910379407
+      ],
+      "closestSourcePointDeviationMm": 4.852503386770143e-7,
+      "closestSourceAxisError": 2.551576167239596e-9,
+      "shank": {
+        "axialRangeMm": [
+          35.5,
+          59
+        ],
+        "radiusMm": 4.5,
+        "contacts": 0,
+        "first": null
+      },
+      "holder": {
+        "axialRangeMm": [
+          90,
+          145
+        ],
+        "radiusMm": 12.857142857142856,
+        "contacts": 0,
+        "first": null
+      }
+    },
+    {
+      "line": 14523,
+      "tool": 7,
+      "position": [
+        -9.451506,
+        68.832848,
+        -53.44427
+      ],
+      "rotary": {
+        "A": 73.761818,
+        "C": -31.395715
+      },
+      "tipInStock": [
+        -28.63660074606229,
+        28.7791998329428,
+        -29.672200752405626
+      ],
+      "axisInStock": [
+        -0.5001639926895557,
+        0.8195379750039501,
+        0.279630985306112
+      ],
+      "closestSourcePointDeviationMm": 7.64566809672372e-7,
+      "closestSourceAxisError": 9.801261104188924e-9,
+      "shank": {
+        "axialRangeMm": [
+          35.5,
+          59
+        ],
+        "radiusMm": 4.5,
+        "contacts": 0,
+        "first": null
+      },
+      "holder": {
+        "axialRangeMm": [
+          90,
+          145
+        ],
+        "radiusMm": 12.857142857142856,
+        "contacts": 0,
+        "first": null
+      }
+    },
+    {
+      "line": 29026,
+      "tool": 7,
+      "position": [
+        21.35687,
+        -48.278181,
+        25.863536
+      ],
+      "rotary": {
+        "A": -39.991714,
+        "C": 30.394935
+      },
+      "tipInStock": [
+        -7.573599532184607,
+        -55.122299912590336,
+        -61.344600414632865
+      ],
+      "axisInStock": [
+        -0.32516716645990745,
+        -0.5543462886562487,
+        0.7661373937548525
+      ],
+      "closestSourcePointDeviationMm": 5.797217205143062e-7,
+      "closestSourceAxisError": 3.3205919123415118e-9,
+      "shank": {
+        "axialRangeMm": [
+          35.5,
+          59
+        ],
+        "radiusMm": 4.5,
+        "contacts": 0,
+        "first": null
+      },
+      "holder": {
+        "axialRangeMm": [
+          90,
+          145
+        ],
+        "radiusMm": 12.857142857142856,
+        "contacts": 0,
+        "first": null
+      }
+    },
+    {
+      "line": 72973,
+      "tool": 9,
+      "position": [
+        28.221429,
+        -58.514893,
+        5.957204
+      ],
+      "rotary": {
+        "A": -32.470784,
+        "C": 31.75162
+      },
+      "tipInStock": [
+        -4.120699846119686,
+        -60.287200822861124,
+        -67.40920052975005
+      ],
+      "axisInStock": [
+        -0.2825211035980308,
+        -0.45652016913331883,
+        0.8436653134959602
+      ],
+      "closestSourcePointDeviationMm": 8.645235725249746e-7,
+      "closestSourceAxisError": 1.3350708128940069e-9,
+      "shank": {
+        "axialRangeMm": [
+          35.5,
+          59
+        ],
+        "radiusMm": 3.6,
+        "contacts": 0,
+        "first": null
+      },
+      "holder": {
+        "axialRangeMm": [
+          90,
+          145
+        ],
+        "radiusMm": 12.857142857142856,
+        "contacts": 0,
+        "first": null
+      }
+    },
+    {
+      "line": 145706,
+      "tool": 8,
+      "position": [
+        7.722104,
+        9.678764,
+        60.596917
+      ],
+      "rotary": {
+        "A": -62.307692,
+        "C": -0.152777
+      },
+      "tipInStock": [
+        7.805186364159314,
+        -31.147912599674576,
+        -37.02710007847332
+      ],
+      "axisInStock": [
+        0.0023610317495581998,
+        -0.8854528753553451,
+        0.4647231767988654
+      ],
+      "closestSourcePointDeviationMm": 7.914589682381768e-7,
+      "closestSourceAxisError": 3.919109798328043e-9,
+      "shank": {
+        "axialRangeMm": [
+          35.5,
+          59
+        ],
+        "radiusMm": 3.6,
+        "contacts": 0,
+        "first": null
+      },
+      "holder": {
+        "axialRangeMm": [
+          90,
+          145
+        ],
+        "radiusMm": 12.857142857142856,
+        "contacts": 0,
+        "first": null
+      }
+    },
+    {
+      "line": 217941,
+      "tool": 8,
+      "position": [
+        -39.109264,
+        57.462848,
+        -79.197201
+      ],
+      "rotary": {
+        "A": 32.479776,
+        "C": -28.199681
+      },
+      "tipInStock": [
+        -48.03350018283934,
+        6.820400273894518,
+        -63.51800051948088
+      ],
+      "axisInStock": [
+        -0.2537580134663665,
+        0.47326302208158993,
+        0.8435810468068875
+      ],
+      "closestSourcePointDeviationMm": 3.99512146246587e-7,
+      "closestSourceAxisError": 3.644390802024226e-9,
+      "shank": {
+        "axialRangeMm": [
+          35.5,
+          59
+        ],
+        "radiusMm": 3.6,
+        "contacts": 0,
+        "first": null
+      },
+      "holder": {
+        "axialRangeMm": [
+          90,
+          145
+        ],
+        "radiusMm": 12.857142857142856,
+        "contacts": 0,
+        "first": null
+      }
+    },
+    {
+      "line": 261179,
+      "tool": 8,
+      "position": [
+        39.470805,
+        21.452312,
+        110.306864
+      ],
+      "rotary": {
+        "A": -62.734579,
+        "C": -61.528461
+      },
+      "tipInStock": [
+        80.21597873663676,
+        1.3993114860873168,
+        -4.542224905343617
+      ],
+      "axisInStock": [
+        0.7813857395051585,
+        -0.4237554070050707,
+        0.4581131750254992
+      ],
+      "closestSourcePointDeviationMm": 0.8836321696554079,
+      "closestSourceAxisError": 0.08216218477956277,
+      "shank": {
+        "axialRangeMm": [
+          35.5,
+          59
+        ],
+        "radiusMm": 3.6,
+        "contacts": 0,
+        "first": null
+      },
+      "holder": {
+        "axialRangeMm": [
+          90,
+          145
+        ],
+        "radiusMm": 12.857142857142856,
+        "contacts": 0,
+        "first": null
+      }
+    },
+    {
+      "line": 287338,
+      "tool": 10,
+      "position": [
+        -52.079374,
+        71.004307,
+        -77.354258
+      ],
+      "rotary": {
+        "A": 30.129144,
+        "C": 20.727911
+      },
+      "tipInStock": [
+        -33.4597979954043,
+        58.727267944387954,
+        -70.37980063847482
+      ],
+      "axisInStock": [
+        0.1776556725280053,
+        0.4694603353955408,
+        0.864896210830484
+      ],
+      "closestSourcePointDeviationMm": 8.5379197308829e-7,
+      "closestSourceAxisError": 7.147468859199768e-9,
+      "shank": {
+        "axialRangeMm": [
+          35.5,
+          59
+        ],
+        "radiusMm": 2.7,
+        "contacts": 0,
+        "first": null
+      },
+      "holder": {
+        "axialRangeMm": [
+          90,
+          145
+        ],
+        "radiusMm": 12.857142857142856,
+        "contacts": 0,
+        "first": null
+      }
+    },
+    {
+      "line": 290251,
+      "tool": 10,
+      "position": [
+        0,
+        150,
+        38.148899
+      ],
+      "rotary": {
+        "A": 0,
+        "C": 0
+      },
+      "tipInStock": [
+        0,
+        150,
+        38.148899
+      ],
+      "axisInStock": [
+        0,
+        0,
+        1
+      ],
+      "closestSourcePointDeviationMm": 2.543299970625412e-7,
+      "closestSourceAxisError": 0,
+      "shank": {
+        "axialRangeMm": [
+          35.5,
+          59
+        ],
+        "radiusMm": 2.7,
+        "contacts": 0,
+        "first": null
+      },
+      "holder": {
+        "axialRangeMm": [
+          90,
+          145
+        ],
+        "radiusMm": 12.857142857142856,
+        "contacts": 0,
+        "first": null
+      }
+    }
+  ]
+}

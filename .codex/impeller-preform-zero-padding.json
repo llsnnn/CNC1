@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-19T15:24:02.803Z",
+  "method": "Experimental live-stock profile override using exact same cutter passes and no dilation. No production code change.",
+  "padding": 0,
+  "cutMs": 129553.28319999999,
+  "removed": 393768,
+  "remaining": 419168,
+  "target": 415697,
+  "overcut": 259,
+  "extra": 3730
+}

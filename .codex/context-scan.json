@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-17",
+  "executor": "Codex",
+  "location": ["scene.js MachineScene", "app.js loadSystem/showSettings/window.studio", "haas/CNC.STEP"],
+  "baseline": {"initialTarget": "只有 haas 及任务文件，无源码", "migration": "baseline-20261117/manifest.json：4337 个文件逐个 SHA256 核对；不覆盖不同文件", "git": false, "snapshot": "baseline-20261117/source", "sourceUntouched": true},
+  "stack": ["原生 ES modules", "Three.js 0.180.0", "expr-eval-fork 3.0.3", "PySide6", "Node tests", "Playwright/Qt 既有回归"],
+  "patterns": ["buildMill/buildTurn 保留旧构造", "setPosition 共享毫米刀尖坐标驱动", "makeStock/world/path 共享毫米与显示映射", "setMachineMode/door/wireframe 现有显示接口", "localStorage 按系统控制器数据"],
+  "observations": ["scene.load 会清空毛坯、刀具及坐标，模型切换不得调用该方法", "原铣床工作台移动(-X,0,+Y)，stock/path 同移，刀具在(0,Z,0)", "原系统切换 loadSystem 会按既有流程重建，不应借模型选择触发", "无 sequential-thinking/shrimp-task-manager/code-index；改用结构化本地计划和 rg", "browser-automation 技能引用的 tool-index.md 本机不存在；已核实项目真实 Playwright 路径，沿用既有入口"],
+  "questions": [{"priority":"high","question":"CAD 的单位、实体分组与运动件可识别程度","owner":"cad_assets"},{"priority":"high","question":"异步模型交换的资源所有权与无损状态契约","owner":"root"},{"priority":"high","question":"运行/保持/JOG/REF/MDI 的忙态与持久化入口","owner":"model_ui"},{"priority":"medium","question":"基线真实通过数、性能与旧装配签名","owner":"verification"}],
+  "sufficiency": {"interface":true,"technology":true,"risks":true,"verification":true,"cadCalibration":"由独立调查完成后再启用动态能力"},
+  "taskContexts": [{
+    "date": "2026-11-20",
+    "executor": "Codex",
+    "objective": "稳定五轴体素仿真的暂停、复位、换刀和检查点恢复，实测 CUDA 性能并为未来 OCCT B-Rep 后端建立材料状态边界",
+    "location": ["app.js exportWorkspace/applyWorkspace/setRunning/reset/animate", "scene.js MachineScene GPU/material/tool-change lifecycle", "sparse-voxel.js SparseVoxelStock", "voxel_gpu.py/desktop.py CUDA admission", "tests/voxel-lifecycle.cjs", "tests/voxel-cuda.test.mjs"],
+    "baseline": {"git": false, "stack": ["ES modules", "Three.js", "Node test runner", "Playwright/Edge", "PySide6", "CuPy/CUDA"], "device": "NVIDIA GeForce RTX 3070 Laptop GPU"},
+    "patterns": ["5-axis RESET preserves material and the physically mounted tool", "CUDA results commit only after the browser task identity check", "Three.js chunk meshes are derived display state", "workspace imports are validated before state mutation"],
+    "observations": ["feed hold did not cancel pending CUDA or align NC cursor to displayed material", "workspace exports had no committed stock or execution checkpoint", "tool-change progress and swap state were not serialized", "CUDA handler previously queued abandoned requests behind a blocking lock", "sequential-thinking/shrimp-task-manager/code-index/exa tools were not available; used rg, local tests, browser, and GPU service"],
+    "questions": [{"priority":"high","question":"How to represent material checkpoints without coupling to CUDA masks or Three.js geometry?","answer":"Versioned backend-tagged material payload; sparse-voxel-v1 exports deletions relative to immutable stock baseline."},{"priority":"high","question":"How to resume deterministically after M6 or an uncommitted CUDA batch?","answer":"Persist displayed/committed material progress, execution resume progress, start pose/modal/tool/offset snapshot, physical mounted tool, and exact paused tool-change phase."}],
+    "sufficiency": {"interface":true,"technology":true,"risks":true,"verification":true},
+    "acceptance": ["late CUDA results cannot mutate after pause/reset", "restored M6 swaps once", "damaged checkpoint rejection is atomic", "restored M30 material hash equals uninterrupted run", "RTX timing includes transfer and apply, and CPU/CUDA occupancy matches"]
+  }],
+  "latestContinuation": {
+    "date": "2026-11-23",
+    "executor": "Codex",
+    "objective": "为原有三轴铣床和 Haas 加入 AUTO/MDI 高度场刀杆连续扫掠停机，并按配置标明实际碰撞覆盖。",
+    "location": ["app.js inspectExecutionSegmentCollision/animate", "scene.js inspectNonCuttingToolSweep/removeMillSweep", "tool-collision.js inspectHeightFieldToolStock", "machine-models.js", "tests/tool-collision.test.mjs", "tests/mill-stock-clearance-browser.cjs"],
+    "baseline": "无 Git 元数据；原始三轴暂停检查已有，运动段只支持稀疏体素或夹具检查，高度场两端净空可能漏掉段内刀杆接触。",
+    "patterns": ["五轴稀疏体素按姿态采样扫掠", "车削用临时轮廓副本逐步切削后检查", "三轴夹具使用解析圆柱扫掠"],
+    "observations": ["原铣床和 Haas 共用同一三轴高度场与运行链", "切削段需先在可回滚高度场事务内模拟刀刃已走部分，不能用整段初始毛坯判断刀杆净空", "运行检查在 NC 段首拦截并记录首次候选 fraction；不声称物理接触点制动", "碰撞采样基于高度场网格，整机运动件和全机精确连续碰撞仍未完成", "指定 sequential-thinking、shrimp-task-manager、code-index 与 Exa 工具未挂载，采用 rg、PowerShell、Node、Edge 和只读子任务审查"],
+    "questions": [{"priority":"high","question":"同一 G1 段内的刀刃开槽如何影响之后刀杆净空查询？","answer":"按高度场网格步距采样；在 live 高度值上使用写入日志临时模拟切削并于 finally 回滚，再检查刀杆/刀柄。已通过合法轴向进给、快速下刀及窄刀反例。"}],
+    "sufficiency": {"interface":true,"technology":true,"risks":true,"verification":true},
+    "acceptance": ["mill-original 与 haas-mill 各自 AUTO/MDI 段中接触报警", "报警前后高度数组哈希和去料统计一致", "已加工宽槽通行", "同轨迹 G0 报警而主轴开启 G1 切削通过", "全量 Node 与夹具浏览器回归退出 0"]
+  },
+  "latestCollisionAudit": {
+    "date": "2026-11-24",
+    "executor": "Codex",
+    "objective": "修复三轴运行段毛坯与夹具报警排序错误，并补足五轴短线段离散姿态间的保守接触筛查。",
+    "findings": [
+      "三轴解析夹具扫掠原先在高度场检查前直接返回，可能把后发生的夹具接触误报为首次候选。",
+      "Haas 固定刀轴路径继续检查高度场后会误调用其适配器不存在的回转枢轴接口。",
+      "DMU 五轴短线段只有端点样本时，中间擦过体素角部可能仍返回净空，因为体素窄相查询未使用步间位移余量。"
+    ],
+    "decisions": [
+      "保留解析线性夹具接触分数，并与离散高度场候选位置排序；只有发生回转运动且缺少枢轴数据时才返回不可检查。",
+      "以半采样间距作为五轴体素刀具外形的球形扫掠扩张，并同步扩大体素候选搜索范围。"
+    ],
+    "verification": [
+      "原铣床与 Haas AUTO/MDI 各增加毛坯先/夹具后及夹具先/毛坯后用例，Edge 14 项通过、页面错误 0。",
+      "五轴固定姿态线性擦碰单测在零余量实现下复现漏检；最终相关单测 22/22 通过。",
+      "最终串行全量 Node 249 项中 248 通过、0 失败、1 项离线 OCCT 条件跳过；RTX 3070 CUDA 专项通过，TAP 为 .codex/collision-order-final-node.tap。"
+    ],
+    "limitations": [
+      "材料接触仍依赖高度场/体素和离散采样；排序分辨率受样本步长影响，报告是接触候选而非精确接触时刻。",
+      "DMU 余量是保守扫掠扩张，可能带来净空附近的候选误报；尚未把夹具、卡盘、门及整机运动件检查接入连续运行。",
+      "Haas 等没有已登记回转枢轴数据的机型，不支持带夹具回转扫掠检查时明确返回 unavailable。"
+    ]
+  },
+  "latestRuntimeAudit": {
+    "date": "2026-11-24",
+    "executor": "Codex",
+    "objective": "评估 DMU 静态主轴-转台 CAD 干涉检查接入 AUTO/MDI 的成本与同步调用约束。",
+    "evidence": ".codex/cad-interference-browser-report.json",
+    "findings": [
+      "当前姿态检测覆盖 70 对主轴/转台/夹具几何；无候选姿态约 0.2 ms，热碰撞姿态约 45-61 ms，冷 BVH 构建姿态约 84 ms。",
+      "A90/Y80/Z-20 检出主轴与转台三角接触，但 AUTO/MDI 运行扫掠尚未查询该 CAD 几何。",
+      "CAD 检查适配器异步，程序段检查同步；逐采样直接调用可能阻塞播放。"
+    ],
+    "decision": "先优化窄相候选或设计有预算的异步/分段预检；未完成 contact/uncertain 语义、段首停机、恢复和长程序计时前不接入主热循环。",
+    "contextQuestion": ".codex/context-question-6.json"
+  }
+}

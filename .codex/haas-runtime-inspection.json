@@ -1,0 +1,564 @@
+{
+  "date": "2026-11-17T03:36:50.480Z",
+  "result": {
+    "id": "haas-mill",
+    "changed": true
+  },
+  "model": {
+    "id": "haas-mill",
+    "name": "Haas 精细铣床",
+    "system": "mill",
+    "loading": false,
+    "capabilities": {
+      "realCAD": true,
+      "axes": true,
+      "requiresCalibration": false,
+      "spindle": true,
+      "sourceRotor": false,
+      "manufacturerTravelVerified": false,
+      "calibration": "geometry-reference",
+      "collision": "display-aabb-proxies"
+    },
+    "meshes": 81,
+    "triangles": 117326,
+    "cachedInstances": 2,
+    "point": [
+      0,
+      0,
+      50
+    ],
+    "relativeTip": [
+      0,
+      0,
+      50
+    ],
+    "sourceSha256": "3ac997718f0d48a971af0743413808f054562b432a7f6c1b24c3c40f0ff5c093",
+    "sourceEntities": 49,
+    "coordinateMatrix": [
+      2.1,
+      0,
+      0,
+      0,
+      0,
+      2.1,
+      0,
+      0,
+      0,
+      0,
+      2.1,
+      0,
+      -5074.011558437651,
+      -1601.0421529476416,
+      1555.4208832915638,
+      1
+    ],
+    "tablePosition": [
+      0,
+      0,
+      0
+    ],
+    "spindlePosition": [
+      0,
+      530,
+      0
+    ],
+    "spindleInterfaceScene": [
+      0,
+      530,
+      0
+    ],
+    "tableOriginScene": [
+      0,
+      28,
+      0
+    ],
+    "mountGap": 0,
+    "calibration": "geometry-reference",
+    "sourceRotor": false,
+    "manufacturerTravelVerified": false,
+    "limitations": [
+      "未提供可验证的厂商行程、轴参考点、丝杠、滑鞍或独立主轴转子；不据此配置厂商软限位。",
+      "显示主轴箱经几何接口与现有黄色刀柄挂接。主轴转动由现有刀具动画表示，不旋转整个头箱。",
+      "干涉仅使用来自台面/头箱几何包围盒的显示代理，不是准确机床碰撞认证。",
+      "原STEP的3个刀库实体未通过本机OCCT实体有效性检查，但其三角化网格均保留；不自动修复原资料。"
+    ],
+    "collisionProxies": "measured head/table bounds"
+  },
+  "clearance": {
+    "method": "display-aabb-proxies",
+    "accurateMachineCollision": false,
+    "toolMountGap": 0,
+    "stockTableGap": 0,
+    "toolTableClearance": 168,
+    "spindleTableClearance": 502.00000000000045,
+    "spindleStockVerticalClearance": 439.00000000000045,
+    "toolTipY": 196,
+    "stockTopY": 91,
+    "sourceRotor": false,
+    "proxies": {
+      "table": [
+        -1300.758571468702,
+        -612.0799999999999,
+        -137.2400556381126,
+        1429.714393803486,
+        28,
+        1067.976426997984
+      ],
+      "head": [
+        -442.9847427802706,
+        530.0000000000005,
+        -1729.9762672529114,
+        512.6499192266738,
+        2663.6000000000004,
+        449.0293913084279
+      ]
+    }
+  },
+  "sceneChildren": [
+    "HemisphereLight",
+    "DirectionalLight",
+    "DirectionalLight",
+    "Mesh",
+    "GridHelper",
+    "AxesHelper",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Mesh",
+    "Group",
+    "Group",
+    "Group",
+    "Group",
+    "Group",
+    "PointLight",
+    "mill-tool",
+    "haas-mill-display"
+  ],
+  "axes": [
+    {
+      "id": "haas-mill",
+      "name": "Haas 精细铣床",
+      "system": "mill",
+      "loading": false,
+      "capabilities": {
+        "realCAD": true,
+        "axes": true,
+        "requiresCalibration": false,
+        "spindle": true,
+        "sourceRotor": false,
+        "manufacturerTravelVerified": false,
+        "calibration": "geometry-reference",
+        "collision": "display-aabb-proxies"
+      },
+      "meshes": 81,
+      "triangles": 117326,
+      "cachedInstances": 2,
+      "point": [
+        0,
+        0,
+        50
+      ],
+      "relativeTip": [
+        0,
+        0,
+        50
+      ],
+      "sourceSha256": "3ac997718f0d48a971af0743413808f054562b432a7f6c1b24c3c40f0ff5c093",
+      "sourceEntities": 49,
+      "coordinateMatrix": [
+        2.1,
+        0,
+        0,
+        0,
+        0,
+        2.1,
+        0,
+        0,
+        0,
+        0,
+        2.1,
+        0,
+        -5074.011558437651,
+        -1601.0421529476416,
+        1555.4208832915638,
+        1
+      ],
+      "tablePosition": [
+        0,
+        0,
+        0
+      ],
+      "spindlePosition": [
+        0,
+        530,
+        0
+      ],
+      "spindleInterfaceScene": [
+        0,
+        530,
+        0
+      ],
+      "tableOriginScene": [
+        0,
+        28,
+        0
+      ],
+      "mountGap": 0,
+      "calibration": "geometry-reference",
+      "sourceRotor": false,
+      "manufacturerTravelVerified": false,
+      "limitations": [
+        "未提供可验证的厂商行程、轴参考点、丝杠、滑鞍或独立主轴转子；不据此配置厂商软限位。",
+        "显示主轴箱经几何接口与现有黄色刀柄挂接。主轴转动由现有刀具动画表示，不旋转整个头箱。",
+        "干涉仅使用来自台面/头箱几何包围盒的显示代理，不是准确机床碰撞认证。",
+        "原STEP的3个刀库实体未通过本机OCCT实体有效性检查，但其三角化网格均保留；不自动修复原资料。"
+      ],
+      "collisionProxies": "measured head/table bounds"
+    },
+    {
+      "id": "haas-mill",
+      "name": "Haas 精细铣床",
+      "system": "mill",
+      "loading": false,
+      "capabilities": {
+        "realCAD": true,
+        "axes": true,
+        "requiresCalibration": false,
+        "spindle": true,
+        "sourceRotor": false,
+        "manufacturerTravelVerified": false,
+        "calibration": "geometry-reference",
+        "collision": "display-aabb-proxies"
+      },
+      "meshes": 81,
+      "triangles": 117326,
+      "cachedInstances": 2,
+      "point": [
+        10,
+        0,
+        50
+      ],
+      "relativeTip": [
+        10,
+        0,
+        50
+      ],
+      "sourceSha256": "3ac997718f0d48a971af0743413808f054562b432a7f6c1b24c3c40f0ff5c093",
+      "sourceEntities": 49,
+      "coordinateMatrix": [
+        2.1,
+        0,
+        0,
+        0,
+        0,
+        2.1,
+        0,
+        0,
+        0,
+        0,
+        2.1,
+        0,
+        -5074.011558437651,
+        -1601.0421529476416,
+        1555.4208832915638,
+        1
+      ],
+      "tablePosition": [
+        -21,
+        0,
+        0
+      ],
+      "spindlePosition": [
+        0,
+        530,
+        0
+      ],
+      "spindleInterfaceScene": [
+        0,
+        530,
+        0
+      ],
+      "tableOriginScene": [
+        -21,
+        28,
+        0
+      ],
+      "mountGap": 0,
+      "calibration": "geometry-reference",
+      "sourceRotor": false,
+      "manufacturerTravelVerified": false,
+      "limitations": [
+        "未提供可验证的厂商行程、轴参考点、丝杠、滑鞍或独立主轴转子；不据此配置厂商软限位。",
+        "显示主轴箱经几何接口与现有黄色刀柄挂接。主轴转动由现有刀具动画表示，不旋转整个头箱。",
+        "干涉仅使用来自台面/头箱几何包围盒的显示代理，不是准确机床碰撞认证。",
+        "原STEP的3个刀库实体未通过本机OCCT实体有效性检查，但其三角化网格均保留；不自动修复原资料。"
+      ],
+      "collisionProxies": "measured head/table bounds"
+    },
+    {
+      "id": "haas-mill",
+      "name": "Haas 精细铣床",
+      "system": "mill",
+      "loading": false,
+      "capabilities": {
+        "realCAD": true,
+        "axes": true,
+        "requiresCalibration": false,
+        "spindle": true,
+        "sourceRotor": false,
+        "manufacturerTravelVerified": false,
+        "calibration": "geometry-reference",
+        "collision": "display-aabb-proxies"
+      },
+      "meshes": 81,
+      "triangles": 117326,
+      "cachedInstances": 2,
+      "point": [
+        0,
+        10,
+        50
+      ],
+      "relativeTip": [
+        0,
+        10,
+        50
+      ],
+      "sourceSha256": "3ac997718f0d48a971af0743413808f054562b432a7f6c1b24c3c40f0ff5c093",
+      "sourceEntities": 49,
+      "coordinateMatrix": [
+        2.1,
+        0,
+        0,
+        0,
+        0,
+        2.1,
+        0,
+        0,
+        0,
+        0,
+        2.1,
+        0,
+        -5074.011558437651,
+        -1601.0421529476416,
+        1555.4208832915638,
+        1
+      ],
+      "tablePosition": [
+        0,
+        0,
+        21
+      ],
+      "spindlePosition": [
+        0,
+        530,
+        0
+      ],
+      "spindleInterfaceScene": [
+        0,
+        530,
+        0
+      ],
+      "tableOriginScene": [
+        0,
+        28,
+        21
+      ],
+      "mountGap": 0,
+      "calibration": "geometry-reference",
+      "sourceRotor": false,
+      "manufacturerTravelVerified": false,
+      "limitations": [
+        "未提供可验证的厂商行程、轴参考点、丝杠、滑鞍或独立主轴转子；不据此配置厂商软限位。",
+        "显示主轴箱经几何接口与现有黄色刀柄挂接。主轴转动由现有刀具动画表示，不旋转整个头箱。",
+        "干涉仅使用来自台面/头箱几何包围盒的显示代理，不是准确机床碰撞认证。",
+        "原STEP的3个刀库实体未通过本机OCCT实体有效性检查，但其三角化网格均保留；不自动修复原资料。"
+      ],
+      "collisionProxies": "measured head/table bounds"
+    },
+    {
+      "id": "haas-mill",
+      "name": "Haas 精细铣床",
+      "system": "mill",
+      "loading": false,
+      "capabilities": {
+        "realCAD": true,
+        "axes": true,
+        "requiresCalibration": false,
+        "spindle": true,
+        "sourceRotor": false,
+        "manufacturerTravelVerified": false,
+        "calibration": "geometry-reference",
+        "collision": "display-aabb-proxies"
+      },
+      "meshes": 81,
+      "triangles": 117326,
+      "cachedInstances": 2,
+      "point": [
+        0,
+        0,
+        60
+      ],
+      "relativeTip": [
+        0,
+        0,
+        60
+      ],
+      "sourceSha256": "3ac997718f0d48a971af0743413808f054562b432a7f6c1b24c3c40f0ff5c093",
+      "sourceEntities": 49,
+      "coordinateMatrix": [
+        2.1,
+        0,
+        0,
+        0,
+        0,
+        2.1,
+        0,
+        0,
+        0,
+        0,
+        2.1,
+        0,
+        -5074.011558437651,
+        -1601.0421529476416,
+        1555.4208832915638,
+        1
+      ],
+      "tablePosition": [
+        0,
+        0,
+        0
+      ],
+      "spindlePosition": [
+        0,
+        551,
+        0
+      ],
+      "spindleInterfaceScene": [
+        0,
+        551,
+        0
+      ],
+      "tableOriginScene": [
+        0,
+        28,
+        0
+      ],
+      "mountGap": 0,
+      "calibration": "geometry-reference",
+      "sourceRotor": false,
+      "manufacturerTravelVerified": false,
+      "limitations": [
+        "未提供可验证的厂商行程、轴参考点、丝杠、滑鞍或独立主轴转子；不据此配置厂商软限位。",
+        "显示主轴箱经几何接口与现有黄色刀柄挂接。主轴转动由现有刀具动画表示，不旋转整个头箱。",
+        "干涉仅使用来自台面/头箱几何包围盒的显示代理，不是准确机床碰撞认证。",
+        "原STEP的3个刀库实体未通过本机OCCT实体有效性检查，但其三角化网格均保留；不自动修复原资料。"
+      ],
+      "collisionProxies": "measured head/table bounds"
+    },
+    {
+      "id": "haas-mill",
+      "name": "Haas 精细铣床",
+      "system": "mill",
+      "loading": false,
+      "capabilities": {
+        "realCAD": true,
+        "axes": true,
+        "requiresCalibration": false,
+        "spindle": true,
+        "sourceRotor": false,
+        "manufacturerTravelVerified": false,
+        "calibration": "geometry-reference",
+        "collision": "display-aabb-proxies"
+      },
+      "meshes": 81,
+      "triangles": 117326,
+      "cachedInstances": 2,
+      "point": [
+        10,
+        10,
+        60
+      ],
+      "relativeTip": [
+        10,
+        10,
+        60
+      ],
+      "sourceSha256": "3ac997718f0d48a971af0743413808f054562b432a7f6c1b24c3c40f0ff5c093",
+      "sourceEntities": 49,
+      "coordinateMatrix": [
+        2.1,
+        0,
+        0,
+        0,
+        0,
+        2.1,
+        0,
+        0,
+        0,
+        0,
+        2.1,
+        0,
+        -5074.011558437651,
+        -1601.0421529476416,
+        1555.4208832915638,
+        1
+      ],
+      "tablePosition": [
+        -21,
+        0,
+        21
+      ],
+      "spindlePosition": [
+        0,
+        551,
+        0
+      ],
+      "spindleInterfaceScene": [
+        0,
+        551,
+        0
+      ],
+      "tableOriginScene": [
+        -21,
+        28,
+        21
+      ],
+      "mountGap": 0,
+      "calibration": "geometry-reference",
+      "sourceRotor": false,
+      "manufacturerTravelVerified": false,
+      "limitations": [
+        "未提供可验证的厂商行程、轴参考点、丝杠、滑鞍或独立主轴转子；不据此配置厂商软限位。",
+        "显示主轴箱经几何接口与现有黄色刀柄挂接。主轴转动由现有刀具动画表示，不旋转整个头箱。",
+        "干涉仅使用来自台面/头箱几何包围盒的显示代理，不是准确机床碰撞认证。",
+        "原STEP的3个刀库实体未通过本机OCCT实体有效性检查，但其三角化网格均保留；不自动修复原资料。"
+      ],
+      "collisionProxies": "measured head/table bounds"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-25",
+  "executor": "Codex",
+  "stack": ["原生 ES modules", "Three.js", "PySide6", "Node test", "Playwright Edge"],
+  "modules": ["operate-keys.js", "operate-panel.js", "operate-machine.js", "operate.css", "app.js", "index.html"],
+  "reuse": ["既有 bindMachineControls 和 jog 执行器", "createOperateData 编辑草稿与只读锁定", "现有软键/页面导航", "既有运行时段 duration 与倍率计算"],
+  "observations": ["连续 JOG 定时器原先未纳入 RESET 取消链", "G/M 子页和倍率滑杆局部刷新不足", "0% 显示须区分 G4、主轴同步、快速、空运行", "附图左侧竖栏需容纳电气及倍率而不挤压键盘"],
+  "questions": [
+    {"priority":"高","question":"手册是否定义实体倍率档位/PLC？","answer":"没有；使用显式仿真标签，依据边界见 operate-reference.md。"},
+    {"priority":"高","question":"键盘编辑能否复用现有草稿/锁定？","answer":"是；setRangeText 后分发 input，运行时只读但可导航。"},
+    {"priority":"高","question":"JOG 如何统一停止？","answer":"stopJog 调用 stopOperateJog，设置变化及失焦/松手也停止。"}
+  ],
+  "sufficiency": {"inputsOutputs":true,"reuseRationale":true,"risksIdentified":true,"localVerificationKnown":true},
+  "tools": "当前无 sequential-thinking、shrimp-task-manager、code-index；已检查可用工具并以本地计划、rg、源码审查和现有测试替代。",
+  "memory": "MEMORY.md 未检索到 CNC1/DMU75/SINUMERIK 相关记录，未据此采用历史事实。"
+}

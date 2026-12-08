@@ -1,0 +1,17 @@
+TAP version 13
+# {"occt":[{"tool":"flat","sweepVolumeMm3":157.6991118430776,"removedVolumeMm3":157.6991118430774,"sweptSolids":1,"remainingSolids":1,"valid":true},{"tool":"ball","sweepVolumeMm3":132.1533845053007,"removedVolumeMm3":132.15338450530044,"sweptSolids":1,"remainingSolids":1,"valid":true},{"tool":"bull","sweepVolumeMm3":151.01149445320567,"removedVolumeMm3":151.0114944532054,"sweptSolids":1,"remainingSolids":1,"valid":true},{"tool":"taper-ball","sweepVolumeMm3":143.57306040071424,"removedVolumeMm3":143.57306040071444,"sweptSolids":1,"remainingSolids":1,"valid":true}]}
+# Subtest: 离线 OCCT 实体差集与四种连续直槽闭式体积一致
+ok 1 - 离线 OCCT 实体差集与四种连续直槽闭式体积一致
+  ---
+  duration_ms: 1195.3131
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1476.6408

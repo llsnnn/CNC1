@@ -1,0 +1,3 @@
+AIR {"issue":null,"count":0,"maxTip":0.0000012870131257477323,"maxAxis":7.609526019019705e-8,"frames":3243,"peak":3000,"alarm":"","progress":1,"active":false,"tool":2,"depth":0,"center":0,"flank":0}
+FIN {"issue":null,"count":4320,"maxTip":0.000001357982577246518,"maxAxis":7.609526019019705e-8,"frames":3261,"peak":3000,"alarm":"","progress":1,"active":false,"tool":2,"depth":2.150824898895915,"center":-0.0000418875424657017,"flank":-1.296830415725708}
+PASS 三系统刀表、正反转与停止、两份完整 R50 程序

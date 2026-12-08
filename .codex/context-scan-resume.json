@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-23",
+  "executor": "Codex",
+  "workspace": "D:\\CNC1",
+  "objective": "接续既有通用仿真差距报告，将中断的自定义毛坯、跨机型碰撞验证及控制器语义落到用户可操作的工作区。",
+  "baseline": "既有 Haas 与 DMU 75 装配均已在库。此前 238 项通过的日志早于新增的 STL 测试，本轮重新运行。目录无 Git 元数据，部分接线前源码快照见 resume-stl-baseline/manifest.json。",
+  "locations": ["app.js", "scene.js", "custom-stock.js", "impeller-stock.js", "fixture-collision.js", "tool-collision.js", "sinumerik.js", "desktop.py"],
+  "reused": ["Three.js STLLoader 及现有体素切削和材料断点", "当前机床工作台、两套控制器和原有碰撞/模型入口", "现有 PySide6、Node、Edge 业务回归"],
+  "questions": ["高：错误 STL 和无材料的工作区是否会覆盖已切工件？", "高：Qt 另存是否真正落盘？", "高：三轴的夹具净空与已切槽能否区别？", "中：AR 的合法格式和参考轮廓能否对照本地手册？"],
+  "acceptance": ["以两个独立页面的导出/导入核对已加工材料", "对照凹口、空腔、刀杆净空和剩余材料", "按手册对照轨迹，运行项目示例至 M30", "桌面下载逐字节比较，保留用户存储并复跑旧模型"],
+  "tools": "指定 MCP 规划和索引工具未挂载。使用本地文件、rg、原对话和既有自动化入口。"
+}

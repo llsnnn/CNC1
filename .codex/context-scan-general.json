@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-23",
+  "executor": "Codex",
+  "workspace": "D:\\CNC1",
+  "status": "收集完成，待按能力报告分阶段实现",
+  "location": {
+    "machineRegistry": "machine-models.js",
+    "kinematics": ["kinematics.js", "dmg75-kinematics.js", "assets/machines/haas/kinematics.json"],
+    "machineAdapters": ["scene.js", "dmg75-model.js", "haas-model.js"],
+    "controllers": ["nc.js", "sinumerik.js", "sinumerik-syntax.js", "sinumerik-cycles.js"],
+    "materialRemoval": ["sparse-voxel.js", "mill-cutter.js", "voxel-gpu.js", "voxel_gpu.py", "voxel_sweep.cu"],
+    "collision": ["scene.js", "dmg75-model.js", "haas-model.js"],
+    "tests": "tests/"
+  },
+  "stack": ["原生 ES modules", "Three.js 0.180.0", "Python/PySide6 桌面入口", "Node built-in test runner", "现有 Playwright/Qt 测试入口"],
+  "existingPatterns": [
+    "MACHINE_MODELS 注册显示模型并过滤兼容系统",
+    "SINUMERIK 解释器单独处理 840D 语法与刀尖坐标",
+    "SparseVoxelStock 保存材料占用状态，Three.js 网格从占用数据派生",
+    "DMU 75、Haas 和原始铣/车模型通过 MachineScene 分支或适配器接入",
+    "项目无 package.json 测试脚本，测试直接使用 node 命令"
+  ],
+  "observations": [
+    "当前注册表并非完整的机床定义契约，且解释器、机床和运动学耦合程度不一致",
+    "840D 语义是经过测试的受限子集，CUT3DFF 激活、CYCLE800 模式和完整 NCK/PLC 行为仍有缺口",
+    "材料去除以稀疏体素和离散扫掠实现，CUDA 只在特定五轴配置加速掩码计算",
+    "碰撞检查使用 AABB/显示代理，尚无完整连续刀具、刀柄、夹具及整机碰撞能力",
+    "DMU 75 XYZ 行程长度来自用户输入，A/C 显示范围、机械零点和几何资产型号匹配尚未核实",
+    "当前网络检索未取得可验证的额外厂商参数，不应据第三方推测填入机械限制"
+  ],
+  "baseline": {
+    "nodeTests": {"total": 175, "passed": 172, "failed": 0, "skipped": 3},
+    "skippedReason": "CUDA 可用性或专用性能条件不满足",
+    "workspaceGitMetadata": false
+  },
+  "questions": [
+    {"priority": "high", "question": "如何表达未知限位、用户提供行程和经校准几何而不让 UI/内核把它们当成同一等级的事实？", "resolution": "机床定义契约须记录值、语义、来源、单位和验证状态。"},
+    {"priority": "high", "question": "如何让碰撞结果与当前显示 AABB 区分并验证刀具/刀柄与材料接触？", "resolution": "后续阶段需要独立碰撞体配置、扫掠检测与对照用例，先盘点再实施。"},
+    {"priority": "medium", "question": "可公开核实的 DMU 75 轴参数和当前 STEP 资产是否为同一具体配置？", "resolution": "本轮未取得额外官方参数；当前 STEP 命名主要指向 DMU 65，需保留为未验证项。"}
+  ],
+  "sufficiency": {"interface": true, "technology": true, "risks": true, "verification": true}
+}

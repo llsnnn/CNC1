@@ -1,0 +1,18 @@
+{
+  "configuration": {
+    "width": 160,
+    "length": 160,
+    "depth": 92,
+    "resolution": 1,
+    "shape": "cylinder"
+  },
+  "optimized": {
+    "initializationMs": 123.8057,
+    "cuttingMs": 1230.1084,
+    "occupancySha256": "75c3813019424d0a40c6413624a4ba29f8b5262134674b6f9799b434679fe789",
+    "removedVoxels": 146008,
+    "programmedSegments": 120,
+    "cutSamples": 1080,
+    "dirtyChunks": 141
+  }
+}

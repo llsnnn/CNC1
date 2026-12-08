@@ -1,0 +1,13 @@
+{
+  "name": "bo-cnc-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "BO CNC teaching and simulation workstation",
+  "dependencies": {
+    "expr-eval-fork": "3.0.3",
+    "lucide": "0.468.0",
+    "three": "0.180.0",
+    "three-mesh-bvh": "0.9.18"
+  }
+}

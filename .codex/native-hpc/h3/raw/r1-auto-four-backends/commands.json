@@ -1,0 +1,48 @@
+{
+  "cwd": "D:\\CNC1",
+  "dateUtc": "2026-12-07T14:17:46.246753+00:00",
+  "service": [
+    "E:\\Python3\\python.exe",
+    "-B",
+    "D:\\CNC1\\.codex\\native-hpc\\h0-ui.py",
+    "--serve",
+    "D:\\CNC1\\.codex\\native-hpc\\h3\\raw\\r1-auto-four-backends\\server"
+  ],
+  "serviceExitOnTermination": 1,
+  "sourcesSha256": {
+    "app.js": "26abcfcc253808095d28cb53bda1ef332f1eac50f0838d54084c0be7b8302515",
+    "scene.js": "226acac54aa714bc5f2a2fa6901b70c695c4431bc53eb9c9ac1045e60817480f",
+    "sparse-voxel.js": "b1f66909e6d348af61bfd83998b86c6c678fba3b1648706fb99442ee57adc4f1",
+    "voxel-gpu.js": "2b6114d56eafa94a200c057a649035cc005c8fb047d67a87ab7a7d9a9df1b70a",
+    "desktop.py": "be29b3dfaa13b6b6a0e2b16696ac5bbeebaa11b637297fdf7a96b88a3dc29a8d",
+    ".codex\\native-hpc\\h0-ui.py": "512833c2652354ac98e2ecd0b365551403be7f56ef48e2c2f81af96f3a280282",
+    "native-voxel.js": "a3cd3386355eb12ece1a1058e804a3f8a73b978f19f51461d877f8c8ea746be2",
+    "native_voxel_service.py": "fe877272201fb33b4cca2864611efe649124cdcfc05704cd13f14e3cdec0f301",
+    "D:\\CNC1\\.codex\\native-hpc\\h3\\build\\cuda-python-release\\bo_native_hpc.cp310-win_amd64.pyd": "17ec7cd17db785030976a7f20ebfc4078de0256f611450e3ee877269cc60c4d1"
+  },
+  "cases": [
+    {
+      "case": "interactive",
+      "exitCode": 0,
+      "wallS": 357.9220000000205,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\h0-ui-interactive.cjs",
+        "D:\\CNC1\\.codex\\native-hpc\\h3\\raw\\r1-auto-four-backends\\interactive\\benchmark.json",
+        "5",
+        "B0,B1,B2,B3",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-interactive\\interactive\\benchmark.json"
+      ],
+      "environment": {
+        "BO_CNC_NATIVE_MODULE_DIR": "D:\\CNC1\\.codex\\native-hpc\\h3\\build\\cuda-python-release",
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\h3\\raw\\r1-auto-four-backends\\temp",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\h3\\raw\\r1-auto-four-backends\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\h3\\raw\\r1-auto-four-backends\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:14425/"
+      },
+      "inputSha256": {
+        ".codex\\native-hpc\\h0-ui-interactive.cjs": "a1b3115b543a51699180a6173af91dc3065ff6bc89177d6c33bf677e3a3938a7"
+      }
+    }
+  ]
+}

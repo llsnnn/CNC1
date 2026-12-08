@@ -1,0 +1,174 @@
+{
+  "cwd": "D:\\CNC1",
+  "dateUtc": "2026-12-07T09:19:25.487562+00:00",
+  "service": [
+    "E:\\Python3\\python.exe",
+    "-B",
+    "D:\\CNC1\\.codex\\native-hpc\\h0-ui.py",
+    "--serve",
+    "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\server"
+  ],
+  "serviceExitOnTermination": 1,
+  "cases": [
+    {
+      "case": "realtime-cuda",
+      "exitCode": 0,
+      "wallS": 36.86000000004424,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\realtime-cuda\\tests\\voxel-realtime.cjs"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\realtime-cuda\\downloads",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:13983/",
+        "BO_VOXEL_RESOLUTION": "0.5",
+        "BO_VOXEL_BACKEND": "cuda",
+        "BO_VOXEL_ISOLATED": "0",
+        "BO_SOFTWARE_WEBGL": "0"
+      },
+      "inputSha256": {
+        "tests/voxel-realtime.cjs": "ec9b40c45f6a1b8c656462c7f91919d415154c5b979d53a1bbd3e2be50ec0c36",
+        "tests/operate-actions.cjs": "74a66a1c12aa4cb35cefe64cb78f9361f18f185d156c636086c558f69c857008"
+      }
+    },
+    {
+      "case": "qt",
+      "exitCode": 0,
+      "wallS": 19.84399999998277,
+      "command": [
+        "E:\\Python3\\python.exe",
+        "-B",
+        "D:\\CNC1\\.codex\\native-hpc\\h0-ui.py",
+        "--qt",
+        "{\"run\": \"D:\\\\CNC1\\\\.codex\\\\native-hpc\\\\raw\\\\ui-h0-default\\\\qt\", \"url\": \"http://127.0.0.1:13983/\"}"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:13983/"
+      },
+      "inputSha256": {
+        "tests\\voxel_cuda_qt.py": "ba84bde431fcd936db9a2eb0df228560af180801171f2bd9b2b5b01a73a1b75a"
+      }
+    },
+    {
+      "case": "lifecycle",
+      "exitCode": 1,
+      "wallS": 9.90700000000652,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\lifecycle\\tests\\voxel-lifecycle.cjs"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\lifecycle\\downloads",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:13983/"
+      },
+      "inputSha256": {
+        "tests/voxel-lifecycle.cjs": "c2bc1ba57c7293a079d13a075cac0f694ade15ab5ab65f504aa51811e1f4ae0c",
+        "tests/operate-actions.cjs": "74a66a1c12aa4cb35cefe64cb78f9361f18f185d156c636086c558f69c857008"
+      }
+    },
+    {
+      "case": "transforms",
+      "exitCode": 0,
+      "wallS": 68.85999999998603,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\transforms\\tests\\five-axis-transforms.cjs"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\transforms\\downloads",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:13983/"
+      },
+      "inputSha256": {
+        "tests/five-axis-transforms.cjs": "e66bad768826cea569158d3d26d1df3bbe4aeeeab51cb748c1f9092333520803",
+        "tests/operate-actions.cjs": "74a66a1c12aa4cb35cefe64cb78f9361f18f185d156c636086c558f69c857008",
+        "demo/FIVE_AXIS_TRANSFORMS.MPF": "26fe1c311c604e68370de8780f1f9d7908d2ead20918f70e1739a9ec5ac72caa",
+        "assets/machines/dmg75/assembly.json": "ff1f1edd5bf1cfb1ae81e95838ffecc7053ebd998316d049bbf73e8903440038"
+      }
+    },
+    {
+      "case": "tool-collision",
+      "exitCode": 0,
+      "wallS": 20.95400000002701,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\tool-collision\\tests\\tool-collision-browser.cjs"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\tool-collision\\downloads",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:13983/"
+      },
+      "inputSha256": {
+        "tests/tool-collision-browser.cjs": "460c125e2a025ad158f312aa6a61e0012a2ec5102d64b9193684f76be80d0c2f",
+        "tests/operate-actions.cjs": "74a66a1c12aa4cb35cefe64cb78f9361f18f185d156c636086c558f69c857008"
+      }
+    },
+    {
+      "case": "fixture-collision",
+      "exitCode": 0,
+      "wallS": 17.969000000040978,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\fixture-collision\\tests\\fixture-collision-browser.cjs"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\fixture-collision\\downloads",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:13983/"
+      },
+      "inputSha256": {
+        "tests/fixture-collision-browser.cjs": "f4e98e2a20f9258b3116f01863a0c31bea9425a275116e21a30c0e11d545481f",
+        "tests/operate-actions.cjs": "74a66a1c12aa4cb35cefe64cb78f9361f18f185d156c636086c558f69c857008"
+      }
+    },
+    {
+      "case": "turn-collision",
+      "exitCode": 0,
+      "wallS": 20.54700000002049,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\turn-collision\\tests\\turn-collision-browser.cjs"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\turn-collision\\downloads",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:13983/"
+      },
+      "inputSha256": {
+        "tests/turn-collision-browser.cjs": "f8fa73dfe6764e8e75610e36b27389e1706ee13523951c3e81c905c3962b9266",
+        "tests/operate-actions.cjs": "74a66a1c12aa4cb35cefe64cb78f9361f18f185d156c636086c558f69c857008"
+      }
+    },
+    {
+      "case": "ui",
+      "exitCode": 0,
+      "wallS": 229.65599999995902,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\ui\\tests\\ui.cjs"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\ui\\downloads",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-default\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:13983/"
+      },
+      "inputSha256": {
+        "tests/ui.cjs": "44e2b91c526aa07e64fb1ac7332e286c9b9eb0403aefca453695435c78106617",
+        "tests/operate-actions.cjs": "74a66a1c12aa4cb35cefe64cb78f9361f18f185d156c636086c558f69c857008"
+      }
+    }
+  ]
+}

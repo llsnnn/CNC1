@@ -1,0 +1,132 @@
+{
+  "scope": "H3.0 native instrumentation, preserved H2 binaries, profile fixture",
+  "files": [
+    {
+      "sha256": "34ee7073b6f35c4ad72dde2c3f36b25929df1b7930e7ab36b12208ffb21fc424",
+      "updatedUtc": "2026-11-19T15:02:12.9773199Z",
+      "length": 2962,
+      "path": "voxel_sweep.cu"
+    },
+    {
+      "sha256": "c3fe8c465afac5173a3519b455162d112a6f65edfb383f57fadb923c20eb4da4",
+      "updatedUtc": "2026-12-07T13:52:04.1817722Z",
+      "length": 2540,
+      "path": "native/CMakeLists.txt"
+    },
+    {
+      "sha256": "5dabbd8c6e3fd7e18e09a4f769c9d21db78c7671c0ae69014898fbe4ffacd391",
+      "updatedUtc": "2026-12-07T09:23:35.5885613Z",
+      "length": 2621,
+      "path": "native/CMakePresets.json"
+    },
+    {
+      "sha256": "ab6b87bd0469adaa873a3bcaa5fcaeeb9a68e07777385e26a9d5a28b3169301f",
+      "updatedUtc": "2026-12-07T13:50:29.1642774Z",
+      "length": 2064,
+      "path": "native/include/bo/stock.hpp"
+    },
+    {
+      "sha256": "31f85a3925f80fdaa11fe8908473615a126f8ca82e0936c0ac510ab922e0a642",
+      "updatedUtc": "2026-12-07T13:51:25.4609612Z",
+      "length": 1911,
+      "path": "native/include/bo/stock_timing.hpp"
+    },
+    {
+      "sha256": "977ed8763baa490d1eb80c80e4881e7e2b8fba82c76fcfc87f0648bfb40a4a7f",
+      "updatedUtc": "2026-12-07T13:51:25.4619847Z",
+      "length": 23739,
+      "path": "native/src/stock.cpp"
+    },
+    {
+      "sha256": "df0bd33aa0ee52f0c2931bf73e3ca078ad9fad4ff7f5869ca2a435ae42a27979",
+      "updatedUtc": "2026-12-07T13:50:29.1642774Z",
+      "length": 754,
+      "path": "native/src/host_timing.hpp"
+    },
+    {
+      "sha256": "560645e2fe79c0b07cbc666b2ad4ba1a6dc21185b0120ed8960b5ecb5dc319b2",
+      "updatedUtc": "2026-12-07T13:50:29.1657868Z",
+      "length": 915,
+      "path": "native/src/cuda_stock.hpp"
+    },
+    {
+      "sha256": "95e0867c0d0c64d005091f6e82ba90300f4125a38cadb5ae486e4770796e76c7",
+      "updatedUtc": "2026-12-07T13:51:25.4629875Z",
+      "length": 22372,
+      "path": "native/cuda/resident_stock.cu"
+    },
+    {
+      "sha256": "f6dc8b68e35a7e348d7849aa928cda3774492c8943f6cc41dcf7dada67727253",
+      "updatedUtc": "2026-12-07T13:52:04.1817722Z",
+      "length": 6073,
+      "path": "native/bindings/pybind.cpp"
+    },
+    {
+      "sha256": "31c945fad7c134c899cd14387735b2aa0867aae0cfd882f0b1c1a6f289ad17bf",
+      "updatedUtc": "2026-12-07T13:52:04.1832748Z",
+      "length": 9055,
+      "path": "native/cli/replay.cpp"
+    },
+    {
+      "sha256": "f90e84cdc5f8d1275057467828a369e7ae8cf992fd53dbf5a69917a147bee7f7",
+      "updatedUtc": "2026-12-07T13:52:37.5134279Z",
+      "length": 1165,
+      "path": ".codex/native-hpc/h3/build-native.cmd"
+    },
+    {
+      "sha256": "17ec7cd17db785030976a7f20ebfc4078de0256f611450e3ee877269cc60c4d1",
+      "updatedUtc": "2026-12-07T13:53:25.7857545Z",
+      "length": 480256,
+      "path": ".codex/native-hpc/h3/build/cuda-python-release/bo_native_hpc.cp310-win_amd64.pyd"
+    },
+    {
+      "sha256": "403ecbc8a65640d3b7aa0c34621c0183495b45f7deb4dda149f069a2cee1d9c9",
+      "updatedUtc": "2026-12-07T13:53:24.1811805Z",
+      "length": 371712,
+      "path": ".codex/native-hpc/h3/build/cuda-python-release/bo_replay.exe"
+    },
+    {
+      "sha256": "987d76070cb1a151c31bfb073881bbfb5d81fa67271552105265eb2b68394bca",
+      "updatedUtc": "2026-12-07T13:53:39.8757302Z",
+      "length": 231936,
+      "path": ".codex/native-hpc/h3/build/python-release/bo_native_hpc.cp310-win_amd64.pyd"
+    },
+    {
+      "sha256": "765e0358e53f4fd8077ab8982f8d6ee3015dfb6ae35a16d5ca50cc27929d90d8",
+      "updatedUtc": "2026-12-07T13:53:35.9607184Z",
+      "length": 127488,
+      "path": ".codex/native-hpc/h3/build/python-release/bo_replay.exe"
+    },
+    {
+      "sha256": "523c054d92e657aa48711028e142e039f9d9e5933fa68ad3041449016fc9da8a",
+      "updatedUtc": "2026-12-07T09:27:22.8648760Z",
+      "length": 457728,
+      "path": ".codex/native-hpc/build/cuda-python-release/bo_native_hpc.cp310-win_amd64.pyd"
+    },
+    {
+      "sha256": "6c54710ed190b195e39778cc4fbcd775e8fcd2c8899a39964a0ee601b5ee0819",
+      "updatedUtc": "2026-12-07T09:27:21.1492943Z",
+      "length": 350208,
+      "path": ".codex/native-hpc/build/cuda-release/bo_replay.exe"
+    },
+    {
+      "sha256": "4af980a4a766a227a77b554650a3cc0e3c277758e767dcf85d615075afecb324",
+      "updatedUtc": "2026-12-07T09:30:20.4051999Z",
+      "length": 222208,
+      "path": ".codex/native-hpc/build/python-release/bo_native_hpc.cp310-win_amd64.pyd"
+    },
+    {
+      "sha256": "4be414371abc0c9bcface3d99ee8e3fa86a672a83984b6a69c59d5d168de4697",
+      "updatedUtc": "2026-12-07T09:13:26.0395281Z",
+      "length": 1123456,
+      "path": ".codex/native-hpc/raw/baseline-initial/t7-05/base.u32"
+    },
+    {
+      "sha256": "8d896eeaf0d17dfab1cef4f4e2c2971251f13c665ba19de649b1d50781a8e4ee",
+      "updatedUtc": "2026-12-07T09:13:26.0395281Z",
+      "length": 39300,
+      "path": ".codex/native-hpc/raw/baseline-initial/t7-05/removed.u32"
+    }
+  ],
+  "date": "2026-12-07"
+}

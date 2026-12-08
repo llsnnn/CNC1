@@ -1,0 +1,2 @@
+PASS 原车削示例正常完成并去料 {"stockFitsPath":true,"removedVertices":157,"maxDepthMm":19,"minimumDiameterMm":42,"cutProgress":1}
+PASS MDI 中途刀杆接触，材料保留、循环锁定和 RESET 生效 {"sourceLine":1,"segmentIndex":0,"status":"collision","method":"sampled-turn-profile","target":"turn-stock","fraction":0.6238532110091743,"sampleIndex":136,"sampleCount":218,"voxelResolutionMm":null,"contact":{"component":"turn-tool-bar","positionMm":[31.77894276976846,0,0],"penetrationMm":0.22105723023154056,"stockRadiusMm":32},"reason":null}

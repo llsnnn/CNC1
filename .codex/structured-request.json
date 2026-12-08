@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-17",
+  "executor": "Codex",
+  "root": "D:\\CNC1",
+  "authority": "AGENTS (2).md",
+  "objective": "保留原有车铣装配，接入实际 Haas CAD 精细铣床及按系统模型切换，完成轴/切削联动和本地浏览器、Qt 验证",
+  "source": "D:\\数控仿真系统",
+  "preserve": ["原模型构造与控制语义", "毫米域与 MODEL_SCALE=2.1", "用户存储", "haas 原始 CAD", "现有精细去料"],
+  "deliverables": ["运行实现", "转换脚本和独立资源", "资产/坐标/挂点报告", "真实业务测试和性能证据", "操作说明和交接记录"],
+  "taskRequests": [{
+    "date": "2026-11-20",
+    "executor": "Codex",
+    "authority": "User request in active session",
+    "objective": "充分利用本机 GPU 完成暂停、复位、换刀、保存恢复、性能和回归稳定版，并为后续 OCCT B-Rep 精确布尔内核打基础",
+    "preserve": ["现有 DMU 75 / SINUMERIK 840D sl 语义", "RESET 保留已去除材料和实际装刀", "稀疏体素几何和 CUDA/CPU 逐格一致性", "Three.js 网格只作为派生显示状态"],
+    "deliverables": ["可取消迟到 GPU 结果的暂停/复位", "可恢复的 M6 阶段和实际挂刀", "包含版本化材料差异的事务式工作区检查点", "CUDA 忙时 CPU 接续及恢复 CUDA", "本地全量 Node/浏览器/桌面/RTX 验证", "review、testing、verification、operations 记录"],
+    "nonGoals": ["本轮不实现 OCCT B-Rep 布尔内核", "不把 CUDA 掩码或 Three.js 网格定义为持久化材料格式", "不接 CI 或外包验证"]
+  }, {
+    "date": "2026-11-21",
+    "executor": "Codex",
+    "authority": "User request in active session",
+    "objective": "为 DMG MORI DMU 75 monoBLOCK 加入可验证的刀尖跟随与倾斜工件坐标变换支持，并保持坐标变换核心使用中性机床几何表达",
+    "scope": ["TRAORI 激活/关闭", "A3/B3/C3 刀轴向量到 DMU75 A/C 姿态的逆解", "CYCLE800 可解析子集及框架复位/组合", "播放、显示、去料和检查点重建使用相同的机床坐标变换"],
+    "preserve": ["DMU75 总装模型与现有 A/C 轴配置", "未启用变换时现有五轴轨迹语义", "现有 Node/浏览器测试入口", "本机 SinuTrain 安装文件只读"],
+    "constraints": ["不复制本机控制器或循环组件源码", "不在通用运动学内核硬编码控制器厂商规则", "未校准机床参数的模式必须明确报错或标注边界", "所有新增代码使用 UTF-8 和中文注释"],
+    "deliverables": ["可运行的变换实现", "定向单元与业务回归", "NCK/Cycles 只读核验记录", "testing、verification、review 与 operations 记录"]
+  }]
+}

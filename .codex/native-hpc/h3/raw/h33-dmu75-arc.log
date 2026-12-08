@@ -1,0 +1,4 @@
+flat 4446 {'native-cpu': 348.124, 'native-cuda': 210.1088}
+ball 4108 {'native-cpu': 332.8832, 'native-cuda': 210.4057}
+bull 5954 {'native-cpu': 232.3334, 'native-cuda': 118.6393}
+taper_ball 6354 {'native-cpu': 223.4143, 'native-cuda': 258.2294}

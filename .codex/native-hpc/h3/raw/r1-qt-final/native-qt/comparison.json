@@ -1,0 +1,11 @@
+{
+  "nativeCuda": true,
+  "sameTriangles": true,
+  "equalMetrics": {
+    "removedVoxels": true,
+    "materialVoxels": true,
+    "displayedRemovedVoxels": true,
+    "displayedProgress": true,
+    "voxelResolutionMm": true
+  }
+}

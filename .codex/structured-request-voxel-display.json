@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-21",
+  "executor": "Codex",
+  "workspace": "D:\\CNC1",
+  "request": "保留 CUDA 和稀疏体素去料，提高默认精细度，并改善体素工件表面的平滑显示与可视度。",
+  "acceptance": [
+    "新默认和旧默认设置迁移为 0.5 mm 体素、32 体素分块。",
+    "用户自定义设置与显式保存的工作区配置得到保留。",
+    "表面平滑只影响派生显示法线，不改变体素占用、去料体积、索引或检查点。",
+    "提供平滑显示开关，且开关与运行中的稀疏体素材料显示一致。",
+    "本机 CUDA 和 CPU 结果保持一致，并完成本地单元、浏览器和程序回归。"
+  ],
+  "scope": [
+    "app.js",
+    "scene.js",
+    "sparse-voxel.js",
+    "tests/sparse-voxel.test.mjs",
+    "tests/impeller-interface.cjs",
+    "tests/impeller-simulation.cjs",
+    "styles.css"
+  ],
+  "constraints": [
+    "继续使用现有 CUDA/稀疏体素内核。",
+    "显示平滑不得修改真实材料状态或 checkpoint v1 格式。",
+    "保留项目文件中显式配置的 1 mm 体素。",
+    "所有验证在 D:\\CNC1 本地执行，不使用 CI。"
+  ]
+}

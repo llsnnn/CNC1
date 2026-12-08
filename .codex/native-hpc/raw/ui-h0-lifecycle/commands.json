@@ -1,0 +1,33 @@
+{
+  "cwd": "D:\\CNC1",
+  "dateUtc": "2026-12-07T09:16:27.784796+00:00",
+  "service": [
+    "E:\\Python3\\python.exe",
+    "-B",
+    "D:\\CNC1\\.codex\\native-hpc\\h0-ui.py",
+    "--serve",
+    "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-lifecycle\\server"
+  ],
+  "serviceExitOnTermination": 1,
+  "cases": [
+    {
+      "case": "lifecycle",
+      "exitCode": 0,
+      "wallS": 48.25,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-lifecycle\\lifecycle\\tests\\voxel-lifecycle.cjs"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-lifecycle\\lifecycle\\downloads",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-lifecycle\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-lifecycle\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:1658/"
+      },
+      "inputSha256": {
+        "tests/voxel-lifecycle.cjs": "c2bc1ba57c7293a079d13a075cac0f694ade15ab5ab65f504aa51811e1f4ae0c",
+        "tests/operate-actions.cjs": "74a66a1c12aa4cb35cefe64cb78f9361f18f185d156c636086c558f69c857008"
+      }
+    }
+  ]
+}

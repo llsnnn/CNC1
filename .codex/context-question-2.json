@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-17",
+  "executor": "Codex",
+  "question": "异步模型交换的资源所有权与无损状态契约",
+  "evidence": [
+    "scene.switchModel 以 modelRequest、systemGeneration 和 canCommit 同时判定请求新鲜度。",
+    "未提交候选实例由 releaseModelInstance 释放；缓存实例不重复释放。",
+    "提交前同步 currentPoint、stockDimensions、doorOpen、spindle 状态；交换不调用 scene.load。"
+  ],
+  "decision": "模型选择只替换 machine 根节点，保留 renderer、stock、tool、path、去料表面和程序对象；过期结果取消且不持久化。"
+}

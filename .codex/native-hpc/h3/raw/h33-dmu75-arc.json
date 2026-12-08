@@ -1,0 +1,355 @@
+{
+  "moduleSha256": "86789b768babbae6b44c22b0eb2707ab3c2cba288feb4ed45903b9a00acc2977",
+  "runnerSha256": "8bd4c769830ed27f21874b318bd2d4201d000807d46578e8148f660c433964e3",
+  "fixedOracleHelpersSha256": "f102f01933be0410e124b84d0537ade13af24c31bfa4e42941f5c2446e45ff44",
+  "capabilities": {
+    "backend": "native-cpu",
+    "schemaVersion": 1,
+    "cpu": true,
+    "cuda": true,
+    "device": "NVIDIA GeForce RTX 3070 Laptop GPU"
+  },
+  "centers": 11774,
+  "initialSha256": "2231a8d61d91146a6b75d0a8a844c56500fd3b093f7c3e31468b130700b8482b",
+  "warm": 5,
+  "grid": {
+    "size": [
+      29,
+      29,
+      14
+    ],
+    "side": 16,
+    "origin": [
+      -4.15,
+      -4.15,
+      -0.3
+    ],
+    "step": 0.29
+  },
+  "arcRadius": 3.01,
+  "duration": 5.0,
+  "motionSeconds": 2.0,
+  "anglesDegrees": [
+    -90.0,
+    90.0
+  ],
+  "tools": {
+    "flat": {
+      "geometry": [
+        3.75,
+        1.25
+      ],
+      "removed": 4446,
+      "bitmapSha256": "e9648fdd73805ad353d3988b8985fed07316ea0aabc4c695216cc9ee6592db0f",
+      "samples": {
+        "native-cpu": [
+          {
+            "prepareMs": 350.881,
+            "commitMs": 0.0223,
+            "prepareCommitMs": 350.9033
+          },
+          {
+            "prepareMs": 345.482,
+            "commitMs": 0.0162,
+            "prepareCommitMs": 345.4982
+          },
+          {
+            "prepareMs": 345.0947,
+            "commitMs": 0.0166,
+            "prepareCommitMs": 345.1113
+          },
+          {
+            "prepareMs": 350.7243,
+            "commitMs": 0.0166,
+            "prepareCommitMs": 350.7409
+          },
+          {
+            "prepareMs": 355.0021,
+            "commitMs": 0.0166,
+            "prepareCommitMs": 355.0187
+          },
+          {
+            "prepareMs": 348.1072,
+            "commitMs": 0.0168,
+            "prepareCommitMs": 348.124
+          }
+        ],
+        "native-cuda": [
+          {
+            "prepareMs": 263.877,
+            "commitMs": 0.1026,
+            "prepareCommitMs": 263.9796
+          },
+          {
+            "prepareMs": 210.0163,
+            "commitMs": 0.0527,
+            "prepareCommitMs": 210.069
+          },
+          {
+            "prepareMs": 210.0551,
+            "commitMs": 0.0537,
+            "prepareCommitMs": 210.1088
+          },
+          {
+            "prepareMs": 210.0458,
+            "commitMs": 0.0523,
+            "prepareCommitMs": 210.0981
+          },
+          {
+            "prepareMs": 210.0735,
+            "commitMs": 0.0517,
+            "prepareCommitMs": 210.1252
+          },
+          {
+            "prepareMs": 210.0489,
+            "commitMs": 0.0641,
+            "prepareCommitMs": 210.113
+          }
+        ]
+      },
+      "warmMedianMs": {
+        "native-cpu": 348.124,
+        "native-cuda": 210.1088
+      }
+    },
+    "ball": {
+      "geometry": [
+        3.75,
+        1.25
+      ],
+      "removed": 4108,
+      "bitmapSha256": "87426745a50a38a9562058015988645f971b96052e3e109343943423abbdf1d7",
+      "samples": {
+        "native-cpu": [
+          {
+            "prepareMs": 335.8058,
+            "commitMs": 0.0164,
+            "prepareCommitMs": 335.8222
+          },
+          {
+            "prepareMs": 332.013,
+            "commitMs": 0.0165,
+            "prepareCommitMs": 332.0295
+          },
+          {
+            "prepareMs": 332.9902,
+            "commitMs": 0.0162,
+            "prepareCommitMs": 333.0064
+          },
+          {
+            "prepareMs": 332.8665,
+            "commitMs": 0.0167,
+            "prepareCommitMs": 332.8832
+          },
+          {
+            "prepareMs": 332.6283,
+            "commitMs": 0.0155,
+            "prepareCommitMs": 332.6438
+          },
+          {
+            "prepareMs": 333.1909,
+            "commitMs": 0.0159,
+            "prepareCommitMs": 333.2068
+          }
+        ],
+        "native-cuda": [
+          {
+            "prepareMs": 210.3715,
+            "commitMs": 0.0519,
+            "prepareCommitMs": 210.4234
+          },
+          {
+            "prepareMs": 210.3537,
+            "commitMs": 0.052,
+            "prepareCommitMs": 210.4057
+          },
+          {
+            "prepareMs": 210.3588,
+            "commitMs": 0.0585,
+            "prepareCommitMs": 210.4173
+          },
+          {
+            "prepareMs": 210.3615,
+            "commitMs": 0.0529,
+            "prepareCommitMs": 210.4144
+          },
+          {
+            "prepareMs": 210.3427,
+            "commitMs": 0.0522,
+            "prepareCommitMs": 210.3949
+          },
+          {
+            "prepareMs": 210.3532,
+            "commitMs": 0.0511,
+            "prepareCommitMs": 210.4043
+          }
+        ]
+      },
+      "warmMedianMs": {
+        "native-cpu": 332.8832,
+        "native-cuda": 210.4057
+      }
+    },
+    "bull": {
+      "geometry": [
+        3.75,
+        1.75,
+        0.625
+      ],
+      "removed": 5954,
+      "bitmapSha256": "e4d773e92979d718dc2328e982aa194d38a961a3d1d96c0c1e4adead1aaf28af",
+      "samples": {
+        "native-cpu": [
+          {
+            "prepareMs": 237.0075,
+            "commitMs": 0.0173,
+            "prepareCommitMs": 237.0248
+          },
+          {
+            "prepareMs": 237.3929,
+            "commitMs": 0.0165,
+            "prepareCommitMs": 237.4094
+          },
+          {
+            "prepareMs": 230.5173,
+            "commitMs": 0.016,
+            "prepareCommitMs": 230.5333
+          },
+          {
+            "prepareMs": 230.3884,
+            "commitMs": 0.0162,
+            "prepareCommitMs": 230.4046
+          },
+          {
+            "prepareMs": 239.8855,
+            "commitMs": 0.0319,
+            "prepareCommitMs": 239.9174
+          },
+          {
+            "prepareMs": 232.3163,
+            "commitMs": 0.0171,
+            "prepareCommitMs": 232.3334
+          }
+        ],
+        "native-cuda": [
+          {
+            "prepareMs": 118.5677,
+            "commitMs": 0.0507,
+            "prepareCommitMs": 118.6184
+          },
+          {
+            "prepareMs": 118.595,
+            "commitMs": 0.0645,
+            "prepareCommitMs": 118.6595
+          },
+          {
+            "prepareMs": 118.5812,
+            "commitMs": 0.0529,
+            "prepareCommitMs": 118.6341
+          },
+          {
+            "prepareMs": 118.5883,
+            "commitMs": 0.051,
+            "prepareCommitMs": 118.6393
+          },
+          {
+            "prepareMs": 118.6251,
+            "commitMs": 0.0612,
+            "prepareCommitMs": 118.6863
+          },
+          {
+            "prepareMs": 118.5854,
+            "commitMs": 0.0508,
+            "prepareCommitMs": 118.6362
+          }
+        ]
+      },
+      "warmMedianMs": {
+        "native-cpu": 232.3334,
+        "native-cuda": 118.6393
+      }
+    },
+    "taper_ball": {
+      "geometry": [
+        3.75,
+        1.25,
+        0.0,
+        0.5,
+        1.0,
+        0.75
+      ],
+      "removed": 6354,
+      "bitmapSha256": "e28b453018f6524a89c59ce8559c688eab3e5a99b89b502b0dabbeab082d499e",
+      "samples": {
+        "native-cpu": [
+          {
+            "prepareMs": 222.7227,
+            "commitMs": 0.016,
+            "prepareCommitMs": 222.7387
+          },
+          {
+            "prepareMs": 222.9292,
+            "commitMs": 0.0164,
+            "prepareCommitMs": 222.9456
+          },
+          {
+            "prepareMs": 223.3984,
+            "commitMs": 0.0159,
+            "prepareCommitMs": 223.4143
+          },
+          {
+            "prepareMs": 223.0803,
+            "commitMs": 0.0166,
+            "prepareCommitMs": 223.0969
+          },
+          {
+            "prepareMs": 224.7069,
+            "commitMs": 0.0154,
+            "prepareCommitMs": 224.7223
+          },
+          {
+            "prepareMs": 224.0069,
+            "commitMs": 0.016,
+            "prepareCommitMs": 224.0229
+          }
+        ],
+        "native-cuda": [
+          {
+            "prepareMs": 259.5983,
+            "commitMs": 0.0523,
+            "prepareCommitMs": 259.6506
+          },
+          {
+            "prepareMs": 258.2708,
+            "commitMs": 0.0516,
+            "prepareCommitMs": 258.3224
+          },
+          {
+            "prepareMs": 258.1718,
+            "commitMs": 0.0513,
+            "prepareCommitMs": 258.2231
+          },
+          {
+            "prepareMs": 258.2671,
+            "commitMs": 0.0509,
+            "prepareCommitMs": 258.318
+          },
+          {
+            "prepareMs": 258.1681,
+            "commitMs": 0.051,
+            "prepareCommitMs": 258.2191
+          },
+          {
+            "prepareMs": 258.1766,
+            "commitMs": 0.0528,
+            "prepareCommitMs": 258.2294
+          }
+        ]
+      },
+      "warmMedianMs": {
+        "native-cpu": 223.4143,
+        "native-cuda": 258.2294
+      }
+    }
+  }
+}

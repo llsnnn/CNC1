@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: 三个平面的顺、逆圆弧具有正确正向、弧长、端点与单段结束标志
+ok 1 - 三个平面的顺、逆圆弧具有正确正向、弧长、端点与单段结束标志
+  ---
+  duration_ms: 26.7281
+  type: 'test'
+  ...
+# Subtest: CR 正负选择短弧或长弧，半圆和完整圆按手册区分
+ok 2 - CR 正负选择短弧或长弧，半圆和完整圆按手册区分
+  ---
+  duration_ms: 24.1111
+  type: 'test'
+  ...
+# Subtest: G91 只影响终点，IJK 起点增量与 AC 绝对圆心、单位、变量和 G55 保持一致
+ok 3 - G91 只影响终点，IJK 起点增量与 AC 绝对圆心、单位、变量和 G55 保持一致
+  ---
+  duration_ms: 9.0834
+  type: 'test'
+  ...
+# Subtest: 分批解释与同步解释产生相同圆弧；精确停只加在整段末尾，模态圆弧可用于下一段
+ok 4 - 分批解释与同步解释产生相同圆弧；精确停只加在整段末尾，模态圆弧可用于下一段
+  ---
+  duration_ms: 8.6167
+  type: 'test'
+  ...
+# Subtest: 刚性程序框架映射平面圆弧；大半径全圆的实际弦高受控并允许异步取消
+ok 5 - 刚性程序框架映射平面圆弧；大半径全圆的实际弦高受控并允许异步取消
+  ---
+  duration_ms: 47.4768
+  type: 'test'
+  ...
+# Subtest: 有误和未实现组合产生源行诊断，并清除全部候选刀轨
+ok 6 - 有误和未实现组合产生源行诊断，并清除全部候选刀轨
+  ---
+  duration_ms: 4.1309
+  type: 'test'
+  ...
+# Subtest: 手册第 233 页的铣削螺旋示例按总转角线性下刀，进给采用三维弧长
+ok 7 - 手册第 233 页的铣削螺旋示例按总转角线性下刀，进给采用三维弧长
+  ---
+  duration_ms: 3.599
+  type: 'test'
+  ...
+# Subtest: 螺旋 G18/G19 以及重合终点保持顺逆、增量单位与附加圈数的逐段性
+ok 8 - 螺旋 G18/G19 以及重合终点保持顺逆、增量单位与附加圈数的逐段性
+  ---
+  duration_ms: 8.0162
+  type: 'test'
+  ...
+# Subtest: TURN 验证 0–999 整数、单段生效和不支持的几何组合
+ok 9 - TURN 验证 0–999 整数、单段生效和不支持的几何组合
+  ---
+  duration_ms: 20.0871
+  type: 'test'
+  ...
+# Subtest: AR 用终点或圆心描述手册第 222 页的同一圆弧，后一段自计算终点接续
+ok 10 - AR 用终点或圆心描述手册第 222 页的同一圆弧，后一段自计算终点接续
+  ---
+  duration_ms: 17.9483
+  type: 'test'
+  ...
+# Subtest: AR 三平面的 270° 长弧、顺逆方向、英制增量终点和冲突地址
+ok 11 - AR 三平面的 270° 长弧、顺逆方向、英制增量终点和冲突地址
+  ---
+  duration_ms: 53.0762
+  type: 'test'
+  ...
+# Subtest: 840D 语义覆盖矩阵从解释器入口可读且条目唯一
+ok 12 - 840D 语义覆盖矩阵从解释器入口可读且条目唯一
+  ---
+  duration_ms: 1.4835
+  type: 'test'
+  ...
+# Subtest: G4 支持手册规定的秒数/主轴转数形式，G4 段内地址不更改后续模态
+ok 13 - G4 支持手册规定的秒数/主轴转数形式，G4 段内地址不更改后续模态
+  ---
+  duration_ms: 9.2307
+  type: 'test'
+  ...
+# Subtest: 主轴定位、参考点返回及未实现循环不会被静默转换成空轨迹
+ok 14 - 主轴定位、参考点返回及未实现循环不会被静默转换成空轨迹
+  ---
+  duration_ms: 3.1735
+  type: 'test'
+  ...
+# Subtest: 840D 实数变量声明和同块赋值
+ok 15 - 840D 实数变量声明和同块赋值
+  ---
+  duration_ms: 19.2945
+  type: 'test'
+  ...
+# Subtest: 地址表达式转换不修改刀具名称或 MSG 字符串
+ok 16 - 地址表达式转换不修改刀具名称或 MSG 字符串
+  ---
+  duration_ms: 6.3542
+  type: 'test'
+  ...
+# Subtest: 数值表达式和循环参数支持空参数、方括号与引号
+ok 17 - 数值表达式和循环参数支持空参数、方括号与引号
+  ---
+  duration_ms: 1.691
+  type: 'test'
+  ...
+# Subtest: 注释剥离保留 MSG/CYCLE 调用，并检查括号配对
+ok 18 - 注释剥离保留 MSG/CYCLE 调用，并检查括号配对
+  ---
+  duration_ms: 0.5825
+  type: 'test'
+  ...
+# Subtest: INT/BOOL 声明按类型保存，赋值采用同一类型
+ok 19 - INT/BOOL 声明按类型保存，赋值采用同一类型
+  ---
+  duration_ms: 1.2413
+  type: 'test'
+  ...
+# Subtest: 未实现的 SPOS/SPOSA 与系统变量写入返回诊断，不进入局部变量表
+ok 20 - 未实现的 SPOS/SPOSA 与系统变量写入返回诊断，不进入局部变量表
+  ---
+  duration_ms: 0.6534
+  type: 'test'
+  ...
+# Subtest: 坐标地址不被当作变量声明或普通变量赋值
+ok 21 - 坐标地址不被当作变量声明或普通变量赋值
+  ---
+  duration_ms: 0.5288
+  type: 'test'
+  ...
+# Subtest: NX2212 源程序中的全部 DEF 和变量赋值均可被词法层消费
+ok 22 - NX2212 源程序中的全部 DEF 和变量赋值均可被词法层消费
+  ---
+  duration_ms: 434.4641
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 660.2313

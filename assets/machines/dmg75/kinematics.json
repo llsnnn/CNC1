@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "modelId": "dmg75-sinumerik-5x",
+  "units": "mm",
+  "sourceSha256": "348000abc88074f031f18c7f7b76e5409c560b5dcec3fd756805893746fdfe50",
+  "workAnchorCadMm": [
+    2446.9,
+    775.734358546496,
+    -519.073
+  ],
+  "spindleInterfaceCadMm": [
+    2416.195980208405,
+    1186.18,
+    -740.6766110912208
+  ],
+  "tableSceneY": 28,
+  "rotaryPivotSceneMm": [0, 28, 0],
+  "rotaryAxes": {
+    "A": {
+      "axis": "A",
+      "sceneAxis": "x",
+      "direction": 1,
+      "min": -110,
+      "max": 110,
+      "verified": false,
+      "evidence": "STEP 文本含 A-Achse；本地文件未确认厂家轴线正方向和行程。"
+    },
+    "C": {
+      "axis": "C",
+      "sceneAxis": "y",
+      "direction": 1,
+      "min": -360,
+      "max": 360,
+      "verified": false,
+      "evidence": "五轴转台重复实体给出显示分度几何；本地文件未找到 C-Achse 厂家定义。"
+    }
+  },
+  "groups": {
+    "table": ["entity-002"],
+    "spindle": ["entity-010"],
+    "rotor": [],
+    "toolMagazine": [
+      "entity-012", "entity-013", "entity-014", "entity-015", "entity-016", "entity-017", "entity-018",
+      "entity-019", "entity-020", "entity-021", "entity-022", "entity-023", "entity-024", "entity-025",
+      "entity-026", "entity-027", "entity-028", "entity-029", "entity-030", "entity-031", "entity-032"
+    ],
+    "shell": [],
+    "hidden": [],
+    "doors": []
+  },
+  "toolMagazineCenterCadMm": [
+    1890.3177600264673,
+    1618.109679773173,
+    -1022.4427020665111
+  ],
+  "toolMagazineAxisCad": [1, 0, 0],
+  "toolMagazineSlots": 21,
+  "toolMagazinePitchRadians": 0.2991993003418851,
+  "motionGroupsVerified": false,
+  "manufacturerTravelVerified": false,
+  "limitations": [
+    "21 个重复实体只证明 CAD 显示分度槽位，不证明 DMG MORI 厂家刀库容量。",
+    "STEP 未提供可核实的换刀臂、交换站位或 RTCP/TCP 参数。",
+    "A/C 轴方向和行程用于显示联动，待厂家机床数据确认。"
+  ]
+}

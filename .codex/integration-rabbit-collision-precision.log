@@ -1,0 +1,3 @@
+{"resolution":2,"sourceLine":953,"timing":{"calls":934,"sampledPoses":8284,"sweepMs":485.19999999552965,"longestMs":26.5,"lastMs":22.80000000447035},"witness":[true,0.9999999999999756]}
+{"resolution":1,"sourceLine":953,"timing":{"calls":934,"sampledPoses":15287,"sweepMs":5366.999999992549,"longestMs":700.6999999955297,"lastMs":129.60000000149012},"witness":[true,0.9999999999999758]}
+{"resolution":0.5,"sourceLine":953,"timing":{"calls":934,"sampledPoses":29064,"sweepMs":1165.8000000044703,"longestMs":89.20000000298023,"lastMs":89.20000000298023},"witness":[true,0.99999999999998]}

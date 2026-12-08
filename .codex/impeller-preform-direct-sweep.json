@@ -1,0 +1,92 @@
+{
+  "method": "source straight CL and tool-axis samples; excludes NC interpolation and rendering; actual shared kernel",
+  "rows": [
+    {
+      "label": "cylinder",
+      "resolution": 1,
+      "initial": 1849936,
+      "initializeMs": 9.526500000000055,
+      "cutMs": 109067.4915,
+      "stages": {
+        "roughing": {
+          "remaining": 811328,
+          "cutMs": 32702.9025
+        },
+        "semi-finishing": {
+          "remaining": 715634,
+          "cutMs": 52776.917100000006
+        },
+        "finishing": {
+          "remaining": 682275,
+          "cutMs": 109067.4915
+        }
+      },
+      "target": 415153,
+      "remaining": 682275,
+      "removed": 1167661,
+      "targetOvercut": 31986,
+      "extra": 299108,
+      "topExtra": 12618,
+      "topExtraR40": 9891,
+      "topCap": 3560
+    },
+    {
+      "label": "preform",
+      "resolution": 1,
+      "initial": 812936,
+      "initializeMs": 24.35779999999795,
+      "cutMs": 80438.9125,
+      "stages": {
+        "roughing": {
+          "remaining": 435928,
+          "cutMs": 18789.607399999994
+        },
+        "semi-finishing": {
+          "remaining": 393706,
+          "cutMs": 34784.361199999985
+        },
+        "finishing": {
+          "remaining": 384066,
+          "cutMs": 80438.9125
+        }
+      },
+      "target": 415697,
+      "remaining": 384066,
+      "removed": 428870,
+      "targetOvercut": 32056,
+      "extra": 425,
+      "topExtra": 0,
+      "topExtraR40": 0,
+      "topCap": 0
+    },
+    {
+      "label": "preform-fine",
+      "resolution": 0.5,
+      "initial": 812732.75,
+      "initializeMs": 141.00010000000475,
+      "cutMs": 699881.0415,
+      "stages": {
+        "roughing": {
+          "remaining": 452429.125,
+          "cutMs": 266599.2087
+        },
+        "semi-finishing": {
+          "remaining": 411139.25,
+          "cutMs": 387475.9286
+        },
+        "finishing": {
+          "remaining": 401675,
+          "cutMs": 699881.0415
+        }
+      },
+      "target": 415608.375,
+      "remaining": 401675,
+      "removed": 411057.75,
+      "targetOvercut": 14935.5,
+      "extra": 1002.125,
+      "topExtra": 1.375,
+      "topExtraR40": 0,
+      "topCap": 0
+    }
+  ]
+}

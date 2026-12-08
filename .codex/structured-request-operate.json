@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-19",
+  "executor": "Codex",
+  "request": "按 SINUMERIK 840D sl 的真实使用方式校正 DMU 75 五轴 CNC 操作面板",
+  "deliverables": ["独立 Operate 操作区和上下文软键", "与通道及场景联动的 MCP", "程序管理、MDA 和逐轴操作", "本地验证、实测画面与操作说明"],
+  "baseline": "operate-before-840dsl.png",
+  "acceptance": ["用户能用 MENU SELECT 找到并选中主程序，再从 AUTO 启动", "停止后可继续未完成的 MDA 块", "按所选轴进行 JOG 和回参考点", "选程序和复位保持现有刀位及毛坯"]
+}

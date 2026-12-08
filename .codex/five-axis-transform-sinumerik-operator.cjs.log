@@ -1,0 +1,1 @@
+PASS 8×8 两排软键、逐轴 REF、选轴 JOG、MDA 草稿保存/停止/继续、MENU SELECT → 程序管理器 → Execute → AUTO → NC START、FANUC 切回、资源失败禁用运动；页面脚本异常 0。

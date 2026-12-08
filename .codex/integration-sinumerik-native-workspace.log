@@ -1,0 +1,4 @@
+PASS 原始 GBK 程序通过第 31 行 SUPA，下一行提示缺少 D14
+PASS 仿真默认、手动原点和恢复默认均生效，包含换刀抬升的回退位置通过 CAD 导轨校验
+page.waitForFunction: Timeout 65000ms exceeded.
+    at D:\CNC1\tests\sinumerik-native-workspace.cjs:85:16

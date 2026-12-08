@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-17",
+  "executor": "Codex",
+  "question": "运行、保持、JOG、REF、MDI 的忙态与持久化入口",
+  "evidence": [
+    "app.modelMotionBusy 覆盖 running、mdiReturn、referenceReturn、jogPointerActive、jogTimer、待续执行和最近手动运动窗口。",
+    "machine-models.cjs 验证 AUTO 保持、MDI 待续、JOG/HANDLE 锁定，以及复位后可切换。",
+    "model-resource-failure.cjs 注入损坏 config、GLB 失败和 Storage 配额失败。"
+  ],
+  "decision": "忙态返回 blocked；资源失败保留当前模型；切换已完成但 localStorage 不可写时返回 persisted=false 并提示“选择未能保存”。"
+}

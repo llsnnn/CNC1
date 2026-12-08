@@ -1,0 +1,11 @@
+工作区载入 ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001638) Direct3D11 vs_5_0 ps_5_0, D3D11) 78526 172718
+粗加工启动
+AssertionError [ERR_ASSERTION]: 桌面 CUDA 服务必须实际执行切削
+    at D:\CNC1\tests\voxel-realtime.cjs:240:36 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

@@ -1,0 +1,11 @@
+Collecting pybind11==2.13.6
+  Downloading pybind11-2.13.6-py3-none-any.whl.metadata (9.5 kB)
+Downloading pybind11-2.13.6-py3-none-any.whl (243 kB)
+Saved d:\cnc1\.codex\native-hpc\deps\pybind11-wheels\pybind11-2.13.6-py3-none-any.whl
+Successfully downloaded pybind11
+
+Algorithm : SHA256
+Hash      : 237C41E29157B962835D356B370EDEDD57594A26D5894A795960F0047CB5CAF5
+Path      : D:\CNC1\.codex\native-hpc\deps\pybind11-wheels\pybind11-2.13.6-py3-none-any.whl
+
+

@@ -1,0 +1,567 @@
+{
+  "date": "2026-11-23T15:14:26.882Z",
+  "models": [
+    {
+      "model": "mill-original",
+      "x": 50,
+      "y": 25,
+      "shankStart": 36.19047619047619,
+      "holderStart": 86.66666666666666,
+      "above": "当前姿态的刀杆、刀柄与剩余毛坯无重叠。",
+      "shank": "当前姿态：刀杆在工件坐标 (48.80, 22.60, -1.00) mm 与剩余毛坯重叠。",
+      "holder": "当前姿态：刀杆在工件坐标 (48.80, 22.60, -51.48) mm 与剩余毛坯重叠；刀柄在工件坐标 (49.20, 20.60, -1.00) mm 与剩余毛坯重叠。",
+      "removed": 1239,
+      "groove": "当前姿态的刀杆、刀柄与剩余毛坯无重叠。",
+      "wall": "当前姿态：刀杆在工件坐标 (48.80, 30.60, -1.00) mm 与剩余毛坯重叠。",
+      "circularCorner": "当前姿态的刀杆、刀柄与剩余毛坯无重叠。",
+      "circularEdge": "当前姿态：刀杆在工件坐标 (17.87, -2.40, -1.00) mm 与剩余毛坯重叠。",
+      "runtime": [
+        {
+          "name": "横移段中穿料",
+          "mode": "AUTO",
+          "command": "G90 G0 M5 X80 Y25 Z-39",
+          "start": [
+            20,
+            25,
+            -39
+          ],
+          "end": [
+            80,
+            25,
+            -39
+          ],
+          "before": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "after": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "alarm": "第 2 行三轴高度场碰撞筛查发现刀具刀杆与剩余毛坯的接触候选（0.4 mm 网格），工件坐标 30.00, 24.60, -2.81 mm",
+          "stopped": true,
+          "collision": {
+            "sourceLine": 2,
+            "segmentIndex": 0,
+            "status": "collision",
+            "method": "sampled-heightfield-sweep",
+            "target": "mill-stock",
+            "fraction": 0.12333333333333334,
+            "sampleIndex": 37,
+            "sampleCount": 300,
+            "voxelResolutionMm": null,
+            "surfaceResolutionMm": 0.4,
+            "contact": {
+              "component": "shank",
+              "positionMm": [
+                30,
+                24.6,
+                -2.8095237995238245
+              ],
+              "cell": [
+                0,
+                48
+              ],
+              "componentRadiusMm": 2.7,
+              "sweepMarginMm": 0.1
+            },
+            "reason": null
+          },
+          "finalPosition": [
+            20,
+            25,
+            -39
+          ]
+        },
+        {
+          "name": "横移段中穿料",
+          "mode": "MDI",
+          "command": "G90 G0 M5 X80 Y25 Z-39",
+          "start": [
+            20,
+            25,
+            -39
+          ],
+          "end": [
+            80,
+            25,
+            -39
+          ],
+          "before": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "after": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "alarm": "第 1 行三轴高度场碰撞筛查发现刀具刀杆与剩余毛坯的接触候选（0.4 mm 网格），工件坐标 30.00, 24.60, -2.81 mm",
+          "stopped": true,
+          "collision": {
+            "sourceLine": 1,
+            "segmentIndex": 0,
+            "status": "collision",
+            "method": "sampled-heightfield-sweep",
+            "target": "mill-stock",
+            "fraction": 0.12333333333333334,
+            "sampleIndex": 37,
+            "sampleCount": 300,
+            "voxelResolutionMm": null,
+            "surfaceResolutionMm": 0.4,
+            "contact": {
+              "component": "shank",
+              "positionMm": [
+                30,
+                24.6,
+                -2.8095237995238245
+              ],
+              "cell": [
+                0,
+                48
+              ],
+              "componentRadiusMm": 2.7,
+              "sweepMarginMm": 0.1
+            },
+            "reason": null
+          },
+          "finalPosition": [
+            20,
+            25,
+            -39
+          ]
+        },
+        {
+          "name": "沿已加工宽槽横移",
+          "mode": "MDI",
+          "command": "G90 G0 M5 X80 Y25 Z-39",
+          "start": [
+            20,
+            25,
+            -39
+          ],
+          "end": [
+            80,
+            25,
+            -39
+          ],
+          "before": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 2525,
+            "maxDepthMm": 42,
+            "sha256": "99d971ad42552a8a618edbc1d46163690028a28652e332c2c945823039aca538"
+          },
+          "after": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 2525,
+            "maxDepthMm": 42,
+            "sha256": "99d971ad42552a8a618edbc1d46163690028a28652e332c2c945823039aca538"
+          },
+          "alarm": "",
+          "stopped": false,
+          "collision": null,
+          "finalPosition": [
+            80,
+            25,
+            -39
+          ]
+        },
+        {
+          "name": "同轨迹快速下移",
+          "mode": "AUTO",
+          "command": "G90 G0 M5 X50 Y25 Z-39",
+          "start": [
+            50,
+            25,
+            3
+          ],
+          "end": [
+            50,
+            25,
+            -39
+          ],
+          "before": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "after": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "alarm": "第 2 行三轴高度场碰撞筛查发现刀具刀杆与剩余毛坯的接触候选（0.4 mm 网格），工件坐标 48.80, 22.60, -0.01 mm",
+          "stopped": true,
+          "collision": {
+            "sourceLine": 2,
+            "segmentIndex": 0,
+            "status": "collision",
+            "method": "sampled-heightfield-sweep",
+            "target": "mill-stock",
+            "fraction": 0.9333333333333333,
+            "sampleIndex": 196,
+            "sampleCount": 210,
+            "voxelResolutionMm": null,
+            "surfaceResolutionMm": 0.4,
+            "contact": {
+              "component": "shank",
+              "positionMm": [
+                48.8,
+                22.6,
+                -0.009523799523798832
+              ],
+              "cell": [
+                46,
+                43
+              ],
+              "componentRadiusMm": 2.7,
+              "sweepMarginMm": 0.1
+            },
+            "reason": null
+          },
+          "finalPosition": [
+            50,
+            25,
+            3
+          ]
+        },
+        {
+          "name": "同轨迹轴向切削",
+          "mode": "AUTO",
+          "command": "G90 G1 S800 M3 F2400 X50 Y25 Z-39",
+          "start": [
+            50,
+            25,
+            3
+          ],
+          "end": [
+            50,
+            25,
+            -39
+          ],
+          "before": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "after": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 177,
+            "maxDepthMm": 39,
+            "sha256": "c91b0b16a1ce7a5e5e1faf6cf6873f71ebf1e2bd7d41c34729dcae52144d7f16"
+          },
+          "alarm": "",
+          "stopped": false,
+          "collision": null,
+          "finalPosition": [
+            50,
+            25,
+            -39
+          ]
+        }
+      ]
+    },
+    {
+      "model": "haas-mill",
+      "x": 50,
+      "y": 25,
+      "shankStart": 36.19047619047619,
+      "holderStart": 86.66666666666666,
+      "above": "当前姿态的刀杆、刀柄与剩余毛坯无重叠。",
+      "shank": "当前姿态：刀杆在工件坐标 (48.80, 22.60, -1.00) mm 与剩余毛坯重叠。",
+      "holder": "当前姿态：刀杆在工件坐标 (48.80, 22.60, -51.48) mm 与剩余毛坯重叠；刀柄在工件坐标 (49.20, 20.60, -1.00) mm 与剩余毛坯重叠。",
+      "removed": 1239,
+      "groove": "当前姿态的刀杆、刀柄与剩余毛坯无重叠。",
+      "wall": "当前姿态：刀杆在工件坐标 (48.80, 30.60, -1.00) mm 与剩余毛坯重叠。",
+      "circularCorner": "当前姿态的刀杆、刀柄与剩余毛坯无重叠。",
+      "circularEdge": "当前姿态：刀杆在工件坐标 (17.87, -2.40, -1.00) mm 与剩余毛坯重叠。",
+      "runtime": [
+        {
+          "name": "横移段中穿料",
+          "mode": "AUTO",
+          "command": "G90 G0 M5 X80 Y25 Z-39",
+          "start": [
+            20,
+            25,
+            -39
+          ],
+          "end": [
+            80,
+            25,
+            -39
+          ],
+          "before": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "after": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "alarm": "第 2 行三轴高度场碰撞筛查发现刀具刀杆与剩余毛坯的接触候选（0.4 mm 网格），工件坐标 30.00, 24.60, -2.81 mm",
+          "stopped": true,
+          "collision": {
+            "sourceLine": 2,
+            "segmentIndex": 0,
+            "status": "collision",
+            "method": "sampled-heightfield-sweep",
+            "target": "mill-stock",
+            "fraction": 0.12333333333333334,
+            "sampleIndex": 37,
+            "sampleCount": 300,
+            "voxelResolutionMm": null,
+            "surfaceResolutionMm": 0.4,
+            "contact": {
+              "component": "shank",
+              "positionMm": [
+                30,
+                24.6,
+                -2.8095237995238245
+              ],
+              "cell": [
+                0,
+                48
+              ],
+              "componentRadiusMm": 2.7,
+              "sweepMarginMm": 0.1
+            },
+            "reason": null
+          },
+          "finalPosition": [
+            20,
+            25,
+            -39
+          ]
+        },
+        {
+          "name": "横移段中穿料",
+          "mode": "MDI",
+          "command": "G90 G0 M5 X80 Y25 Z-39",
+          "start": [
+            20,
+            25,
+            -39
+          ],
+          "end": [
+            80,
+            25,
+            -39
+          ],
+          "before": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "after": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "alarm": "第 1 行三轴高度场碰撞筛查发现刀具刀杆与剩余毛坯的接触候选（0.4 mm 网格），工件坐标 30.00, 24.60, -2.81 mm",
+          "stopped": true,
+          "collision": {
+            "sourceLine": 1,
+            "segmentIndex": 0,
+            "status": "collision",
+            "method": "sampled-heightfield-sweep",
+            "target": "mill-stock",
+            "fraction": 0.12333333333333334,
+            "sampleIndex": 37,
+            "sampleCount": 300,
+            "voxelResolutionMm": null,
+            "surfaceResolutionMm": 0.4,
+            "contact": {
+              "component": "shank",
+              "positionMm": [
+                30,
+                24.6,
+                -2.8095237995238245
+              ],
+              "cell": [
+                0,
+                48
+              ],
+              "componentRadiusMm": 2.7,
+              "sweepMarginMm": 0.1
+            },
+            "reason": null
+          },
+          "finalPosition": [
+            20,
+            25,
+            -39
+          ]
+        },
+        {
+          "name": "沿已加工宽槽横移",
+          "mode": "MDI",
+          "command": "G90 G0 M5 X80 Y25 Z-39",
+          "start": [
+            20,
+            25,
+            -39
+          ],
+          "end": [
+            80,
+            25,
+            -39
+          ],
+          "before": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 2525,
+            "maxDepthMm": 42,
+            "sha256": "99d971ad42552a8a618edbc1d46163690028a28652e332c2c945823039aca538"
+          },
+          "after": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 2525,
+            "maxDepthMm": 42,
+            "sha256": "99d971ad42552a8a618edbc1d46163690028a28652e332c2c945823039aca538"
+          },
+          "alarm": "",
+          "stopped": false,
+          "collision": null,
+          "finalPosition": [
+            80,
+            25,
+            -39
+          ]
+        },
+        {
+          "name": "同轨迹快速下移",
+          "mode": "AUTO",
+          "command": "G90 G0 M5 X50 Y25 Z-39",
+          "start": [
+            50,
+            25,
+            3
+          ],
+          "end": [
+            50,
+            25,
+            -39
+          ],
+          "before": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "after": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "alarm": "第 2 行三轴高度场碰撞筛查发现刀具刀杆与剩余毛坯的接触候选（0.4 mm 网格），工件坐标 48.80, 22.60, -0.01 mm",
+          "stopped": true,
+          "collision": {
+            "sourceLine": 2,
+            "segmentIndex": 0,
+            "status": "collision",
+            "method": "sampled-heightfield-sweep",
+            "target": "mill-stock",
+            "fraction": 0.9333333333333333,
+            "sampleIndex": 196,
+            "sampleCount": 210,
+            "voxelResolutionMm": null,
+            "surfaceResolutionMm": 0.4,
+            "contact": {
+              "component": "shank",
+              "positionMm": [
+                48.8,
+                22.6,
+                -0.009523799523798832
+              ],
+              "cell": [
+                46,
+                43
+              ],
+              "componentRadiusMm": 2.7,
+              "sweepMarginMm": 0.1
+            },
+            "reason": null
+          },
+          "finalPosition": [
+            50,
+            25,
+            3
+          ]
+        },
+        {
+          "name": "同轨迹轴向切削",
+          "mode": "AUTO",
+          "command": "G90 G1 S800 M3 F2400 X50 Y25 Z-39",
+          "start": [
+            50,
+            25,
+            3
+          ],
+          "end": [
+            50,
+            25,
+            -39
+          ],
+          "before": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 0,
+            "maxDepthMm": 0,
+            "sha256": "64e9f8d24d67e01192342a72ce54d6861163a567870d20df5cfa27a2170961db"
+          },
+          "after": {
+            "nx": 100,
+            "ny": 100,
+            "removedVertices": 177,
+            "maxDepthMm": 39,
+            "sha256": "c91b0b16a1ce7a5e5e1faf6cf6873f71ebf1e2bd7d41c34729dcae52144d7f16"
+          },
+          "alarm": "",
+          "stopped": false,
+          "collision": null,
+          "finalPosition": [
+            50,
+            25,
+            -39
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-21",
+  "executor": "Codex",
+  "root": "D:\\CNC1",
+  "location": [
+    "sinumerik.js",
+    "dmg75-kinematics.js",
+    "dmg75-model.js",
+    "scene.js",
+    "app.js",
+    "tests/sinumerik.test.mjs",
+    "tests/sinumerik-five-axis.cjs",
+    "assets/machines/dmg75/assembly.json",
+    "C:/Program Files (x86)/Siemens/SinuTrain/SINUMERIK CNC-SW 840D sl 4.95 HF1/vncksl/siemens/sinumerik/cycles/cyc/tcycles.txt"
+  ],
+  "state": {
+    "parser": "sinumerik.js rejects TRAORI/CYCLE800 and has no pose transform state",
+    "model": "DMU75 A/C geometry is loaded from NX assembly; table rotation uses separate C and A pivots",
+    "playback": "app.js linearly interpolates machine XYZ and rotary angles separately",
+    "material": "scene.js converts each sampled machine point back into table-local coordinates for path display and sparse-voxel removal",
+    "runtimeComponents": "SinuTrain cycles include readable source and compiled resources; CYCLE800 signature/version inspected read-only; NCK PE files are native x86 and are not used as a source dependency"
+  },
+  "verifiedGeometry": {
+    "workOrigin": "毛坯顶面",
+    "cPivotMmAtTableOrigin": [0, 0, 0],
+    "aPivotMmAtTableOrigin": [-15, 70, 70],
+    "stockHeightAdjustment": "以毛坯顶为坐标原点时，两个枢轴的 Z 坐标减去毛坯高度",
+    "limitsAndDirections": "项目显示配置已有 A/C 轴方向与限位，但厂家轴参数尚未验证"
+  },
+  "similarPatterns": [
+    "program.js 与 NC 解释器共享 points/blocks/events 回放契约",
+    "scene.js 的 stockPathPoint 与 rotarySubsteps 用于五轴刀路和切削采样",
+    "tools/postprocess_r50.py 已按 R50 程序构造 A/C 逆解并独立生成直线轴终点"
+  ],
+  "tests": [
+    "node --test tests/sinumerik.test.mjs",
+    "node --test tests/sparse-voxel.test.mjs",
+    "node --test tests/impeller.test.mjs",
+    "node tests/sinumerik-five-axis.cjs",
+    "node --test --test-concurrency=1"
+  ],
+  "observations": [
+    "直接线性插补 RTCP 机床端点时，A0/C0 到 A40/C75 的中点工件刀尖误差为 3.154159 mm；必须对工件刀尖和旋转轴共同插补，再求正运动学。",
+    "工作区首编译、长程序编译、断点预检/恢复均须传相同毛坯高度。",
+    "五轴点路径对象跟随台面矩阵，必须提供同一机床变换采样的工件局部点。",
+    "sequential-thinking、shrimp-task-manager、code-index、exa 不在本轮可用工具列表；用现有代码、版本随装循环文本、结构化计划、rg 与本地 Node/Playwright 验证降级。"
+  ],
+  "unknowns": [
+    {"priority":"high","question":"机床数据中的 A/C 轴正方向、软限位和 CYCLE800 数据组是否与 CAD 显示参数一致？","status":"几何轴心可测；厂家方向/软限位未证实，不得作为机床认证"},
+    {"priority":"medium","question":"NCK 二进制能否作为可调用五轴仿真内核？","status":"未采用；Cycles 读取到的本地文本仅用于签名/语义核对，不复制源码"},
+    {"priority":"medium","question":"倾斜循环的所有退刀、插补、表项及特殊旋转模式是否支持？","status":"仅实现本项目可由 DMU75 A/C 数据验证的子集，其他模式诊断退出"}
+  ],
+  "sufficiency": {
+    "kinematicInterface": true,
+    "stockHeightSource": true,
+    "parserIntegrationPoint": true,
+    "sharedPlaybackAndRemovalSampler": true,
+    "manufacturerCalibration": false,
+    "localRegressionEntry": true
+  }
+}

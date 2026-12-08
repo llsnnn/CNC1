@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>BO CNC Studio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="operate.css">
+  <script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+  <script src="./node_modules/lucide/dist/umd/lucide.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到工作区</a>
+  <div class="studio">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="BO CNC Studio 首页"><span>BO</span><span class="brand-sub">CNC STUDIO</span></a>
+      <nav class="nav" aria-label="主导航">
+        <button class="nav-item active" data-page="run" aria-current="page"><span><i data-lucide="monitor-play"></i></span>数控加工</button>
+        <button class="nav-item cnc-tab" data-page="cnc"><span><i data-lucide="keyboard"></i></span>CNC 操作</button>
+        <button class="nav-item" data-page="project"><span><i data-lucide="folder-open"></i></span>项目</button>
+        <button class="nav-item" data-page="program"><span><i data-lucide="square-code"></i></span>程序</button>
+        <button class="nav-item" data-page="tools"><span><i data-lucide="drill"></i></span>刀具</button>
+        <button class="nav-item" data-page="settings"><span><i data-lucide="sliders-horizontal"></i></span>设置</button>
+      </nav>
+      <div class="header-right">
+        <div class="header-caption"><span class="status-dot"></span><span id="header-status">本地预览</span><span class="divider"></span>BO <span id="system-number">003</span></div>
+        <div class="header-actions">
+      <label class="system-select"><span class="sr-only">数控系统</span><select id="system"><option value="mill">FANUC 0iM · 铣削</option><option value="turn">FANUC 0iT · 车削</option><option value="five-axis">SINUMERIK 840D sl · DMU 75 五轴</option></select><i data-lucide="chevron-down"></i></label>
+          <button class="icon-button" id="fullscreen" title="全屏" aria-label="全屏"><i data-lucide="maximize"></i></button>
+          <button class="profile" id="help" title="操作帮助" aria-label="操作帮助"><i data-lucide="circle-help"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="workspace">
+      <div id="scene" role="img" aria-label="独立重构的三轴铣床或两轴车床模型，可旋转和缩放"></div>
+      <div class="scene-watermark" aria-hidden="true"><b id="watermark-controller">FANUC</b><span id="watermark-model">0iM</span></div>
+
+      <div class="scene-heading"><div class="eyebrow"><span class="tiny-line"></span> 数控加工 <span class="edition">/ MACHINE VIEW</span></div><h1 id="machine-title">三轴立式加工中心</h1><p id="machine-subtitle">FANUC 0iM <span>·</span> 三轴加工</p></div>
+      <div class="view-switch" role="group" aria-label="视图模式"><button class="selected" data-view="iso">立体</button><button data-view="front">正视</button><button data-view="top">俯视</button></div>
+
+      <aside class="left-column" aria-label="坐标与机床信息">
+        <section class="coordinate-panel panel">
+          <div class="panel-title"><h2>坐标读数</h2><span class="unit-label">mm</span></div>
+          <div class="segmented coordinate-tabs" role="group" aria-label="预览坐标"><button class="selected" data-coordinate="work">当前坐标</button><button data-coordinate="remaining">剩余位移</button></div>
+          <div class="coordinate-system"><span class="small-dot"></span><span id="coordinate-system">G54</span><span id="coord-description">轨迹预览坐标</span></div>
+          <div class="axis-list" id="axis-list">
+            <div class="axis-row"><span class="axis-name">X</span><strong id="axis-x">+000.000</strong><span class="axis-track"><b></b></span></div>
+            <div class="axis-row" id="row-y"><span class="axis-name">Y</span><strong id="axis-y">+000.000</strong><span class="axis-track"><b></b></span></div>
+            <div class="axis-row"><span class="axis-name">Z</span><strong id="axis-z">+050.000</strong><span class="axis-track"><b></b></span></div>
+            <div class="axis-row" id="row-a" hidden><span class="axis-name">A</span><strong id="axis-a">+000.000°</strong><span class="axis-track"><b></b></span></div>
+            <div class="axis-row" id="row-c" hidden><span class="axis-name">C</span><strong id="axis-c">+000.000°</strong><span class="axis-track"><b></b></span></div>
+          </div>
+          <div class="coordinate-footer"><i data-lucide="crosshair"></i><span>绝对坐标</span><span id="axis-count">X / Y / Z</span></div>
+        </section>
+
+        <section class="machine-overview">
+          <div class="open-title"><h2>加工配置</h2><button class="text-button" data-open="workpiece">编辑<i data-lucide="arrow-up-right"></i></button></div>
+          <div class="configuration-row"><span>工件</span><strong id="stock-summary">铝合金 · 120 × 100 × 30</strong></div>
+          <div class="configuration-row"><span>刀具</span><strong id="tool-summary">T01 · Ø 10 平底立铣刀</strong></div>
+          <div class="configuration-row"><span>坐标系</span><strong>G54 <span class="subtle">/ mm</span></strong></div>
+          <div class="configuration-row"><span>模型构成</span><strong>独立重构 <span class="source-badge">3D</span></strong></div>
+        </section>
+
+        <section class="tool-panel panel">
+          <div class="panel-title"><h2>当前刀具</h2><button class="round-button" data-open="tools" aria-label="管理刀具"><i data-lucide="arrow-up-right"></i></button></div>
+          <div class="tool-content"><div class="cutter-illustration" aria-hidden="true"><div class="cutter-shank"></div><div class="cutter-flutes"></div></div><div><span class="tool-number">T01</span><h3 id="tool-name">平底立铣刀</h3><p id="tool-dimensions">直径 10 mm <span>·</span> 4 刃</p></div></div>
+          <div class="tool-stats"><div><span>预览刀号</span><strong id="tool-id">T01</strong></div><div><span>刀具半径</span><strong id="tool-radius">5.000 <small>mm</small></strong></div></div>
+        </section>
+      </aside>
+
+      <div class="machine-label label-z" aria-hidden="true"><span>Z</span><div><b>主轴组件</b><small>重构装配</small></div></div>
+      <div class="machine-label label-x" aria-hidden="true"><span>X</span><div><b>工作台</b><small id="table-note">三轴铣削</small></div></div>
+      <div class="machine-caption"><span class="caption-mark"></span><span id="scene-caption">01 / 立式加工中心</span><span class="caption-rule"></span><span id="asset-count">独立参数化装配</span></div>
+
+      <div class="scene-controls" role="group" aria-label="机床视图工具">
+        <button class="icon-button" id="zoom-in" title="放大" aria-label="放大"><i data-lucide="plus"></i></button>
+        <button class="icon-button" id="zoom-out" title="缩小" aria-label="缩小"><i data-lucide="minus"></i></button>
+        <span></span>
+        <button class="icon-button" id="fit-view" title="适合窗口" aria-label="适合窗口"><i data-lucide="focus"></i></button>
+        <button class="icon-button" id="dmu-spindle-view" title="主轴与刀尖近景" aria-label="主轴与刀尖近景" hidden><i data-lucide="scan-search"></i></button>
+        <button class="icon-button" id="view-menu" title="视窗视图" aria-label="视窗视图"><i data-lucide="panels-top-left"></i></button>
+        <button class="icon-button" id="measure" title="测量两点距离" aria-label="测量两点距离" aria-pressed="false"><i data-lucide="ruler"></i></button>
+        <button class="icon-button selected" id="toggle-path" title="显示刀轨" aria-label="显示刀轨" aria-pressed="true"><i data-lucide="route"></i></button>
+        <button class="icon-button" id="machine-display" title="机床显示：实体" aria-label="切换机床显示模式"><i data-lucide="eye"></i></button>
+        <button class="icon-button" id="toggle-grid" title="显示网格" aria-label="显示网格" aria-pressed="false"><i data-lucide="grid-2x2"></i></button>
+        <button class="icon-button" id="toggle-wire" title="线框模式" aria-label="线框模式" aria-pressed="false"><i data-lucide="box"></i></button>
+      </div>
+      <div class="measure-readout" id="measure-readout" aria-live="polite"></div>
+
+      <aside class="right-column" aria-label="程序与控制">
+        <section class="program-panel panel">
+          <div class="panel-title"><h2>NC 程序</h2><div><button class="round-button" id="import-program" aria-label="打开NC程序" title="打开NC程序"><i data-lucide="folder-open"></i></button><button class="round-button" id="edit-program" aria-label="编辑NC程序" title="编辑NC程序"><i data-lucide="expand"></i></button></div></div>
+          <div class="program-file"><div class="file-icon"><i data-lucide="file-code-2"></i></div><div><strong id="program-name">EX10.cnc</strong><span id="program-meta">标准三轴加工样例</span></div><span class="file-kind">NC</span></div>
+          <div class="code-window" id="code-window" tabindex="0" aria-label="NC程序预览"></div>
+          <div class="program-bottom"><span><span class="red-dot"></span><span id="line-label">就绪 · 第 1 行</span></span><button class="text-button" id="save-program" aria-label="另存NC程序"><i data-lucide="download"></i>导出</button></div>
+        </section>
+
+        <section class="run-panel panel">
+          <div class="panel-title"><h2>运行控制</h2><span class="preview-pill">轨迹回放</span></div>
+          <div class="run-state"><div><span>当前状态</span><strong id="run-state-text">准备就绪</strong></div><div class="state-bars" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
+          <div class="run-buttons"><button class="start-button" id="play"><i data-lucide="play"></i><span>开始回放</span></button><button class="reset-button" id="reset" aria-label="复位回放" title="复位"><i data-lucide="rotate-ccw"></i></button></div>
+          <div class="speed-row"><label for="speed">回放倍率</label><strong><span id="speed-value">100</span><small>%</small></strong></div>
+          <input id="speed" type="range" min="0" max="200" value="100" step="5" aria-label="进给倍率">
+          <div class="range-labels"><span>10%</span><span>100%</span><span>200%</span></div>
+          <div class="mode-row"><button class="toggle-chip" id="single-block" aria-pressed="false"><span></span>单段</button><button class="toggle-chip" id="toggle-stock" aria-pressed="true"><span></span>工件</button><button class="toggle-chip" id="toggle-machine" aria-pressed="true"><span></span>机床</button></div>
+        </section>
+      </aside>
+      <div class="loading-indicator" id="loading-indicator"><span></span>构建机床装配</div>
+    </main>
+
+    <footer class="bottom-bar">
+      <div class="project-title"><span class="project-icon"><i data-lucide="layers-2"></i></span><div><strong id="project-name">三轴铣削 · 轮廓加工</strong><span id="project-subtitle">本地工作区 <span>·</span> EX10</span></div></div>
+      <div class="timeline"><div class="timeline-label"><span>轨迹进度</span><strong id="progress-label">0.0 <small>%</small></strong><span class="elapsed" id="elapsed">00:00</span></div><input type="range" min="0" max="1000" value="0" id="timeline" aria-label="轨迹进度"><div class="timeline-ticks"><span>起点</span><span>25%</span><span>50%</span><span>75%</span><span>终点</span></div></div>
+      <div class="bottom-meta"><span class="preview-indicator"></span><div><strong>独立几何预览</strong><span>视图、轴向与工件在本页操作</span></div><button class="icon-button" id="workspace-menu" aria-label="工作区选项"><i data-lucide="ellipsis"></i></button></div>
+    </footer>
+  </div>
+
+  <dialog id="drawer" aria-labelledby="drawer-title"><div class="drawer-head"><div><span class="eyebrow">CNC STUDIO</span><h2 id="drawer-title"></h2></div><button class="icon-button" id="close-drawer" aria-label="关闭面板"><i data-lucide="x"></i></button></div><div id="cnc-live-readout" class="cnc-live-readout" hidden><small>机械 mm</small><span id="cnc-live-axes"></span><strong id="cnc-live-motion"></strong></div><div id="drawer-body"></div></dialog>
+  <div id="drawer-backdrop" hidden aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="file-input" accept=".mpf,.cnc,.nc,.txt,.tap,.json" hidden>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

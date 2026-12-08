@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-19",
+  "executor": "Codex",
+  "sourceSha256": "8f8b4abef275a83f720c942e75d20e768ba50570e4c57532677bf9bbaddd9d1b",
+  "nodeRegression": {
+    "pass": 96,
+    "fail": 0
+  },
+  "nodeImpeller": {
+    "pass": 7,
+    "fail": 0
+  },
+  "ui": {
+    "pass": 23,
+    "fail": 0
+  },
+  "teaching": {
+    "pass": 16,
+    "fail": 0
+  },
+  "browserFullM30": true,
+  "desktopFullWorkspace": true,
+  "originalConstructorsUnchanged": {
+    "buildMill": true,
+    "buildTurn": true
+  },
+  "utf8Validated": [
+    "app.js",
+    "scene.js",
+    "operate-machine.js",
+    "tools/extract_impeller_stepnc.py",
+    "tools/postprocess_impeller.py",
+    "tests/impeller.test.mjs",
+    "tests/impeller-simulation.cjs",
+    "tests/impeller-interface.cjs",
+    "tests/impeller-workspace.cjs",
+    "tests/impeller_qt.py",
+    "demo/叶轮仿真说明.md"
+  ],
+  "fileSha256": {
+    "app.js": "2ba645b67833d22f9c68d3bccd3059b0632094324bb037d52d8e3cdb8df147d2",
+    "scene.js": "5b6e8b6115793733150e9d35651fb666a2c278ff2653a8c67e43286a43d2e32d",
+    "operate-machine.js": "e8d6947bb2bde4938d0e3907f3c26046e140b5370ff10a4b8caf2599b52f408e",
+    "tools/extract_impeller_stepnc.py": "b8c567be5e75351b579416859bf64c7c9fa3e8a5da6959bd659f07e13db3e646",
+    "tools/postprocess_impeller.py": "7bb147d25c4e5807196f837a7dd13d98385b8ad102bbdf9b757aa5957752f836",
+    "tests/impeller.test.mjs": "3ebb432dc5afdbcffc22091a5f7259c7c1363a87e4dc8d6b3b58b6221b7ad783",
+    "tests/impeller-simulation.cjs": "6683dca2156e766cbe97f5d538c07bc070f9466308f9202a92577d0a6446d439",
+    "tests/impeller-interface.cjs": "20e615208283f6a3c2e424a18f83620592b95d623b725664561dea3d4705c817",
+    "tests/impeller-workspace.cjs": "5584208a125dbf90eefa54663033524366634d4f529ae7cccf88f64d6b8e28f7",
+    "tests/impeller_qt.py": "2325f12e89042798a76a0cc2a0ce90e1a53b87d689365faad6fdaa4b2e56b571",
+    "demo/叶轮仿真说明.md": "30b1acaf3d78a1da6b877de74ee4f56a4f287d3d826c43a06b4a7b3df8980df9"
+  },
+  "service": "8799 owned validation server PID47236 closed; no listener; stale owned metadata removed"
+}

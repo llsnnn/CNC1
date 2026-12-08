@@ -1,0 +1,262 @@
+{
+  "date": "2026-11-19T05:41:58.727Z",
+  "measurements": [
+    {
+      "tool": 7,
+      "physicalLength": 0,
+      "shape": "bull",
+      "profile": {
+        "shape": "bull",
+        "radius": 5,
+        "cornerRadius": 2,
+        "ballRadius": 2,
+        "taperAngle": 3.0000000000000004,
+        "cuttingLength": 24
+      },
+      "minY": 0,
+      "maxY": 24.000000726609002,
+      "maxRadius": 5.000000174475087,
+      "maxProfileError": 2.3524789405371394e-7,
+      "finite": true,
+      "mountOffsetY": 334,
+      "mountGap": 0
+    },
+    {
+      "tool": 7,
+      "physicalLength": 25,
+      "shape": "bull",
+      "profile": {
+        "shape": "bull",
+        "radius": 5,
+        "cornerRadius": 2,
+        "ballRadius": 2,
+        "taperAngle": 3.0000000000000004,
+        "cuttingLength": 24
+      },
+      "minY": 0,
+      "maxY": 24.00000098222744,
+      "maxRadius": 5.000000174475087,
+      "maxProfileError": 2.497528308609276e-7,
+      "finite": true,
+      "mountOffsetY": 386.5,
+      "mountGap": 0
+    },
+    {
+      "tool": 7,
+      "physicalLength": -10,
+      "shape": "bull",
+      "profile": {
+        "shape": "bull",
+        "radius": 5,
+        "cornerRadius": 2,
+        "ballRadius": 2,
+        "taperAngle": 3.0000000000000004,
+        "cuttingLength": 24
+      },
+      "minY": 0,
+      "maxY": 24.00000071573162,
+      "maxRadius": 5.000000174475087,
+      "maxProfileError": 2.3904541013308744e-7,
+      "finite": true,
+      "mountOffsetY": 313,
+      "mountGap": 0
+    },
+    {
+      "tool": 9,
+      "physicalLength": 0,
+      "shape": "bull",
+      "profile": {
+        "shape": "bull",
+        "radius": 4,
+        "cornerRadius": 2,
+        "ballRadius": 2,
+        "taperAngle": 3.0000000000000004,
+        "cuttingLength": 24
+      },
+      "minY": 0,
+      "maxY": 24.000000726609002,
+      "maxRadius": 4.000000111983382,
+      "maxProfileError": 2.1244474934789537e-7,
+      "finite": true,
+      "mountOffsetY": 334,
+      "mountGap": 0
+    },
+    {
+      "tool": 9,
+      "physicalLength": 25,
+      "shape": "bull",
+      "profile": {
+        "shape": "bull",
+        "radius": 4,
+        "cornerRadius": 2,
+        "ballRadius": 2,
+        "taperAngle": 3.0000000000000004,
+        "cuttingLength": 24
+      },
+      "minY": 0,
+      "maxY": 24.00000098222744,
+      "maxRadius": 4.000000111983382,
+      "maxProfileError": 2.2466067717274996e-7,
+      "finite": true,
+      "mountOffsetY": 386.5,
+      "mountGap": 0
+    },
+    {
+      "tool": 9,
+      "physicalLength": -10,
+      "shape": "bull",
+      "profile": {
+        "shape": "bull",
+        "radius": 4,
+        "cornerRadius": 2,
+        "ballRadius": 2,
+        "taperAngle": 3.0000000000000004,
+        "cuttingLength": 24
+      },
+      "minY": 0,
+      "maxY": 24.00000071573162,
+      "maxRadius": 4.000000111983382,
+      "maxProfileError": 2.198866329017335e-7,
+      "finite": true,
+      "mountOffsetY": 313,
+      "mountGap": 0
+    },
+    {
+      "tool": 8,
+      "physicalLength": 0,
+      "shape": "taper-ball",
+      "profile": {
+        "shape": "taper-ball",
+        "radius": 3.7958585,
+        "cornerRadius": 0,
+        "ballRadius": 4,
+        "taperAngle": 3.0000000000000004,
+        "cuttingLength": 24
+      },
+      "minY": 0,
+      "maxY": 24.000000726609002,
+      "maxRadius": 5.053645180181436,
+      "maxProfileError": 2.3743178578783386e-7,
+      "finite": true,
+      "mountOffsetY": 334,
+      "mountGap": 0
+    },
+    {
+      "tool": 8,
+      "physicalLength": 25,
+      "shape": "taper-ball",
+      "profile": {
+        "shape": "taper-ball",
+        "radius": 3.7958585,
+        "cornerRadius": 0,
+        "ballRadius": 4,
+        "taperAngle": 3.0000000000000004,
+        "cuttingLength": 24
+      },
+      "minY": 0,
+      "maxY": 24.00000098222744,
+      "maxRadius": 5.053645180181436,
+      "maxProfileError": 2.537179732975403e-7,
+      "finite": true,
+      "mountOffsetY": 386.5,
+      "mountGap": 0
+    },
+    {
+      "tool": 8,
+      "physicalLength": -10,
+      "shape": "taper-ball",
+      "profile": {
+        "shape": "taper-ball",
+        "radius": 3.7958585,
+        "cornerRadius": 0,
+        "ballRadius": 4,
+        "taperAngle": 3.0000000000000004,
+        "cuttingLength": 24
+      },
+      "minY": 0,
+      "maxY": 24.00000071573162,
+      "maxRadius": 5.053645180181436,
+      "maxProfileError": 2.2037273783581668e-7,
+      "finite": true,
+      "mountOffsetY": 313,
+      "mountGap": 0
+    },
+    {
+      "tool": 10,
+      "physicalLength": 0,
+      "shape": "taper-ball",
+      "profile": {
+        "shape": "taper-ball",
+        "radius": 2.8468935,
+        "cornerRadius": 0,
+        "ballRadius": 3,
+        "taperAngle": 3.0000000000000004,
+        "cuttingLength": 20
+      },
+      "minY": 0,
+      "maxY": 20,
+      "maxRadius": 3.895049513280519,
+      "maxProfileError": 1.4402187042961145e-7,
+      "finite": true,
+      "mountOffsetY": 334,
+      "mountGap": 0
+    },
+    {
+      "tool": 10,
+      "physicalLength": 25,
+      "shape": "taper-ball",
+      "profile": {
+        "shape": "taper-ball",
+        "radius": 2.8468935,
+        "cornerRadius": 0,
+        "ballRadius": 3,
+        "taperAngle": 3.0000000000000004,
+        "cuttingLength": 20
+      },
+      "minY": 0,
+      "maxY": 20.000000818522867,
+      "maxRadius": 3.895049513280519,
+      "maxProfileError": 1.6689984727591423e-7,
+      "finite": true,
+      "mountOffsetY": 386.5,
+      "mountGap": 0
+    },
+    {
+      "tool": 10,
+      "physicalLength": -10,
+      "shape": "taper-ball",
+      "profile": {
+        "shape": "taper-ball",
+        "radius": 2.8468935,
+        "cornerRadius": 0,
+        "ballRadius": 3,
+        "taperAngle": 3.0000000000000004,
+        "cuttingLength": 20
+      },
+      "minY": 0,
+      "maxY": 19.999999461569676,
+      "maxRadius": 3.895049513280519,
+      "maxProfileError": 1.569081500285563e-7,
+      "finite": true,
+      "mountOffsetY": 313,
+      "mountGap": 0
+    }
+  ],
+  "defaults": [
+    {
+      "tool": 1,
+      "shape": "flat",
+      "hasBody": true,
+      "hasBall": false,
+      "mountGap": 0
+    },
+    {
+      "tool": 2,
+      "shape": "ball",
+      "hasBody": true,
+      "hasBall": true,
+      "mountGap": 0
+    }
+  ],
+  "errors": []
+}

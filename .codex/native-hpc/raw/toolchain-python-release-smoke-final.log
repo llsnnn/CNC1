@@ -1,0 +1,2 @@
+{"module": "D:\\CNC1\\.codex\\native-hpc\\build\\python-release\\bo_native_hpc.cp310-win_amd64.pyd", "capabilities": {"backend": "native-cpu", "schemaVersion": 1, "cuda": false}, "case": "flat", "requests": 1, "removedVoxels": 10176, "remainingVoxels": 81984, "removedSha256": "f5d6f9b6b375c2fac819d9e38117bc82d2dbfdbfdc6bc49e7f8e797c2ef65640", "transactionRetry": true, "snapshotRoundTrip": true, "badSignatureRejected": true, "discard": true}
+EXIT 0

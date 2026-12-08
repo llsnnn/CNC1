@@ -1,0 +1,213 @@
+{
+  "date": "2026-11-23T11:35:32.076Z",
+  "executor": "Codex",
+  "url": "http://127.0.0.1:8914/",
+  "errors": [],
+  "passed": true,
+  "preview": {
+    "system": "five-axis",
+    "issue": null,
+    "lines": 15,
+    "syncCount": 2,
+    "tap": [
+      {
+        "z": -6,
+        "feed": 600,
+        "spindle": 1,
+        "rpm": 600,
+        "noCut": true
+      },
+      {
+        "z": 2,
+        "feed": 600,
+        "spindle": -1,
+        "rpm": 600,
+        "noCut": true
+      }
+    ],
+    "spot": [
+      {
+        "z": -5,
+        "noCut": false
+      }
+    ],
+    "pecks": [
+      -2,
+      -4,
+      -6,
+      -8
+    ],
+    "peckDwells": 4
+  },
+  "tapRuntime": {
+    "index": 4,
+    "start": 18168,
+    "end": 21417.9,
+    "rpm": 300,
+    "spindle": 1,
+    "startElapsed": 0.5347999999999993,
+    "startFraction": 0.03362499999999935,
+    "lastInside": {
+      "time": 20959.7,
+      "elapsed": 2.0347999999999993,
+      "fraction": 0.9711249999999993
+    },
+    "effectiveSeconds": 1.6,
+    "wallSeconds": 2.977813333333334,
+    "running": true,
+    "alarm": "",
+    "point": {
+      "p": [
+        0,
+        0,
+        -6
+      ],
+      "machine": [
+        0,
+        0,
+        -6,
+        0,
+        0
+      ],
+      "programmed": [
+        0,
+        0,
+        -6
+      ],
+      "programPosition": [
+        0,
+        0,
+        -6
+      ],
+      "rotary": {
+        "A": 0,
+        "B": 0,
+        "C": 0
+      },
+      "toolAxis": [
+        0,
+        1,
+        0
+      ],
+      "line": 5,
+      "block": 3,
+      "rapid": false,
+      "duration": 0.8,
+      "blockEnd": false,
+      "feed": 600,
+      "rpm": 600,
+      "spindle": 1,
+      "coolant": false,
+      "tool": 1,
+      "toolRadius": 3,
+      "toolShape": "flat",
+      "toolLength": 0,
+      "toolGeometry": {
+        "shape": "flat",
+        "radius": 3,
+        "compensationRadius": 3,
+        "cornerRadius": 0,
+        "ballRadius": 0,
+        "taperAngle": 3,
+        "cuttingLength": 20,
+        "physicalLength": 0,
+        "compensationLength": 0,
+        "cuttingEnabled": true
+      },
+      "modal": {
+        "motion": 0,
+        "absolute": true,
+        "units": 21,
+        "plane": 17,
+        "feed": 200,
+        "rpm": 600,
+        "spindle": 1,
+        "coolant": false,
+        "tool": 1,
+        "pendingTool": null,
+        "d": 1,
+        "workSystem": 54,
+        "feedUnits": 21,
+        "a": 0,
+        "b": 0,
+        "c": 0,
+        "tcp": false,
+        "orientationMode": "axes",
+        "orientationSystem": "work",
+        "programFrame": null,
+        "drillCycle": null,
+        "exactStop": false,
+        "exactCriterion": 601,
+        "feedProfile": "normal",
+        "highSpeed": null,
+        "cutter": 40,
+        "cutterMode": "CUT2D",
+        "physicalEdge": 1,
+        "cycleFrame": {
+          "active": false,
+          "rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "translation": [
+            0,
+            0,
+            0
+          ],
+          "record": ""
+        },
+        "workOffset": 54,
+        "rotary": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        }
+      },
+      "synchronizedSpindle": true,
+      "noCut": true,
+      "commandSpindle": 1,
+      "commandCoolant": false
+    },
+    "material": {
+      "shape": "box",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 1,
+      "voxelChunkSize": 32,
+      "stockFitsPath": true,
+      "removedVoxels": 0,
+      "removedVolumeMm3": 0,
+      "displayedRemovedVoxels": 0,
+      "displayedRemovedVolumeMm3": 0,
+      "displayedProgress": 0.13136874999999998,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 0,
+      "cutSamples": 0,
+      "materialVoxels": 172800,
+      "cutProgress": 0.13136874999999998,
+      "targetProgress": 0.13136874999999998,
+      "cutWorkMs": 0.10000000149011612,
+      "meshWorkMs": 0,
+      "gpuAvailable": false,
+      "gpuError": null,
+      "gpuDevice": null,
+      "gpuPending": false,
+      "gpuBatches": 0,
+      "gpuMilliseconds": 0,
+      "pendingSegments": 0
+    }
+  },
+  "dwell": {
+    "turnAt50": 0.08333333333333304,
+    "turnAtZero": 0,
+    "secondsAt50": 0.16666666666666607
+  }
+}

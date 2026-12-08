@@ -1,0 +1,156 @@
+[
+  {
+    "case": "ball",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cuda",
+      "batches": 1,
+      "stockVersion": 1,
+      "removedVoxels": 8640,
+      "remainingVoxels": 83520,
+      "dirtyChunksReported": 44,
+      "removedBytes": 2432,
+      "initializeMs": 887.544,
+      "computeCommitMs": 2.0035,
+      "prepareMs": 1.9453,
+      "commitMs": 0.058,
+      "snapshotMs": 0.0651,
+      "matchesReference": true
+    },
+    "jsSHA256": "6E19412851F8DE1375568C2C5A617226A000908F9ADA5EABBACE1865FAB539CB",
+    "cudaSHA256": "6E19412851F8DE1375568C2C5A617226A000908F9ADA5EABBACE1865FAB539CB",
+    "identicalBytes": true
+  },
+  {
+    "case": "bull",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cuda",
+      "batches": 1,
+      "stockVersion": 1,
+      "removedVoxels": 9776,
+      "remainingVoxels": 82384,
+      "dirtyChunksReported": 56,
+      "removedBytes": 2432,
+      "initializeMs": 93.5416,
+      "computeCommitMs": 1.9426,
+      "prepareMs": 1.884,
+      "commitMs": 0.0584,
+      "snapshotMs": 0.0372,
+      "matchesReference": true
+    },
+    "jsSHA256": "74A945095DD0D278351446F9DCF651343E8EEDD9A9BCE6EC4F9C523A19E61C82",
+    "cudaSHA256": "74A945095DD0D278351446F9DCF651343E8EEDD9A9BCE6EC4F9C523A19E61C82",
+    "identicalBytes": true
+  },
+  {
+    "case": "flat",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cuda",
+      "batches": 1,
+      "stockVersion": 1,
+      "removedVoxels": 10176,
+      "remainingVoxels": 81984,
+      "dirtyChunksReported": 56,
+      "removedBytes": 2432,
+      "initializeMs": 95.6604,
+      "computeCommitMs": 2.0285,
+      "prepareMs": 1.9312,
+      "commitMs": 0.0971,
+      "snapshotMs": 0.0469,
+      "matchesReference": true
+    },
+    "jsSHA256": "F5D6F9B6B375C2FAC819D9E38117BC82D2DBFDBFDC6BC49E7F8E797C2EF65640",
+    "cudaSHA256": "F5D6F9B6B375C2FAC819D9E38117BC82D2DBFDBFDC6BC49E7F8E797C2EF65640",
+    "identicalBytes": true
+  },
+  {
+    "case": "nc-transforms",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cuda",
+      "batches": 2,
+      "stockVersion": 2,
+      "removedVoxels": 8835,
+      "remainingVoxels": 2203005,
+      "dirtyChunksReported": 20,
+      "removedBytes": 8384,
+      "initializeMs": 91.6658,
+      "computeCommitMs": 3.0997,
+      "prepareMs": 2.9808,
+      "commitMs": 0.1188,
+      "snapshotMs": 0.2839,
+      "matchesReference": true
+    },
+    "jsSHA256": "B7CE493A764289307CD8C39C25B5242D4BBE3612D2486CEF4FC466F0010699E4",
+    "cudaSHA256": "B7CE493A764289307CD8C39C25B5242D4BBE3612D2486CEF4FC466F0010699E4",
+    "identicalBytes": true
+  },
+  {
+    "case": "rotating",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cuda",
+      "batches": 1,
+      "stockVersion": 1,
+      "removedVoxels": 25295,
+      "remainingVoxels": 101273,
+      "dirtyChunksReported": 7,
+      "removedBytes": 28756,
+      "initializeMs": 89.745,
+      "computeCommitMs": 5.2203,
+      "prepareMs": 5.1252,
+      "commitMs": 0.095,
+      "snapshotMs": 0.0751,
+      "matchesReference": true
+    },
+    "jsSHA256": "EA066352E3CF291925AA52D42140D97DD39769092BD00D20CEEEBF50D35D4615",
+    "cudaSHA256": "EA066352E3CF291925AA52D42140D97DD39769092BD00D20CEEEBF50D35D4615",
+    "identicalBytes": true
+  },
+  {
+    "case": "t7-05",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cuda",
+      "batches": 6,
+      "stockVersion": 6,
+      "removedVoxels": 73487,
+      "remainingVoxels": 6428375,
+      "dirtyChunksReported": 177,
+      "removedBytes": 39300,
+      "initializeMs": 104.5165,
+      "computeCommitMs": 58.0796,
+      "prepareMs": 57.7527,
+      "commitMs": 0.3264,
+      "snapshotMs": 0.8732,
+      "matchesReference": true
+    },
+    "jsSHA256": "8D896EEAF0D17DFAB1CEF4F4E2C2971251F13C665BA19DE649B1D50781A8E4EE",
+    "cudaSHA256": "8D896EEAF0D17DFAB1CEF4F4E2C2971251F13C665BA19DE649B1D50781A8E4EE",
+    "identicalBytes": true
+  },
+  {
+    "case": "taper-ball",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cuda",
+      "batches": 1,
+      "stockVersion": 1,
+      "removedVoxels": 9304,
+      "remainingVoxels": 82856,
+      "dirtyChunksReported": 48,
+      "removedBytes": 3648,
+      "initializeMs": 90.3815,
+      "computeCommitMs": 2.5108,
+      "prepareMs": 2.4534,
+      "commitMs": 0.0572,
+      "snapshotMs": 0.0394,
+      "matchesReference": true
+    },
+    "jsSHA256": "E7D11F5B9923432A623F2C52AFF883721D5F43C98B795E7E628C186F29E23473",
+    "cudaSHA256": "E7D11F5B9923432A623F2C52AFF883721D5F43C98B795E7E628C186F29E23473",
+    "identicalBytes": true
+  }
+]

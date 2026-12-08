@@ -1,0 +1,59 @@
+{
+  "runId": "20261207T093637813671Z",
+  "workingDirectory": "D:\\CNC1",
+  "command": [
+    "E:\\node\\node.EXE",
+    "--test",
+    "--test-reporter=tap",
+    "--test-concurrency=1",
+    "D:\\CNC1\\tests\\cad-interference.test.mjs",
+    "D:\\CNC1\\tests\\custom-stock.test.mjs",
+    "D:\\CNC1\\tests\\fixture-collision.test.mjs",
+    "D:\\CNC1\\tests\\impeller.test.mjs",
+    "D:\\CNC1\\tests\\machine-axis-limits.test.mjs",
+    "D:\\CNC1\\tests\\machine-definition.test.mjs",
+    "D:\\CNC1\\tests\\material-precision.test.mjs",
+    "D:\\CNC1\\tests\\mill-assembly.test.mjs",
+    "D:\\CNC1\\tests\\nc-encoding.test.mjs",
+    "D:\\CNC1\\tests\\nc-extended.test.mjs",
+    "D:\\CNC1\\tests\\nc.test.mjs",
+    "D:\\CNC1\\tests\\program.test.mjs",
+    "D:\\CNC1\\tests\\rabbit-cycles.test.mjs",
+    "D:\\CNC1\\tests\\runtime-boundary.test.mjs",
+    "D:\\CNC1\\tests\\sinumerik-arcs.test.mjs",
+    "D:\\CNC1\\tests\\sinumerik-capabilities.test.mjs",
+    "D:\\CNC1\\tests\\sinumerik-cycles.test.mjs",
+    "D:\\CNC1\\tests\\sinumerik-machine-profile.test.mjs",
+    "D:\\CNC1\\tests\\sinumerik-native-semantics.test.mjs",
+    "D:\\CNC1\\tests\\sinumerik-rabbit-native.test.mjs",
+    "D:\\CNC1\\tests\\sinumerik-syntax.test.mjs",
+    "D:\\CNC1\\tests\\sinumerik-tool-edges.test.mjs",
+    "D:\\CNC1\\tests\\sinumerik.test.mjs",
+    "D:\\CNC1\\tests\\sparse-voxel.test.mjs",
+    "D:\\CNC1\\tests\\tool-change.test.mjs",
+    "D:\\CNC1\\tests\\tool-collision.test.mjs",
+    "D:\\CNC1\\tests\\turn-collision.test.mjs",
+    "D:\\CNC1\\tests\\voxel-cuda.test.mjs"
+  ],
+  "ocpDistribution": "7.9.3.1.1",
+  "inputs": {
+    "tests\\material-precision.test.mjs": "ae2ba3b1e5ebf066506a260144d000febfc4ec5e5479126ed8c8474709845f42",
+    "tests\\material_precision_ocp.py": "5665a1a16a413474beb2dbc6b4447c55dad4ab29a2e11c60f6b29c13a6064fde",
+    "tests\\voxel-cuda.test.mjs": "f373acb1c3fb41bbeb4c26237e421eb47e369940fde1deea9e22f5e9e8848c41",
+    "demo\\impeller-toolpaths.json": "d7cd0dceeb8d341214a25c5a6bff5b6af87f6a63c22c23ecdd1a319c8b55ca01",
+    "demo\\DMU75_IMPELLER_FULL_SIM.MPF": "8e0fbba5f92194ca7f4673a85411b286c562f485b1ee8af09ed56907bc39259c"
+  },
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "BO_CNC_OCP_PYTHON": "E:\\Python3\\python.exe",
+    "BO_CNC_URL": "http://127.0.0.1:7561/"
+  },
+  "cudaProbe": {
+    "available": true,
+    "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "deviceIndex": 0,
+    "cupyVersion": "13.4.1"
+  },
+  "wallSeconds": 20.800519700045697,
+  "exitCode": 0
+}

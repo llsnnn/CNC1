@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-19",
+  "executor": "Codex",
+  "files": ["app.js: showController / renderCNCscreen / cycleStart / setCncMode / reset / applyFile", "scene.js: setPath / updateMaterialRemoval", "sinumerik.js: interpretSinumerik"],
+  "stack": ["原生 ES modules", "Three.js", "Qt WebEngine"],
+  "baseline": ["五轴复用 FANUC 固定页签", "没有独立程序目录", "MDA 启动时清空输入", "RESET 重建毛坯"],
+  "priorities": ["高：核对 840D sl Operate 的区、键及对象选择", "高：校验中断、物理坐标、模型联动和材料保持", "中：典型桌面尺寸中同屏显示 HMI 与 MCP"],
+  "reference": "operate-reference.md",
+  "verification": ["node --test tests/*.test.mjs", "tests/sinumerik-operator.cjs", "tests/sinumerik-five-axis.cjs", "tests/operate-program-memory.cjs", "tests/dmu75_qt.py"],
+  "decision": "以已有通道、机床和解释器作为唯一执行状态，显示状态只维护当前区、行、编辑稿和软键页。"
+}

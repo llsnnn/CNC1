@@ -1,0 +1,16 @@
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.15
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN2bo10experiment6detail54_GLOBAL__N__87fe3125_21_fixed_axis_queries_cu_659c36e716classify_queriesEPKNS1_10FixedQueryEPNS0_19SweepClassificationEy' for 'sm_86'
+ptxas info    : Function properties for _ZN2bo10experiment6detail54_GLOBAL__N__87fe3125_21_fixed_axis_queries_cu_659c36e716classify_queriesEPKNS1_10FixedQueryEPNS0_19SweepClassificationEy
+    1744 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 158 registers, used 0 barriers, 1744 bytes cumulative stack size, 376 bytes cmem[0]
+ptxas info    : Function properties for _ZN2bo10experiment6detail3mulENS1_8IntervalES2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Function properties for _ZN2bo10experiment6detail7squaredENS1_6AffineE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+fixed_axis_queries.cu
+tmpxft_00012008_00000000-10_fixed_axis_queries.cudafe1.cpp

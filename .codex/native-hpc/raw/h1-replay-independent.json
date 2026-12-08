@@ -1,0 +1,135 @@
+[
+  {
+    "case": "ball",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cpu",
+      "batches": 1,
+      "stockVersion": 1,
+      "removedVoxels": 8640,
+      "remainingVoxels": 83520,
+      "dirtyChunksReported": 44,
+      "removedBytes": 2432,
+      "initializeMs": 0.1415,
+      "computeCommitMs": 4.8305,
+      "prepareMs": 4.8283,
+      "commitMs": 0.0021,
+      "snapshotMs": 0.0166,
+      "matchesReference": true
+    }
+  },
+  {
+    "case": "bull",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cpu",
+      "batches": 1,
+      "stockVersion": 1,
+      "removedVoxels": 9776,
+      "remainingVoxels": 82384,
+      "dirtyChunksReported": 56,
+      "removedBytes": 2432,
+      "initializeMs": 0.091,
+      "computeCommitMs": 3.3889,
+      "prepareMs": 3.3851,
+      "commitMs": 0.0037,
+      "snapshotMs": 0.0226,
+      "matchesReference": true
+    }
+  },
+  {
+    "case": "flat",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cpu",
+      "batches": 1,
+      "stockVersion": 1,
+      "removedVoxels": 10176,
+      "remainingVoxels": 81984,
+      "dirtyChunksReported": 56,
+      "removedBytes": 2432,
+      "initializeMs": 0.1011,
+      "computeCommitMs": 3.0706,
+      "prepareMs": 3.0678,
+      "commitMs": 0.0027,
+      "snapshotMs": 0.013,
+      "matchesReference": true
+    }
+  },
+  {
+    "case": "nc-transforms",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cpu",
+      "batches": 2,
+      "stockVersion": 2,
+      "removedVoxels": 8835,
+      "remainingVoxels": 2203005,
+      "dirtyChunksReported": 20,
+      "removedBytes": 8384,
+      "initializeMs": 2.4067,
+      "computeCommitMs": 15.8885,
+      "prepareMs": 15.8808,
+      "commitMs": 0.0076,
+      "snapshotMs": 0.2476,
+      "matchesReference": true
+    }
+  },
+  {
+    "case": "rotating",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cpu",
+      "batches": 1,
+      "stockVersion": 1,
+      "removedVoxels": 25295,
+      "remainingVoxels": 101273,
+      "dirtyChunksReported": 7,
+      "removedBytes": 28756,
+      "initializeMs": 0.9211,
+      "computeCommitMs": 21.5601,
+      "prepareMs": 21.5526,
+      "commitMs": 0.0072,
+      "snapshotMs": 0.0329,
+      "matchesReference": true
+    }
+  },
+  {
+    "case": "t7-05",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cpu",
+      "batches": 6,
+      "stockVersion": 6,
+      "removedVoxels": 73487,
+      "remainingVoxels": 6428375,
+      "dirtyChunksReported": 177,
+      "removedBytes": 39300,
+      "initializeMs": 6.9824,
+      "computeCommitMs": 647.0746,
+      "prepareMs": 647.025,
+      "commitMs": 0.0487,
+      "snapshotMs": 0.4906,
+      "matchesReference": true
+    }
+  },
+  {
+    "case": "taper-ball",
+    "exit": 0,
+    "measurement": {
+      "backend": "native-cpu",
+      "batches": 1,
+      "stockVersion": 1,
+      "removedVoxels": 9304,
+      "remainingVoxels": 82856,
+      "dirtyChunksReported": 48,
+      "removedBytes": 3648,
+      "initializeMs": 0.1015,
+      "computeCommitMs": 8.1232,
+      "prepareMs": 8.1206,
+      "commitMs": 0.0024,
+      "snapshotMs": 0.0118,
+      "matchesReference": true
+    }
+  }
+]

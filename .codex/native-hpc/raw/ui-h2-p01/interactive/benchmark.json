@@ -1,0 +1,54 @@
+{
+  "workload": "P01-native-hpc-auto-short-v1",
+  "workspace": {
+    "format": "bo-cnc-workspace",
+    "version": 4,
+    "system": "five-axis",
+    "program": {
+      "name": "NATIVE_HPC_P01.MPF",
+      "text": "%_N_NATIVE_HPC_P01_MPF\nG17 G90 G94 G710 G54 TRAFOOF\nG0 X-35 Y-15 Z12 A0 C0\nS2000 M3\nG1 Z-12 F3000\nG1 X35 F6000\nG1 Y15\nG1 X-35\nG1 X35\nG0 Z60\nM5\nM30"
+    },
+    "settings": {
+      "stock": [
+        112,
+        96,
+        32
+      ],
+      "stockShape": "box",
+      "voxelMode": "sparse",
+      "voxelResolutionMm": 0.5,
+      "voxelChunkSize": 16,
+      "shadows": false
+    },
+    "controller": {
+      "setupTool": 1,
+      "workOffsets": {
+        "54": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tools": {
+        "1": {
+          "name": "H0 P01 平底刀",
+          "shape": "flat",
+          "radius": 17,
+          "cuttingLength": 34,
+          "physicalLength": 0
+        }
+      }
+    }
+  },
+  "programSha256": "710677b7718facab9c6dcd33c6f38e397ab8e676424ae0b502d4cbbb6eef5148",
+  "workspaceSha256": "05b3b53847fa3faff8c785bc79b8a15ee36b7665e187b14b333b7709111058c1",
+  "code": "真实 Edge AUTO 从 NC 准备到 M30 与最终可见材料发布；原有碰撞与显示开启",
+  "repeats": 5,
+  "backends": [
+    "B3"
+  ],
+  "baselinePath": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-interactive\\interactive\\benchmark.json",
+  "runs": [],
+  "pass": false,
+  "failure": "page.waitForFunction: Timeout 90000ms exceeded.\n    at sample (D:\\CNC1\\.codex\\native-hpc\\h0-ui-interactive.cjs:150:16)\n    at async D:\\CNC1\\.codex\\native-hpc\\h0-ui-interactive.cjs:210:15"
+}

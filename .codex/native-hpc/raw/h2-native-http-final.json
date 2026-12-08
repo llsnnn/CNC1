@@ -1,0 +1,41 @@
+{
+  "capabilities": {
+    "backend": "native-cpu",
+    "schemaVersion": 1,
+    "cpu": true,
+    "cuda": true,
+    "device": "NVIDIA GeForce RTX 3070 Laptop GPU"
+  },
+  "createStatuses": [
+    200,
+    200,
+    200,
+    200
+  ],
+  "capacity": {
+    "status": 429,
+    "retryAfter": "1",
+    "reason": "native stock capacity reached"
+  },
+  "retry": {
+    "stockId": "overflow",
+    "runId": "overflow",
+    "jobId": "first",
+    "sequence": "1",
+    "stockVersionBefore": "0",
+    "version": "1",
+    "removed": "10176",
+    "remaining": "81984",
+    "backend": "native-cuda"
+  },
+  "bytes": 2432,
+  "wrongSequence": 409,
+  "staleSweep": 404,
+  "missingExtension": {
+    "schemaVersion": 1,
+    "cpu": false,
+    "cuda": false,
+    "device": "",
+    "reason": "当前 Python ABI 对应的原生扩展未构建"
+  }
+}

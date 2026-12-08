@@ -1,0 +1,2214 @@
+{
+  "source": "D:\\CNC1\\dmg75\\德玛吉-DMU-75mono五轴模型.stp",
+  "sourceSha256": "348000abc88074f031f18c7f7b76e5409c560b5dcec3fd756805893746fdfe50",
+  "geometry": "D:\\CNC1\\assets\\machines\\dmg75\\dmg75.glb",
+  "geometrySha256": "b83c01f38c0b7ec0fbe9e0818166e213520cd32efc327101374a5d2dc56d4b4f",
+  "config": "D:\\CNC1\\assets\\machines\\dmg75\\config.json",
+  "entityCount": 129,
+  "glbNodeCount": 129,
+  "validSolidCount": 128,
+  "invalidEntityIds": [
+    "entity-064"
+  ],
+  "triangleCount": 237700,
+  "meshStats": [
+    {
+      "id": "entity-001",
+      "mesh": 0,
+      "primitiveCount": 1,
+      "triangleCount": 6794,
+      "boundsGlbMm": [
+        -915.0,
+        -547.0,
+        -1215.0,
+        1019.9971791785063,
+        1025.0,
+        1634.978791911
+      ],
+      "occtTriangulationBoundsErrorMm": 0.0,
+      "triangulatedFaceCount": 489,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-002",
+      "mesh": 1,
+      "primitiveCount": 1,
+      "triangleCount": 140,
+      "boundsGlbMm": [
+        -22.5,
+        0.0,
+        0.0,
+        22.5,
+        40.0,
+        1620.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1207.5,
+      "triangulatedFaceCount": 22,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-003",
+      "mesh": 2,
+      "primitiveCount": 1,
+      "triangleCount": 140,
+      "boundsGlbMm": [
+        -22.5,
+        0.0,
+        0.0,
+        22.5,
+        40.0,
+        1620.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1207.5,
+      "triangulatedFaceCount": 22,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-004",
+      "mesh": 3,
+      "primitiveCount": 1,
+      "triangleCount": 36,
+      "boundsGlbMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "occtTriangulationBoundsErrorMm": 988.0,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-005",
+      "mesh": 4,
+      "primitiveCount": 1,
+      "triangleCount": 36,
+      "boundsGlbMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "occtTriangulationBoundsErrorMm": 988.0,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-006",
+      "mesh": 5,
+      "primitiveCount": 1,
+      "triangleCount": 36,
+      "boundsGlbMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "occtTriangulationBoundsErrorMm": 988.0,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-007",
+      "mesh": 6,
+      "primitiveCount": 1,
+      "triangleCount": 36,
+      "boundsGlbMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "occtTriangulationBoundsErrorMm": 988.0,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-008",
+      "mesh": 7,
+      "primitiveCount": 1,
+      "triangleCount": 328,
+      "boundsGlbMm": [
+        0.0,
+        -135.0,
+        0.0,
+        120.0,
+        0.0,
+        8.100000000000023
+      ],
+      "occtTriangulationBoundsErrorMm": 1123.0,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-009",
+      "mesh": 8,
+      "primitiveCount": 1,
+      "triangleCount": 328,
+      "boundsGlbMm": [
+        0.0,
+        -135.0,
+        0.0,
+        120.0,
+        0.0,
+        8.100000000000023
+      ],
+      "occtTriangulationBoundsErrorMm": 1123.0,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-010",
+      "mesh": 9,
+      "primitiveCount": 1,
+      "triangleCount": 328,
+      "boundsGlbMm": [
+        0.0,
+        -135.0,
+        0.0,
+        120.0,
+        0.0,
+        8.100000000000023
+      ],
+      "occtTriangulationBoundsErrorMm": 1123.0,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-011",
+      "mesh": 10,
+      "primitiveCount": 1,
+      "triangleCount": 328,
+      "boundsGlbMm": [
+        0.0,
+        -135.0,
+        0.0,
+        120.0,
+        0.0,
+        8.100000000000023
+      ],
+      "occtTriangulationBoundsErrorMm": 1123.0,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-012",
+      "mesh": 11,
+      "primitiveCount": 1,
+      "triangleCount": 902,
+      "boundsGlbMm": [
+        -761.5,
+        -379.5,
+        -307.5,
+        761.5,
+        575.0,
+        661.8202773597787
+      ],
+      "occtTriangulationBoundsErrorMm": 1283.1,
+      "triangulatedFaceCount": 158,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-013",
+      "mesh": 12,
+      "primitiveCount": 1,
+      "triangleCount": 240,
+      "boundsGlbMm": [
+        0.0,
+        -133.0,
+        0.0,
+        32.0,
+        0.0,
+        5.100000000000023
+      ],
+      "occtTriangulationBoundsErrorMm": 1097.1,
+      "triangulatedFaceCount": 14,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-014",
+      "mesh": 13,
+      "primitiveCount": 1,
+      "triangleCount": 140,
+      "boundsGlbMm": [
+        -22.5,
+        0.0,
+        0.0,
+        22.5,
+        40.0,
+        1535.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1796.6,
+      "triangulatedFaceCount": 22,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-015",
+      "mesh": 14,
+      "primitiveCount": 1,
+      "triangleCount": 140,
+      "boundsGlbMm": [
+        -22.5,
+        0.0,
+        0.0,
+        22.5,
+        40.0,
+        1535.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1444.0,
+      "triangulatedFaceCount": 22,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-016",
+      "mesh": 15,
+      "primitiveCount": 1,
+      "triangleCount": 36,
+      "boundsGlbMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "occtTriangulationBoundsErrorMm": 1874.1,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-017",
+      "mesh": 16,
+      "primitiveCount": 1,
+      "triangleCount": 36,
+      "boundsGlbMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "occtTriangulationBoundsErrorMm": 1119.1,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-018",
+      "mesh": 17,
+      "primitiveCount": 1,
+      "triangleCount": 36,
+      "boundsGlbMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "occtTriangulationBoundsErrorMm": 1874.1,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-019",
+      "mesh": 18,
+      "primitiveCount": 1,
+      "triangleCount": 36,
+      "boundsGlbMm": [
+        -60.0,
+        -50.0,
+        -86.25,
+        60.0,
+        0.0,
+        86.25
+      ],
+      "occtTriangulationBoundsErrorMm": 1119.1,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-020",
+      "mesh": 19,
+      "primitiveCount": 1,
+      "triangleCount": 3610,
+      "boundsGlbMm": [
+        -297.5,
+        -445.0,
+        -36.0,
+        410.5,
+        467.5,
+        812.4006478253982
+      ],
+      "occtTriangulationBoundsErrorMm": 1440.6,
+      "triangulatedFaceCount": 181,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-021",
+      "mesh": 20,
+      "primitiveCount": 1,
+      "triangleCount": 240,
+      "boundsGlbMm": [
+        0.0,
+        -133.0,
+        0.0,
+        32.0,
+        0.0,
+        5.100000000000023
+      ],
+      "occtTriangulationBoundsErrorMm": 1252.0,
+      "triangulatedFaceCount": 14,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-022",
+      "mesh": 21,
+      "primitiveCount": 1,
+      "triangleCount": 3364,
+      "boundsGlbMm": [
+        -163.0,
+        -610.0,
+        -130.0,
+        163.0,
+        540.5,
+        140.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1038.6,
+      "triangulatedFaceCount": 128,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-023",
+      "mesh": 22,
+      "primitiveCount": 1,
+      "triangleCount": 140,
+      "boundsGlbMm": [
+        -22.5,
+        0.0,
+        0.0,
+        22.5,
+        40.0,
+        1152.5
+      ],
+      "occtTriangulationBoundsErrorMm": 1541.1,
+      "triangulatedFaceCount": 22,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-024",
+      "mesh": 23,
+      "primitiveCount": 1,
+      "triangleCount": 140,
+      "boundsGlbMm": [
+        -22.5,
+        0.0,
+        0.0,
+        22.5,
+        40.0,
+        1152.5
+      ],
+      "occtTriangulationBoundsErrorMm": 1541.1,
+      "triangulatedFaceCount": 22,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-025",
+      "mesh": 24,
+      "primitiveCount": 1,
+      "triangleCount": 28,
+      "boundsGlbMm": [
+        -43.0,
+        -30.0,
+        -86.25,
+        43.0,
+        30.0,
+        86.25
+      ],
+      "occtTriangulationBoundsErrorMm": 1144.35,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-026",
+      "mesh": 25,
+      "primitiveCount": 1,
+      "triangleCount": 28,
+      "boundsGlbMm": [
+        -43.0,
+        -30.0,
+        -86.25,
+        43.0,
+        30.0,
+        86.25
+      ],
+      "occtTriangulationBoundsErrorMm": 1144.35,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-027",
+      "mesh": 26,
+      "primitiveCount": 1,
+      "triangleCount": 28,
+      "boundsGlbMm": [
+        -43.0,
+        -30.0,
+        -86.25,
+        43.0,
+        30.0,
+        86.25
+      ],
+      "occtTriangulationBoundsErrorMm": 1544.35,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-028",
+      "mesh": 27,
+      "primitiveCount": 1,
+      "triangleCount": 28,
+      "boundsGlbMm": [
+        -43.0,
+        -30.0,
+        -86.25,
+        43.0,
+        30.0,
+        86.25
+      ],
+      "occtTriangulationBoundsErrorMm": 1544.35,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-029",
+      "mesh": 28,
+      "primitiveCount": 1,
+      "triangleCount": 164,
+      "boundsGlbMm": [
+        -165.0,
+        -625.0,
+        -255.84826586988652,
+        165.0,
+        0.0,
+        0.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1176.8482658698865,
+      "triangulatedFaceCount": 20,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-030",
+      "mesh": 29,
+      "primitiveCount": 1,
+      "triangleCount": 1528,
+      "boundsGlbMm": [
+        -116.34789872276966,
+        -108.0,
+        -135.0,
+        116.34789872276966,
+        116.5,
+        -12.800000000000011
+      ],
+      "occtTriangulationBoundsErrorMm": 1154.3,
+      "triangulatedFaceCount": 13,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-031",
+      "mesh": 30,
+      "primitiveCount": 1,
+      "triangleCount": 1576,
+      "boundsGlbMm": [
+        -60.0,
+        -60.0,
+        -135.0,
+        60.0,
+        60.0,
+        1.7053025658242404e-13
+      ],
+      "occtTriangulationBoundsErrorMm": 1100.0,
+      "triangulatedFaceCount": 34,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-032",
+      "mesh": 31,
+      "primitiveCount": 1,
+      "triangleCount": 940,
+      "boundsGlbMm": [
+        0.0,
+        -55.0,
+        0.0,
+        26.0,
+        0.0,
+        329.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1121.5,
+      "triangulatedFaceCount": 27,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-033",
+      "mesh": 32,
+      "primitiveCount": 1,
+      "triangleCount": 464,
+      "boundsGlbMm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        20.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1146.0,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-034",
+      "mesh": 33,
+      "primitiveCount": 1,
+      "triangleCount": 464,
+      "boundsGlbMm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        20.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1146.0,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-035",
+      "mesh": 34,
+      "primitiveCount": 1,
+      "triangleCount": 464,
+      "boundsGlbMm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        20.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1146.0,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-036",
+      "mesh": 35,
+      "primitiveCount": 1,
+      "triangleCount": 464,
+      "boundsGlbMm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        20.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1146.0,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-037",
+      "mesh": 36,
+      "primitiveCount": 1,
+      "triangleCount": 464,
+      "boundsGlbMm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        20.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1146.0,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-038",
+      "mesh": 37,
+      "primitiveCount": 1,
+      "triangleCount": 464,
+      "boundsGlbMm": [
+        -2.5,
+        -2.5,
+        0.0,
+        2.5,
+        2.5,
+        20.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1146.0,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-039",
+      "mesh": 38,
+      "primitiveCount": 1,
+      "triangleCount": 1328,
+      "boundsGlbMm": [
+        -7.375194286396436e-06,
+        -8.615937956642938,
+        -3.0,
+        24.000714267490025,
+        3.0,
+        3.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1149.5,
+      "triangulatedFaceCount": 18,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-040",
+      "mesh": 39,
+      "primitiveCount": 1,
+      "triangleCount": 1328,
+      "boundsGlbMm": [
+        -7.375194286396436e-06,
+        -8.615937956642938,
+        -3.0,
+        24.000714267490025,
+        3.0,
+        3.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1149.5,
+      "triangulatedFaceCount": 18,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-041",
+      "mesh": 40,
+      "primitiveCount": 1,
+      "triangleCount": 1328,
+      "boundsGlbMm": [
+        -7.375194286396436e-06,
+        -8.615937956642938,
+        -3.0,
+        24.000714267490025,
+        3.0,
+        3.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1149.5,
+      "triangulatedFaceCount": 18,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-042",
+      "mesh": 41,
+      "primitiveCount": 1,
+      "triangleCount": 1328,
+      "boundsGlbMm": [
+        -7.375194286396436e-06,
+        -8.615937956642938,
+        -3.0,
+        24.000714267490025,
+        3.0,
+        3.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1149.5,
+      "triangulatedFaceCount": 18,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-043",
+      "mesh": 42,
+      "primitiveCount": 1,
+      "triangleCount": 1328,
+      "boundsGlbMm": [
+        -7.375194286396436e-06,
+        -8.615937956642938,
+        -3.0,
+        24.000714267490025,
+        3.0,
+        3.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1149.5,
+      "triangulatedFaceCount": 18,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-044",
+      "mesh": 43,
+      "primitiveCount": 1,
+      "triangleCount": 1328,
+      "boundsGlbMm": [
+        -7.375194286396436e-06,
+        -8.615937956642938,
+        -3.0,
+        24.000714267490025,
+        3.0,
+        3.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1149.5,
+      "triangulatedFaceCount": 18,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-045",
+      "mesh": 44,
+      "primitiveCount": 1,
+      "triangleCount": 3380,
+      "boundsGlbMm": [
+        -282.0,
+        -267.0,
+        -5.0,
+        428.0,
+        163.0,
+        392.5
+      ],
+      "occtTriangulationBoundsErrorMm": 1030.0,
+      "triangulatedFaceCount": 161,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-046",
+      "mesh": 45,
+      "primitiveCount": 1,
+      "triangleCount": 3224,
+      "boundsGlbMm": [
+        -174.74947997637014,
+        -4.866694780503167e-08,
+        -174.95204284349995,
+        174.96608110980014,
+        55.799999999999955,
+        174.78311518505802
+      ],
+      "occtTriangulationBoundsErrorMm": 955.2943886553986,
+      "triangulatedFaceCount": 27,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-047",
+      "mesh": 46,
+      "primitiveCount": 1,
+      "triangleCount": 9816,
+      "boundsGlbMm": [
+        -830.9999993446,
+        -480.0,
+        -255.0,
+        550.0,
+        142.4999999914,
+        395.0
+      ],
+      "occtTriangulationBoundsErrorMm": 955.0,
+      "triangulatedFaceCount": 319,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-048",
+      "mesh": 47,
+      "primitiveCount": 1,
+      "triangleCount": 2752,
+      "boundsGlbMm": [
+        -325.0,
+        -163.1,
+        -325.0,
+        325.0,
+        5.684341886080802e-14,
+        325.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1025.0,
+      "triangulatedFaceCount": 112,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-049",
+      "mesh": 48,
+      "primitiveCount": 1,
+      "triangleCount": 240,
+      "boundsGlbMm": [
+        0.0,
+        -133.0,
+        0.0,
+        32.0,
+        0.0,
+        5.100000000000023
+      ],
+      "occtTriangulationBoundsErrorMm": 795.0,
+      "triangulatedFaceCount": 14,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-050",
+      "mesh": 49,
+      "primitiveCount": 1,
+      "triangleCount": 12,
+      "boundsGlbMm": [
+        -112.0,
+        0.0,
+        0.0,
+        0.0,
+        98.0,
+        8.1
+      ],
+      "occtTriangulationBoundsErrorMm": 865.9,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-051",
+      "mesh": 50,
+      "primitiveCount": 1,
+      "triangleCount": 12,
+      "boundsGlbMm": [
+        -112.0,
+        0.0,
+        0.0,
+        0.0,
+        98.0,
+        8.1
+      ],
+      "occtTriangulationBoundsErrorMm": 1258.9,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-052",
+      "mesh": 51,
+      "primitiveCount": 1,
+      "triangleCount": 240,
+      "boundsGlbMm": [
+        0.0,
+        -133.0,
+        0.0,
+        32.0,
+        0.0,
+        5.100000000000023
+      ],
+      "occtTriangulationBoundsErrorMm": 750.0,
+      "triangulatedFaceCount": 14,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-053",
+      "mesh": 52,
+      "primitiveCount": 1,
+      "triangleCount": 12,
+      "boundsGlbMm": [
+        -112.0,
+        0.0,
+        0.0,
+        0.0,
+        98.0,
+        8.1
+      ],
+      "occtTriangulationBoundsErrorMm": 1205.9,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-054",
+      "mesh": 53,
+      "primitiveCount": 1,
+      "triangleCount": 12,
+      "boundsGlbMm": [
+        -112.0,
+        0.0,
+        0.0,
+        0.0,
+        98.0,
+        8.1
+      ],
+      "occtTriangulationBoundsErrorMm": 885.9,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-055",
+      "mesh": 54,
+      "primitiveCount": 1,
+      "triangleCount": 1132,
+      "boundsGlbMm": [
+        -60.0,
+        -267.0,
+        -200.0,
+        100.0,
+        119.92689924229137,
+        275.0
+      ],
+      "occtTriangulationBoundsErrorMm": 955.0,
+      "triangulatedFaceCount": 42,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-056",
+      "mesh": 55,
+      "primitiveCount": 1,
+      "triangleCount": 1580,
+      "boundsGlbMm": [
+        -267.5,
+        -100.0,
+        -100.0,
+        0.0,
+        100.0,
+        100.0
+      ],
+      "occtTriangulationBoundsErrorMm": 955.0,
+      "triangulatedFaceCount": 40,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-057",
+      "mesh": 56,
+      "primitiveCount": 1,
+      "triangleCount": 572,
+      "boundsGlbMm": [
+        -47.75,
+        -2.842170943040401e-14,
+        -47.75,
+        47.75,
+        35.0,
+        47.75
+      ],
+      "occtTriangulationBoundsErrorMm": 1025.0,
+      "triangulatedFaceCount": 14,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-058",
+      "mesh": 57,
+      "primitiveCount": 1,
+      "triangleCount": 324,
+      "boundsGlbMm": [
+        -751.2230769231,
+        903.0,
+        445.0,
+        978.5142857143,
+        2148.0,
+        528.8909676119
+      ],
+      "occtTriangulationBoundsErrorMm": 0.0,
+      "triangulatedFaceCount": 78,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-059",
+      "mesh": 58,
+      "primitiveCount": 1,
+      "triangleCount": 1124,
+      "boundsGlbMm": [
+        -131.0,
+        0.0,
+        -79.5,
+        135.0,
+        110.9998,
+        0.0
+      ],
+      "occtTriangulationBoundsErrorMm": 706.0,
+      "triangulatedFaceCount": 45,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-060",
+      "mesh": 59,
+      "primitiveCount": 1,
+      "triangleCount": 6206,
+      "boundsGlbMm": [
+        -249.07299954349992,
+        -231.51700000000005,
+        -2.5579538487363607e-13,
+        253.07499999999996,
+        233.48799999999983,
+        65.53173777033999
+      ],
+      "occtTriangulationBoundsErrorMm": 1125.4709565934772,
+      "triangulatedFaceCount": 226,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-061",
+      "mesh": 60,
+      "primitiveCount": 1,
+      "triangleCount": 176,
+      "boundsGlbMm": [
+        -313.5,
+        12.0,
+        -2.0,
+        313.5,
+        1106.2292937510001,
+        710.0
+      ],
+      "occtTriangulationBoundsErrorMm": 978.1,
+      "triangulatedFaceCount": 32,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-062",
+      "mesh": 61,
+      "primitiveCount": 1,
+      "triangleCount": 154,
+      "boundsGlbMm": [
+        -313.0,
+        -6.0,
+        -36.0,
+        313.0,
+        35.04720477077001,
+        710.0
+      ],
+      "occtTriangulationBoundsErrorMm": 978.1,
+      "triangulatedFaceCount": 44,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-063",
+      "mesh": 62,
+      "primitiveCount": 1,
+      "triangleCount": 1816,
+      "boundsGlbMm": [
+        -179.9999947022,
+        -145.7939189003439,
+        380.0880421559,
+        -167.4999921821,
+        173.0,
+        1549.2825888329996
+      ],
+      "occtTriangulationBoundsErrorMm": 1964.3656638283146,
+      "triangulatedFaceCount": 84,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-064",
+      "mesh": 63,
+      "primitiveCount": 1,
+      "triangleCount": 7117,
+      "boundsGlbMm": [
+        166.02499012029998,
+        -167.36481828420006,
+        380.3949198173,
+        446.8787825873844,
+        171.99391466639997,
+        1556.6015644769998
+      ],
+      "occtTriangulationBoundsErrorMm": 1972.690724806088,
+      "triangulatedFaceCount": 246,
+      "missingTriangulatedFaceCount": 3
+    },
+    {
+      "id": "entity-065",
+      "mesh": 64,
+      "primitiveCount": 1,
+      "triangleCount": 1132,
+      "boundsGlbMm": [
+        397.1892079644,
+        -110.10924016219997,
+        421.60188620450003,
+        446.8798172751,
+        173.0,
+        1534.2412199939997
+      ],
+      "occtTriangulationBoundsErrorMm": 1949.324294989612,
+      "triangulatedFaceCount": 76,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-066",
+      "mesh": 65,
+      "primitiveCount": 1,
+      "triangleCount": 614,
+      "boundsGlbMm": [
+        -174.0000201541,
+        144.0,
+        1380.064124432,
+        440.7673832738,
+        154.00103946640002,
+        1558.2249176990001
+      ],
+      "occtTriangulationBoundsErrorMm": 1992.3069532280483,
+      "triangulatedFaceCount": 61,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-067",
+      "mesh": 66,
+      "primitiveCount": 1,
+      "triangleCount": 332,
+      "boundsGlbMm": [
+        -5.0,
+        0.0,
+        -7.5,
+        30.0,
+        1000.0000000000002,
+        0.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1038.0830749953182,
+      "triangulatedFaceCount": 22,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-068",
+      "mesh": 67,
+      "primitiveCount": 1,
+      "triangleCount": 2576,
+      "boundsGlbMm": [
+        -179.9999946628,
+        -71.32029878749995,
+        1533.495064201,
+        179.9999944799,
+        152.00005132620004,
+        1563.4040692559995
+      ],
+      "occtTriangulationBoundsErrorMm": 2192.898437983813,
+      "triangulatedFaceCount": 122,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-069",
+      "mesh": 68,
+      "primitiveCount": 1,
+      "triangleCount": 21224,
+      "boundsGlbMm": [
+        -116.2081280965,
+        -209.76432271134877,
+        370.51386960080004,
+        116.20812822980001,
+        -168.98314616420794,
+        1192.955202721
+      ],
+      "occtTriangulationBoundsErrorMm": 1950.021423880608,
+      "triangulatedFaceCount": 604,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-070",
+      "mesh": 69,
+      "primitiveCount": 1,
+      "triangleCount": 19219,
+      "boundsGlbMm": [
+        -179.9999946659,
+        -209.8709265657617,
+        353.90184861910006,
+        179.9999959584,
+        -56.31984214501995,
+        1556.903715183
+      ],
+      "occtTriangulationBoundsErrorMm": 2201.3066323234198,
+      "triangulatedFaceCount": 244,
+      "missingTriangulatedFaceCount": 1
+    },
+    {
+      "id": "entity-071",
+      "mesh": 70,
+      "primitiveCount": 1,
+      "triangleCount": 2438,
+      "boundsGlbMm": [
+        -801.0,
+        -134.75,
+        -6.134761391132,
+        1035.0,
+        2227.0,
+        1612.355399652
+      ],
+      "occtTriangulationBoundsErrorMm": 0.0,
+      "triangulatedFaceCount": 359,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-072",
+      "mesh": 71,
+      "primitiveCount": 1,
+      "triangleCount": 28,
+      "boundsGlbMm": [
+        -71.27408329030004,
+        -368.678,
+        -97.5,
+        -10.642500000000041,
+        517.0,
+        87.0630335983899
+      ],
+      "occtTriangulationBoundsErrorMm": 1481.436,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-073",
+      "mesh": 72,
+      "primitiveCount": 1,
+      "triangleCount": 12,
+      "boundsGlbMm": [
+        0.0,
+        0.0,
+        -370.0,
+        2.0,
+        530.0,
+        370.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1025.0,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-074",
+      "mesh": 73,
+      "primitiveCount": 1,
+      "triangleCount": 68,
+      "boundsGlbMm": [
+        -8.91025403784397,
+        -507.0,
+        0.0,
+        0.0,
+        5.684341886080802e-14,
+        21.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1378.506,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-075",
+      "mesh": 74,
+      "primitiveCount": 1,
+      "triangleCount": 12,
+      "boundsGlbMm": [
+        0.0,
+        -507.0,
+        0.0,
+        3.0,
+        0.0,
+        16.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1383.506,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-076",
+      "mesh": 75,
+      "primitiveCount": 1,
+      "triangleCount": 68,
+      "boundsGlbMm": [
+        -8.91025403784397,
+        -507.0,
+        0.0,
+        0.0,
+        5.684341886080802e-14,
+        21.0
+      ],
+      "occtTriangulationBoundsErrorMm": 914.0,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-077",
+      "mesh": 76,
+      "primitiveCount": 1,
+      "triangleCount": 12,
+      "boundsGlbMm": [
+        0.0,
+        -507.0,
+        0.0,
+        3.0,
+        0.0,
+        16.0
+      ],
+      "occtTriangulationBoundsErrorMm": 914.0,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-078",
+      "mesh": 77,
+      "primitiveCount": 1,
+      "triangleCount": 80,
+      "boundsGlbMm": [
+        811.3184929356,
+        0.0,
+        465.5244920242001,
+        983.3740783011,
+        874.7085087773,
+        665.4768996514999
+      ],
+      "occtTriangulationBoundsErrorMm": 880.0,
+      "triangulatedFaceCount": 17,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-079",
+      "mesh": 78,
+      "primitiveCount": 1,
+      "triangleCount": 108,
+      "boundsGlbMm": [
+        -135.0,
+        -30.0,
+        -100.0,
+        1696.0,
+        1290.0,
+        0.0
+      ],
+      "occtTriangulationBoundsErrorMm": 913.0,
+      "triangulatedFaceCount": 25,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-080",
+      "mesh": 79,
+      "primitiveCount": 1,
+      "triangleCount": 376,
+      "boundsGlbMm": [
+        -911.5,
+        0.0,
+        -67.0,
+        911.5,
+        63.0,
+        0.0
+      ],
+      "occtTriangulationBoundsErrorMm": 883.0,
+      "triangulatedFaceCount": 27,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-081",
+      "mesh": 80,
+      "primitiveCount": 1,
+      "triangleCount": 386,
+      "boundsGlbMm": [
+        820.3074016607,
+        -21.0,
+        536.0,
+        1035.0,
+        740.0,
+        1150.967069634
+      ],
+      "occtTriangulationBoundsErrorMm": 0.0,
+      "triangulatedFaceCount": 37,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-082",
+      "mesh": 81,
+      "primitiveCount": 1,
+      "triangleCount": 1280,
+      "boundsGlbMm": [
+        -917.0,
+        -32.0,
+        0.0,
+        894.0,
+        2321.0,
+        184.81267082110003
+      ],
+      "occtTriangulationBoundsErrorMm": 1220.0,
+      "triangulatedFaceCount": 139,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-083",
+      "mesh": 82,
+      "primitiveCount": 1,
+      "triangleCount": 60,
+      "boundsGlbMm": [
+        0.0,
+        -4.001428534986985,
+        -29.415642097359978,
+        604.0,
+        399.29999999999995,
+        2.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1190.58435790264,
+      "triangulatedFaceCount": 18,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-084",
+      "mesh": 83,
+      "primitiveCount": 1,
+      "triangleCount": 126,
+      "boundsGlbMm": [
+        -60.0,
+        0.0,
+        -623.0,
+        30.0,
+        1796.0,
+        0.0
+      ],
+      "occtTriangulationBoundsErrorMm": 902.0,
+      "triangulatedFaceCount": 23,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-085",
+      "mesh": 84,
+      "primitiveCount": 1,
+      "triangleCount": 138,
+      "boundsGlbMm": [
+        -60.0,
+        0.0,
+        -699.0,
+        30.0,
+        1796.0,
+        0.0
+      ],
+      "occtTriangulationBoundsErrorMm": 902.0,
+      "triangulatedFaceCount": 25,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-086",
+      "mesh": 85,
+      "primitiveCount": 1,
+      "triangleCount": 158,
+      "boundsGlbMm": [
+        -2.0,
+        0.0,
+        -374.0,
+        17.0,
+        505.0,
+        15.0
+      ],
+      "occtTriangulationBoundsErrorMm": 955.0,
+      "triangulatedFaceCount": 23,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-087",
+      "mesh": 86,
+      "primitiveCount": 1,
+      "triangleCount": 108,
+      "boundsGlbMm": [
+        0.0,
+        -472.0,
+        0.0,
+        2.0,
+        33.0,
+        465.9999999999999
+      ],
+      "occtTriangulationBoundsErrorMm": 955.006,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-088",
+      "mesh": 87,
+      "primitiveCount": 1,
+      "triangleCount": 256,
+      "boundsGlbMm": [
+        467.0,
+        0.0,
+        -274.2960060903,
+        1364.369031347,
+        980.917299109,
+        -6.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1262.369031347,
+      "triangulatedFaceCount": 33,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-089",
+      "mesh": 88,
+      "primitiveCount": 1,
+      "triangleCount": 280,
+      "boundsGlbMm": [
+        -438.5231959916,
+        0.0,
+        -358.7419434746,
+        486.0,
+        979.0,
+        -8.0
+      ],
+      "occtTriangulationBoundsErrorMm": 741.7419434746,
+      "triangulatedFaceCount": 41,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-090",
+      "mesh": 89,
+      "primitiveCount": 1,
+      "triangleCount": 468,
+      "boundsGlbMm": [
+        -212.0,
+        -595.0,
+        -235.0,
+        260.1419434700001,
+        400.9715907471,
+        618.6069064915
+      ],
+      "occtTriangulationBoundsErrorMm": 770.0,
+      "triangulatedFaceCount": 38,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-091",
+      "mesh": 90,
+      "primitiveCount": 1,
+      "triangleCount": 98,
+      "boundsGlbMm": [
+        -806.0,
+        -47.0,
+        -823.0,
+        -10.0,
+        37.315407331569986,
+        0.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1483.0,
+      "triangulatedFaceCount": 28,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-092",
+      "mesh": 91,
+      "primitiveCount": 1,
+      "triangleCount": 2804,
+      "boundsGlbMm": [
+        -94.48781830381995,
+        -17.30000000024006,
+        -33.42798361812993,
+        185.51218169620006,
+        -11.599999999999,
+        26.57201638187007
+      ],
+      "occtTriangulationBoundsErrorMm": 2089.600000000129,
+      "triangulatedFaceCount": 57,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-093",
+      "mesh": 92,
+      "primitiveCount": 1,
+      "triangleCount": 232,
+      "boundsGlbMm": [
+        0.0,
+        0.0,
+        -6.0,
+        312.0,
+        1369.0,
+        0.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1485.0,
+      "triangulatedFaceCount": 19,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-094",
+      "mesh": 93,
+      "primitiveCount": 1,
+      "triangleCount": 188,
+      "boundsGlbMm": [
+        0.0,
+        0.0,
+        -776.0,
+        6.0,
+        1369.0,
+        -21.202323575510036
+      ],
+      "occtTriangulationBoundsErrorMm": 1449.0,
+      "triangulatedFaceCount": 16,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-095",
+      "mesh": 94,
+      "primitiveCount": 1,
+      "triangleCount": 42,
+      "boundsGlbMm": [
+        -416.0,
+        -1368.0,
+        -24.234129622720047,
+        -309.55952744549995,
+        1.0,
+        36.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1744.0,
+      "triangulatedFaceCount": 12,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-096",
+      "mesh": 95,
+      "primitiveCount": 1,
+      "triangleCount": 550,
+      "boundsGlbMm": [
+        -578.0,
+        -10.0,
+        -740.0,
+        8.0,
+        52.0,
+        18.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1393.0,
+      "triangulatedFaceCount": 36,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-097",
+      "mesh": 96,
+      "primitiveCount": 1,
+      "triangleCount": 3818,
+      "boundsGlbMm": [
+        -316.0,
+        48.0,
+        -2.7284841053187847e-12,
+        502.0,
+        2321.0,
+        2705.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1219.9999999999973,
+      "triangulatedFaceCount": 256,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-098",
+      "mesh": 97,
+      "primitiveCount": 1,
+      "triangleCount": 12,
+      "boundsGlbMm": [
+        500.0,
+        1844.0,
+        2286.0,
+        502.0,
+        2144.0,
+        2621.0
+      ],
+      "occtTriangulationBoundsErrorMm": 3422.0,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-099",
+      "mesh": 98,
+      "primitiveCount": 1,
+      "triangleCount": 68,
+      "boundsGlbMm": [
+        472.0,
+        -344.0,
+        62.0,
+        502.0,
+        420.0,
+        847.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1897.0,
+      "triangulatedFaceCount": 22,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-100",
+      "mesh": 99,
+      "primitiveCount": 1,
+      "triangleCount": 156,
+      "boundsGlbMm": [
+        -316.0,
+        -426.0,
+        25.0,
+        502.0,
+        76.0,
+        112.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1348.0,
+      "triangulatedFaceCount": 37,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-101",
+      "mesh": 100,
+      "primitiveCount": 1,
+      "triangleCount": 574,
+      "boundsGlbMm": [
+        -919.9248654518,
+        -719.0598856898,
+        955.1984700322998,
+        -842.7646258654,
+        706.0005970415,
+        1097.60093295
+      ],
+      "occtTriangulationBoundsErrorMm": 1085.599402959,
+      "triangulatedFaceCount": 36,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-102",
+      "mesh": 101,
+      "primitiveCount": 1,
+      "triangleCount": 108,
+      "boundsGlbMm": [
+        18.652135250810034,
+        -585.9717350683,
+        1668.9042818810003,
+        313.7492859884002,
+        649.4780786361,
+        1686.7374657938128
+      ],
+      "occtTriangulationBoundsErrorMm": 1085.599402959,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-103",
+      "mesh": 102,
+      "primitiveCount": 1,
+      "triangleCount": 742,
+      "boundsGlbMm": [
+        -866.7744406337998,
+        32.155915408460004,
+        870.2323393195998,
+        553.7346222480999,
+        468.9035185391,
+        1264.4659187230704
+      ],
+      "occtTriangulationBoundsErrorMm": 672.9625327621222,
+      "triangulatedFaceCount": 18,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-104",
+      "mesh": 103,
+      "primitiveCount": 1,
+      "triangleCount": 28,
+      "boundsGlbMm": [
+        -651.0574790254001,
+        -42.506631118350015,
+        -1110.1525513750003,
+        -519.3794759456003,
+        -10.0,
+        -1037.1508985770001
+      ],
+      "occtTriangulationBoundsErrorMm": 2752.269156984916,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-105",
+      "mesh": 104,
+      "primitiveCount": 1,
+      "triangleCount": 42,
+      "boundsGlbMm": [
+        598.3825289462,
+        -605.4884320903,
+        954.0602339398,
+        766.7757625374,
+        -538.1204676559,
+        1070.0534328020003
+      ],
+      "occtTriangulationBoundsErrorMm": 1085.599402959,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-106",
+      "mesh": 105,
+      "primitiveCount": 1,
+      "triangleCount": 8660,
+      "boundsGlbMm": [
+        -16.801895756064937,
+        -28.36164533509009,
+        -385.5030425076,
+        16.80189575606505,
+        50.06026329880001,
+        568.4969574924
+      ],
+      "occtTriangulationBoundsErrorMm": 2051.352510035981,
+      "triangulatedFaceCount": 258,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-107",
+      "mesh": 106,
+      "primitiveCount": 1,
+      "triangleCount": 164,
+      "boundsGlbMm": [
+        -550.1772620336,
+        0.0,
+        1035.0619289190001,
+        621.3142049537001,
+        1500.0,
+        1215.8263526816445
+      ],
+      "occtTriangulationBoundsErrorMm": 605.0002509682231,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-108",
+      "mesh": 107,
+      "primitiveCount": 1,
+      "triangleCount": 6724,
+      "boundsGlbMm": [
+        -522.7069929798,
+        56.65311037371998,
+        1063.2633247420001,
+        600.6666954444003,
+        1516.1,
+        1225.7965165167432
+      ],
+      "occtTriangulationBoundsErrorMm": 605.0000356121182,
+      "triangulatedFaceCount": 62,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-109",
+      "mesh": 108,
+      "primitiveCount": 1,
+      "triangleCount": 7854,
+      "boundsGlbMm": [
+        -663.0711419370001,
+        -2410.2069904098644,
+        2250.7294721050002,
+        936.0341583672882,
+        -1905.13750651,
+        2764.5573529430003
+      ],
+      "occtTriangulationBoundsErrorMm": 4160.142993436615,
+      "triangulatedFaceCount": 242,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-110",
+      "mesh": 109,
+      "primitiveCount": 1,
+      "triangleCount": 184,
+      "boundsGlbMm": [
+        765.7191388227001,
+        -2135.3120181119994,
+        2230.729601718001,
+        931.9017407083003,
+        -1908.116298662,
+        2255.7296272890003
+      ],
+      "occtTriangulationBoundsErrorMm": 3856.4900743577336,
+      "triangulatedFaceCount": 14,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-111",
+      "mesh": 110,
+      "primitiveCount": 1,
+      "triangleCount": 13070,
+      "boundsGlbMm": [
+        -663.0708645647002,
+        -2410.21567481665,
+        2250.7293364300003,
+        777.9597819945999,
+        -2133.5582995789996,
+        2631.33305709851
+      ],
+      "occtTriangulationBoundsErrorMm": 4255.338863047654,
+      "triangulatedFaceCount": 173,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-112",
+      "mesh": 111,
+      "primitiveCount": 1,
+      "triangleCount": 584,
+      "boundsGlbMm": [
+        667.7453799798001,
+        -2183.236243626,
+        2230.7645232800005,
+        778.6472988360002,
+        -2131.312908419,
+        2270.6946570680007
+      ],
+      "occtTriangulationBoundsErrorMm": 3904.4489382253237,
+      "triangulatedFaceCount": 38,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-113",
+      "mesh": 112,
+      "primitiveCount": 1,
+      "triangleCount": 2240,
+      "boundsGlbMm": [
+        637.6631682241,
+        -2190.4435231379994,
+        1033.928968531,
+        834.2774846026,
+        -2093.313854978999,
+        2244.7316958390006
+      ],
+      "occtTriangulationBoundsErrorMm": 3828.493441866682,
+      "triangulatedFaceCount": 58,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-114",
+      "mesh": 113,
+      "primitiveCount": 1,
+      "triangleCount": 854,
+      "boundsGlbMm": [
+        757.5381020494001,
+        -2141.357409325,
+        1064.6213320630002,
+        936.1189053549259,
+        -1905.1375065449997,
+        2244.72977999
+      ],
+      "occtTriangulationBoundsErrorMm": 3640.316818039511,
+      "triangulatedFaceCount": 79,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-115",
+      "mesh": 114,
+      "primitiveCount": 1,
+      "triangleCount": 112,
+      "boundsGlbMm": [
+        822.7581969433002,
+        -2095.6109302760005,
+        1051.7870893180002,
+        931.9017407083002,
+        -1908.1162986619997,
+        1103.2270051080002
+      ],
+      "occtTriangulationBoundsErrorMm": 2637.84678631569,
+      "triangulatedFaceCount": 16,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-116",
+      "mesh": 115,
+      "primitiveCount": 1,
+      "triangleCount": 10060,
+      "boundsGlbMm": [
+        -663.0711642029004,
+        -2410.19227870011,
+        339.55497326110003,
+        936.1672857751004,
+        -1905.1375065099996,
+        1083.8788317059552
+      ],
+      "occtTriangulationBoundsErrorMm": 2479.4660298105223,
+      "triangulatedFaceCount": 478,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-117",
+      "mesh": 116,
+      "primitiveCount": 1,
+      "triangleCount": 16792,
+      "boundsGlbMm": [
+        -663.0705159500001,
+        -2410.0366687570804,
+        499.0142191600397,
+        855.1834771772002,
+        -2078.6020709003965,
+        1059.648135647
+      ],
+      "occtTriangulationBoundsErrorMm": 2628.6989662698397,
+      "triangulatedFaceCount": 182,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-118",
+      "mesh": 117,
+      "primitiveCount": 1,
+      "triangleCount": 652,
+      "boundsGlbMm": [
+        726.3122706080003,
+        -2140.548544108,
+        1014.7369288110001,
+        835.2508967794003,
+        -2091.219367922,
+        1079.0925852340001
+      ],
+      "occtTriangulationBoundsErrorMm": 2660.760715925363,
+      "triangulatedFaceCount": 40,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-119",
+      "mesh": 118,
+      "primitiveCount": 1,
+      "triangleCount": 268,
+      "boundsGlbMm": [
+        -642.8890488077002,
+        -2404.371266792,
+        520.9344859831406,
+        -33.34796907324001,
+        -2204.3485296910003,
+        579.8228004352
+      ],
+      "occtTriangulationBoundsErrorMm": 2415.750711711389,
+      "triangulatedFaceCount": 9,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-120",
+      "mesh": 119,
+      "primitiveCount": 1,
+      "triangleCount": 2524,
+      "boundsGlbMm": [
+        -661.9345041106,
+        -170.0,
+        -69.92591048036263,
+        861.6481489087,
+        2255.0,
+        1169.9912309259003
+      ],
+      "occtTriangulationBoundsErrorMm": 605.0,
+      "triangulatedFaceCount": 186,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-121",
+      "mesh": 120,
+      "primitiveCount": 1,
+      "triangleCount": 100,
+      "boundsGlbMm": [
+        -122.15099999999995,
+        0.0,
+        0.0,
+        46.764342378879974,
+        449.998,
+        1330.0
+      ],
+      "occtTriangulationBoundsErrorMm": 1220.0,
+      "triangulatedFaceCount": 29,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-122",
+      "mesh": 121,
+      "primitiveCount": 1,
+      "triangleCount": 14564,
+      "boundsGlbMm": [
+        -0.0006437878687393095,
+        -18.231368365720073,
+        -3.5782936059119947,
+        250.01508928039993,
+        18.230079069090152,
+        5.135369840153089
+      ],
+      "occtTriangulationBoundsErrorMm": 2048.000649924,
+      "triangulatedFaceCount": 224,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-123",
+      "mesh": 122,
+      "primitiveCount": 1,
+      "triangleCount": 13984,
+      "boundsGlbMm": [
+        9.211424473984607,
+        -15.295115893113689,
+        1.5739655012027924,
+        240.79893530759978,
+        15.3022384904707,
+        5.158398108292431
+      ],
+      "occtTriangulationBoundsErrorMm": 2048.000649924,
+      "triangulatedFaceCount": 130,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-124",
+      "mesh": 123,
+      "primitiveCount": 1,
+      "triangleCount": 824,
+      "boundsGlbMm": [
+        -899.4832661579,
+        0.0,
+        729.9792875982,
+        -566.374021181,
+        2425.0,
+        1035.801826493
+      ],
+      "occtTriangulationBoundsErrorMm": 605.0,
+      "triangulatedFaceCount": 77,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-125",
+      "mesh": 124,
+      "primitiveCount": 1,
+      "triangleCount": 3578,
+      "boundsGlbMm": [
+        -919.9248654517999,
+        655.4675971388999,
+        955.1984700322998,
+        242.35028017560012,
+        987.0005970414998,
+        1686.8220141605398
+      ],
+      "occtTriangulationBoundsErrorMm": 1085.599402959,
+      "triangulatedFaceCount": 467,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-126",
+      "mesh": 125,
+      "primitiveCount": 1,
+      "triangleCount": 28,
+      "boundsGlbMm": [
+        1037.150898577,
+        682.0,
+        -651.0574790254002,
+        1110.270234207,
+        712.0,
+        -519.1286798514
+      ],
+      "occtTriangulationBoundsErrorMm": 2293.1657019437234,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-127",
+      "mesh": 126,
+      "primitiveCount": 1,
+      "triangleCount": 36,
+      "boundsGlbMm": [
+        1061.33233643,
+        -15.000000000000227,
+        1234.55877555,
+        1249.6986072480001,
+        15.000000000000227,
+        1325.8752879800002
+      ],
+      "occtTriangulationBoundsErrorMm": 2165.351782072179,
+      "triangulatedFaceCount": 6,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-128",
+      "mesh": 127,
+      "primitiveCount": 1,
+      "triangleCount": 164,
+      "boundsGlbMm": [
+        -2.0,
+        -248.5,
+        -478.5,
+        2.0,
+        -56.5,
+        43.5
+      ],
+      "occtTriangulationBoundsErrorMm": 1217.0,
+      "triangulatedFaceCount": 21,
+      "missingTriangulatedFaceCount": 0
+    },
+    {
+      "id": "entity-129",
+      "mesh": 128,
+      "primitiveCount": 1,
+      "triangleCount": 96,
+      "boundsGlbMm": [
+        0.0,
+        -360.0,
+        -305.5,
+        2.0,
+        0.0,
+        216.5
+      ],
+      "occtTriangulationBoundsErrorMm": 1044.0,
+      "triangulatedFaceCount": 10,
+      "missingTriangulatedFaceCount": 0
+    }
+  ],
+  "parameters": {
+    "linearDeflectionMm": 0.8,
+    "angularDeflectionRad": 0.35
+  },
+  "converterSha256": "89bd71411656eb6b29072e998ed5910e3df2c391016c91cd341b6066c550fe00"
+}

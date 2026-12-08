@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: 桌面入口只托管本地页面
+ok 1 - 桌面入口只托管本地页面
+  ---
+  duration_ms: 1.3905
+  type: 'test'
+  ...
+# Subtest: 浏览器入口没有外部进程启动依赖
+ok 2 - 浏览器入口没有外部进程启动依赖
+  ---
+  duration_ms: 1.7437
+  type: 'test'
+  ...
+# Subtest: 840D 语义覆盖矩阵从解释器入口可读且条目唯一
+ok 3 - 840D 语义覆盖矩阵从解释器入口可读且条目唯一
+  ---
+  duration_ms: 1.1344
+  type: 'test'
+  ...
+# Subtest: G4 支持手册规定的秒数/主轴转数形式，G4 段内地址不更改后续模态
+ok 4 - G4 支持手册规定的秒数/主轴转数形式，G4 段内地址不更改后续模态
+  ---
+  duration_ms: 6.347
+  type: 'test'
+  ...
+# Subtest: 主轴定位、参考点返回及未实现循环不会被静默转换成空轨迹
+ok 5 - 主轴定位、参考点返回及未实现循环不会被静默转换成空轨迹
+  ---
+  duration_ms: 1.9609
+  type: 'test'
+  ...
+# Subtest: 操作面板的倍率停留与真实 G4、空运行及主轴同步段一致
+ok 6 - 操作面板的倍率停留与真实 G4、空运行及主轴同步段一致
+  ---
+  duration_ms: 1.1297
+  type: 'test'
+  ...
+# Subtest: 操作面板保留 G641 的 ADIS 小数精度与当前辅助状态
+ok 7 - 操作面板保留 G641 的 ADIS 小数精度与当前辅助状态
+  ---
+  duration_ms: 17.6388
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 169.7471

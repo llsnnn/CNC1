@@ -1,0 +1,4 @@
+http://127.0.0.1:6382/ {'available': True, 'device': 'NVIDIA GeForce RTX 3070 Laptop GPU', 'deviceIndex': 0, 'cupyVersion': '13.4.1'}
+原生能力 {'backend': 'native-cpu', 'schemaVersion': 1, 'cpu': True, 'cuda': True, 'device': 'NVIDIA GeForce RTX 3070 Laptop GPU'}
+interactive 开始
+interactive 0 93.297s

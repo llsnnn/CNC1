@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-19T08:05:56.948Z",
+  "errors": [],
+  "consoleErrors": [
+    "Failed to load resource: net::ERR_CONNECTION_REFUSED",
+    "Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"text/plain\". Strict MIME type checking is enforced for module scripts per HTML spec."
+  ],
+  "software": false,
+  "output": "voxel-current"
+}

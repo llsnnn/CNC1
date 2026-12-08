@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-23T11:37:52.395Z",
+  "errors": [],
+  "limits": {
+    "dmg75-sinumerik-5x": {
+      "X": {
+        "min": -20,
+        "max": 20,
+        "unit": "mm",
+        "source": "本地仿真验收"
+      }
+    }
+  },
+  "supaZeroReadout": [
+    0,
+    0,
+    0
+  ],
+  "removedVoxels": 2960,
+  "pass": true
+}

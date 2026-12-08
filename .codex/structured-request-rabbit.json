@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-21",
+  "owner": "Codex",
+  "goal": "定位原始五轴程序报错并提供可在当前装配中执行的独立仿真版",
+  "scope": ["保留原始程序", "恢复可核对的刀位及钻孔运动", "记录源程序缺失数据和排除工序", "本地解释、预检、代表性实体去料回放"],
+  "outputs": ["demo/DMU75_RABBIT_SIM.MPF", "demo/DMU75_RABBIT_SIM.bo-cnc.json", "demo/玉兔仿真说明.md", ".codex/rabbit-adaptation.json"]
+}

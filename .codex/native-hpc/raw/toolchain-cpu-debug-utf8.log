@@ -1,0 +1,42 @@
+
+D:\CNC1>setlocal
+
+D:\CNC1>call "D:\VisualStudio\VC\Auxiliary\Build\vcvarsall.bat" x64 
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.15
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+Preset CMake variables:
+
+  BUILD_TESTING:BOOL="TRUE"
+  CMAKE_BUILD_TYPE="Debug"
+  CMAKE_EXPORT_COMPILE_COMMANDS:BOOL="TRUE"
+
+Preset environment variables:
+
+  VSLANG="1033"
+
+-- The CXX compiler identification is MSVC 19.44.35217.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: D:/VisualStudio/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (1.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/CNC1/.codex/native-hpc/build/cpu-debug
+[1/6] Building CXX object CMakeFiles\bo_stock.dir\src\stock.cpp.obj
+[2/6] Linking CXX static library bo_stock.lib
+[3/6] Building CXX object CMakeFiles\bo_replay.dir\cli\replay.cpp.obj
+[4/6] Building CXX object CMakeFiles\bo_stock_test.dir\tests\stock_test.cpp.obj
+[5/6] Linking CXX executable bo_replay.exe
+[6/6] Linking CXX executable bo_stock_test.exe
+Test project D:/CNC1/.codex/native-hpc/build/cpu-debug
+    Start 1: stock_transactions
+1/1 Test #1: stock_transactions ...............   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.03 sec
+EXIT 0

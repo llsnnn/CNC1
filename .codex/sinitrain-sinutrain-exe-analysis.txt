@@ -1,0 +1,230 @@
+=================================================================
+  PE 逆向分析报告 - sinutrain.exe
+  文件大小: 1292544 bytes (1.23 MB)
+=================================================================
+
+[1] 文件哈希 (取证标识)
+  MD5:    b9d9e1812aaced5f02c77fc0600e1ec5
+  SHA1:   1ca11c51d990a43d6f1ab952ecd5fd10224687ac
+  SHA256: 21a40caf43b4bcf1f681faae1878328e06a86d23e0d2f1d4710d86853f10d85b
+
+[2] PE 基本信息
+  文件类型:     PE32 (32-bit)
+  链接器版本:   48.0
+  入口点 RVA:  0x11866e
+  镜像基址:     0x400000
+  子系统:       2 (Windows GUI)
+  DLL 特征:    0x8560
+  编译时间戳:   2022-01-24 14:19:37 UTC (0x61eeb579)
+  Image Size:   0x140000 (1310720 bytes)
+
+[3] 段 (Sections) 分析
+  Name         VirtAddr     VirtSize     RawAddr      Entropy  Flags
+  .text        0x2000       0x116674     0x200        6.75     X,R
+  .rsrc        0x11a000     0x23154      0x116a00     6.87     R
+  .reloc       0x13e000     0xc          0x139c00     0.10     R
+
+  [加壳检测]
+    [?] 段数量极少 (3 个)，可能加壳
+
+[4] 可疑段详细分析
+
+  --- .text (熵值: 6.7488) ---
+    VirtualAddr:  0x2000
+    VirtualSize:  0x116674 (1140340 bytes)
+    RawAddr:      0x200
+    RawSize:      0x116800
+    Entropy:      6.7488
+    Characteristics: 0x60000020
+    [?] 未在已知壳数据库中匹配 (可能是私有壳/自定义保护)
+
+  --- .rsrc (熵值: 6.8685) ---
+    VirtualAddr:  0x11a000
+    VirtualSize:  0x23154 (143700 bytes)
+    RawAddr:      0x116a00
+    RawSize:      0x23200
+    Entropy:      6.8685
+    Characteristics: 0x40000040
+    [?] 未在已知壳数据库中匹配 (可能是私有壳/自定义保护)
+
+  --- .reloc (熵值: 0.1019) ---
+    VirtualAddr:  0x13e000
+    VirtualSize:  0xc (12 bytes)
+    RawAddr:      0x139c00
+    RawSize:      0x200
+    Entropy:      0.1019
+    Characteristics: 0x42000040
+    [?] 未在已知壳数据库中匹配 (可能是私有壳/自定义保护)
+
+[5] 导入表 (Import Table) 分析
+
+  DLL: mscoree.dll (1 functions)
+      - _CorExeMain
+
+  [统计] DLL 数量: 1, 导入函数总数: 1
+  [!] 导入函数数量极少 (1 个)，高度疑似加壳 (IAT 加密)
+
+  [行为推断] 基于导入 API:
+    [*] 未识别出明显行为特征 (可能导入表被破坏/加密)
+
+[6] 导出表 (Export Table)
+  无导出函数 (符合 GUI 可执行文件或纯 EXE 特征)
+
+[7] 资源 (.rsrc) 分析
+  资源类型: RT_ICON (ID:3) - 5 个资源
+  资源类型: RT_GROUP_ICON (ID:14) - 1 个资源
+  资源类型: RT_VERSION (ID:16) - 1 个资源
+  资源类型: RT_MANIFEST (ID:24) - 1 个资源
+
+[8] 字符串提取 (感兴趣内容)
+
+  [URL] 发现的 URL:
+    http://schemas.microsoft.com/winfx/2006/xaml/presentation
+    http://schemas.microsoft.com/winfx/2006/xaml
+    http://www.w3.org/1999/02/22-rdf-syntax-ns#"> <rdf:Description rdf:about="" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:stRef="http://ns.adobe.com/xa
+    http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:CBB1D8D3FB80E211A12F9BF79BA6CD1C" xmpMM:DocumentID="xmp.did:17855BB5040411E3891680AD1547B436"
+    http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:CBB1D8D3FB80E211A12F9BF79BA6CD1C" xmpMM:DocumentID="xmp.did:17C405A2040411E3891680AD1547B436"
+    http://ns.adobe.com/xap/1.0/" xmpMM:OriginalDocumentID="xmp.did:32BE30D3C500E311A772EDDCF85FC129" xmpMM:DocumentID="xmp.did:B9F72AFF03F711E3B7E2984897E2A499"
+    http://sv.symcb.com/sv.crl0a
+    https://d.symcb.com/cps0%
+    https://d.symcb.com/rpa0
+    http://sv.symcd.com0&
+    http://sv.symcb.com/sv.crt0
+    http://s2.symcb.com0
+    http://www.symauth.com/cps0(
+    http://www.symauth.com/rpa00
+    http://s1.symcb.com/pca3-g5.crl0
+    http://www.siemens.com/sinutrain0
+    http://www.digicert.com/CPS0
+    http://crl3.digicert.com/sha2-assured-ts.crl02
+    http://crl4.digicert.com/sha2-assured-ts.crl0
+    http://ocsp.digicert.com0O
+    http://cacerts.digicert.com/DigiCertSHA2AssuredIDTimestampingCA.crt0
+    http://ocsp.digicert.com0C
+    http://cacerts.digicert.com/DigiCertAssuredIDRootCA.crt0
+    http://crl4.digicert.com/DigiCertAssuredIDRootCA.crl0:
+    http://crl3.digicert.com/DigiCertAssuredIDRootCA.crl0P
+    https://www.digicert.com/CPS0
+
+  [PATH] 发现的文件路径:
+    A:\sinutrain\sinutrain\components\sinutrainmainwpf\obj\Release\sinutrain.pdb
+
+[9] 入口点 (OEP) 简易反汇编
+  EP RVA: 0x11866e, EP Offset: 0x11686e
+
+  地址       指令
+  ------------------------------------------------------------
+  0011686E: JMP/CALL r/m32
+  0011686F: DB 25
+  00116870: DB 00
+  00116871: DB 20
+  00116872: DB 40
+  00116873: DB 00
+  00116874: DB 00
+  00116875: DB 00
+  00116876: DB 00
+  00116877: DB 00
+  00116878: DB 00
+  00116879: DB 00
+  0011687A: DB 00
+  0011687B: DB 00
+  0011687C: DB 00
+  0011687D: DB 00
+  0011687E: DB 00
+  0011687F: DB 00
+  00116880: DB 00
+  00116881: DB 00
+  00116882: DB 00
+  00116883: DB 00
+  00116884: DB 00
+  00116885: DB 00
+  00116886: DB 00
+  00116887: DB 00
+  00116888: DB 00
+  00116889: DB 00
+  0011688A: DB 00
+  0011688B: DB 00
+  0011688C: DB 00
+  0011688D: DB 00
+  0011688E: DB 00
+  0011688F: DB 00
+  00116890: DB 00
+  00116891: DB 00
+  00116892: DB 00
+  00116893: DB 00
+  00116894: DB 00
+  00116895: DB 00
+  00116896: DB 00
+  00116897: DB 00
+  00116898: DB 00
+  00116899: DB 00
+  0011689A: DB 00
+  0011689B: DB 00
+  0011689C: DB 00
+  0011689D: DB 00
+  0011689E: DB 00
+  0011689F: DB 00
+  001168A0: DB 00
+  001168A1: DB 00
+  001168A2: DB 00
+  001168A3: DB 00
+  001168A4: DB 00
+  001168A5: DB 00
+  001168A6: DB 00
+  001168A7: DB 00
+  001168A8: DB 00
+  001168A9: DB 00
+  001168AA: DB 00
+  001168AB: DB 00
+  001168AC: DB 00
+  001168AD: DB 00
+
+[10] CTF 逆向建议 - 下一步行动
+
+  ════════════════════════════════════════════════════════════
+  关键发现总结：
+  ════════════════════════════════════════════════════════════
+  [2] 导入函数仅 1 个 → 极可能加壳 (IAT 加密)
+
+  ════════════════════════════════════════════════════════════
+  推荐脱壳方法 (x32dbg / x64dbg / OD):
+  ════════════════════════════════════════════════════════════
+
+  方法 A - ESP 定律脱壳法 (推荐):
+    1. x32dbg 加载目标程序
+    2. 程序暂停在 EP (注意第一条指令是否是 PUSHAD / PUSHFD)
+    3. 如果是 PUSHAD，单步 (F7) 执行它
+    4. 在 ESP 寄存器值上 右键 → Breakpoint → Hardware, on access
+    5. F9 运行，硬件断点触发时通常已接近 OEP
+    6. 在断点处查看反汇编，识别原程序入口特征
+    7. 用 Scylla 插件 dump 内存中的脱壳程序
+    8. 用 Scylla 修复 IAT (导入地址表)
+
+  方法 B - 在关键 API 设断跟踪:
+    1. x32dbg 中 Ctrl+G → 输入 ShellExecuteA (在 kernel32.dll 中)
+    2. 在函数开头 F2 设断
+    3. F9 运行程序，调用时断下
+    4. Alt+K 查看调用栈，找到调用来源
+    5. 回到调用代码，分析其参数
+
+  方法 C - 内存字符串搜索 (脱壳后):
+    1. 壳解包完成后 (或手动脱壳后)，在 x32dbg 中用搜索
+    2. 搜索字符串 "flag" "key" "password" "serial" "激活" "注册"
+    3. 找到后，在引用这些字符串的代码处设断
+
+
+  ════════════════════════════════════════════════════════════
+  静态分析备选 (如不想动态调试):
+  ════════════════════════════════════════════════════════════
+
+  1. 用 PEiD / RDG Packer Detector / Detect It Easy 识别壳类型
+  2. 如果是 UPX → 直接用 upx -d 脱壳
+  3. 如果是 Themida/VMProtect → 需要动态调试或找 OEP
+  4. 用 strings 工具提取所有字符串，搜索关键关键词
+  5. 用 Pestudio / CFF Explorer 查看导入表、资源、字符串
+  6. 用 Die (Detect It Easy) 查看编译器特征、段信息
+
+
+=================================================================
+  分析完成
+=================================================================

@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-23",
+  "executor": "Codex",
+  "run": "D:\\CNC1\\.codex\\qt-files-az0larx5",
+  "checks": [
+    {
+      "name": "Qt 载入 utf-8-sig 的中文 NC",
+      "file": "中文样例-utf-8-sig.cnc"
+    },
+    {
+      "name": "Qt 载入 gb18030 的中文 NC",
+      "file": "中文样例-gb18030.cnc"
+    },
+    {
+      "name": "网页导出 UTF-8 NC 并覆盖所选文件",
+      "bytes": 57,
+      "sha256": "e457e75a1fff8ed3da262d2fe566b8f0de121bc0bdbb9ea4bcd09729489a4211"
+    },
+    {
+      "name": "网页导出工作区与页面序列化结果逐字节一致",
+      "bytes": 11063,
+      "sha256": "9682112eb677abcf55ff60645659689a2e2f43165d37ae8447816606cbfc74d2"
+    },
+    {
+      "name": "取消不新增或覆盖导出文件"
+    },
+    {
+      "name": "目标不可写时按 WebEngine 的终态反馈失败",
+      "message": "导出失败：下载已中止，未能保存到 D:\\CNC1\\.codex\\qt-files-az0larx5\\exports\\另存中文.cnc\\无法保存.json"
+    }
+  ],
+  "method": "实际 Qt 窗口与控件、文件输入和 WebEngine 下载；仅替换原生文件选择结果。",
+  "downloads": [
+    {
+      "name": "中文样例-gb18030.cnc",
+      "states": [
+        "DownloadInProgress",
+        "DownloadCompleted"
+      ]
+    },
+    {
+      "name": "workspace.bo-cnc.json",
+      "states": [
+        "DownloadInProgress",
+        "DownloadCompleted"
+      ]
+    },
+    {
+      "name": "workspace.bo-cnc.json",
+      "states": [
+        "DownloadCancelled",
+        "DownloadInProgress",
+        "DownloadCancelled"
+      ]
+    },
+    {
+      "name": "workspace.bo-cnc.json",
+      "states": [
+        "DownloadInProgress",
+        "DownloadCancelled"
+      ]
+    }
+  ],
+  "passed": true
+}

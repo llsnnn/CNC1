@@ -1,0 +1,2 @@
+{"artifacts": "D:\\CNC1\\.codex\\native-hpc\\raw\\h0-regression-20261207T093637813671Z", "testFiles": 28, "cuda": {"available": true, "device": "NVIDIA GeForce RTX 3070 Laptop GPU", "deviceIndex": 0, "cupyVersion": "13.4.1"}, "ocpDistribution": "7.9.3.1.1"}
+Node exit=0 wall=20.801s

@@ -1,0 +1,9 @@
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.15
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+fixed_axis_sweep.cpp
+fixed_axis_sweep_test.cpp
+fixed_axis_sweep_test.cpp
+  正在创建库 .codex\native-hpc\h3\build\fixed-axis-dual-isolated\bo_fixed_axis_cuda_test.lib 和对象 .codex\native-hpc\h3\build\fixed-axis-dual-isolated\bo_fixed_axis_cuda_test.exp

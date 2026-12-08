@@ -1,0 +1,118 @@
+TAP version 13
+# Subtest: SINUMERIK 六刀程序产生六个实际 M6 事件并回到 T1
+ok 1 - SINUMERIK 六刀程序产生六个实际 M6 事件并回到 T1
+  ---
+  duration_ms: 50.5669
+  type: 'test'
+  ...
+# Subtest: G90/G91 与 A/C 联动保持姿态和刀轴向量
+ok 2 - G90/G91 与 A/C 联动保持姿态和刀轴向量
+  ---
+  duration_ms: 1.9898
+  type: 'test'
+  ...
+# Subtest: 840D 的三十二项逻辑刀表与 CAD 刀位个数独立
+ok 3 - 840D 的三十二项逻辑刀表与 CAD 刀位个数独立
+  ---
+  duration_ms: 1.3146
+  type: 'test'
+  ...
+# Subtest: 长刀 M6 保持主轴接口高度，后续增量 Z 从新刀尖位置开始
+ok 4 - 长刀 M6 保持主轴接口高度，后续增量 Z 从新刀尖位置开始
+  ---
+  duration_ms: 0.8302
+  type: 'test'
+  ...
+# Subtest: 原生 MPF 使用五轴联动并完成六次换刀，回到起点
+ok 5 - 原生 MPF 使用五轴联动并完成六次换刀，回到起点
+  ---
+  duration_ms: 24.0832
+  type: 'test'
+  ...
+# Subtest: MPF 单位、工件偏置和段末 M30 符合当前解释子集
+ok 6 - MPF 单位、工件偏置和段末 M30 符合当前解释子集
+  ---
+  duration_ms: 1.2253
+  type: 'test'
+  ...
+# Subtest: MDA 继承旋转轴和预选刀，显式整圈角度保留持续时间
+ok 7 - MDA 继承旋转轴和预选刀，显式整圈角度保留持续时间
+  ---
+  duration_ms: 3.4144
+  type: 'test'
+  ...
+# Subtest: A 轴超出 DMG75 显示配置范围时返回源行诊断
+ok 8 - A 轴超出 DMG75 显示配置范围时返回源行诊断
+  ---
+  duration_ms: 0.617
+  type: 'test'
+  ...
+# Subtest: 未配置的 B 轴不能被悄悄解析成五轴联动
+ok 9 - 未配置的 B 轴不能被悄悄解析成五轴联动
+  ---
+  duration_ms: 0.5977
+  type: 'test'
+  ...
+# Subtest: 枢轴正逆变换随毛坯高度闭环
+ok 10 - 枢轴正逆变换随毛坯高度闭环
+  ---
+  duration_ms: 1.5871
+  type: 'test'
+  ...
+# Subtest: TRAORI 与 ORIVECT 将 R50 原始方向向量换算为 DMU75 刀尖轨迹
+ok 11 - TRAORI 与 ORIVECT 将 R50 原始方向向量换算为 DMU75 刀尖轨迹
+  ---
+  duration_ms: 407.6748
+  type: 'test'
+  ...
+# Subtest: TCP 插补在工件刀尖坐标中采样而非线性连接机床端点
+ok 12 - TCP 插补在工件刀尖坐标中采样而非线性连接机床端点
+  ---
+  duration_ms: 2.8312
+  type: 'test'
+  ...
+# Subtest: CYCLE800 倾斜框架定位 A/C、变换刀尖并支持框架取消
+ok 13 - CYCLE800 倾斜框架定位 A/C、变换刀尖并支持框架取消
+  ---
+  duration_ms: 3.961
+  type: 'test'
+  ...
+# Subtest: 方向插补和工作零点切换继承实际刀位
+ok 14 - 方向插补和工作零点切换继承实际刀位
+  ---
+  duration_ms: 3.0307
+  type: 'test'
+  ...
+# Subtest: 不支持的刀具变换组选项和退刀参数不会被忽略
+ok 15 - 不支持的刀具变换组选项和退刀参数不会被忽略
+  ---
+  duration_ms: 1.882
+  type: 'test'
+  ...
+# Subtest: 标准 XYZAC 行沿用当前起点、进给与零点设置，并执行轴限制校验
+ok 16 - 标准 XYZAC 行沿用当前起点、进给与零点设置，并执行轴限制校验
+  ---
+  duration_ms: 0.7753
+  type: 'test'
+  ...
+# Subtest: 分批解释产生相同的轨迹、加工时间和跨批次诊断
+ok 17 - 分批解释产生相同的轨迹、加工时间和跨批次诊断
+  ---
+  duration_ms: 151.5646
+  type: 'test'
+  ...
+# Subtest: 分批解释可取消，连续注释和空行也会让出事件循环
+ok 18 - 分批解释可取消，连续注释和空行也会让出事件循环
+  ---
+  duration_ms: 10.871
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1084.6224

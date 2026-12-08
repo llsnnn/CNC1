@@ -1,0 +1,2 @@
+page.waitForFunction: Timeout 30000ms exceeded.
+    at D:\CNC1\tests\teaching.cjs:17:82

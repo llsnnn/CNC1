@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-11",
+  "executor": "Codex",
+  "scope": "独立工作台使用资源的SHA256清单",
+  "files": [
+    {"asset":"mill/base.stl","provenance":"用户提供的铣床模型资源","sha256":"4fad1368081295210b6a814100d4b170860e420b674e2489516dd218c74d3da4"},
+    {"asset":"mill/column.stl","provenance":"用户提供的铣床模型资源","sha256":"3823d04fde66595a4174182b1153b9669dcf84dd9b26551c775e357b85780d62"},
+    {"asset":"mill/head.stl","provenance":"用户提供的铣床模型资源","sha256":"3cf78286b66e202f556719a2a5702954e88916dc63e30f949292e322298c1809"},
+    {"asset":"mill/table.stl","provenance":"用户提供的铣床模型资源","sha256":"b5b74ce4962c430760ba1a9004ac4de39bb77af241683640f1061e1c79cac270"},
+    {"asset":"turn/tower.stl","provenance":"用户提供的车床模型资源","sha256":"5d005c1fa723c6e9b652a451fcec4113687b3ef805a05e93329622eb07e7fc37"},
+    {"asset":"turn/chuck.stl","provenance":"用户提供的车床模型资源","sha256":"8dc63ad2a4993762009526ece04820750b075f71b8c7b8faed376fdce54bab62"},
+    {"asset":"turn/jaw.stl","provenance":"用户提供的车床模型资源","sha256":"ef66d7323843f376d4e5d99027b3ae9187b05aec9f98e4d5ea4a48f9db7eb9a2"},
+    {"asset":"programs/EX10.cnc","provenance":"用户提供的NC加工样例","sha256":"f3279aa33cc053fa062e405ebfa7a499419a9e2f8ed03e4a293d8e451ae9f362"}
+  ]
+}

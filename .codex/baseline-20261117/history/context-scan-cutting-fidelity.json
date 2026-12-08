@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-16",
+  "executor": "Codex",
+  "task": "精细化铣削与车削去料显示，避免接触瞬间大块去料并提升表面平滑度",
+  "location": "scene.js; tests/ui.cjs",
+  "current_behavior": [
+    "默认120×100 mm毛坯使用0.4 mm铣削高度场；超大毛坯受顶点数上限影响会自适应放宽采样",
+    "去料按当前已走过的刀段子区间计算，竖直下刀的深度随回放进度推进",
+    "球头刀按球头圆弧扫掠包络计算，平底刀按已扫掠范围计算最低切削面",
+    "车削轮廓轴向采样0.5 mm，复用LatheGeometry并更新脏轮廓范围",
+    "铣削与车削去料计数、最大切深采用增量统计，避免每帧扫描整个网格"
+  ],
+  "related_patterns": [
+    "scene.js:updateMaterialRemoval根据回放进度增量处理线性刀段",
+    "scene.js:rebuildMillStock生成高度场表面和毛坯侧壁",
+    "scene.js:rebuildTurnStock使用LatheGeometry表达车削轴向轮廓",
+    "tests/ui.cjs验证材料去除、复位及车削轮廓"
+  ],
+  "stack": ["Three.js 0.180", "JavaScript ES modules", "Playwright CJS UI regression"],
+  "verification": ["NC语义测试", "浏览器UI去料回归", "桌面PySide6短启动", "静态源码检查"],
+  "observations": [
+    "缺少sequential-thinking、shrimp-task-manager和code-index工具，改用本地结构化上下文、计划、代码审查和自动化验证",
+    "切削几何与回放时间共享scene.js/app.js链路，需同时保持毫米坐标与进度参数的一致性",
+    "本轮UI回归在真实浏览器中确认垂直下刀连续性、球头切削包络、几何复用和缓存统计"
+  ]
+}

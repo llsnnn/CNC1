@@ -1,0 +1,51 @@
+==PROF== Connected to process 73580 (E:\Python3\python.exe)
+==ERROR== ERR_NVGPUCTRPERM - The user does not have permission to access NVIDIA GPU Performance Counters on the target device 0. For instructions on enabling permissions and to get more information see https://developer.nvidia.com/ERR_NVGPUCTRPERM
+{
+  "device": {
+    "available": true,
+    "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "deviceIndex": 0,
+    "cupyVersion": "13.4.1"
+  },
+  "probe": "T7 first 96 segments",
+  "runs": [
+    {
+      "run": 0,
+      "batchHostMs": 1027.8476,
+      "responseBytes": 34060,
+      "responseSha256": "997c2256bff0926163642f143369cf0333791e301fcd932306892be775ada023"
+    },
+    {
+      "run": 1,
+      "batchHostMs": 1143.4639,
+      "responseBytes": 34060,
+      "responseSha256": "997c2256bff0926163642f143369cf0333791e301fcd932306892be775ada023"
+    },
+    {
+      "run": 2,
+      "batchHostMs": 1256.0854,
+      "responseBytes": 34060,
+      "responseSha256": "997c2256bff0926163642f143369cf0333791e301fcd932306892be775ada023"
+    },
+    {
+      "run": 3,
+      "batchHostMs": 1164.286,
+      "responseBytes": 34060,
+      "responseSha256": "997c2256bff0926163642f143369cf0333791e301fcd932306892be775ada023"
+    },
+    {
+      "run": 4,
+      "batchHostMs": 1355.5037,
+      "responseBytes": 34060,
+      "responseSha256": "997c2256bff0926163642f143369cf0333791e301fcd932306892be775ada023"
+    },
+    {
+      "run": 5,
+      "batchHostMs": 1323.8945,
+      "responseBytes": 34060,
+      "responseSha256": "997c2256bff0926163642f143369cf0333791e301fcd932306892be775ada023"
+    }
+  ]
+}
+==PROF== Disconnected from process 73580
+EXIT 1

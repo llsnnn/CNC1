@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "D:\CNC1\.codex\native-hpc\h3\check-dmu75-stock.py", line 265, in run_native
+    token = stock.prepare_dmu75(motion, tool, budget, 0)
+ValueError: invalid DMU75 angles, axes, stock height, or timed window
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\CNC1\.codex\native-hpc\h3\check-dmu75-stock.py", line 331, in <module>
+    main()
+  File "D:\CNC1\.codex\native-hpc\h3\check-dmu75-stock.py", line 322, in main
+    evidence["native"] = run_native(args.module_dir, evidence["probes"], args.cuda) if args.module_dir else None
+  File "D:\CNC1\.codex\native-hpc\h3\check-dmu75-stock.py", line 267, in run_native
+    assert p["expected"] == "boundary" and any(word in str(exc).lower() for word in ("uncertain", "unresolved")), (p, str(exc))
+AssertionError: ({'id': 'true_T7_midpoint_interior', 'motion': {'id': 'T7_machine_linear', 'mode': 'machine_linear', 'tip0': [78.123902, -49.231614, -18.280646], 'tip1': [77.938764, -48.987456, -18.5132], 'a0': -25.424638, 'a1': -25.337216, 'c0': -38.171926, 'c1': -37.869406, 'duration': 0.0668915008023354, 'motionSeconds': 0.0668915008023354, 'stockHeight': 92}, 'window': (0.375, 0.625), 'point': (87.17502942591076, 15.189383951967894, -64.37827514801334), 'origin': (86.92502942591076, 14.939383951967894, -64.62827514801334), 'tool': ('bull', 35, 5, 2), 'expected': 'removed', 'proof': {'type': 'T7-bull-interior-cylindrical-witness', 'sourceLine': 47, 'time': 0.5, 'axial': 5.9999999999999964, 'radial': 5.751107797568691e-15, 'inside': True}}, 'invalid DMU75 angles, axes, stock height, or timed window')

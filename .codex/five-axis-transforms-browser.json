@@ -1,0 +1,441 @@
+{
+  "date": "2026-11-23T11:43:25.625Z",
+  "executor": "Codex",
+  "url": "http://127.0.0.1:8914/",
+  "errors": [],
+  "pass": true,
+  "tcp": {
+    "progress": 0.21052631578947367,
+    "cursor": 4,
+    "alarm": "",
+    "rotary": {
+      "A": 40,
+      "B": 0,
+      "C": 75
+    },
+    "machine": [
+      3.882285676537812,
+      42.9029232895562,
+      -20.066922017690544
+    ],
+    "part": [
+      15.000000000000004,
+      -1.6917684184764293e-15,
+      10.000000000000012
+    ],
+    "readout": [
+      15,
+      0,
+      10
+    ],
+    "removal": {
+      "shape": "box",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 1,
+      "voxelChunkSize": 32,
+      "stockFitsPath": false,
+      "removedVoxels": 0,
+      "removedVolumeMm3": 0,
+      "displayedRemovedVoxels": 0,
+      "displayedRemovedVolumeMm3": 0,
+      "displayedProgress": 0.21052631578947367,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 0,
+      "cutSamples": 0,
+      "materialVoxels": 276480,
+      "cutProgress": 0.21052631578947367,
+      "targetProgress": 0.21052631578947367,
+      "cutWorkMs": 0,
+      "meshWorkMs": 0,
+      "gpuAvailable": false,
+      "gpuError": null,
+      "gpuDevice": null,
+      "gpuPending": false,
+      "gpuBatches": 0,
+      "gpuMilliseconds": 0,
+      "pendingSegments": 0
+    },
+    "materialSamples": [
+      true,
+      true
+    ],
+    "samples": [
+      {
+        "A": 11.826665667915357,
+        "C": 22.174998127341293,
+        "machine": [
+          13.890530597235625,
+          11.946158904723205,
+          -2.6767985760901354
+        ],
+        "part": [
+          15,
+          -1.691768418476429e-15,
+          9.999999999999993
+        ]
+      },
+      {
+        "A": 15.82666566791536,
+        "C": 29.6749981273413,
+        "machine": [
+          13.032714488276184,
+          16.343766451646857,
+          -6.155819436455836
+        ],
+        "part": [
+          15.000000000000002,
+          -3.383536836952858e-15,
+          9.999999999999993
+        ]
+      },
+      {
+        "A": 19.826665667915364,
+        "C": 37.17499812734131,
+        "machine": [
+          11.951905021071237,
+          20.81610647236323,
+          -9.245444578637844
+        ],
+        "part": [
+          14.999999999999993,
+          -1.0150610510858574e-14,
+          10.000000000000007
+        ]
+      },
+      {
+        "A": 23.82666566791535,
+        "C": 44.67499812734128,
+        "machine": [
+          10.666595145261667,
+          25.308710080189414,
+          -11.972110793858292
+        ],
+        "part": [
+          14.999999999999996,
+          -6.767073673905716e-15,
+          9.999999999999993
+        ]
+      },
+      {
+        "A": 27.826665667915353,
+        "C": 52.17499812734129,
+        "machine": [
+          9.198776869177781,
+          29.775909888078814,
+          -14.369839344780644
+        ],
+        "part": [
+          15.000000000000004,
+          -3.383536836952858e-15,
+          10.000000000000027
+        ]
+      },
+      {
+        "A": 31.826665667915357,
+        "C": 59.6749981273413,
+        "machine": [
+          7.573564970479488,
+          34.18203526721613,
+          -16.478177112321085
+        ],
+        "part": [
+          15,
+          0,
+          10.000000000000034
+        ]
+      }
+    ]
+  },
+  "cut": {
+    "progress": 0.5263157894736842,
+    "cursor": 10,
+    "alarm": "",
+    "rotary": {
+      "A": 40,
+      "B": 0,
+      "C": 75
+    },
+    "machine": [
+      7.764571353075624,
+      63.64386911026201,
+      -22.24431136925252
+    ],
+    "part": [
+      30.000000000000018,
+      0,
+      -4.99999999999998
+    ],
+    "readout": [
+      30,
+      0,
+      -5
+    ],
+    "removal": {
+      "shape": "box",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 1,
+      "voxelChunkSize": 32,
+      "stockFitsPath": false,
+      "removedVoxels": 1101,
+      "removedVolumeMm3": 1101,
+      "displayedRemovedVoxels": 1101,
+      "displayedRemovedVolumeMm3": 1101,
+      "displayedProgress": 0.5263157894736842,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 47,
+      "cutSamples": 172,
+      "materialVoxels": 275379,
+      "cutProgress": 0.5263157894736842,
+      "targetProgress": 0.5263157894736842,
+      "cutWorkMs": 0,
+      "meshWorkMs": 0.10000000149011612,
+      "gpuAvailable": false,
+      "gpuError": null,
+      "gpuDevice": null,
+      "gpuPending": false,
+      "gpuBatches": 0,
+      "gpuMilliseconds": 0,
+      "pendingSegments": 0
+    },
+    "materialSamples": [
+      false,
+      true
+    ]
+  },
+  "checkpoint": {
+    "progress": 0.5263157894736842,
+    "cursor": 10,
+    "alarm": "",
+    "rotary": {
+      "A": 40,
+      "B": 0,
+      "C": 75
+    },
+    "machine": [
+      7.764571353075624,
+      63.64386911026201,
+      -22.24431136925252
+    ],
+    "part": [
+      30.000000000000018,
+      0,
+      -4.99999999999998
+    ],
+    "readout": [
+      null,
+      null,
+      null
+    ],
+    "removal": {
+      "shape": "box",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 1,
+      "voxelChunkSize": 32,
+      "stockFitsPath": false,
+      "removedVoxels": 1101,
+      "removedVolumeMm3": 1101,
+      "displayedRemovedVoxels": 1101,
+      "displayedRemovedVolumeMm3": 1101,
+      "displayedProgress": 0.5263157894736842,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 0,
+      "cutSamples": 0,
+      "materialVoxels": 275379,
+      "cutProgress": 0.5263157894736842,
+      "targetProgress": 0.5263157894736842,
+      "cutWorkMs": 0,
+      "meshWorkMs": 0,
+      "gpuAvailable": false,
+      "gpuError": null,
+      "gpuDevice": null,
+      "gpuPending": false,
+      "gpuBatches": 0,
+      "gpuMilliseconds": 0,
+      "pendingSegments": 0
+    },
+    "materialSamples": [
+      false,
+      true
+    ]
+  },
+  "index": {
+    "progress": 0.7894736842105263,
+    "cursor": 15,
+    "alarm": "",
+    "rotary": {
+      "A": -29.999999999999996,
+      "B": 0,
+      "C": -90
+    },
+    "machine": [
+      0,
+      0,
+      25
+    ],
+    "part": [
+      -13.878221735089294,
+      3.081584262229885e-15,
+      -8.794228634059932
+    ],
+    "readout": [
+      -9.586,
+      -2,
+      -19.153
+    ],
+    "removal": {
+      "shape": "box",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 1,
+      "voxelChunkSize": 32,
+      "stockFitsPath": false,
+      "removedVoxels": 1101,
+      "removedVolumeMm3": 1101,
+      "displayedRemovedVoxels": 1101,
+      "displayedRemovedVolumeMm3": 1101,
+      "displayedProgress": 0.7894736842105263,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 0,
+      "cutSamples": 0,
+      "materialVoxels": 275379,
+      "cutProgress": 0.7894736842105263,
+      "targetProgress": 0.7894736842105263,
+      "cutWorkMs": 0,
+      "meshWorkMs": 0,
+      "gpuAvailable": false,
+      "gpuError": null,
+      "gpuDevice": null,
+      "gpuPending": false,
+      "gpuBatches": 0,
+      "gpuMilliseconds": 0,
+      "pendingSegments": 0
+    },
+    "materialSamples": [
+      false,
+      true
+    ]
+  },
+  "plane": {
+    "progress": 0.8947368421052632,
+    "cursor": 17,
+    "alarm": "",
+    "rotary": {
+      "A": -29.999999999999996,
+      "B": 0,
+      "C": -90
+    },
+    "machine": [
+      2,
+      -19.585879880048466,
+      49.15321248268239
+    ],
+    "part": [
+      15.160254037844402,
+      1.9999999999999967,
+      2.3301270189222323
+    ],
+    "readout": [
+      10,
+      0,
+      5
+    ],
+    "removal": {
+      "shape": "box",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 1,
+      "voxelChunkSize": 32,
+      "stockFitsPath": false,
+      "removedVoxels": 1101,
+      "removedVolumeMm3": 1101,
+      "displayedRemovedVoxels": 1101,
+      "displayedRemovedVolumeMm3": 1101,
+      "displayedProgress": 0.8947368421052632,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 0,
+      "cutSamples": 0,
+      "materialVoxels": 275379,
+      "cutProgress": 0.8947368421052632,
+      "targetProgress": 0.8947368421052632,
+      "cutWorkMs": 0,
+      "meshWorkMs": 0,
+      "gpuAvailable": false,
+      "gpuError": null,
+      "gpuDevice": null,
+      "gpuPending": false,
+      "gpuBatches": 0,
+      "gpuMilliseconds": 0,
+      "pendingSegments": 0
+    },
+    "materialSamples": [
+      false,
+      true
+    ]
+  },
+  "cleared": {
+    "progress": 1,
+    "cursor": 19,
+    "alarm": "",
+    "rotary": {
+      "A": -29.999999999999996,
+      "B": 0,
+      "C": -90
+    },
+    "machine": [
+      2,
+      -19.585879880048466,
+      49.15321248268239
+    ],
+    "part": [
+      15.160254037844402,
+      1.9999999999999967,
+      2.3301270189222323
+    ],
+    "readout": [
+      2,
+      -19.586,
+      -380.847
+    ],
+    "removal": {
+      "shape": "box",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 1,
+      "voxelChunkSize": 32,
+      "stockFitsPath": false,
+      "removedVoxels": 1101,
+      "removedVolumeMm3": 1101,
+      "displayedRemovedVoxels": 1101,
+      "displayedRemovedVolumeMm3": 1101,
+      "displayedProgress": 1,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 0,
+      "cutSamples": 0,
+      "materialVoxels": 275379,
+      "cutProgress": 1,
+      "targetProgress": 1,
+      "cutWorkMs": 0,
+      "meshWorkMs": 0,
+      "gpuAvailable": false,
+      "gpuError": null,
+      "gpuDevice": null,
+      "gpuPending": false,
+      "gpuBatches": 0,
+      "gpuMilliseconds": 0,
+      "pendingSegments": 0
+    },
+    "materialSamples": [
+      false,
+      true
+    ]
+  }
+}

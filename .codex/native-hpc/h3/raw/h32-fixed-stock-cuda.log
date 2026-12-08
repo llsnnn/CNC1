@@ -1,0 +1,4 @@
+side=8: 11858 initial, expected hits {'flat': 756, 'ball': 733, 'bull': 1176, 'taper_ball': 1519}
+side=16: 11858 initial, expected hits {'flat': 756, 'ball': 733, 'bull': 1176, 'taper_ball': 1519}
+side=32: 11858 initial, expected hits {'flat': 756, 'ball': 733, 'bull': 1176, 'taper_ball': 1519}
+Verified 3 backends, 4 cutters, 3 brick sides and strict recovery: D:\CNC1\.codex\native-hpc\h3\raw\h32-fixed-stock-cuda.json

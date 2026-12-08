@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-21",
+  "executor": "Codex",
+  "goal": "在五轴解释器原生实现 NX2212 玉兔后置所依赖的语言、刀具和循环功能",
+  "inputs": ["demo/NX2212版本玉兔呈祥摆件-NC.mpf", "SINUMERIK_840D_sl_828D基础部分_编程手册.pdf"],
+  "paths": {
+    "program": ["sinumerik.js", "sinumerik-syntax.js", "sinumerik-cycles.js"],
+    "playback": ["app.js", "dmg75-kinematics.js", "scene.js"],
+    "localTests": ["tests/sinumerik-native-semantics.test.mjs", "tests/sinumerik-rabbit-native.test.mjs", "tests/sinumerik-native.cjs"]
+  },
+  "questions": [
+    {"priority": "high", "question": "中文刀名是否为合法的 NC 调用？", "evidence": "本地基础编程手册 PDF 页 65、68–69；随装铣削操作手册第 732、748 页。"},
+    {"priority": "high", "question": "源文件首错是否真的来自声明语句？", "evidence": "新解释器通过 168 行变量语句；无原点时首错移动至源文件第 31 行 SUPA。"},
+    {"priority": "high", "question": "已有指令能否生成实际运动与材料去除所需的点？", "evidence": "点钻与原 CUT3DC 轮廓逐点测试；回放、材料采样与时间比例复用相同坐标链。"},
+    {"priority": "medium", "question": "切削语义和数据风险如何区分？", "evidence": "实机原点、刀沿数据、轴角跳变、截断与重复攻丝是独立的输入约束。"}
+  ],
+  "constraints": ["不改写 GBK 原始程序", "不引入二进制控制器依赖", "只执行本地验证", "不将模拟设定当作实机校准"]
+}

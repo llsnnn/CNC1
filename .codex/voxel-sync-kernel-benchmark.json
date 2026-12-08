@@ -1,0 +1,28 @@
+{
+  "configuration": {
+    "width": 160,
+    "length": 160,
+    "depth": 92,
+    "resolution": 1,
+    "shape": "cylinder"
+  },
+  "baseline": {
+    "initializationMs": 9.881400000000042,
+    "cuttingMs": 234.00480000000005,
+    "occupancySha256": "9d12e737c3b876c91b59d5b7969bcdd52ae2a8ab89a8026a5fea36b5c23bc7ab",
+    "removedVoxels": 166798,
+    "programmedSegments": 120,
+    "cutSamples": 840,
+    "dirtyChunks": 141
+  },
+  "optimized": {
+    "initializationMs": 11.689999999999998,
+    "cuttingMs": 237.62180000000004,
+    "occupancySha256": "9d12e737c3b876c91b59d5b7969bcdd52ae2a8ab89a8026a5fea36b5c23bc7ab",
+    "removedVoxels": 166798,
+    "programmedSegments": 120,
+    "cutSamples": 840,
+    "dirtyChunks": 141
+  },
+  "cuttingSpeedup": 0.9847783326277303
+}

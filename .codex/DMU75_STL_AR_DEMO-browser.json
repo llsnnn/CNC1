@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-23T14:33:25.790Z",
+  "url": "http://127.0.0.1:8914/",
+  "errors": [],
+  "pass": true,
+  "entry": "DMU 75 · L 形毛坯圆弧加工\n自定义 STL · AR 张角编程",
+  "points": {
+    "arc": [
+      0,
+      -3.5,
+      -1
+    ],
+    "chord": [
+      0,
+      -8,
+      -1
+    ],
+    "notch": [
+      3,
+      3,
+      -1
+    ],
+    "floor": [
+      0,
+      -3.5,
+      -3
+    ],
+    "leftArm": [
+      -6,
+      6,
+      -1
+    ]
+  },
+  "before": {
+    "arc": true,
+    "chord": true,
+    "notch": false,
+    "floor": true,
+    "leftArm": true
+  },
+  "model": {
+    "id": "dmg75-sinumerik-5x",
+    "dimensions": [
+      20,
+      20,
+      6
+    ],
+    "shape": "custom-mesh",
+    "resolution": 0.25,
+    "material": 98304,
+    "tool": {
+      "name": "半圆槽仿真平刀 D1.5",
+      "shape": "flat",
+      "radius": 0.75,
+      "cuttingLength": 6,
+      "physicalLength": 0
+    }
+  },
+  "end": {
+    "progress": 1,
+    "alarm": "",
+    "issue": null,
+    "lastBlock": {
+      "id": 97,
+      "line": 13,
+      "code": "N100 M30",
+      "start": [
+        -12,
+        -12,
+        12
+      ],
+      "events": [
+        {
+          "type": "end"
+        }
+      ],
+      "tool": 1
+    },
+    "removal": {
+      "shape": "custom-mesh",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 0.25,
+      "voxelChunkSize": 32,
+      "stockFitsPath": true,
+      "removedVoxels": 2976,
+      "removedVolumeMm3": 46.5,
+      "displayedRemovedVoxels": 2976,
+      "displayedRemovedVolumeMm3": 46.5,
+      "displayedProgress": 1,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 119,
+      "cutSamples": 362,
+      "materialVoxels": 95328,
+      "cutProgress": 1,
+      "targetProgress": 1,
+      "cutWorkMs": 0,
+      "meshWorkMs": 0,
+      "gpuAvailable": true,
+      "gpuError": null,
+      "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "gpuPending": false,
+      "gpuBatches": 0,
+      "gpuMilliseconds": 0,
+      "pendingSegments": 0
+    },
+    "shape": "custom-mesh"
+  },
+  "after": {
+    "arc": false,
+    "chord": true,
+    "notch": false,
+    "floor": true,
+    "leftArm": true
+  },
+  "screenshots": [
+    {
+      "file": "DMU75_STL_AR_DEMO-panel.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "file": "DMU75_STL_AR_DEMO-stock.png",
+      "width": 684,
+      "height": 769
+    }
+  ]
+}

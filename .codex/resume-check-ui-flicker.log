@@ -1,0 +1,5 @@
+PASS Edge 菜单 30 次
+PASS Edge 菜单 60 次
+PASS Edge 菜单 90 次
+PASS Edge 菜单 120 次
+PASS 二级菜单重复开关 120 次；SVG 38→38；WebGL renderer、画布和上下文稳定；浏览器错误 0

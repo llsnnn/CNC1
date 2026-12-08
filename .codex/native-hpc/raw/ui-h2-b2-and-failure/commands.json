@@ -1,0 +1,67 @@
+{
+  "cwd": "D:\\CNC1",
+  "dateUtc": "2026-12-07T09:43:27.232479+00:00",
+  "service": [
+    "E:\\Python3\\python.exe",
+    "-B",
+    "D:\\CNC1\\.codex\\native-hpc\\h0-ui.py",
+    "--serve",
+    "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-b2-and-failure\\server"
+  ],
+  "serviceExitOnTermination": 1,
+  "sourcesSha256": {
+    "app.js": "426938607ff7161033716cf91cb608ffdacbcb7844fcffe8efbf31bbf0066cb8",
+    "scene.js": "48d86e49f35360c7ed24a5666fab82ca74ff3b589e8a2cb1da93560c4597ff01",
+    "sparse-voxel.js": "b1f66909e6d348af61bfd83998b86c6c678fba3b1648706fb99442ee57adc4f1",
+    "voxel-gpu.js": "2b6114d56eafa94a200c057a649035cc005c8fb047d67a87ab7a7d9a9df1b70a",
+    "desktop.py": "3ef6a4e715821a372a0fd197d3013943b1c478728e205c0a8006e505c47b4f85",
+    "native-voxel.js": "452915e3c4eaa6db384ae23f7b130c5a4b9722a507f1e738a879572bbdc5f129",
+    "native_voxel_service.py": "aa81f05571e794a2f06a167f6726b88ca8714f0a39008b6050033c0586fdc50f",
+    ".codex\\native-hpc\\build\\cuda-python-release\\bo_native_hpc.cp310-win_amd64.pyd": "523c054d92e657aa48711028e142e039f9d9e5933fa68ad3041449016fc9da8a"
+  },
+  "cases": [
+    {
+      "case": "native-failure",
+      "exitCode": 0,
+      "wallS": 18.73399999999674,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\h2-ui-lifecycle.cjs",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-b2-and-failure\\native-failure\\lifecycle.json",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-interactive\\interactive\\benchmark.json",
+        "failure-only"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-b2-and-failure\\temp",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-b2-and-failure\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-b2-and-failure\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:2970/"
+      },
+      "inputSha256": {
+        ".codex\\native-hpc\\h2-ui-lifecycle.cjs": "b02b0bd9b2105ec7eb19d7114a57f200a4eee77af819b9355e6dd2f370a8ec27"
+      }
+    },
+    {
+      "case": "interactive",
+      "exitCode": 0,
+      "wallS": 97.0,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\h0-ui-interactive.cjs",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-b2-and-failure\\interactive\\benchmark.json",
+        "5",
+        "B2",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-interactive\\interactive\\benchmark.json"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-b2-and-failure\\temp",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-b2-and-failure\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-b2-and-failure\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:2970/"
+      },
+      "inputSha256": {
+        ".codex\\native-hpc\\h0-ui-interactive.cjs": "930c590c0632a0f8aa768070a079202aced60e639af44beba7477703a42a5307"
+      }
+    }
+  ]
+}

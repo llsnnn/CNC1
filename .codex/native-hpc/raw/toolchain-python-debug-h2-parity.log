@@ -1,0 +1,41 @@
+
+D:\CNC1>setlocal
+
+D:\CNC1>call "D:\VisualStudio\VC\Auxiliary\Build\vcvarsall.bat" x64 
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.15
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+Preset CMake variables:
+
+  BO_BUILD_PYTHON:BOOL="TRUE"
+  BUILD_TESTING:BOOL="TRUE"
+  CMAKE_BUILD_TYPE="Debug"
+  CMAKE_EXPORT_COMPILE_COMMANDS:BOOL="TRUE"
+  pybind11_DIR="D:/CNC1/native/../.codex/native-hpc/deps/pybind11/pybind11/share/cmake/pybind11"
+
+Preset environment variables:
+
+  VSLANG="1033"
+
+-- Found pybind11: D:/CNC1/.codex/native-hpc/deps/pybind11/pybind11/include (found version "2.13.6")
+-- Configuring done (0.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/CNC1/.codex/native-hpc/build/python-debug
+[1/8] Building CXX object CMakeFiles\bo_stock.dir\src\stock.cpp.obj
+[2/8] Linking CXX static library bo_stock.lib
+[3/8] Building CXX object CMakeFiles\bo_replay.dir\cli\replay.cpp.obj
+[4/8] Building CXX object CMakeFiles\bo_stock_test.dir\tests\stock_test.cpp.obj
+[5/8] Linking CXX executable bo_replay.exe
+[6/8] Linking CXX executable bo_stock_test.exe
+[7/8] Building CXX object CMakeFiles\bo_native_hpc.dir\bindings\pybind.cpp.obj
+[8/8] Linking CXX shared module bo_native_hpc.cp310-win_amd64.pyd
+Test project D:/CNC1/.codex/native-hpc/build/python-debug
+    Start 1: stock_transactions
+1/1 Test #1: stock_transactions ...............   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.02 sec
+EXIT 0

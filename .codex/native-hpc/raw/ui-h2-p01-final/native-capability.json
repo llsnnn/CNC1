@@ -1,0 +1,7 @@
+{
+  "backend": "native-cpu",
+  "schemaVersion": 1,
+  "cpu": true,
+  "cuda": true,
+  "device": "NVIDIA GeForce RTX 3070 Laptop GPU"
+}

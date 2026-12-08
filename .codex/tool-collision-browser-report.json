@@ -1,0 +1,165 @@
+{
+  "date": "2026-11-23T11:21:45.460Z",
+  "executor": "Codex",
+  "url": "http://127.0.0.1:8914/",
+  "errors": [],
+  "passed": true,
+  "static": {
+    "status": "collision",
+    "method": "sparse-voxel-center-sampling",
+    "voxelResolutionMm": 1,
+    "conservativeToleranceMm": 0.8660254037844386,
+    "contacts": [
+      {
+        "component": "shank",
+        "voxel": [
+          18,
+          18,
+          24
+        ],
+        "positionMm": [
+          -1.5,
+          -1.5,
+          -5.5
+        ],
+        "axialMm": 4.500000000000001,
+        "radialMm": 2.121320343559643,
+        "componentRadiusMm": 1.8,
+        "componentAxialRangeMm": [
+          5,
+          87.61904761904762
+        ],
+        "centerToComponentDistanceMm": 0.5943456596840646,
+        "voxelSupportMm": 0.802912894354916,
+        "clearanceAfterVoxelBoundMm": -0.20856723467085136
+      }
+    ]
+  },
+  "unavailable": {
+    "status": "unavailable",
+    "reason": "毛坯体素基准尚未完成"
+  },
+  "sweep": {
+    "result": {
+      "status": "collision",
+      "method": "sampled-pose-sweep",
+      "fraction": 0.75,
+      "sampleIndex": 15,
+      "sampleCount": 20,
+      "collision": {
+        "status": "collision",
+        "method": "sparse-voxel-center-sampling",
+        "voxelResolutionMm": 1,
+        "conservativeToleranceMm": 0.8660254037844386,
+        "contacts": [
+          {
+            "component": "shank",
+            "voxel": [
+              18,
+              18,
+              29
+            ],
+            "positionMm": [
+              -1.5,
+              -1.5,
+              -0.5
+            ],
+            "axialMm": 4.500000000000001,
+            "radialMm": 2.121320343559643,
+            "componentRadiusMm": 1.8,
+            "componentAxialRangeMm": [
+              5,
+              87.61904761904762
+            ],
+            "centerToComponentDistanceMm": 0.5943456596840646,
+            "voxelSupportMm": 0.802912894354916,
+            "clearanceAfterVoxelBoundMm": -0.20856723467085136
+          }
+        ]
+      }
+    },
+    "saved": [
+      0,
+      0,
+      -10
+    ],
+    "restored": [
+      0,
+      0,
+      -10
+    ]
+  },
+  "rotarySweep": {
+    "result": {
+      "status": "clear",
+      "method": "sampled-pose-sweep",
+      "sampleCount": 442
+    },
+    "savedPoint": [
+      0,
+      0,
+      -10
+    ],
+    "savedRotary": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "restoredPoint": [
+      0,
+      0,
+      -10
+    ],
+    "restoredRotary": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    }
+  },
+  "runtimeAlarm": {
+    "alarm": "第 2 行体素碰撞筛查发现刀具shank与剩余毛坯的接触候选（1 mm 分辨率），工件坐标 -1.50, -1.50, -0.50 mm",
+    "progress": 0.3333333333333333,
+    "resumeProgress": null,
+    "collisionStop": true,
+    "collisionReport": {
+      "sourceLine": 2,
+      "segmentIndex": 1,
+      "status": "collision",
+      "method": "sampled-pose-sweep",
+      "target": "stock",
+      "fraction": 0.8333333333333334,
+      "sampleIndex": 50,
+      "sampleCount": 60,
+      "voxelResolutionMm": 1,
+      "contact": {
+        "component": "shank",
+        "voxel": [
+          18,
+          18,
+          29
+        ],
+        "positionMm": [
+          -1.5,
+          -1.5,
+          -0.5
+        ],
+        "axialMm": 4.500000000000001,
+        "radialMm": 2.121320343559643,
+        "componentRadiusMm": 1.8,
+        "componentAxialRangeMm": [
+          5,
+          87.61904761904762
+        ],
+        "centerToComponentDistanceMm": 0.5943456596840646,
+        "voxelSupportMm": 0.802912894354916,
+        "clearanceAfterVoxelBoundMm": -0.20856723467085136
+      },
+      "reason": null
+    },
+    "currentPoint": [
+      0,
+      0,
+      20
+    ]
+  }
+}

@@ -1,0 +1,1111 @@
+{
+  "date": "2026-11-19T12:03:13.772Z",
+  "browser": "157.0.4341.60",
+  "url": "http://127.0.0.1:8822/",
+  "errors": [],
+  "removal": {
+    "shape": "cylinder",
+    "sweepOnly": false,
+    "voxelMode": true,
+    "voxelResolutionMm": 1,
+    "voxelChunkSize": 16,
+    "stockFitsPath": false,
+    "removedVoxels": 2671,
+    "removedVolumeMm3": 2671,
+    "dirtyChunks": 0,
+    "cutSegments": 518,
+    "cutSamples": 1592,
+    "materialVoxels": 1847265,
+    "cutProgress": 0.000949214763168375,
+    "targetProgress": 0.000949214763168375,
+    "cutWorkMs": 0.699999988079071,
+    "meshWorkMs": 2.9000000059604645,
+    "pendingSegments": 0
+  },
+  "webGL": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x0000249D) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "dataLossOccurred": false,
+  "profile": {
+    "marksMs": {
+      "boot": 0,
+      "base": 2845.6,
+      "request": 2958.5,
+      "ready": 4788.7,
+      "referenced": 7124,
+      "beforeStart": 7206.4,
+      "started": 7800.1,
+      "cut": 27576.3
+    },
+    "mainThread": {
+      "pid": 68464,
+      "tid": 62416
+    },
+    "timing": {
+      "boot": 23.299999982118607,
+      "base": 2868.7999999821186,
+      "request": 2981.7999999821186,
+      "ready": 4811.899999976158,
+      "referenced": 7147.299999982119,
+      "beforeStart": 7229.699999988079,
+      "started": 7823.399999976158,
+      "cut": 27599.59999999404
+    },
+    "sampleSpanMs": [
+      -9.4,
+      27675.6
+    ],
+    "traceEvents": 2359558,
+    "samples": 24705,
+    "longTasks": [
+      {
+        "startMs": 242,
+        "phase": "boot",
+        "durationMs": 530,
+        "nestedEvents": [
+          {
+            "name": "RunTask",
+            "ms": 529.9
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 529.9
+          },
+          {
+            "name": "Edge_RunTask",
+            "ms": 529.9
+          },
+          {
+            "name": "v8.evaluateModule",
+            "ms": 527.3
+          },
+          {
+            "name": "ImplementationBase::WaitForCmd",
+            "ms": 356.3
+          },
+          {
+            "name": "CommandBufferHelper::Finish",
+            "ms": 356.3
+          },
+          {
+            "name": "CommandBufferProxyImpl::WaitForGetOffset",
+            "ms": 355.8
+          },
+          {
+            "name": "GLES2Implementation::GetProgramiv",
+            "ms": 174.5
+          },
+          {
+            "name": "GLES2::GetString",
+            "ms": 167.1
+          },
+          {
+            "name": "ImplementationBase::GetBucketContents",
+            "ms": 167.1
+          },
+          {
+            "name": "GpuChannelHost::CreateViewCommandBuffer",
+            "ms": 84.2
+          },
+          {
+            "name": "CommandBufferProxyImpl::Initialize",
+            "ms": 84.2
+          },
+          {
+            "name": "GLES2Implementation::GetShaderiv",
+            "ms": 14.8
+          }
+        ],
+        "jsStacks": [
+          {
+            "name": "getContext [/node_modules/three/build/three.module.js:15176] → WebGLRenderer [/node_modules/three/build/three.module.js:14910] → MachineScene [/scene.js:34] → (anonymous) [/app.js:1]",
+            "ms": 255.4
+          },
+          {
+            "name": "onFirstUse [/node_modules/three/build/three.module.js:6491] → WebGLProgram.getUniforms [/node_modules/three/build/three.module.js:6590] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843] → renderObjects [/node_modules/three/build/three.module.js:16814]",
+            "ms": 197.4
+          },
+          {
+            "name": "(program)",
+            "ms": 3.3
+          },
+          {
+            "name": "WebGLRenderer.setSize [/node_modules/three/build/three.module.js:15460] → resize [/scene.js:264] → MachineScene [/scene.js:34] → (anonymous) [/app.js:1]",
+            "ms": 3.2
+          },
+          {
+            "name": "WebGLRenderer.render [/node_modules/three/build/three.module.js:16363] → _sceneToCubeUV [/node_modules/three/build/three.module.js:2975] → fromScene [/node_modules/three/build/three.module.js:2761] → MachineScene [/scene.js:34] → (anonymous) [/app.js:1]",
+            "ms": 3.2
+          },
+          {
+            "name": "getExtension [/node_modules/three/build/three.module.js:3740] → init [/node_modules/three/build/three.module.js:3787] → initGLContext [/node_modules/three/build/three.module.js:15240] → WebGLRenderer [/node_modules/three/build/three.module.js:14910] → MachineScene [/scene.js:34] → (anonymous) [/app.js:1]",
+            "ms": 3.1
+          },
+          {
+            "name": "WebGLUniforms [/node_modules/three/build/three.module.js:5502] → onFirstUse [/node_modules/three/build/three.module.js:6491] → WebGLProgram.getUniforms [/node_modules/three/build/three.module.js:6590] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843]",
+            "ms": 3
+          },
+          {
+            "name": "WebGLShader [/node_modules/three/build/three.module.js:5571] → WebGLProgram [/node_modules/three/build/three.module.js:6048] → acquireProgram [/node_modules/three/build/three.module.js:7370] → getProgram [/node_modules/three/build/three.module.js:16874] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935]",
+            "ms": 2.8
+          },
+          {
+            "name": "querySelectorAll → $$ [/app.js:15] → loadSystem [/app.js:1426] → (anonymous) [/app.js:1]",
+            "ms": 2.2
+          },
+          {
+            "name": "BufferGeometry [/node_modules/three/build/three.core.js:18792] → Mesh [/node_modules/three/build/three.core.js:20220] → _compileMaterial [/node_modules/three/build/three.module.js:2968] → PMREMGenerator [/node_modules/three/build/three.module.js:2727] → MachineScene [/scene.js:34] → (anonymous) [/app.js:1]",
+            "ms": 2
+          },
+          {
+            "name": "fit [/scene.js:2009] → MachineScene [/scene.js:34] → (anonymous) [/app.js:1]",
+            "ms": 1.9
+          },
+          {
+            "name": "MachineScene [/scene.js:34] → (anonymous) [/app.js:1]",
+            "ms": 1.8
+          }
+        ]
+      },
+      {
+        "startMs": 796,
+        "phase": "boot",
+        "durationMs": 566,
+        "nestedEvents": [
+          {
+            "name": "RunTask",
+            "ms": 566
+          },
+          {
+            "name": "BlinkScheduler_PerformMicrotaskCheckpoint",
+            "ms": 566
+          },
+          {
+            "name": "MinorGC",
+            "ms": 12.1
+          },
+          {
+            "name": "V8.GCScavenger",
+            "ms": 11.4
+          },
+          {
+            "name": "V8.GC_TIME_TO_SAFEPOINT",
+            "ms": 5.3
+          },
+          {
+            "name": "V8.GC_SCAVENGER",
+            "ms": 4.6
+          },
+          {
+            "name": "V8.GC_SCAVENGER_SCAVENGE",
+            "ms": 4.4
+          }
+        ],
+        "jsStacks": [
+          {
+            "name": "snapshotVariables [/nc.js:243] → interpretProgram [/nc.js:236] → linearPreview [/program.js:4] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 207.8
+          },
+          {
+            "name": "readVars [/nc.js:288] → interpretProgram [/nc.js:236] → linearPreview [/program.js:4] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 59.9
+          },
+          {
+            "name": "(garbage collector)",
+            "ms": 35.9
+          },
+          {
+            "name": "logicalExpression [/nc.js:50] → macroExpression [/nc.js:72] → wordsOf [/nc.js:119] → interpretProgram [/nc.js:236] → linearPreview [/program.js:4] → compile [/app.js:296]",
+            "ms": 17.6
+          },
+          {
+            "name": "clone [/nc.js:5] → emit [/nc.js:273] → interpretProgram [/nc.js:236] → linearPreview [/program.js:4] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 17.2
+          },
+          {
+            "name": "interpretProgram [/nc.js:236] → linearPreview [/program.js:4] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 15.2
+          },
+          {
+            "name": "clone [/nc.js:5] → interpretProgram [/nc.js:236] → linearPreview [/program.js:4] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 12.8
+          },
+          {
+            "name": "(anonymous) [/nc.js:243] → snapshotVariables [/nc.js:243] → interpretProgram [/nc.js:236] → linearPreview [/program.js:4] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 11.1
+          },
+          {
+            "name": "linearPreview [/program.js:4] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 10.7
+          },
+          {
+            "name": "macroExpression [/nc.js:72] → wordsOf [/nc.js:119] → interpretProgram [/nc.js:236] → linearPreview [/program.js:4] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 9.4
+          },
+          {
+            "name": "convertBufferAttribute [/node_modules/three/build/three.core.js:19834] → toNonIndexed [/node_modules/three/build/three.core.js:19832] → RoundedBoxGeometry [/node_modules/three/examples/jsm/geometries/RoundedBoxGeometry.js:65] → box [/scene.js:323] → buildMill [/scene.js:351] → load [/scene.js:541]",
+            "ms": 8.9
+          },
+          {
+            "name": "rebuildMillStock [/scene.js:963] → makeStock [/scene.js:831] → loadSystem [/app.js:1426]",
+            "ms": 8.6
+          }
+        ]
+      },
+      {
+        "startMs": 1362.5999999940395,
+        "phase": "boot",
+        "durationMs": 1477,
+        "nestedEvents": [
+          {
+            "name": "RunTask",
+            "ms": 1476.9
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 1476.9
+          },
+          {
+            "name": "Edge_RunTask",
+            "ms": 1476.9
+          },
+          {
+            "name": "ProxyMain::BeginMainFrame",
+            "ms": 1476.9
+          },
+          {
+            "name": "FireAnimationFrame",
+            "ms": 1464.8
+          },
+          {
+            "name": "v8.callFunction",
+            "ms": 1464.8
+          },
+          {
+            "name": "FunctionCall",
+            "ms": 1464.8
+          },
+          {
+            "name": "ImplementationBase::WaitForCmd",
+            "ms": 1401.5
+          },
+          {
+            "name": "CommandBufferHelper::Finish",
+            "ms": 1401.5
+          },
+          {
+            "name": "CommandBufferProxyImpl::WaitForGetOffset",
+            "ms": 1401
+          },
+          {
+            "name": "GLES2Implementation::GetProgramiv",
+            "ms": 1398.1
+          },
+          {
+            "name": "Layout",
+            "ms": 10.7
+          },
+          {
+            "name": "GLES2Implementation::GetShaderiv",
+            "ms": 3.5
+          }
+        ],
+        "jsStacks": [
+          {
+            "name": "onFirstUse [/node_modules/three/build/three.module.js:6491] → WebGLProgram.getUniforms [/node_modules/three/build/three.module.js:6590] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843] → renderObjects [/node_modules/three/build/three.module.js:16814]",
+            "ms": 1141
+          },
+          {
+            "name": "onFirstUse [/node_modules/three/build/three.module.js:6491] → WebGLProgram.getUniforms [/node_modules/three/build/three.module.js:6590] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843] → renderTransmissionPass [/node_modules/three/build/three.module.js:16689]",
+            "ms": 245.8
+          },
+          {
+            "name": "onFirstUse [/node_modules/three/build/three.module.js:6491] → WebGLProgram.getUniforms [/node_modules/three/build/three.module.js:6590] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:8731] → renderObject [/node_modules/three/build/three.module.js:8731]",
+            "ms": 23.2
+          },
+          {
+            "name": "(program)",
+            "ms": 13.6
+          },
+          {
+            "name": "cloneUniforms [/node_modules/three/build/three.core.js:20884] → getUniforms [/node_modules/three/build/three.module.js:7350] → getProgram [/node_modules/three/build/three.module.js:16874] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843]",
+            "ms": 7.7
+          },
+          {
+            "name": "computeBoundingSphere [/node_modules/three/build/three.core.js:19430] → intersectsObject [/node_modules/three/build/three.core.js:26484] → projectObject [/node_modules/three/build/three.module.js:16549] → projectObject [/node_modules/three/build/three.module.js:16549] → projectObject [/node_modules/three/build/three.module.js:16549] → projectObject [/node_modules/three/build/three.module.js:16549]",
+            "ms": 6.2
+          },
+          {
+            "name": "getProgram [/node_modules/three/build/three.module.js:16874] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843] → renderObjects [/node_modules/three/build/three.module.js:16814] → renderScene [/node_modules/three/build/three.module.js:16663]",
+            "ms": 3.2
+          },
+          {
+            "name": "replaceLightNums [/node_modules/three/build/three.module.js:5805] → WebGLProgram [/node_modules/three/build/three.module.js:6048] → acquireProgram [/node_modules/three/build/three.module.js:7370] → getProgram [/node_modules/three/build/three.module.js:16874] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935]",
+            "ms": 3.2
+          },
+          {
+            "name": "WebGLShader [/node_modules/three/build/three.module.js:5571] → WebGLProgram [/node_modules/three/build/three.module.js:6048] → acquireProgram [/node_modules/three/build/three.module.js:7370] → getProgram [/node_modules/three/build/three.module.js:16874] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935]",
+            "ms": 3.2
+          },
+          {
+            "name": "getEncodingComponents [/node_modules/three/build/three.module.js:5608] → getTexelEncodingFunction [/node_modules/three/build/three.module.js:5656] → WebGLProgram [/node_modules/three/build/three.module.js:6048] → acquireProgram [/node_modules/three/build/three.module.js:7370] → getProgram [/node_modules/three/build/three.module.js:16874] → setProgram [/node_modules/three/build/three.module.js:17021]",
+            "ms": 1.8
+          },
+          {
+            "name": "createBuffer [/node_modules/three/build/three.module.js:65] → update [/node_modules/three/build/three.module.js:241] → update [/node_modules/three/build/three.module.js:3878] → update [/node_modules/three/build/three.module.js:4326] → projectObject [/node_modules/three/build/three.module.js:16549] → projectObject [/node_modules/three/build/three.module.js:16549]",
+            "ms": 1.8
+          },
+          {
+            "name": "setFromBufferAttribute [/node_modules/three/build/three.core.js:9518] → computeBoundingSphere [/node_modules/three/build/three.core.js:19430] → intersectsObject [/node_modules/three/build/three.core.js:26484] → projectObject [/node_modules/three/build/three.module.js:16549] → projectObject [/node_modules/three/build/three.module.js:16549] → projectObject [/node_modules/three/build/three.module.js:16549]",
+            "ms": 1.7
+          }
+        ]
+      },
+      {
+        "startMs": 3084.699999988079,
+        "phase": "request",
+        "durationMs": 698,
+        "nestedEvents": [
+          {
+            "name": "RunTask",
+            "ms": 698
+          },
+          {
+            "name": "BlinkScheduler_PerformMicrotaskCheckpoint",
+            "ms": 698
+          },
+          {
+            "name": "MinorGC",
+            "ms": 45
+          },
+          {
+            "name": "V8.GCScavenger",
+            "ms": 43.1
+          },
+          {
+            "name": "V8.GC_SCAVENGER",
+            "ms": 40.9
+          },
+          {
+            "name": "V8.GC_SCAVENGER_SCAVENGE",
+            "ms": 40.6
+          },
+          {
+            "name": "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE",
+            "ms": 37.5
+          },
+          {
+            "name": "V8.GC_SCAVENGER_SCAVENGE_PARALLEL",
+            "ms": 30.9
+          },
+          {
+            "name": "Layout",
+            "ms": 12.3
+          },
+          {
+            "name": "V8.GCHandleGCRequest",
+            "ms": 5.7
+          },
+          {
+            "name": "MajorGC",
+            "ms": 5.6
+          },
+          {
+            "name": "V8.GCFinalizeMC",
+            "ms": 5.2
+          },
+          {
+            "name": "V8.GC_MARK_COMPACTOR",
+            "ms": 5.1
+          }
+        ],
+        "jsStacks": [
+          {
+            "name": "wordsOf [/sinumerik.js:37] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 104.4
+          },
+          {
+            "name": "interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 89.7
+          },
+          {
+            "name": "emit [/sinumerik.js:100] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 65.4
+          },
+          {
+            "name": "(garbage collector)",
+            "ms": 59.1
+          },
+          {
+            "name": "gCodes [/sinumerik.js:55] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 53.7
+          },
+          {
+            "name": "(anonymous) [/sinumerik.js:46] → wordsOf [/sinumerik.js:37] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 36.4
+          },
+          {
+            "name": "(anonymous) [/scene.js:26] → cuttingBounds [/scene.js:17] → makeStock [/scene.js:831] → loadSystem [/app.js:1426]",
+            "ms": 23.2
+          },
+          {
+            "name": "mCodes [/sinumerik.js:59] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 18.7
+          },
+          {
+            "name": "RegExp: ([A-Z])\\s*=?\\s*([+-]?(?:\\d+(?:\\.\\d*)?|\\.\\d+)(?:[Ee][+-]?\\d+)?) → wordsOf [/sinumerik.js:37] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 17.3
+          },
+          {
+            "name": "toolAxisFromDmg75 [/dmg75-kinematics.js:28] → emit [/sinumerik.js:100] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 16.2
+          },
+          {
+            "name": "validateDmg75Axes [/dmg75-kinematics.js:18] → toolAxisFromDmg75 [/dmg75-kinematics.js:28] → emit [/sinumerik.js:100] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → loadSystem [/app.js:1426]",
+            "ms": 16
+          },
+          {
+            "name": "fit [/scene.js:2009] → load [/scene.js:541] → loadSystem [/app.js:1426]",
+            "ms": 15.5
+          }
+        ]
+      },
+      {
+        "startMs": 4204.699999988079,
+        "phase": "request",
+        "durationMs": 111,
+        "nestedEvents": [
+          {
+            "name": "RunTask",
+            "ms": 111
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 110.9
+          },
+          {
+            "name": "Edge_RunTask",
+            "ms": 110.9
+          },
+          {
+            "name": "TimerFire",
+            "ms": 110.9
+          },
+          {
+            "name": "v8.callFunction",
+            "ms": 110.9
+          },
+          {
+            "name": "GLES2Implementation::GetProgramiv",
+            "ms": 37.7
+          },
+          {
+            "name": "ImplementationBase::WaitForCmd",
+            "ms": 36.4
+          },
+          {
+            "name": "CommandBufferHelper::Finish",
+            "ms": 36.3
+          },
+          {
+            "name": "CommandBufferProxyImpl::WaitForGetOffset",
+            "ms": 36.3
+          },
+          {
+            "name": "MinorGC",
+            "ms": 2.9
+          },
+          {
+            "name": "UpdateLayoutTree",
+            "ms": 2.7
+          },
+          {
+            "name": "V8.GCScavenger",
+            "ms": 2.7
+          },
+          {
+            "name": "V8.GC_SCAVENGER",
+            "ms": 1.7
+          }
+        ],
+        "jsStacks": [
+          {
+            "name": "onFirstUse [/node_modules/three/build/three.module.js:6491] → WebGLProgram.getUniforms [/node_modules/three/build/three.module.js:6590] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843] → renderObjects [/node_modules/three/build/three.module.js:16814]",
+            "ms": 40.2
+          },
+          {
+            "name": "setFromAxisAngle [/node_modules/three/build/three.core.js:3783] → applyAxisAngle [/node_modules/three/build/three.core.js:4732] → workLocal [/dmg75-model.js:127] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → switchModel [/scene.js:643]",
+            "ms": 12
+          },
+          {
+            "name": "angle [/scene.js:1485] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → switchModel [/scene.js:643]",
+            "ms": 6.7
+          },
+          {
+            "name": "createBuffer [/node_modules/three/build/three.module.js:65] → update [/node_modules/three/build/three.module.js:241] → update [/node_modules/three/build/three.module.js:3878] → update [/node_modules/three/build/three.module.js:4326] → projectObject [/node_modules/three/build/three.module.js:16549] → projectObject [/node_modules/three/build/three.module.js:16549]",
+            "ms": 6.5
+          },
+          {
+            "name": "sweep [/scene.js:1490] → rotarySubsteps [/scene.js:1489] → setPath [/scene.js:1981] → switchModel [/scene.js:643]",
+            "ms": 5.9
+          },
+          {
+            "name": "resize [/scene.js:264] → closeDrawer [/app.js:1580] → button.onclick [/app.js:1738]",
+            "ms": 4.6
+          },
+          {
+            "name": "setFromPoints [/node_modules/three/build/three.core.js:19308] → setPath [/scene.js:1981] → switchModel [/scene.js:643]",
+            "ms": 3.1
+          },
+          {
+            "name": "setPath [/scene.js:1981] → switchModel [/scene.js:643]",
+            "ms": 3
+          },
+          {
+            "name": "(garbage collector)",
+            "ms": 3
+          },
+          {
+            "name": "bindVertexArrayObject [/node_modules/three/build/three.module.js:1644] → setup [/node_modules/three/build/three.module.js:1599] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843] → renderObjects [/node_modules/three/build/three.module.js:16814] → renderScene [/node_modules/three/build/three.module.js:16663]",
+            "ms": 1.9
+          },
+          {
+            "name": "dispatchEvent [/node_modules/three/build/three.core.js:1782] → update [/node_modules/three/examples/jsm/controls/OrbitControls.js:597] → fit [/scene.js:2009] → switchModel [/scene.js:643]",
+            "ms": 1.8
+          },
+          {
+            "name": "parseUniform [/node_modules/three/build/three.module.js:5447] → WebGLUniforms [/node_modules/three/build/three.module.js:5502] → onFirstUse [/node_modules/three/build/three.module.js:6491] → WebGLProgram.getUniforms [/node_modules/three/build/three.module.js:6590] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935]",
+            "ms": 1.8
+          }
+        ]
+      },
+      {
+        "startMs": 4839.199999988079,
+        "phase": "ready",
+        "durationMs": 236,
+        "nestedEvents": [
+          {
+            "name": "RunTask",
+            "ms": 236
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 236
+          },
+          {
+            "name": "Edge_RunTask",
+            "ms": 236
+          },
+          {
+            "name": "EventDispatch (click)",
+            "ms": 232.4
+          },
+          {
+            "name": "v8.callFunction",
+            "ms": 232.4
+          },
+          {
+            "name": "FunctionCall",
+            "ms": 232.3
+          },
+          {
+            "name": "Layout",
+            "ms": 88.5
+          },
+          {
+            "name": "UpdateLayoutTree",
+            "ms": 6.6
+          },
+          {
+            "name": "GLES2::GetGLError",
+            "ms": 1.1
+          },
+          {
+            "name": "ImplementationBase::WaitForCmd",
+            "ms": 1.1
+          },
+          {
+            "name": "CommandBufferHelper::Finish",
+            "ms": 1.1
+          },
+          {
+            "name": "CommandBufferProxyImpl::WaitForGetOffset",
+            "ms": 1.1
+          }
+        ],
+        "jsStacks": [
+          {
+            "name": "ensureMachineAudio [/app.js:210] → showController [/app.js:1142] → button.onclick [/app.js:2117]",
+            "ms": 105.3
+          },
+          {
+            "name": "openDrawer [/app.js:1602] → mountOperate [/operate-panel.js:43] → showController [/app.js:1142] → button.onclick [/app.js:2117]",
+            "ms": 51.4
+          },
+          {
+            "name": "refresh [/operate-panel.js:187] → mountOperate [/operate-panel.js:43] → showController [/app.js:1142] → button.onclick [/app.js:2117]",
+            "ms": 41.8
+          },
+          {
+            "name": "format [/operate-machine.js:21] → operateMachine [/operate-machine.js:4] → html [/operate-panel.js:177] → refresh [/operate-panel.js:187] → mountOperate [/operate-panel.js:43] → showController [/app.js:1142]",
+            "ms": 13.3
+          },
+          {
+            "name": "WebGLRenderer.setSize [/node_modules/three/build/three.module.js:15460] → resize [/scene.js:264] → frameForController [/scene.js:2045] → openDrawer [/app.js:1602] → mountOperate [/operate-panel.js:43] → showController [/app.js:1142]",
+            "ms": 4.8
+          },
+          {
+            "name": "(program)",
+            "ms": 3.9
+          },
+          {
+            "name": "frameForController [/scene.js:2045] → openDrawer [/app.js:1602] → mountOperate [/operate-panel.js:43] → showController [/app.js:1142] → button.onclick [/app.js:2117]",
+            "ms": 3.1
+          },
+          {
+            "name": "mountOperate [/operate-panel.js:43] → showController [/app.js:1142] → button.onclick [/app.js:2117]",
+            "ms": 2.6
+          },
+          {
+            "name": "needsUpdate [/node_modules/three/build/three.module.js:1723] → setup [/node_modules/three/build/three.module.js:1599] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:8731] → renderObject [/node_modules/three/build/three.module.js:8731] → renderObject [/node_modules/three/build/three.module.js:8731]",
+            "ms": 1.7
+          },
+          {
+            "name": "getProgram [/node_modules/three/build/three.module.js:16874] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843] → renderObjects [/node_modules/three/build/three.module.js:16814] → renderScene [/node_modules/three/build/three.module.js:16663]",
+            "ms": 1.6
+          },
+          {
+            "name": "refreshGuidance [/operate-panel.js:122] → refresh [/operate-panel.js:187] → mountOperate [/operate-panel.js:43] → showController [/app.js:1142] → button.onclick [/app.js:2117]",
+            "ms": 1.6
+          },
+          {
+            "name": "bindVertexArrayObject [/node_modules/three/build/three.module.js:1644] → setup [/node_modules/three/build/three.module.js:1599] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:8731] → renderObject [/node_modules/three/build/three.module.js:8731] → renderObject [/node_modules/three/build/three.module.js:8731]",
+            "ms": 1.6
+          }
+        ]
+      },
+      {
+        "startMs": 5705.399999976158,
+        "phase": "ready",
+        "durationMs": 61,
+        "nestedEvents": [
+          {
+            "name": "RunTask",
+            "ms": 61
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 61
+          },
+          {
+            "name": "Edge_RunTask",
+            "ms": 61
+          },
+          {
+            "name": "ProxyMain::BeginMainFrame",
+            "ms": 61
+          },
+          {
+            "name": "FireAnimationFrame",
+            "ms": 57.9
+          },
+          {
+            "name": "v8.callFunction",
+            "ms": 57.9
+          },
+          {
+            "name": "FunctionCall",
+            "ms": 57.9
+          },
+          {
+            "name": "Layout",
+            "ms": 4.5
+          },
+          {
+            "name": "GLES2Implementation::GetProgramiv",
+            "ms": 2.4
+          },
+          {
+            "name": "ImplementationBase::WaitForCmd",
+            "ms": 2.4
+          },
+          {
+            "name": "CommandBufferHelper::Finish",
+            "ms": 2.4
+          },
+          {
+            "name": "CommandBufferProxyImpl::WaitForGetOffset",
+            "ms": 2.4
+          },
+          {
+            "name": "MinorGC",
+            "ms": 1.1
+          }
+        ],
+        "jsStacks": [
+          {
+            "name": "sweep [/scene.js:1490] → rotarySubsteps [/scene.js:1489] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188]",
+            "ms": 8.8
+          },
+          {
+            "name": "setFromAxisAngle [/node_modules/three/build/three.core.js:3783] → applyAxisAngle [/node_modules/three/build/three.core.js:4732] → workLocal [/dmg75-model.js:127] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224]",
+            "ms": 7.9
+          },
+          {
+            "name": "refresh [/operate-panel.js:187] → refreshOperate [/operate-panel.js:9] → renderCNCscreen [/app.js:595] → setRunning [/app.js:1372] → finishExecution [/app.js:2224] → animate [/app.js:2175]",
+            "ms": 6.6
+          },
+          {
+            "name": "angle [/scene.js:1485] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188]",
+            "ms": 6.2
+          },
+          {
+            "name": "(program)",
+            "ms": 4.4
+          },
+          {
+            "name": "world [/scene.js:1476] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188]",
+            "ms": 3.5
+          },
+          {
+            "name": "setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188] → onAnimationFrame [/node_modules/three/build/three.module.js:16312] → onAnimationFrame [/node_modules/three/build/three.module.js:16]",
+            "ms": 3.2
+          },
+          {
+            "name": "onFirstUse [/node_modules/three/build/three.module.js:6491] → WebGLProgram.getUniforms [/node_modules/three/build/three.module.js:6590] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843] → renderObjects [/node_modules/three/build/three.module.js:16814]",
+            "ms": 3.2
+          },
+          {
+            "name": "stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188] → onAnimationFrame [/node_modules/three/build/three.module.js:16312]",
+            "ms": 2.8
+          },
+          {
+            "name": "clone [/node_modules/three/build/three.core.js:4527] → workLocal [/dmg75-model.js:127] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175]",
+            "ms": 1.8
+          },
+          {
+            "name": "Float32BufferAttribute [/node_modules/three/build/three.core.js:18744] → setFromPoints [/node_modules/three/build/three.core.js:19308] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188]",
+            "ms": 1.7
+          },
+          {
+            "name": "WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843] → renderObjects [/node_modules/three/build/three.module.js:16814] → renderScene [/node_modules/three/build/three.module.js:16663] → WebGLRenderer.render [/node_modules/three/build/three.module.js:16363] → render [/scene.js:200]",
+            "ms": 1.6
+          }
+        ]
+      },
+      {
+        "startMs": 6080.399999976158,
+        "phase": "ready",
+        "durationMs": 51,
+        "nestedEvents": [
+          {
+            "name": "RunTask",
+            "ms": 51
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 50.9
+          },
+          {
+            "name": "Edge_RunTask",
+            "ms": 50.9
+          },
+          {
+            "name": "ProxyMain::BeginMainFrame",
+            "ms": 50.9
+          },
+          {
+            "name": "FireAnimationFrame",
+            "ms": 46.6
+          },
+          {
+            "name": "v8.callFunction",
+            "ms": 46.6
+          },
+          {
+            "name": "FunctionCall",
+            "ms": 46.6
+          },
+          {
+            "name": "GLES2Implementation::GetProgramiv",
+            "ms": 2.6
+          },
+          {
+            "name": "ImplementationBase::WaitForCmd",
+            "ms": 2.6
+          },
+          {
+            "name": "CommandBufferHelper::Finish",
+            "ms": 2.6
+          },
+          {
+            "name": "CommandBufferProxyImpl::WaitForGetOffset",
+            "ms": 2.6
+          },
+          {
+            "name": "UpdateLayoutTree",
+            "ms": 1.8
+          }
+        ],
+        "jsStacks": [
+          {
+            "name": "sweep [/scene.js:1490] → rotarySubsteps [/scene.js:1489] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188]",
+            "ms": 11.1
+          },
+          {
+            "name": "setFromAxisAngle [/node_modules/three/build/three.core.js:3783] → applyAxisAngle [/node_modules/three/build/three.core.js:4732] → workLocal [/dmg75-model.js:127] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224]",
+            "ms": 7.7
+          },
+          {
+            "name": "(program)",
+            "ms": 4.6
+          },
+          {
+            "name": "onFirstUse [/node_modules/three/build/three.module.js:6491] → WebGLProgram.getUniforms [/node_modules/three/build/three.module.js:6590] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843] → renderObjects [/node_modules/three/build/three.module.js:16814]",
+            "ms": 3.6
+          },
+          {
+            "name": "stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188] → onAnimationFrame [/node_modules/three/build/three.module.js:16312]",
+            "ms": 3.1
+          },
+          {
+            "name": "setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188] → onAnimationFrame [/node_modules/three/build/three.module.js:16312] → onAnimationFrame [/node_modules/three/build/three.module.js:16]",
+            "ms": 3
+          },
+          {
+            "name": "angle [/scene.js:1485] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188]",
+            "ms": 2.6
+          },
+          {
+            "name": "world [/scene.js:1476] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188]",
+            "ms": 1.8
+          },
+          {
+            "name": "setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843] → renderObjects [/node_modules/three/build/three.module.js:16814] → renderScene [/node_modules/three/build/three.module.js:16663] → WebGLRenderer.render [/node_modules/three/build/three.module.js:16363]",
+            "ms": 1.7
+          },
+          {
+            "name": "setFromPoints [/node_modules/three/build/three.core.js:19308] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188] → onAnimationFrame [/node_modules/three/build/three.module.js:16312]",
+            "ms": 1.6
+          },
+          {
+            "name": "format [/operate-machine.js:21] → operateMachine [/operate-machine.js:4] → html [/operate-panel.js:177] → refresh [/operate-panel.js:187] → refreshOperate [/operate-panel.js:9] → renderCNCscreen [/app.js:595]",
+            "ms": 1.6
+          },
+          {
+            "name": "computeBoundingSphere [/node_modules/three/build/three.core.js:19430] → intersectsObject [/node_modules/three/build/three.core.js:26484] → projectObject [/node_modules/three/build/three.module.js:16549] → projectObject [/node_modules/three/build/three.module.js:16549] → projectObject [/node_modules/three/build/three.module.js:16549] → WebGLRenderer.render [/node_modules/three/build/three.module.js:16363]",
+            "ms": 1.6
+          }
+        ]
+      },
+      {
+        "startMs": 6420.699999988079,
+        "phase": "ready",
+        "durationMs": 50,
+        "nestedEvents": [
+          {
+            "name": "RunTask",
+            "ms": 50
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 50
+          },
+          {
+            "name": "Edge_RunTask",
+            "ms": 50
+          },
+          {
+            "name": "ProxyMain::BeginMainFrame",
+            "ms": 50
+          },
+          {
+            "name": "FireAnimationFrame",
+            "ms": 47.3
+          },
+          {
+            "name": "v8.callFunction",
+            "ms": 47.3
+          },
+          {
+            "name": "FunctionCall",
+            "ms": 47.3
+          },
+          {
+            "name": "GLES2Implementation::GetProgramiv",
+            "ms": 2.2
+          },
+          {
+            "name": "ImplementationBase::WaitForCmd",
+            "ms": 2.2
+          },
+          {
+            "name": "CommandBufferHelper::Finish",
+            "ms": 2.2
+          },
+          {
+            "name": "CommandBufferProxyImpl::WaitForGetOffset",
+            "ms": 2.1
+          },
+          {
+            "name": "Layout",
+            "ms": 1
+          }
+        ],
+        "jsStacks": [
+          {
+            "name": "sweep [/scene.js:1490] → rotarySubsteps [/scene.js:1489] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188]",
+            "ms": 9.7
+          },
+          {
+            "name": "setFromAxisAngle [/node_modules/three/build/three.core.js:3783] → applyAxisAngle [/node_modules/three/build/three.core.js:4732] → workLocal [/dmg75-model.js:127] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224]",
+            "ms": 8.6
+          },
+          {
+            "name": "(program)",
+            "ms": 3.2
+          },
+          {
+            "name": "angle [/scene.js:1485] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188]",
+            "ms": 3.2
+          },
+          {
+            "name": "onFirstUse [/node_modules/three/build/three.module.js:6491] → WebGLProgram.getUniforms [/node_modules/three/build/three.module.js:6590] → setProgram [/node_modules/three/build/three.module.js:17021] → WebGLRenderer.renderBufferDirect [/node_modules/three/build/three.module.js:15935] → renderObject [/node_modules/three/build/three.module.js:16843] → renderObjects [/node_modules/three/build/three.module.js:16814]",
+            "ms": 3.1
+          },
+          {
+            "name": "lerp [/node_modules/three/build/three.core.js:1924] → angle [/scene.js:1485] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175]",
+            "ms": 3
+          },
+          {
+            "name": "refresh [/operate-panel.js:187] → refreshOperate [/operate-panel.js:9] → renderCNCscreen [/app.js:595] → setRunning [/app.js:1372] → finishExecution [/app.js:2224] → animate [/app.js:2175]",
+            "ms": 1.9
+          },
+          {
+            "name": "renderObject [/node_modules/three/build/three.module.js:8731] → renderObject [/node_modules/three/build/three.module.js:8731] → renderObject [/node_modules/three/build/three.module.js:8731] → renderObject [/node_modules/three/build/three.module.js:8731] → WebGLShadowMap.render [/node_modules/three/build/three.module.js:8461] → WebGLRenderer.render [/node_modules/three/build/three.module.js:16363]",
+            "ms": 1.7
+          },
+          {
+            "name": "setFromPoints [/node_modules/three/build/three.core.js:19308] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188] → onAnimationFrame [/node_modules/three/build/three.module.js:16312]",
+            "ms": 1.6
+          },
+          {
+            "name": "min [/node_modules/three/build/three.core.js:4903] → expandByPoint [/node_modules/three/build/three.core.js:9675] → setFromBufferAttribute [/node_modules/three/build/three.core.js:9518] → computeBoundingSphere [/node_modules/three/build/three.core.js:19430] → intersectsObject [/node_modules/three/build/three.core.js:26484] → projectObject [/node_modules/three/build/three.module.js:16549]",
+            "ms": 1.6
+          },
+          {
+            "name": "world [/scene.js:1476] → stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188]",
+            "ms": 1.6
+          },
+          {
+            "name": "stockPathPoint [/scene.js:1482] → setPath [/scene.js:1981] → finishExecution [/app.js:2224] → animate [/app.js:2175] → (anonymous) [/scene.js:188] → onAnimationFrame [/node_modules/three/build/three.module.js:16312]",
+            "ms": 1.6
+          }
+        ]
+      },
+      {
+        "startMs": 7251.5999999940395,
+        "phase": "beforeStart",
+        "durationMs": 536,
+        "nestedEvents": [
+          {
+            "name": "RunTask",
+            "ms": 536
+          },
+          {
+            "name": "ThreadControllerImpl::RunTask",
+            "ms": 536
+          },
+          {
+            "name": "Edge_RunTask",
+            "ms": 536
+          },
+          {
+            "name": "EventDispatch (click)",
+            "ms": 534
+          },
+          {
+            "name": "v8.callFunction",
+            "ms": 533.9
+          },
+          {
+            "name": "FunctionCall",
+            "ms": 533.9
+          },
+          {
+            "name": "MinorGC",
+            "ms": 47.1
+          },
+          {
+            "name": "V8.GCScavenger",
+            "ms": 45.8
+          },
+          {
+            "name": "V8.GC_SCAVENGER",
+            "ms": 45.6
+          },
+          {
+            "name": "V8.GC_SCAVENGER_SCAVENGE",
+            "ms": 45.4
+          },
+          {
+            "name": "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE",
+            "ms": 41
+          },
+          {
+            "name": "V8.GC_SCAVENGER_SCAVENGE_PARALLEL",
+            "ms": 22.9
+          }
+        ],
+        "jsStacks": [
+          {
+            "name": "wordsOf [/sinumerik.js:37] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → prepareExecution [/app.js:407] → cycleStart [/app.js:482] → $.onclick [/app.js:2052]",
+            "ms": 101
+          },
+          {
+            "name": "interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → prepareExecution [/app.js:407] → cycleStart [/app.js:482] → $.onclick [/app.js:2052]",
+            "ms": 90.6
+          },
+          {
+            "name": "(garbage collector)",
+            "ms": 49.5
+          },
+          {
+            "name": "gCodes [/sinumerik.js:55] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → prepareExecution [/app.js:407] → cycleStart [/app.js:482] → $.onclick [/app.js:2052]",
+            "ms": 49.2
+          },
+          {
+            "name": "emit [/sinumerik.js:100] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → prepareExecution [/app.js:407] → cycleStart [/app.js:482] → $.onclick [/app.js:2052]",
+            "ms": 41.5
+          },
+          {
+            "name": "mCodes [/sinumerik.js:59] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → prepareExecution [/app.js:407] → cycleStart [/app.js:482] → $.onclick [/app.js:2052]",
+            "ms": 31.5
+          },
+          {
+            "name": "(anonymous) [/sinumerik.js:46] → wordsOf [/sinumerik.js:37] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → prepareExecution [/app.js:407] → cycleStart [/app.js:482]",
+            "ms": 19.8
+          },
+          {
+            "name": "distance [/sinumerik.js:63] → emit [/sinumerik.js:100] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → prepareExecution [/app.js:407] → cycleStart [/app.js:482]",
+            "ms": 18.4
+          },
+          {
+            "name": "compile [/app.js:296] → prepareExecution [/app.js:407] → cycleStart [/app.js:482] → $.onclick [/app.js:2052]",
+            "ms": 11.8
+          },
+          {
+            "name": "toolAxisFromDmg75 [/dmg75-kinematics.js:28] → emit [/sinumerik.js:100] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → prepareExecution [/app.js:407] → cycleStart [/app.js:482]",
+            "ms": 11.2
+          },
+          {
+            "name": "RegExp: ([A-Z])\\s*=?\\s*([+-]?(?:\\d+(?:\\.\\d*)?|\\.\\d+)(?:[Ee][+-]?\\d+)?) → wordsOf [/sinumerik.js:37] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → prepareExecution [/app.js:407] → cycleStart [/app.js:482]",
+            "ms": 11.1
+          },
+          {
+            "name": "numberAt [/sinumerik.js:31] → (anonymous) [/sinumerik.js:46] → wordsOf [/sinumerik.js:37] → interpretSinumerik [/sinumerik.js:71] → compile [/app.js:296] → prepareExecution [/app.js:407]",
+            "ms": 10.9
+          }
+        ]
+      }
+    ]
+  }
+}

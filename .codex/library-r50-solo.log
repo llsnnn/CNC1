@@ -1,0 +1,6 @@
+PASS 刀表 mill
+PASS 刀表 turn
+PASS 刀表 five-axis
+AIR {"issue":null,"trajectoryPoints":1764,"maxTip":0.0000012870131257477323,"maxAxis":7.609526019019705e-8,"frames":3243,"peak":3000,"alarm":"","progress":1,"active":false,"tool":2,"removedVertices":0,"depth":0,"center":0,"flank":0}
+FIN {"issue":null,"trajectoryPoints":1764,"maxTip":0.000001357982577246518,"maxAxis":7.609526019019705e-8,"frames":3261,"peak":3000,"alarm":"","progress":1,"active":false,"tool":2,"removedVertices":4320,"depth":2.150824898895915,"center":-0.00004214913133182563,"flank":-1.2968193292617798}
+PASS 三系统刀表、正反转与停止、两份完整 R50 程序

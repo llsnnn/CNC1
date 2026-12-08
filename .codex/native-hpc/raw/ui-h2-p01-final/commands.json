@@ -1,0 +1,46 @@
+{
+  "cwd": "D:\\CNC1",
+  "dateUtc": "2026-12-07T09:35:49.190462+00:00",
+  "service": [
+    "E:\\Python3\\python.exe",
+    "-B",
+    "D:\\CNC1\\.codex\\native-hpc\\h0-ui.py",
+    "--serve",
+    "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-p01-final\\server"
+  ],
+  "serviceExitOnTermination": 1,
+  "sourcesSha256": {
+    "app.js": "426938607ff7161033716cf91cb608ffdacbcb7844fcffe8efbf31bbf0066cb8",
+    "scene.js": "48d86e49f35360c7ed24a5666fab82ca74ff3b589e8a2cb1da93560c4597ff01",
+    "sparse-voxel.js": "b1f66909e6d348af61bfd83998b86c6c678fba3b1648706fb99442ee57adc4f1",
+    "voxel-gpu.js": "2b6114d56eafa94a200c057a649035cc005c8fb047d67a87ab7a7d9a9df1b70a",
+    "desktop.py": "374f73f4953277dfe9ecaaa0794c0832016e9d537e4d8bd20bb28ad0a23a8492",
+    "native-voxel.js": "452915e3c4eaa6db384ae23f7b130c5a4b9722a507f1e738a879572bbdc5f129",
+    "native_voxel_service.py": "aa81f05571e794a2f06a167f6726b88ca8714f0a39008b6050033c0586fdc50f",
+    ".codex\\native-hpc\\build\\cuda-python-release\\bo_native_hpc.cp310-win_amd64.pyd": "523c054d92e657aa48711028e142e039f9d9e5933fa68ad3041449016fc9da8a"
+  },
+  "cases": [
+    {
+      "case": "interactive",
+      "exitCode": 0,
+      "wallS": 95.25,
+      "command": [
+        "E:\\node\\node.EXE",
+        "D:\\CNC1\\.codex\\native-hpc\\h0-ui-interactive.cjs",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-p01-final\\interactive\\benchmark.json",
+        "5",
+        "B3",
+        "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-interactive\\interactive\\benchmark.json"
+      ],
+      "environment": {
+        "TEMP": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-p01-final\\temp",
+        "CUDA_CACHE_PATH": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-p01-final\\temp\\cuda-cache",
+        "CUPY_CACHE_DIR": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h2-p01-final\\temp\\cupy-cache",
+        "BO_CNC_URL": "http://127.0.0.1:2685/"
+      },
+      "inputSha256": {
+        ".codex\\native-hpc\\h0-ui-interactive.cjs": "930c590c0632a0f8aa768070a079202aced60e639af44beba7477703a42a5307"
+      }
+    }
+  ]
+}

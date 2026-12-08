@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: 三轴非切削刀段按实际三角片插值检查斜坡、小刀位于顶点之间和已铣穿区域
+ok 1 - 三轴非切削刀段按实际三角片插值检查斜坡、小刀位于顶点之间和已铣穿区域
+  ---
+  duration_ms: 1.63
+  type: 'test'
+  ...
+# Subtest: 非切削刀柄侵入剩余毛坯时返回碰撞部件和体素位置
+ok 2 - 非切削刀柄侵入剩余毛坯时返回碰撞部件和体素位置
+  ---
+  duration_ms: 4.053
+  type: 'test'
+  ...
+# Subtest: 已被刀刃去除的体素不再造成刀柄碰撞
+ok 3 - 已被刀刃去除的体素不再造成刀柄碰撞
+  ---
+  duration_ms: 2.9494
+  type: 'test'
+  ...
+# Subtest: 远离毛坯的刀柄返回无接触结果
+ok 4 - 远离毛坯的刀柄返回无接触结果
+  ---
+  duration_ms: 1.3579
+  type: 'test'
+  ...
+# Subtest: 体素对角余量超过半对角线时不把边角邻近误报为接触
+ok 5 - 体素对角余量超过半对角线时不把边角邻近误报为接触
+  ---
+  duration_ms: 0.3449
+  type: 'test'
+  ...
+# Subtest: 非法非切削碰撞体被明确拒绝
+ok 6 - 非法非切削碰撞体被明确拒绝
+  ---
+  duration_ms: 0.6693
+  type: 'test'
+  ...
+# Subtest: 毛坯体素基准尚未就绪时，扫掠结果不得报告净空
+ok 7 - 毛坯体素基准尚未就绪时，扫掠结果不得报告净空
+  ---
+  duration_ms: 0.5472
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 157.58

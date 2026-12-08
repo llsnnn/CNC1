@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-17",
+  "executor": "Codex",
+  "originalFileCount": 19,
+  "unchangedCount": 19,
+  "allOriginalAssetsUnchanged": true,
+  "rows": [
+    {
+      "file": "11 white kitchen.p2s",
+      "bytes": 1108,
+      "beforeSha256": "c2a572bf2de7b7f2b07ed451dba89ad489803efe30244618c6b27c794b09dca6",
+      "afterSha256": "c2a572bf2de7b7f2b07ed451dba89ad489803efe30244618c6b27c794b09dca6",
+      "unchanged": true
+    },
+    {
+      "file": "black satin finish plastic.p2m",
+      "bytes": 397,
+      "beforeSha256": "9177516b52a5b8c609db17f8ff66be23cb61a7f2d41aa62acfd4231ed197f925",
+      "afterSha256": "9177516b52a5b8c609db17f8ff66be23cb61a7f2d41aa62acfd4231ed197f925",
+      "unchanged": true
+    },
+    {
+      "file": "brushed aluminum.p2m",
+      "bytes": 604,
+      "beforeSha256": "5f1a6d5f07301d6ee6e7f498925f1a03023d5805004f8b852df4503860a56277",
+      "afterSha256": "5f1a6d5f07301d6ee6e7f498925f1a03023d5805004f8b852df4503860a56277",
+      "unchanged": true
+    },
+    {
+      "file": "CNC.log",
+      "bytes": 5384,
+      "beforeSha256": "dd2d7cd223e3a05deed728bf24bc03c89d4d71dda39c3b994fa8866f8006c7bd",
+      "afterSha256": "dd2d7cd223e3a05deed728bf24bc03c89d4d71dda39c3b994fa8866f8006c7bd",
+      "unchanged": true
+    },
+    {
+      "file": "CNC.prt",
+      "bytes": 3567437,
+      "beforeSha256": "de3feb2faacddafe0fb5f5727b4340a5b9755965cabd7bdb4776b65907500eed",
+      "afterSha256": "de3feb2faacddafe0fb5f5727b4340a5b9755965cabd7bdb4776b65907500eed",
+      "unchanged": true
+    },
+    {
+      "file": "CNC.SLDPRT",
+      "bytes": 3989056,
+      "beforeSha256": "33df4777b8b48e982e6d37d49f296c88dd1921244151b15c45bb1aac63d2f064",
+      "afterSha256": "33df4777b8b48e982e6d37d49f296c88dd1921244151b15c45bb1aac63d2f064",
+      "unchanged": true
+    },
+    {
+      "file": "CNC.STEP",
+      "bytes": 6558431,
+      "beforeSha256": "3ac997718f0d48a971af0743413808f054562b432a7f6c1b24c3c40f0ff5c093",
+      "afterSha256": "3ac997718f0d48a971af0743413808f054562b432a7f6c1b24c3c40f0ff5c093",
+      "unchanged": true
+    },
+    {
+      "file": "csmd_lg.p2m",
+      "bytes": 10866,
+      "beforeSha256": "4645701b0b07050bc22bfeb11456ed786e82d1ddc7317ee7222d31d4eae4474d",
+      "afterSha256": "4645701b0b07050bc22bfeb11456ed786e82d1ddc7317ee7222d31d4eae4474d",
+      "unchanged": true
+    },
+    {
+      "file": "dark grey medium gloss plastic.p2m",
+      "bytes": 405,
+      "beforeSha256": "c14b1300a56804483d93e4181de5edc742a270412c75734ec46c82b926f953b3",
+      "afterSha256": "c14b1300a56804483d93e4181de5edc742a270412c75734ec46c82b926f953b3",
+      "unchanged": true
+    },
+    {
+      "file": "dark grey satin finish plastic.p2m",
+      "bytes": 415,
+      "beforeSha256": "0dfd8066f76651075709fa6cd82719cf5aea265c3652603cbf0bb5cd7bec10b7",
+      "afterSha256": "0dfd8066f76651075709fa6cd82719cf5aea265c3652603cbf0bb5cd7bec10b7",
+      "unchanged": true
+    },
+    {
+      "file": "light grey medium gloss plastic.p2m",
+      "bytes": 412,
+      "beforeSha256": "376262b9266bc9765e29a15570bd68ca0537a9b141ac3ee70b8adde517ba1dc3",
+      "afterSha256": "376262b9266bc9765e29a15570bd68ca0537a9b141ac3ee70b8adde517ba1dc3",
+      "unchanged": true
+    },
+    {
+      "file": "light grey satin finish plastic.p2m",
+      "bytes": 422,
+      "beforeSha256": "a9e06de01617a0c4f906c0b76f8aa0b6859ce8bc2f6f1b1dcee8787609743c52",
+      "afterSha256": "a9e06de01617a0c4f906c0b76f8aa0b6859ce8bc2f6f1b1dcee8787609743c52",
+      "unchanged": true
+    },
+    {
+      "file": "Part_1.sldprt",
+      "bytes": 114176,
+      "beforeSha256": "e7ecbfbb1e8718905a6ff8af2830d04bd84c26d57e1e731078cfe4b056f10641",
+      "afterSha256": "e7ecbfbb1e8718905a6ff8af2830d04bd84c26d57e1e731078cfe4b056f10641",
+      "unchanged": true
+    },
+    {
+      "file": "polished aluminum.p2m",
+      "bytes": 418,
+      "beforeSha256": "525afc5cd5903f2771d0581acbfa4651b5854dbcefcec9d2f42e3c47197b4387",
+      "afterSha256": "525afc5cd5903f2771d0581acbfa4651b5854dbcefcec9d2f42e3c47197b4387",
+      "unchanged": true
+    },
+    {
+      "file": "Render01.JPG",
+      "bytes": 505697,
+      "beforeSha256": "d52e8e7cde9dff8361920b45e67d184811c5a44e44385b4a20dd679f9aa8dc1a",
+      "afterSha256": "d52e8e7cde9dff8361920b45e67d184811c5a44e44385b4a20dd679f9aa8dc1a",
+      "unchanged": true
+    },
+    {
+      "file": "Render02.jpg",
+      "bytes": 309091,
+      "beforeSha256": "14c7afd64d59f23c4bba04c0fbcd6428ede98a29fc810b982b221c01ca699c79",
+      "afterSha256": "14c7afd64d59f23c4bba04c0fbcd6428ede98a29fc810b982b221c01ca699c79",
+      "unchanged": true
+    },
+    {
+      "file": "satin finish aluminum.p2m",
+      "bytes": 1012,
+      "beforeSha256": "e00b17bc8b5c77e0b483b82050256bf1e492faa46f3f1f1bd2b6c00de20cfc9f",
+      "afterSha256": "e00b17bc8b5c77e0b483b82050256bf1e492faa46f3f1f1bd2b6c00de20cfc9f",
+      "unchanged": true
+    },
+    {
+      "file": "shadow floor.p2m",
+      "bytes": 201,
+      "beforeSha256": "6a4e0e017d50bdc7f67cbfa9d5a4f4b437818e2692f77ec0d3795d35a8b7411e",
+      "afterSha256": "6a4e0e017d50bdc7f67cbfa9d5a4f4b437818e2692f77ec0d3795d35a8b7411e",
+      "unchanged": true
+    },
+    {
+      "file": "white satin finish plastic.p2m",
+      "bytes": 391,
+      "beforeSha256": "cf37e790e440163d46da870a00d30abbb3ff1915dc35da9d837a9013a0cb4d2a",
+      "afterSha256": "cf37e790e440163d46da870a00d30abbb3ff1915dc35da9d837a9013a0cb4d2a",
+      "unchanged": true
+    }
+  ]
+}

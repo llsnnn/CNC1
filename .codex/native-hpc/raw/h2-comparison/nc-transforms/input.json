@@ -1,0 +1,185 @@
+{
+  "file": "demo/FIVE_AXIS_TRANSFORMS.MPF",
+  "sourceSha256": "26fe1c311c604e68370de8780f1f9d7908d2ead20918f70e1739a9ec5ac72caa",
+  "ledger": [
+    {
+      "duration": 0.18027756377319945,
+      "line": 4,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 0.001,
+      "line": 6,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 2.5,
+      "line": 7,
+      "rapid": false,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 0.001,
+      "line": 8,
+      "rapid": false,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 2.5,
+      "line": 10,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 0.001,
+      "line": 11,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 1,
+      "tool": 1
+    },
+    {
+      "duration": 0.9500000000000001,
+      "line": 12,
+      "rapid": false,
+      "noCut": false,
+      "spindle": 1,
+      "tool": 1
+    },
+    {
+      "duration": 2.5,
+      "line": 13,
+      "rapid": false,
+      "noCut": false,
+      "spindle": 1,
+      "tool": 1
+    },
+    {
+      "duration": 0.001,
+      "line": 14,
+      "rapid": false,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 0.001,
+      "line": 15,
+      "rapid": false,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 0.4000000000000001,
+      "line": 16,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 0.001,
+      "line": 17,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 2.5,
+      "line": 18,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 3,
+      "line": 20,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 0.001,
+      "line": 21,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 0.31160622007740646,
+      "line": 23,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 0.001,
+      "line": 24,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 0.001,
+      "line": 25,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    },
+    {
+      "duration": 0.001,
+      "line": 26,
+      "rapid": true,
+      "noCut": true,
+      "spindle": 0,
+      "tool": 1
+    }
+  ],
+  "compiledPoints": 20,
+  "physicalSeconds": 14.851883783850603,
+  "parseMs": 11.52579999999989,
+  "motionMs": 1.3151000000002568,
+  "options": {
+    "width": 96,
+    "length": 80,
+    "depth": 36,
+    "resolution": 0.5,
+    "chunkSize": 16
+  },
+  "stats": {
+    "resolutionMm": 0.5,
+    "chunkSize": 16,
+    "chunks": 600,
+    "removedVoxels": 8835,
+    "removedVolumeMm3": 1104.375,
+    "cutSegments": 39,
+    "cutSamples": 267,
+    "materialVoxels": 2203005,
+    "dirtyChunks": 16
+  },
+  "baseSignature": "b2-600-6ecc1061-d93fd7ed",
+  "motionSha256": "611e2943d818252abf09f867b6b5afe53c6eb8796754f9e1f4f7b793eaeb1b16",
+  "baseSha256": "1a3513d2a09d36ebbc31ad19a83e131afee3a90256eef51664ca51405e270e67",
+  "removedSha256": "b7ce493a764289307cd8c39c25b5242d4bbe3612d2486cef4fc466f0010699e4",
+  "batchSize": 24
+}

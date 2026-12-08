@@ -1,0 +1,44 @@
+Generating SQLite file .codex\native-hpc\h3\raw\nsight-h3-t7.sqlite from .codex\native-hpc\h3\raw\nsight-h3-t7.nsys-rep
+Processing [.codex\native-hpc\h3\raw\nsight-h3-t7.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2024.5.1\host-windows-x64\reports\cuda_gpu_kern_sum.py]... 
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+99.9,50176125,6,8362687.5,8164701.0,2488093,14830671,4649122.8,"bo::detail::<unnamed>::prepare_masks(bo::detail::<unnamed>::KernelGrid, const bo::detail::<unnamed>::KernelPose *, const bo::detail::<unnamed>::Pair *, const unsigned int *, const uint3 *, const unsigned int *, unsigned int *)"
+0.0,14749,6,2458.2,2448.0,2367,2559,73.9,"bo::detail::<unnamed>::compact_masks(int, const unsigned int *, const unsigned int *, unsigned int *, bo::detail::<unnamed>::Counters *)"
+0.0,11744,6,1957.3,1968.0,1920,1984,31.5,"bo::detail::<unnamed>::apply_masks(int, const unsigned int *, const unsigned int *, unsigned int *)"
+
+Processing [.codex\native-hpc\h3\raw\nsight-h3-t7.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2024.5.1\host-windows-x64\reports\cuda_api_sum.py]... 
+Time (%),Total Time (ns),Num Calls,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Name
+94.6,51305979,33,1554726.6,18756.0,6082,14872026,3765096.8,cudaMemcpyAsync
+1.8,991115,18,55061.9,20068.0,9788,603240,137409.9,cudaLaunchKernel
+1.2,631455,80,7893.2,7559.0,692,25418,5314.5,cudaEventRecord
+0.7,359112,20,17955.6,6572.0,991,239700,52334.3,cudaEventSynchronize
+0.5,281057,18,15614.3,3246.0,2014,215053,49814.2,cudaFree
+0.4,212599,1,212599.0,212599.0,212599,212599,0.0,cuLibraryUnload
+0.4,198611,18,11033.9,3992.5,2234,112961,25583.8,cudaMalloc
+0.3,155068,12,12922.3,9442.0,4979,56546,14036.7,cudaMemsetAsync
+0.1,53561,1,53561.0,53561.0,53561,53561,0.0,cudaStreamCreateWithFlags
+0.0,21130,7,3018.6,601.0,511,17233,6270.8,cudaEventCreateWithFlags
+0.0,8916,1,8916.0,8916.0,8916,8916,0.0,cudaStreamDestroy
+0.0,7644,1,7644.0,7644.0,7644,7644,0.0,cudaStreamSynchronize
+0.0,4578,1,4578.0,4578.0,4578,4578,0.0,cuCtxSynchronize
+0.0,3706,7,529.4,360.0,280,1653,499.2,cudaEventDestroy
+0.0,3406,1,3406.0,3406.0,3406,3406,0.0,cuModuleGetLoadingMode
+0.0,240,1,240.0,240.0,240,240,0.0,cuDeviceGetLuid
+
+Processing [.codex\native-hpc\h3\raw\nsight-h3-t7.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2024.5.1\host-windows-x64\reports\cuda_gpu_mem_time_sum.py]... 
+Time (%),Total Time (ns),Count,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Operation
+63.1,354396,20,17719.8,10911.5,544,168798,36395.4,[CUDA memcpy Host-to-Device]
+34.4,193406,13,14877.4,1824.0,1248,169918,46589.4,[CUDA memcpy Device-to-Host]
+2.5,13919,12,1159.9,1312.0,511,2016,612.9,[CUDA memset]
+
+Processing [.codex\native-hpc\h3\raw\nsight-h3-t7.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2024.5.1\host-windows-x64\reports\cuda_gpu_mem_size_sum.py]... 
+Total (MB),Count,Avg (MB),Med (MB),Min (MB),Max (MB),StdDev (MB),Operation
+2.175,20,0.109,0.066,0.000,1.098,0.238,[CUDA memcpy Host-to-Device]
+1.170,13,0.090,0.007,0.000,1.098,0.303,[CUDA memcpy Device-to-Host]
+0.253,12,0.021,0.012,0.000,0.065,0.025,[CUDA memset]
+
+Processing [.codex\native-hpc\h3\raw\nsight-h3-t7.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2024.5.1\host-windows-x64\reports\nvtx_sum.py]... 
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Style,Range
+99.3,54830425,6,9138404.2,9163441.5,3051770,15601023,4705354.0,PushPop,:BO CUDA prepare
+0.7,380023,6,63337.2,56165.5,46107,107682,22440.7,PushPop,:BO CUDA commit
+
+EXIT 0

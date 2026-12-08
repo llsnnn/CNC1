@@ -1,0 +1,9 @@
+Collecting cadquery-ocp==7.9.3.1.1
+  Downloading cadquery_ocp-7.9.3.1.1-cp310-cp310-win_amd64.whl.metadata (855 bytes)
+Downloading cadquery_ocp-7.9.3.1.1-cp310-cp310-win_amd64.whl (46.3 MB)
+   ---------------------------------------- 46.3/46.3 MB 19.1 MB/s eta 0:00:00
+Saved d:\cnc1\.codex\native-hpc\deps\ocp-wheels\cadquery_ocp-7.9.3.1.1-cp310-cp310-win_amd64.whl
+Successfully downloaded cadquery-ocp
+
+[notice] A new release of pip is available: 24.3.1 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip

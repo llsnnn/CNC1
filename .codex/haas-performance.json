@@ -1,0 +1,532 @@
+{
+  "date": "2026-11-17T03:46:09.105Z",
+  "executor": "Codex",
+  "url": "http://127.0.0.1:8766/",
+  "runtime": "Edge headless Chromium + SwiftShader software renderer",
+  "viewport": {
+    "width": 1600,
+    "height": 1000
+  },
+  "errors": [],
+  "initialLoadMs": 2896,
+  "initialModel": {
+    "id": "mill-original",
+    "name": "原有三轴铣床",
+    "system": "mill",
+    "loading": false,
+    "capabilities": {
+      "realCAD": false,
+      "axes": true,
+      "legacy": true
+    },
+    "meshes": 161,
+    "triangles": 31440,
+    "cachedInstances": 1,
+    "point": [
+      0,
+      0,
+      50
+    ],
+    "relativeTip": [
+      0,
+      0,
+      50
+    ]
+  },
+  "initialMemory": {
+    "geometries": 176,
+    "textures": 3,
+    "frame": 36,
+    "calls": 352,
+    "triangles": 368986,
+    "points": 0,
+    "lines": 6100
+  },
+  "initialFrames": {
+    "frames": 120,
+    "elapsedMs": 2412.30000000149,
+    "meanMs": 20.102500000012416,
+    "p95Ms": 6.100000000000364,
+    "maxMs": 1691.0000000014898
+  },
+  "firstSwitchMs": 48,
+  "firstSwitch": {
+    "id": "haas-mill",
+    "changed": true
+  },
+  "haas": {
+    "id": "haas-mill",
+    "name": "Haas 精细铣床",
+    "system": "mill",
+    "loading": false,
+    "capabilities": {
+      "realCAD": true,
+      "axes": true,
+      "requiresCalibration": false,
+      "spindle": true,
+      "sourceRotor": false,
+      "manufacturerTravelVerified": false,
+      "calibration": "geometry-reference",
+      "collision": "display-aabb-proxies"
+    },
+    "meshes": 81,
+    "triangles": 117326,
+    "cachedInstances": 2,
+    "point": [
+      0,
+      0,
+      50
+    ],
+    "relativeTip": [
+      0,
+      0,
+      50
+    ],
+    "sourceSha256": "3ac997718f0d48a971af0743413808f054562b432a7f6c1b24c3c40f0ff5c093",
+    "sourceEntities": 49,
+    "coordinateMatrix": [
+      2.1,
+      0,
+      0,
+      0,
+      0,
+      2.1,
+      0,
+      0,
+      0,
+      0,
+      2.1,
+      0,
+      -5074.011558437651,
+      -1601.0421529476416,
+      1555.4208832915638,
+      1
+    ],
+    "tablePosition": [
+      0,
+      0,
+      0
+    ],
+    "spindlePosition": [
+      0,
+      530,
+      0
+    ],
+    "spindleInterfaceScene": [
+      0,
+      530,
+      0
+    ],
+    "tableOriginScene": [
+      0,
+      28,
+      0
+    ],
+    "mountGap": 0,
+    "calibration": "geometry-reference",
+    "sourceRotor": false,
+    "manufacturerTravelVerified": false,
+    "limitations": [
+      "未提供可验证的厂商行程、轴参考点、丝杠、滑鞍或独立主轴转子；不据此配置厂商软限位。",
+      "显示主轴箱经几何接口与现有黄色刀柄挂接。主轴转动由现有刀具动画表示，不旋转整个头箱。",
+      "干涉仅使用来自台面/头箱几何包围盒的显示代理，不是准确机床碰撞认证。",
+      "原STEP的3个刀库实体未通过本机OCCT实体有效性检查，但其三角化网格均保留；不自动修复原资料。"
+    ],
+    "collisionProxies": "measured head/table bounds"
+  },
+  "haasMemory": {
+    "geometries": 257,
+    "textures": 3,
+    "frame": 37,
+    "calls": 96,
+    "triangles": 270362,
+    "points": 0,
+    "lines": 6004
+  },
+  "haasFrames": {
+    "frames": 120,
+    "elapsedMs": 1361.9000000014903,
+    "meanMs": 11.349166666679086,
+    "p95Ms": 6.100000000000364,
+    "maxMs": 640.9000000014903
+  },
+  "repeats": [
+    {
+      "index": 1,
+      "id": "haas-mill",
+      "elapsedMs": 2,
+      "result": {
+        "id": "haas-mill",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 37,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 2,
+      "id": "mill-original",
+      "elapsedMs": 2,
+      "result": {
+        "id": "mill-original",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 38,
+        "calls": 352,
+        "triangles": 368986,
+        "points": 0,
+        "lines": 6100
+      }
+    },
+    {
+      "index": 3,
+      "id": "haas-mill",
+      "elapsedMs": 3,
+      "result": {
+        "id": "haas-mill",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 38,
+        "calls": 352,
+        "triangles": 368986,
+        "points": 0,
+        "lines": 6100
+      }
+    },
+    {
+      "index": 4,
+      "id": "mill-original",
+      "elapsedMs": 7,
+      "result": {
+        "id": "mill-original",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 5,
+      "id": "haas-mill",
+      "elapsedMs": 3,
+      "result": {
+        "id": "haas-mill",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 6,
+      "id": "mill-original",
+      "elapsedMs": 2,
+      "result": {
+        "id": "mill-original",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 7,
+      "id": "haas-mill",
+      "elapsedMs": 1,
+      "result": {
+        "id": "haas-mill",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 8,
+      "id": "mill-original",
+      "elapsedMs": 1,
+      "result": {
+        "id": "mill-original",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 9,
+      "id": "haas-mill",
+      "elapsedMs": 1,
+      "result": {
+        "id": "haas-mill",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 10,
+      "id": "mill-original",
+      "elapsedMs": 1,
+      "result": {
+        "id": "mill-original",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 11,
+      "id": "haas-mill",
+      "elapsedMs": 1,
+      "result": {
+        "id": "haas-mill",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 12,
+      "id": "mill-original",
+      "elapsedMs": 1,
+      "result": {
+        "id": "mill-original",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 13,
+      "id": "haas-mill",
+      "elapsedMs": 1,
+      "result": {
+        "id": "haas-mill",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 14,
+      "id": "mill-original",
+      "elapsedMs": 1,
+      "result": {
+        "id": "mill-original",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 15,
+      "id": "haas-mill",
+      "elapsedMs": 0,
+      "result": {
+        "id": "haas-mill",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 16,
+      "id": "mill-original",
+      "elapsedMs": 1,
+      "result": {
+        "id": "mill-original",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 17,
+      "id": "haas-mill",
+      "elapsedMs": 1,
+      "result": {
+        "id": "haas-mill",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 18,
+      "id": "mill-original",
+      "elapsedMs": 1,
+      "result": {
+        "id": "mill-original",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 19,
+      "id": "haas-mill",
+      "elapsedMs": 1,
+      "result": {
+        "id": "haas-mill",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    },
+    {
+      "index": 20,
+      "id": "mill-original",
+      "elapsedMs": 1,
+      "result": {
+        "id": "mill-original",
+        "changed": true
+      },
+      "memory": {
+        "geometries": 257,
+        "textures": 3,
+        "frame": 39,
+        "calls": 96,
+        "triangles": 270362,
+        "points": 0,
+        "lines": 6004
+      }
+    }
+  ],
+  "finalMemory": {
+    "geometries": 257,
+    "textures": 3,
+    "frame": 39,
+    "calls": 96,
+    "triangles": 270362,
+    "points": 0,
+    "lines": 6004
+  },
+  "finalFrames": {
+    "frames": 120,
+    "elapsedMs": 2931.2999999970198,
+    "meanMs": 24.427499999975165,
+    "p95Ms": 6.200000000000728,
+    "maxMs": 866.6000000000004
+  },
+  "pass": true
+}

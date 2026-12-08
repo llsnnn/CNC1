@@ -1,0 +1,7 @@
+cases: identical, 233283 bytes, SHA256 de037460b03b7e23432cf982634586042e2a878981b400916d7b10ee5b62e5ef
+case-results: identical, 36728 bytes, SHA256 a4e95c1ffef2dbbc7f04e4c67d27a54abba79d81f946d535c83d778968b90d15
+slot-results: identical, 420540 bytes, SHA256 04a9abcc34bdff3d9ca05dc55afb19eb751d4130bab1b0cf0b84983bcfff8f63
+fixed-axis-debug-final: treated slot centers 43192
+fixed-axis-debug-final: unresolved cause counts Counter({'1': 18, '2': 1})
+fixed-axis-release-final: treated slot centers 43192
+fixed-axis-release-final: unresolved cause counts Counter({'1': 18, '2': 1})

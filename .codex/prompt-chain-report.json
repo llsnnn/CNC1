@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-25T15:44:51.213Z",
+  "executor": "Codex",
+  "pass": true,
+  "checkpoints": {
+    "power-off": "先按“电源”接通机床电源。",
+    "blocked-pointer": "先按“电源”接通机床电源。",
+    "reset-required": "先按 RESET 清除启动或急停状态。",
+    "emergency-stop": "先按“急停”释放急停，再按 RESET 清除状态。",
+    "emergency-released": "先按 RESET 清除启动或急停状态。",
+    "power-still-off": "先按“电源”接通机床电源。",
+    "power-on-reset": "先按“伺服”使能轴伺服。",
+    "reference-missing": "先按 JOG → REF POINT，逐个选择未回参考点的轴 X、Y、Z、A、C 并按“+”（此仿真模型）。",
+    "remaining-axes": "逐个选择未回参考点的轴 Y、Z、A、C 并按“+”（此仿真模型）。",
+    "reference-direction": "回参考点时，请选择待回参考的轴并按“+”（此仿真模型）。",
+    "wrong-mode": "先切换到 AUTO 运行主程序，或切换到 MDA 输入程序段。",
+    "door-open": "先按舱门开关关闭舱门。",
+    "mda-empty": "MDA 输入为空：先打开 MACHINE 页面，在 MDA 程序框输入 NC 程序段。",
+    "mda-compile": "先在 MACHINE 页的 MDA 程序框修正报警所指的程序段，再按 CYCLE START。",
+    "mode-held": "通道已暂停；按 CYCLE START 继续执行至完成，或按 RESET 结束后重试。",
+    "mda-held": "通道已暂停；按 CYCLE START 继续执行至完成，或按 RESET 结束后重试。",
+    "parameters-held": "通道已暂停；按 CYCLE START 继续执行至完成，或按 RESET 结束后重试。",
+    "current-program-held": "通道已暂停；按 CYCLE START 继续执行至完成，或按 RESET 结束后重试。",
+    "program-selection-held": "通道已暂停；按 CYCLE START 继续执行至完成，或按 RESET 结束后重试。",
+    "save-unchanged": "程序没有改动；编辑程序后再按“保存”。"
+  },
+  "final": {
+    "mode": "AUTO",
+    "running": false,
+    "program": "DMU75_DEMO.MPF",
+    "point": [
+      8,
+      0,
+      50
+    ],
+    "references": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "errors": []
+}

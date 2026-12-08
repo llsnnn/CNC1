@@ -1,0 +1,213 @@
+/* SINUMERIK Operate 显示区、OP 键盘、MCP 与仿真辅助控制。 */
+dialog.cnc-drawer:has(.operate-console) {
+  background: #d2d8db;
+  padding: 11px;
+}
+dialog.cnc-drawer:has(.operate-console) .drawer-head { margin: 0 0 6px; padding: 0 0 5px; }
+dialog.cnc-drawer:has(.operate-console) .drawer-head h2 { font-size: 16px; }
+dialog.cnc-drawer:has(.operate-console) .drawer-head .eyebrow,
+dialog.cnc-drawer:has(.operate-console) #cnc-live-readout { display: none; }
+dialog.cnc-drawer:has(.operate-console) #drawer-body { scrollbar-gutter: auto; }
+.operate-console {
+  --lcd: #e5edf1;
+  --navy: #205481;
+  --teal: #007c80;
+  color: #132f40;
+  font: 13px/1.32 "Segoe UI","Microsoft YaHei",sans-serif;
+  min-width: 0;
+}
+.operate-console *, .operate-console *::before { box-sizing: border-box; }
+.operate-console :is(button,select,input,textarea) { font-family: inherit; }
+.operate-console button { line-height: 1.14; cursor: pointer; }
+.operate-console button:focus-visible { outline: 2px solid #007777; outline-offset: -2px; }
+.operate-console button:disabled { cursor: default; }
+.operate-panel { min-width: 0; background: #424b50; border: 1px solid #3b464a; padding: 8px; }
+.operate-status {
+  display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+  padding: 5px 8px; min-height: 28px; background: #f1f5f6; border-bottom: 2px solid #738e9c;
+  color: #24424f; font-weight: 600; font-size: 12px;
+}
+.operate-status span:last-child { margin-left: auto; }
+.operate-guidance {
+  margin: 0; padding: 4px 8px; border-left: 3px solid #ac720d;
+  background: #fff4d6; color: #49330f; font-size: 12px; overflow-wrap: anywhere;
+}
+.operate-console button[aria-disabled=true] { cursor: help; }
+.operate-led { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #62757b; }
+.operate-led.running { background: #168351; }
+.operate-screen { display: grid; grid-template-columns: clamp(58px,7vw,74px) minmax(0,1fr) clamp(61px,9vw,82px); min-width: 0; min-height:0; }
+.operate-screen-main { min-width: 0; height: clamp(255px,29dvh,300px); padding:0; overflow: auto; background: var(--lcd); border-right: 1px solid #849ba4; }
+.operate-screen-main section { min-width: 0; }
+.operate-title-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 25px; padding: 3px 8px; background: #4e6c83; color: #fff; font-size: 12px; }
+.operate-title-row span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.operate-vsk, .operate-hsk { display: grid; gap: 1px; background: #8598a2; }
+.operate-vsk { grid-template-rows: repeat(8,minmax(0,1fr)); }
+.operate-machine-rail { display:flex; flex-direction:column; gap:6px; padding:7px 5px; background:linear-gradient(145deg,#23313a,#33434a); color:#eef4f5; border-right:1px solid #101a1f; }
+.operate-machine-rail > b { padding-bottom:5px; border-bottom:1px solid #77878a; font-size:11px; }
+.operate-machine-rail > div { display:grid; gap:2px; padding:4px 3px; border:1px solid #56646a; background:#18252b; font-size:9px; }
+.operate-machine-rail > div strong { overflow-wrap:anywhere; color:#9be0b0; font:700 10px var(--mono); }
+.operate-machine-rail > div:has([data-operate-rail-door]) strong { color:#f4d283; }
+.operate-machine-rail > small { margin-top:auto; color:#c5d1d4; font-size:8px; }
+.operate-hsk { grid-template-columns: repeat(8,minmax(0,1fr)); min-height: 39px; }
+.operate-console :is([data-hsk],[data-vsk]) {
+  min-width: 0; min-height: 0; padding: 2px 3px; border: 1px solid; border-color: #f4f7fa #677c89 #657c8b #ecf0f2;
+  border-radius: 0; background: linear-gradient(#dae4e8,#b2c3cc); color: #183342;
+  overflow-wrap: anywhere; font-size: 12px; font-weight: 650;
+}
+.operate-console :is([data-hsk],[data-vsk]):enabled:hover { background: #eff8fb; }
+.operate-console :is([data-hsk],[data-vsk]):disabled { color: #778790; opacity: 1; }
+.operate-console :is([data-hsk],[data-vsk]):is(.selected,[aria-pressed=true]) { background: #275f91; color: white; }
+.operate-values > div { display: grid; grid-template-columns: 39px minmax(72px,1fr) auto; align-items: center; min-height: 27px; padding: 2px 9px; border-bottom: 1px solid #bccbd3; }
+.operate-values strong { font: 600 17px/1.25 var(--number); }
+.operate-values output { text-align: right; font: 600 19px/1.2 var(--mono); font-variant-numeric: tabular-nums; }
+.operate-values small { padding-left: 5px; font-size: 10px; }
+.operate-block { min-height: 45px; margin-top: 6px; background: #edf3f6; border-top: 1px solid #9eafb9; }
+.operate-block small { display: block; padding: 2px 8px; background: var(--navy); color: white; }
+.operate-block code { display: block; padding: 3px 8px; white-space: pre-wrap; }
+.operate-console textarea { display: block; resize: vertical; width: 100%; min-height: 85px; border: 1px solid #849da9; background: #fff; color: #152936; padding: 6px 8px; font: 13px/1.4 var(--mono); }
+.operate-program-list { padding: 6px; display: grid; gap: 1px; }
+.operate-program-list button, .operate-program-view pre button {
+  display: flex; text-align: left; width: 100%; align-items: center; justify-content: space-between;
+  min-height: 28px; background: #eff4f5; border: 1px solid #b4c7d1; border-radius: 0; color: #203848; padding: 3px 9px;
+}
+.operate-program-list button.active, .operate-program-view pre button.active { background: #225d97; color: white; }
+.operate-program-view pre { margin: 0; white-space: pre-wrap; }
+.operate-menu-grid { display: grid; gap: 5px; grid-template-columns: repeat(3,minmax(0,1fr)); padding: 8px; }
+.operate-menu-grid button, .operate-manager-actions button { border: 1px solid #97aab2; color: #173747; background: #d6e2e8; padding: 8px; }
+.operate-mcp { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px 12px; background: #454c50; border-top: 1px solid #9aa4a8; padding: 9px 3px 3px; color: #f6f8f9; }
+.operate-mcp > div { min-width: 0; }
+.operate-mcp :is(.operate-mcp-modes,.operate-mcp-actions,.operate-axis-select,.operate-axis-directions) { display: flex; gap: 4px; align-items: stretch; flex-wrap: wrap; }
+.operate-mcp button, .operate-op button, .operate-op-keys button {
+  min-height: 33px; min-width: 31px; flex: 1; border: 1px solid; border-color: #f1f4f4 #89969d #657078 #eef0f0; border-radius: 2px;
+  box-shadow: 0 1px 0 #192d38; background: #d8dddf; color: #152d39;
+  padding: 3px 4px; font-size: 11px; font-weight: 700;
+}
+.operate-mcp button:is(.selected,[aria-pressed=true]), .operate-op button[aria-pressed=true] { box-shadow: inset 0 3px 0 #51b755; background: #eef5ea; }
+.operate-mcp :is(#cnc-cycle-start,[data-operate-action=start]) { color: white; background: #146c43; border-color: #65ac87 #214b38 #204832 #7dbc99; }
+.operate-mcp :is(#cnc-cycle-stop,#cnc-cycle-pause,[data-operate-action=stop]) { color: white; background: #a13637; border-color: #d18383 #672325 #662224 #ce797a; }
+.operate-mcp :disabled { opacity: .62; }
+.operate-mcp button[aria-disabled=true], .operate-console #cnc-servo[aria-disabled=true] { opacity: .62; }
+.operate-console :is([data-hsk],[data-vsk],#operate-editor-save)[aria-disabled=true] { color: #536975; }
+.operate-console .operate-machine-columns { display: grid; grid-template-columns: 1.4fr 1fr; }
+.operate-machine-columns h3 { margin: 0; background: #c4d3dc; padding: 3px 8px; color: #233c50; font-size: 12px; }
+.operate-machine-columns .operate-values { margin: 0; gap: 0; }
+.operate-machine-columns .operate-values > div { min-height: 28px; }
+.operate-console .operate-tfs { border-left: 1px solid #a7bdc8; }
+.operate-tfs h3 { background: var(--navy); color: white; }
+.operate-tfs > div { display: grid; grid-template-columns: 29px 1fr; align-items: start; min-height: 43px; padding: 4px 7px; border-bottom: 1px solid #aabdc8; }
+.operate-tfs b { grid-row: span 2; font: 600 17px var(--number); }
+.operate-tfs strong { font: 600 15px var(--mono); }
+.operate-tfs small { color: #425861; font-size: 10px; }
+.operate-block { padding: 0; gap: 0; }
+.operate-console .operate-block small, .operate-console .operate-title-row span { color: white; }
+.operate-detail { padding: 5px 8px; }
+.operate-detail b { margin-right: 10px; }
+.operate-op { display: flex; align-items: center; gap: 8px; padding: 7px 1px; color: #e1ebed; border-top: 3px solid #263840; }
+.operate-op > span { padding: 0 5px; font: 700 11px var(--number); }
+.operate-op-keys { flex: 1; display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 4px; }
+.operate-console .operate-op-keys button { min-width: 0; color: #163342; font-size: 10px; }
+.operate-console .operate-mcp:has(.operate-key-bank) { grid-template-columns: .95fr 1fr 1.28fr; }
+.operate-key-bank > b, .operate-overrides > b { display: block; margin-bottom: 3px; color: #c3d0d5; font-size: 10px; font-weight: 600; }
+.operate-console .operate-key-bank .operate-mcp-modes, .operate-console .operate-key-bank .operate-mcp-actions { display: grid; grid-template-columns: 1fr 1fr; }
+.operate-console .operate-key-bank .operate-axis-select { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); }
+.operate-console .operate-key-bank button { min-width: 0; }
+.operate-console .operate-mcp button[aria-pressed=true] { color: #163d31; }
+.operate-console .operate-dir-head { display: flex; justify-content: space-between; padding: 4px 9px; border-bottom: 1px solid #a3b5bf; background: #d1dde3; }
+.operate-console .operate-area-info { padding: 11px 8px; color: #22465b; }
+.operate-console .operate-status [data-path] { overflow-wrap: anywhere; }
+.operate-axis-directions { padding-top: 3px; }
+.operate-overrides { grid-column:1/-1; display:grid; grid-template-columns:54px repeat(3,minmax(0,1fr)); align-items:stretch; gap:6px; padding:7px; border:1px solid #727d81; border-radius:5px; background:linear-gradient(140deg,#30393d,#485054); }
+.operate-overrides > b { align-self:center; text-align:center; color:#e4ebed; font-size:11px; }
+.operate-overrides > b small { color:#bcc8cb; font-size:9px; font-weight:400; }
+.operate-dial { display:grid; justify-items:center; align-content:start; gap:3px; min-width:0; padding:4px; border:1px solid #899398; border-radius:4px; background:linear-gradient(#606b70,#3d484c); }
+.operate-dial > b { color:#f4f6f6; font-size:10px; }
+.operate-dial-control { display:flex; align-items:center; justify-content:center; gap:5px; }
+.operate-dial-control button { flex:0 0 28px; min-height:28px; padding:2px; font-size:15px; }
+.operate-dial-face { position:relative; display:grid; place-items:center; width:37px; height:37px; border:2px solid #b8c2c5; border-radius:50%; background:repeating-conic-gradient(#182227 0 4deg,#435156 4deg 8deg); box-shadow:inset 0 0 0 3px #2c373c,0 2px 3px #111a1d; }
+.operate-dial-face::before { content:""; position:absolute; inset:6px; border-radius:50%; background:radial-gradient(circle at 35% 28%,#748287,#263237 68%); }
+.operate-dial-face i { position:absolute; z-index:1; width:2px; height:13px; top:4px; left:calc(50% - 1px); border-radius:2px; background:#f2d271; transform:rotate(var(--dial-angle,0deg)); transform-origin:50% 14px; }
+.operate-dial output { color:#fff2ae; font:700 12px var(--mono); }
+.operate-dial input[type=range] { width:min(100%,110px); min-height:14px; accent-color:#e0c167; }
+.operate-dial small { color:#d2dcde; text-align:center; font-size:8px; }
+.operate-jog-settings, .operate-handwheel { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:5px; min-width:0; padding:5px; border:1px solid #788388; border-radius:4px; background:#333d41; color:#f0f4f5; font-size:10px; }
+.operate-manual-settings { grid-column:1/-1; display:grid; grid-template-columns:1fr 1.2fr; gap:5px; }
+.operate-jog-settings label { display:flex; align-items:center; gap:5px; }
+.operate-jog-settings select { max-width:160px; min-height:30px; }
+.operate-jog-settings small, .operate-handwheel small { flex-basis:100%; text-align:center; color:#ccd5d7; font-size:9px; }
+.operate-handwheel output { min-width:75px; color:#f4e6b0; text-align:center; font-family:var(--mono); }
+.operate-handwheel > b { margin-right:3px; }
+.operate-handwheel > span { display:grid; place-items:center; min-width:28px; height:28px; border-radius:3px; background:#c7d4d8; color:#183340; font-weight:700; }
+.operate-run-state { display:flex; align-items:center; flex-wrap:wrap; gap:9px; padding:5px 8px; background:#d2dfe5; border-block:1px solid #a5b8c1; font-size:10px; }
+.operate-run-state span { display:inline-flex; align-items:center; gap:4px; }
+.operate-run-state strong, .operate-run-state b { font-size:11px; }
+.operate-state-led { width:8px; height:8px; border-radius:50%; background:#60747a; }
+.operate-state-led.active { background:#159152; box-shadow:0 0 5px #159152; }
+.operate-state-led.alarm { background:#bd3030; box-shadow:0 0 5px #bd3030; }
+.operate-stop-reason { padding:5px 8px; border-left:3px solid #b57c19; background:#fff1cf; color:#49350f; font-size:11px; }
+.operate-position-meta { display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px 10px; padding:4px 8px; color:#3e5661; font-size:9px; }
+.operate-aux { grid-column: 1/-1; color: #e3ebee; font-size: 11px; }
+.operate-aux summary { cursor: pointer; padding: 2px 0; }
+.operate-aux > div { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 4px 0; }
+.operate-console #cnc-estop { color: #fff; background: #a73333; border: 3px solid #e3bc55; }
+.operate-console .cnc-console-head { min-height: 32px; padding: 4px 7px; }
+/* 附图中的操纵台关系：左侧电气/倍率竖栏，右侧 OP、输入键盘及通道键。 */
+.operate-control-deck { display:grid; grid-template-columns:112px minmax(0,1fr); gap:8px; padding-top:7px; }
+.operate-operator-keys { display:flex; flex-direction:column; min-width:0; }
+.operate-mcp-rail { align-self:start; padding:6px; border:1px solid #869399; border-radius:7px; background:#263136; }
+.operate-console .operate-mcp-rail .cnc-console-electrical { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px; margin:0 0 6px; }
+.operate-console .operate-mcp-rail .cnc-console-electrical button { justify-content:center; min-width:0; padding:4px 1px; }
+.operate-console .operate-mcp-rail #cnc-estop { grid-column:1/-1; justify-self:center; width:48px; height:48px; border:6px solid #e6c04f; border-radius:50%; background:radial-gradient(circle at 35% 30%,#d8544f,#9b2428 70%); color:#fff; box-shadow:0 2px 3px #111; }
+.operate-mcp-rail .operate-overrides { display:grid; grid-template-columns:minmax(0,1fr); gap:5px; padding:0; border:0; background:none; }
+.operate-mcp-rail .operate-overrides > b { margin:0; text-align:center; font-size:10px; }
+.operate-mcp-rail .operate-overrides > b small { display:block; }
+.operate-mcp-rail .operate-dial-control { gap:2px; }
+.operate-mcp-rail .operate-dial-control button { flex-basis:23px; min-width:23px; min-height:26px; color:#152d39; background:#d8dddf; border:1px solid #aab6ba; border-radius:2px; }
+.operate-mcp-rail .operate-dial-face { width:31px; height:31px; }
+.operate-mcp-rail .operate-dial-face i { height:10px; transform-origin:50% 11px; }
+.operate-nc-keyboard { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:3px; padding:6px; border:1px solid #74848b; border-radius:4px; background:#1d292f; }
+.operate-operator-keys > .operate-mcp { order:1; margin-bottom:6px; }
+.operate-operator-keys > .operate-nc-keyboard { order:2; }
+.operate-console-accessories { order:3; display:flex; align-items:center; flex-wrap:wrap; gap:6px; padding-top:6px; }
+.operate-console-accessories button { display:flex; align-items:center; gap:4px; min-height:27px; padding:4px 7px; border:1px solid #92a3aa; border-radius:3px; background:#d6e1e4; color:#1d3d48; font-size:10px; }
+.operate-console-accessories button svg { width:14px; height:14px; }
+.operate-console .operate-tfs > div > small { grid-column:2; }
+.operate-console .operate-position-meta { font-size:10px; }
+.operate-nc-keyboard button { min-width:0; min-height:25px; padding:2px 0; border:1px solid #b1bbc0; border-radius:2px; background:linear-gradient(#edf0ee,#bfc9c9); color:#172d35; box-shadow:0 1px 0 #0a1418; font:600 10px/1 var(--mono); }
+.operate-nc-keyboard button:nth-child(12n+10), .operate-nc-keyboard button:nth-child(12n+11), .operate-nc-keyboard button:nth-child(12n+12) { background:#dbe4e5; }
+.operate-nc-keyboard button[data-nc-key=INPUT] { background:#e6cf67; color:#302d1d; font-size:8px; }
+.operate-nc-keyboard button[data-nc-key=INSERT] { background:#bdd7d4; font-size:8px; }
+.operate-nc-keyboard button[aria-pressed=true] { box-shadow:inset 0 3px 0 #218661; }
+.operate-console .operate-operator-keys .operate-op { padding-top:0; border-top:0; }
+.operate-console .operate-operator-keys .operate-op-keys { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.operate-console .operate-operator-keys .operate-op-keys button { min-height:27px; }
+@media(max-width:650px) {
+  .operate-panel { padding: 4px; }
+  .operate-hsk { min-height: 38px; }
+  .operate-console :is([data-hsk],[data-vsk]) { font-size: 10px; }
+  .operate-screen { grid-template-columns:48px minmax(0,1fr) 52px; }
+  .operate-machine-rail { padding:5px 3px; gap:4px; }
+  .operate-machine-rail > div { padding:3px 2px; font-size:8px; }
+  .operate-mcp { grid-template-columns:repeat(2,minmax(0,1fr)); gap:6px; }
+  .operate-console .operate-mcp:has(.operate-key-bank) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .operate-console .operate-cycle-bank { grid-column:1/-1; }
+  .operate-overrides { grid-column:1/-1; grid-template-columns:repeat(3,minmax(0,1fr)); gap:4px; padding:5px; }
+  .operate-overrides > b { grid-column:1/-1; text-align:left; }
+  .operate-dial { padding:3px 2px; }
+  .operate-dial-control { gap:2px; }
+  .operate-dial-control button { flex-basis:25px; min-height:27px; }
+  .operate-dial-face { width:30px; height:30px; }
+  .operate-dial-face i { height:10px; transform-origin:50% 11px; }
+  .operate-jog-settings, .operate-handwheel { grid-column:1/-1; }
+  .operate-manual-settings { grid-template-columns:minmax(0,1fr); }
+  .operate-console .operate-machine-columns { grid-template-columns:minmax(0,1fr); }
+  .operate-console .operate-tfs { border-left:0; }
+  .operate-control-deck { grid-template-columns:minmax(0,1fr); }
+  .operate-mcp-rail { display:grid; grid-template-columns:76px minmax(0,1fr); align-items:start; gap:5px; }
+  .operate-mcp-rail .operate-overrides { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .operate-mcp-rail .operate-overrides > b { grid-column:1/-1; }
+  .operate-mcp-rail .operate-dial-control button { flex-basis:19px; min-width:19px; }
+  .operate-mcp-rail .operate-dial-face { width:26px; height:26px; }
+  .operate-nc-keyboard { gap:2px; padding:4px; }
+  .operate-nc-keyboard button { min-height:28px; font-size:9px; }
+  .operate-nc-keyboard button:is([data-nc-key=INPUT],[data-nc-key=INSERT]) { font-size:6px; }
+}

@@ -1,0 +1,17 @@
+{
+  "dateLocal": "2026-12-07 17:40:45 +08:00",
+  "processes": [
+    {
+      "Id": 54060,
+      "ProcessName": "python",
+      "WorkingSet64": 256184320,
+      "PeakWorkingSet64": 262836224
+    },
+    {
+      "Id": 63692,
+      "ProcessName": "node",
+      "WorkingSet64": 761335808,
+      "PeakWorkingSet64": 947417088
+    }
+  ]
+}

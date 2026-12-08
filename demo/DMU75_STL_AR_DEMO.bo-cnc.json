@@ -1,0 +1,151 @@
+{
+  "format": "bo-cnc-workspace",
+  "version": 4,
+  "system": "five-axis",
+  "machineModels": {
+    "five-axis": "dmg75-sinumerik-5x"
+  },
+  "program": {
+    "name": "DMU75_STL_AR_DEMO.MPF",
+    "text": "; BO CNC Studio / DMU 75\n; L 形毛坯 20 x 20 x 6 mm，G54 原点取包围盒顶面中心。\n; T1 仿真平底刀直径 1.5 mm。A、C 固定为零。\nN10 G17 G90 G710 G54\nN20 G0 Z12\nN30 G0 X4.5 Y-8 A0 C0\nN40 S1200 M3\nN50 G1 Z-2 F180\n; 圆心 (0,-8)，逆时针半圆，弧顶 (0,-3.5)。\nN60 G3 I-4.5 AR=180 F360\nN70 G0 Z12\nN80 G0 X-12 Y-12\nN90 M5\nN100 M30\n"
+  },
+  "settings": {
+    "stock": [
+      20,
+      20,
+      6
+    ],
+    "stockShape": "custom-mesh",
+    "customStock": {
+      "name": "DMU75_STL_AR_DEMO.stl",
+      "dimensions": [
+        20,
+        20,
+        6
+      ],
+      "vertices": [
+        -10,
+        -10,
+        -6,
+        -10,
+        10,
+        -6,
+        -2,
+        10,
+        -6,
+        10,
+        -2,
+        -6,
+        10,
+        -10,
+        -6,
+        -2,
+        -2,
+        -6,
+        -2,
+        10,
+        0,
+        -10,
+        10,
+        0,
+        -10,
+        -10,
+        0,
+        10,
+        -10,
+        0,
+        10,
+        -2,
+        0,
+        -2,
+        -2,
+        0
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0,
+        0,
+        2,
+        5,
+        5,
+        3,
+        0,
+        6,
+        7,
+        8,
+        8,
+        9,
+        10,
+        11,
+        6,
+        8,
+        8,
+        10,
+        11,
+        0,
+        4,
+        8,
+        4,
+        9,
+        8,
+        4,
+        3,
+        9,
+        3,
+        10,
+        9,
+        3,
+        5,
+        10,
+        5,
+        11,
+        10,
+        5,
+        2,
+        11,
+        2,
+        6,
+        11,
+        2,
+        1,
+        6,
+        1,
+        7,
+        6,
+        1,
+        0,
+        7,
+        0,
+        8,
+        7
+      ]
+    },
+    "voxelResolutionMm": 0.25,
+    "shadows": false,
+    "sweepOnly": false,
+    "fixtureBoxes": []
+  },
+  "controller": {
+    "setupTool": 1,
+    "workOffsets": {
+      "54": [
+        0,
+        0,
+        0
+      ]
+    },
+    "tools": {
+      "1": {
+        "name": "半圆槽仿真平刀 D1.5",
+        "shape": "flat",
+        "radius": 0.75,
+        "cuttingLength": 6,
+        "physicalLength": 0
+      }
+    }
+  }
+}

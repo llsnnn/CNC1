@@ -1,0 +1,350 @@
+{
+  "date": "2026-11-19T07:06:00.035Z",
+  "errors": [],
+  "method": "完整程序经同一插补器加速推进；每虚拟帧250ms，进给1000倍、快速100倍，仅用于自动验收。",
+  "loaded": {
+    "system": "five-axis",
+    "profile": "sinumerik-840dsl",
+    "model": "dmg75-sinumerik-5x",
+    "points": 287765,
+    "issue": null,
+    "dimensions": [
+      160,
+      160,
+      92
+    ],
+    "stock": {
+      "shape": "cylinder",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 1,
+      "voxelChunkSize": 16,
+      "stockFitsPath": false,
+      "removedVoxels": 0,
+      "removedVolumeMm3": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 0,
+      "cutSamples": 0,
+      "materialVoxels": 1849936,
+      "cutProgress": 0
+    },
+    "material": "Ti6Al4V",
+    "guideIssue": null,
+    "persistentBytes": 5937,
+    "tools": {
+      "7": {
+        "name": "AP238 T7 圆角立铣刀",
+        "shape": "bull",
+        "radius": 5,
+        "cornerRadius": 2,
+        "ballRadius": 0,
+        "taperAngle": 0,
+        "cuttingLength": 35,
+        "physicalLength": 0,
+        "length": 0,
+        "lengthWear": 0,
+        "radiusWear": 0,
+        "sourceEntity": "id126563",
+        "note": "仿真挂点增量为 0，参与体积去料的刃长假设为 35 mm。"
+      },
+      "8": {
+        "name": "AP238 T8 锥球刀",
+        "shape": "taper-ball",
+        "radius": 3.7958585,
+        "cornerRadius": 4,
+        "ballRadius": 4,
+        "taperAngle": 3,
+        "cuttingLength": 35,
+        "physicalLength": 0,
+        "length": 0,
+        "lengthWear": 0,
+        "radiusWear": 0,
+        "sourceEntity": "id126633",
+        "note": "仿真挂点增量为 0，参与体积去料的刃长假设为 35 mm。"
+      },
+      "9": {
+        "name": "AP238 T9 圆角立铣刀",
+        "shape": "bull",
+        "radius": 4,
+        "cornerRadius": 2,
+        "ballRadius": 0,
+        "taperAngle": 0,
+        "cuttingLength": 35,
+        "physicalLength": 0,
+        "length": 0,
+        "lengthWear": 0,
+        "radiusWear": 0,
+        "sourceEntity": "id126598",
+        "note": "仿真挂点增量为 0，参与体积去料的刃长假设为 35 mm。"
+      },
+      "10": {
+        "name": "AP238 T10 锥球刀",
+        "shape": "taper-ball",
+        "radius": 2.8468935,
+        "cornerRadius": 3,
+        "ballRadius": 3,
+        "taperAngle": 3,
+        "cuttingLength": 35,
+        "physicalLength": 0,
+        "length": 0,
+        "lengthWear": 0,
+        "radiusWear": 0,
+        "sourceEntity": "id126668",
+        "note": "仿真挂点增量为 0，参与体积去料的刃长假设为 35 mm。"
+      }
+    }
+  },
+  "kinematics": {
+    "samples": 2012,
+    "maxTipMm": 0.0000016471926014035265,
+    "maxAxisVectorError": 1.1977635774976401e-8
+  },
+  "execution": {
+    "frames": 757,
+    "peakRpm": 4775,
+    "maxMountGap": 0,
+    "toolOrder": [
+      1,
+      7,
+      9,
+      7,
+      8,
+      10
+    ],
+    "phases": [
+      "retract",
+      "index",
+      "exchange",
+      "engage"
+    ],
+    "rotarySamples": [
+      [
+        -35.486743,
+        56.427832
+      ],
+      [
+        29.969689,
+        78.463554
+      ],
+      [
+        86.81254,
+        -30.171462
+      ],
+      [
+        -93.59153,
+        78.507056
+      ],
+      [
+        84.801872,
+        68.388084
+      ],
+      [
+        50.253885,
+        17.99283
+      ],
+      [
+        -34.022103,
+        -104.857697
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -25.949738,
+        -63.440336
+      ],
+      [
+        -49.606895,
+        116.543351
+      ],
+      [
+        33.795814,
+        18.102996
+      ],
+      [
+        0.89824,
+        148.302257
+      ],
+      [
+        -62.673346,
+        2.291817
+      ],
+      [
+        -63.977151,
+        4.922845
+      ],
+      [
+        33.634297,
+        -106.774552
+      ],
+      [
+        41.855769,
+        -110.837397
+      ],
+      [
+        11.452977,
+        20.183767
+      ],
+      [
+        51.863648,
+        -83.831969
+      ],
+      [
+        38.923599,
+        0.122133
+      ],
+      [
+        -22.229319,
+        -122.030811
+      ],
+      [
+        -40.493622,
+        -94.845929
+      ],
+      [
+        -47.001987,
+        -60.226935
+      ],
+      [
+        48.266087,
+        -155.444839
+      ],
+      [
+        87.672407,
+        -80.621589
+      ],
+      [
+        67.181883,
+        -11.227386
+      ]
+    ],
+    "alarm": "",
+    "progress": 1,
+    "running": false,
+    "spindle": false,
+    "rotary": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "position": [
+      0,
+      150,
+      300
+    ],
+    "removal": {
+      "shape": "cylinder",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 1,
+      "voxelChunkSize": 16,
+      "stockFitsPath": false,
+      "removedVoxels": 1166587,
+      "removedVolumeMm3": 1166587,
+      "dirtyChunks": 0,
+      "cutSegments": 288615,
+      "cutSamples": 998296,
+      "materialVoxels": 683349,
+      "cutProgress": 1
+    },
+    "blockCount": 287764,
+    "pointCount": 287765,
+    "elapsed": 24.909042691432692,
+    "wallMs": 133067.89999997616
+  },
+  "undercut": {
+    "before": {
+      "stats": {
+        "shape": "box",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 1,
+        "voxelChunkSize": 8,
+        "stockFitsPath": true,
+        "removedVoxels": 0,
+        "removedVolumeMm3": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 0,
+        "cutSamples": 0,
+        "materialVoxels": 8000,
+        "cutProgress": 0
+      },
+      "cavity": true,
+      "above": true,
+      "below": true,
+      "sidewall": true,
+      "openSide": true,
+      "back": true
+    },
+    "sidecut": {
+      "stats": {
+        "shape": "box",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 1,
+        "voxelChunkSize": 8,
+        "stockFitsPath": true,
+        "removedVoxels": 352,
+        "removedVolumeMm3": 352,
+        "dirtyChunks": 0,
+        "cutSegments": 1,
+        "cutSamples": 3,
+        "materialVoxels": 7648,
+        "cutProgress": 1
+      },
+      "cavity": false,
+      "above": true,
+      "below": true,
+      "sidewall": true,
+      "openSide": false,
+      "back": true
+    },
+    "rewind": {
+      "stats": {
+        "shape": "box",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 1,
+        "voxelChunkSize": 8,
+        "stockFitsPath": true,
+        "removedVoxels": 0,
+        "removedVolumeMm3": 0,
+        "dirtyChunks": 0,
+        "cutSegments": 0,
+        "cutSamples": 0,
+        "materialVoxels": 8000,
+        "cutProgress": 0
+      },
+      "cavity": true,
+      "above": true,
+      "below": true,
+      "sidewall": true,
+      "openSide": true,
+      "back": true
+    },
+    "replay": {
+      "stats": {
+        "shape": "box",
+        "sweepOnly": false,
+        "voxelMode": true,
+        "voxelResolutionMm": 1,
+        "voxelChunkSize": 8,
+        "stockFitsPath": true,
+        "removedVoxels": 352,
+        "removedVolumeMm3": 352,
+        "dirtyChunks": 0,
+        "cutSegments": 1,
+        "cutSamples": 3,
+        "materialVoxels": 7648,
+        "cutProgress": 1
+      },
+      "cavity": false,
+      "above": true,
+      "below": true,
+      "sidewall": true,
+      "openSide": false,
+      "back": true
+    }
+  }
+}

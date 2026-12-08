@@ -1,0 +1,3258 @@
+{
+  "workload": "P01-native-hpc-auto-short-v1",
+  "workspace": {
+    "format": "bo-cnc-workspace",
+    "version": 4,
+    "system": "five-axis",
+    "program": {
+      "name": "NATIVE_HPC_P01.MPF",
+      "text": "%_N_NATIVE_HPC_P01_MPF\nG17 G90 G94 G710 G54 TRAFOOF\nG0 X-35 Y-15 Z12 A0 C0\nS2000 M3\nG1 Z-12 F3000\nG1 X35 F6000\nG1 Y15\nG1 X-35\nG1 X35\nG0 Z60\nM5\nM30"
+    },
+    "settings": {
+      "stock": [
+        112,
+        96,
+        32
+      ],
+      "stockShape": "box",
+      "voxelMode": "sparse",
+      "voxelResolutionMm": 0.5,
+      "voxelChunkSize": 16,
+      "shadows": false
+    },
+    "controller": {
+      "setupTool": 1,
+      "workOffsets": {
+        "54": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tools": {
+        "1": {
+          "name": "H0 P01 平底刀",
+          "shape": "flat",
+          "radius": 17,
+          "cuttingLength": 34,
+          "physicalLength": 0
+        }
+      }
+    }
+  },
+  "programSha256": "710677b7718facab9c6dcd33c6f38e397ab8e676424ae0b502d4cbbb6eef5148",
+  "workspaceSha256": "05b3b53847fa3faff8c785bc79b8a15ee36b7665e187b14b333b7709111058c1",
+  "code": "真实 Edge AUTO 从 NC 准备到 M30 与最终可见材料发布；原有碰撞与显示开启",
+  "repeats": 1,
+  "backends": [
+    "B3"
+  ],
+  "baselinePath": "D:\\CNC1\\.codex\\native-hpc\\raw\\ui-h0-interactive\\interactive\\benchmark.json",
+  "runs": [],
+  "pass": false,
+  "failedRun": {
+    "running": false,
+    "progress": 1,
+    "elapsed": 4.140959106252513,
+    "points": 11,
+    "resumeProgress": null,
+    "alarm": "",
+    "cutIndex": 10,
+    "cutT": 0,
+    "material": {
+      "shape": "box",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 0.5,
+      "voxelChunkSize": 16,
+      "stockFitsPath": true,
+      "removedVoxels": 607968,
+      "removedVolumeMm3": 75996,
+      "displayedRemovedVoxels": 607968,
+      "displayedRemovedVolumeMm3": 75996,
+      "displayedProgress": 1,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 175,
+      "cutSamples": 1300,
+      "materialVoxels": 2144544,
+      "cutProgress": 1,
+      "targetProgress": 1,
+      "cutWorkMs": 0,
+      "meshWorkMs": 0,
+      "gpuAvailable": true,
+      "gpuError": null,
+      "gpuDevice": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "gpuPending": false,
+      "gpuBatches": 175,
+      "gpuMilliseconds": 1889.199999988079,
+      "materialBackend": "native-cuda",
+      "nativeStockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+      "nativeStockVersion": "175",
+      "pendingSegments": 0
+    },
+    "frames": 624,
+    "draw": false,
+    "materialReady": true,
+    "native": [
+      {
+        "requestBytes": 352180,
+        "wallToResponseHeadersMs": 18.69999998807907,
+        "status": 200,
+        "method": "PUT",
+        "responseBytes": 166
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 13.399999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "ca701dfe-06d7-44da-8805-798da988eb6d",
+          "sequence": "1",
+          "stockVersionBefore": "0",
+          "version": "1",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 6.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "f43a3889-1df8-47c2-ae29-7203e0c1f88a",
+          "sequence": "2",
+          "stockVersionBefore": "1",
+          "version": "2",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 6.899999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "8824fe17-a6ff-41fc-a499-4ca14ef19f70",
+          "sequence": "3",
+          "stockVersionBefore": "2",
+          "version": "3",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 7,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "7c52432e-d42d-4718-a46b-6992f4cea1c1",
+          "sequence": "4",
+          "stockVersionBefore": "3",
+          "version": "4",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 7,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "a12c7bad-e4f6-4dad-9baa-e1c1353f582f",
+          "sequence": "5",
+          "stockVersionBefore": "4",
+          "version": "5",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 7.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "9e51aa2e-1ff9-477c-85ff-52395a38d639",
+          "sequence": "6",
+          "stockVersionBefore": "5",
+          "version": "6",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 7.100000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "76049e67-6f11-4f0b-8d60-f8e3e672c898",
+          "sequence": "7",
+          "stockVersionBefore": "6",
+          "version": "7",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 7.599999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "98f64238-0737-428a-b3d4-cc23fda32155",
+          "sequence": "8",
+          "stockVersionBefore": "7",
+          "version": "8",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 7.900000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "61f06f03-9d56-4939-8bf3-f2a7e2da498b",
+          "sequence": "9",
+          "stockVersionBefore": "8",
+          "version": "9",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 7.600000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "97ba47ec-0686-45c0-be9f-f7a3bf4b322c",
+          "sequence": "10",
+          "stockVersionBefore": "9",
+          "version": "10",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 7.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "2f25f58f-dab0-454d-8cd3-cd670771ebe5",
+          "sequence": "11",
+          "stockVersionBefore": "10",
+          "version": "11",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 7.400000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "cdc13c79-af4e-4925-88b1-0c82c59c1d80",
+          "sequence": "12",
+          "stockVersionBefore": "11",
+          "version": "12",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 8.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "0b4a6b2e-c1c4-4351-aa63-d37f719e69dc",
+          "sequence": "13",
+          "stockVersionBefore": "12",
+          "version": "13",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 8.099999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "945f58e9-fb3d-45f0-8b3a-d87da58d349c",
+          "sequence": "14",
+          "stockVersionBefore": "13",
+          "version": "14",
+          "removed": "0",
+          "remaining": "2752512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 8.599999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "5912e355-a9e3-4528-9871-494b408c6368",
+          "sequence": "15",
+          "stockVersionBefore": "14",
+          "version": "15",
+          "removed": "3640",
+          "remaining": "2748872",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 9.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "e3dfbd62-fb20-4afb-804b-49c4fe049303",
+          "sequence": "16",
+          "stockVersionBefore": "15",
+          "version": "16",
+          "removed": "7280",
+          "remaining": "2741592",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 9.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "834ec183-e410-419d-89be-d213788da214",
+          "sequence": "17",
+          "stockVersionBefore": "16",
+          "version": "17",
+          "removed": "3640",
+          "remaining": "2737952",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 9,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "238101c2-7ff7-4a28-8262-ef390c5db3e5",
+          "sequence": "18",
+          "stockVersionBefore": "17",
+          "version": "18",
+          "removed": "7280",
+          "remaining": "2730672",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 8.600000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "983a0d92-4606-442f-bc86-8406af7f7ea3",
+          "sequence": "19",
+          "stockVersionBefore": "18",
+          "version": "19",
+          "removed": "7280",
+          "remaining": "2723392",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 8.899999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "8e469fe7-6897-4779-9f78-4ec831ea10e0",
+          "sequence": "20",
+          "stockVersionBefore": "19",
+          "version": "20",
+          "removed": "3640",
+          "remaining": "2719752",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 10.200000047683716,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "54c4e404-4d45-41bc-b9b3-a4e9443ab90d",
+          "sequence": "21",
+          "stockVersionBefore": "20",
+          "version": "21",
+          "removed": "7280",
+          "remaining": "2712472",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 9.399999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "f0c40b35-4531-425b-a573-9ea2408f8341",
+          "sequence": "22",
+          "stockVersionBefore": "21",
+          "version": "22",
+          "removed": "7280",
+          "remaining": "2705192",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 9.100000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "7daa1f4e-e0e2-4fba-9755-64734319211b",
+          "sequence": "23",
+          "stockVersionBefore": "22",
+          "version": "23",
+          "removed": "3640",
+          "remaining": "2701552",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 10.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "dd4d9fe3-c128-44ad-8699-5bfe08018947",
+          "sequence": "24",
+          "stockVersionBefore": "23",
+          "version": "24",
+          "removed": "7280",
+          "remaining": "2694272",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 10,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "3a3ed846-be1a-4ec0-aa89-e083e6b8b87c",
+          "sequence": "25",
+          "stockVersionBefore": "24",
+          "version": "25",
+          "removed": "7280",
+          "remaining": "2686992",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 9,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "da043f73-df8f-42d7-88dc-48d689088141",
+          "sequence": "26",
+          "stockVersionBefore": "25",
+          "version": "26",
+          "removed": "3640",
+          "remaining": "2683352",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 9.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "81acaced-6715-4ccd-a842-0dee1300794b",
+          "sequence": "27",
+          "stockVersionBefore": "26",
+          "version": "27",
+          "removed": "7280",
+          "remaining": "2676072",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 848,
+        "wallToResponseHeadersMs": 10.099999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "17e41b53-1874-48a6-95a1-290ba99132d6",
+          "sequence": "28",
+          "stockVersionBefore": "27",
+          "version": "28",
+          "removed": "7280",
+          "remaining": "2668792",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 688,
+        "wallToResponseHeadersMs": 8.700000047683716,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 12052,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "90b6390a-4b73-4871-a942-f35fdc1729fa",
+          "sequence": "29",
+          "stockVersionBefore": "28",
+          "version": "29",
+          "removed": "3640",
+          "remaining": "2665152",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.099999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "d89d673d-8cf8-4da6-955d-4415979933ed",
+          "sequence": "30",
+          "stockVersionBefore": "29",
+          "version": "30",
+          "removed": "5328",
+          "remaining": "2659824",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 12.700000047683716,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "6e1c60bb-5f56-49a2-93bf-403375bb1341",
+          "sequence": "31",
+          "stockVersionBefore": "30",
+          "version": "31",
+          "removed": "5568",
+          "remaining": "2654256",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.099999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "23412723-a554-4526-8d2a-b6589596027b",
+          "sequence": "32",
+          "stockVersionBefore": "31",
+          "version": "32",
+          "removed": "5520",
+          "remaining": "2648736",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.400000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "462f04e0-9df7-4b52-b4b5-2ece473feddb",
+          "sequence": "33",
+          "stockVersionBefore": "32",
+          "version": "33",
+          "removed": "5280",
+          "remaining": "2643456",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "49474982-6fcf-4400-8595-be81b32b0b7e",
+          "sequence": "34",
+          "stockVersionBefore": "33",
+          "version": "34",
+          "removed": "5520",
+          "remaining": "2637936",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "56e88665-5a04-4ed7-a194-59e228700c24",
+          "sequence": "35",
+          "stockVersionBefore": "34",
+          "version": "35",
+          "removed": "5520",
+          "remaining": "2632416",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.399999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "5a59c71b-5118-4055-b760-f1d2463d3d49",
+          "sequence": "36",
+          "stockVersionBefore": "35",
+          "version": "36",
+          "removed": "5328",
+          "remaining": "2627088",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.399999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "9d959213-f568-4dcb-ad36-0f6c6eb30f65",
+          "sequence": "37",
+          "stockVersionBefore": "36",
+          "version": "37",
+          "removed": "5520",
+          "remaining": "2621568",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "acb4ebba-ae8a-4ebb-aa2c-1ae943e08d41",
+          "sequence": "38",
+          "stockVersionBefore": "37",
+          "version": "38",
+          "removed": "5472",
+          "remaining": "2616096",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.099999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "8d1e7e8b-ea51-4bbc-849a-42768b5ba4b1",
+          "sequence": "39",
+          "stockVersionBefore": "38",
+          "version": "39",
+          "removed": "5328",
+          "remaining": "2610768",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.800000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "3c9d8fe7-5211-4eaf-aa76-25978ff674df",
+          "sequence": "40",
+          "stockVersionBefore": "39",
+          "version": "40",
+          "removed": "5520",
+          "remaining": "2605248",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "bca3ccf1-822d-42bd-bb63-838726fb626d",
+          "sequence": "41",
+          "stockVersionBefore": "40",
+          "version": "41",
+          "removed": "5472",
+          "remaining": "2599776",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "b1f9a18f-e1f5-4b7a-b017-e7c1785805c9",
+          "sequence": "42",
+          "stockVersionBefore": "41",
+          "version": "42",
+          "removed": "5328",
+          "remaining": "2594448",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "8840c3f9-6a10-4646-9a12-8e22d67dc566",
+          "sequence": "43",
+          "stockVersionBefore": "42",
+          "version": "43",
+          "removed": "5520",
+          "remaining": "2588928",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.700000047683716,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "16e74ce5-6fcc-403e-9a3f-56c0971845b7",
+          "sequence": "44",
+          "stockVersionBefore": "43",
+          "version": "44",
+          "removed": "5472",
+          "remaining": "2583456",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "946fe72a-1daf-44e7-8e89-63e6b8ab4ae8",
+          "sequence": "45",
+          "stockVersionBefore": "44",
+          "version": "45",
+          "removed": "5328",
+          "remaining": "2578128",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "56e39214-4515-495b-976a-97b51b56d2ea",
+          "sequence": "46",
+          "stockVersionBefore": "45",
+          "version": "46",
+          "removed": "5520",
+          "remaining": "2572608",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.400000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "90ec05ce-517e-4459-9b18-f7380df8a23d",
+          "sequence": "47",
+          "stockVersionBefore": "46",
+          "version": "47",
+          "removed": "5472",
+          "remaining": "2567136",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "2f984bbd-21d5-4743-b839-839fb305742e",
+          "sequence": "48",
+          "stockVersionBefore": "47",
+          "version": "48",
+          "removed": "5328",
+          "remaining": "2561808",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.600000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "b6df1922-f890-4c4e-909a-45a665a69466",
+          "sequence": "49",
+          "stockVersionBefore": "48",
+          "version": "49",
+          "removed": "5520",
+          "remaining": "2556288",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.200000047683716,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "72bf9880-8e9a-45d3-acfb-36fefe644e58",
+          "sequence": "50",
+          "stockVersionBefore": "49",
+          "version": "50",
+          "removed": "5472",
+          "remaining": "2550816",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "a3d68335-10b0-4b25-a03c-8ea6465b2556",
+          "sequence": "51",
+          "stockVersionBefore": "50",
+          "version": "51",
+          "removed": "5328",
+          "remaining": "2545488",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.600000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "8079997e-1906-469a-9643-8debaaab2bdf",
+          "sequence": "52",
+          "stockVersionBefore": "51",
+          "version": "52",
+          "removed": "5520",
+          "remaining": "2539968",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "7ff83c5c-af97-4810-8364-ae860b8f0dcf",
+          "sequence": "53",
+          "stockVersionBefore": "52",
+          "version": "53",
+          "removed": "5472",
+          "remaining": "2534496",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.899999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "9cb3641a-2d87-4534-8707-94c8e9cd3a54",
+          "sequence": "54",
+          "stockVersionBefore": "53",
+          "version": "54",
+          "removed": "5328",
+          "remaining": "2529168",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 12.299999952316284,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "04d8fc7e-9989-4f90-b2b7-1c1d09ffb221",
+          "sequence": "55",
+          "stockVersionBefore": "54",
+          "version": "55",
+          "removed": "5568",
+          "remaining": "2523600",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 12.100000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "bdce5565-9833-4ec3-a4ea-3e08b54b6fdb",
+          "sequence": "56",
+          "stockVersionBefore": "55",
+          "version": "56",
+          "removed": "5424",
+          "remaining": "2518176",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "9899c3ba-7302-4f5b-9422-312645266173",
+          "sequence": "57",
+          "stockVersionBefore": "56",
+          "version": "57",
+          "removed": "5328",
+          "remaining": "2512848",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.200000047683716,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "176668cb-315c-4a30-87d4-6287480cf8a4",
+          "sequence": "58",
+          "stockVersionBefore": "57",
+          "version": "58",
+          "removed": "5616",
+          "remaining": "2507232",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 12.399999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "97863737-aa50-487e-8ae8-3a27c77f56a1",
+          "sequence": "59",
+          "stockVersionBefore": "58",
+          "version": "59",
+          "removed": "5376",
+          "remaining": "2501856",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "730a09bf-a7d9-4901-a0d0-7cb40f6550df",
+          "sequence": "60",
+          "stockVersionBefore": "59",
+          "version": "60",
+          "removed": "5328",
+          "remaining": "2496528",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 12.599999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "ab531242-2184-4dd7-9d3b-dc6c70bc7ab0",
+          "sequence": "61",
+          "stockVersionBefore": "60",
+          "version": "61",
+          "removed": "5568",
+          "remaining": "2490960",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.900000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "f1364f3e-5313-4544-85ac-1985a0a75eeb",
+          "sequence": "62",
+          "stockVersionBefore": "61",
+          "version": "62",
+          "removed": "5424",
+          "remaining": "2485536",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 13.099999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "5fc281ce-6e4b-48a5-8bef-049710061eda",
+          "sequence": "63",
+          "stockVersionBefore": "62",
+          "version": "63",
+          "removed": "5328",
+          "remaining": "2480208",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 12.900000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "c43bd4ff-b36c-4512-88bd-6ef3b554f0a9",
+          "sequence": "64",
+          "stockVersionBefore": "63",
+          "version": "64",
+          "removed": "5664",
+          "remaining": "2474544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.800000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "4f84eaa0-cc9e-4e27-bdbc-bff3bd8860aa",
+          "sequence": "65",
+          "stockVersionBefore": "64",
+          "version": "65",
+          "removed": "5376",
+          "remaining": "2469168",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 12.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "c4cf5c5c-0918-4e09-8483-2bc4930998a0",
+          "sequence": "66",
+          "stockVersionBefore": "65",
+          "version": "66",
+          "removed": "5328",
+          "remaining": "2463840",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "07a1407c-cea4-4cde-bc1a-0d3489f269ee",
+          "sequence": "67",
+          "stockVersionBefore": "66",
+          "version": "67",
+          "removed": "5616",
+          "remaining": "2458224",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "5fa87183-6578-401d-8323-605b58df1522",
+          "sequence": "68",
+          "stockVersionBefore": "67",
+          "version": "68",
+          "removed": "5376",
+          "remaining": "2452848",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.399999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "2c64acd2-83c1-4e9a-924e-4cc4f08c0258",
+          "sequence": "69",
+          "stockVersionBefore": "68",
+          "version": "69",
+          "removed": "5328",
+          "remaining": "2447520",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 12.099999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "2f8e8662-fffd-459d-9ccc-ac8cfc76af49",
+          "sequence": "70",
+          "stockVersionBefore": "69",
+          "version": "70",
+          "removed": "5616",
+          "remaining": "2441904",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.900000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "c45981c0-68fc-4144-8d27-e3833accc6a0",
+          "sequence": "71",
+          "stockVersionBefore": "70",
+          "version": "71",
+          "removed": "5232",
+          "remaining": "2436672",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.299999952316284,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 6288,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "d6f74f7b-4a44-4c07-b0db-0b486b6ca29d",
+          "sequence": "72",
+          "stockVersionBefore": "71",
+          "version": "72",
+          "removed": "3408",
+          "remaining": "2433264",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.600000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 6288,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "f03b59b1-edb2-4fe0-bc9e-82a8381c3dd8",
+          "sequence": "73",
+          "stockVersionBefore": "72",
+          "version": "73",
+          "removed": "4152",
+          "remaining": "2429112",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "52bf2331-4e97-40ea-ac45-33af4c8d0343",
+          "sequence": "74",
+          "stockVersionBefore": "73",
+          "version": "74",
+          "removed": "4560",
+          "remaining": "2424552",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.900000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "6551880a-da34-4653-b98e-15d2001fbe79",
+          "sequence": "75",
+          "stockVersionBefore": "74",
+          "version": "75",
+          "removed": "4704",
+          "remaining": "2419848",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.200000047683716,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "946ad283-ed03-4c4b-b19d-ea8176f10ab6",
+          "sequence": "76",
+          "stockVersionBefore": "75",
+          "version": "76",
+          "removed": "5016",
+          "remaining": "2414832",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "8dd8dbf1-2f81-4777-a070-fc0a1bdfd803",
+          "sequence": "77",
+          "stockVersionBefore": "76",
+          "version": "77",
+          "removed": "5208",
+          "remaining": "2409624",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.899999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "ce75068d-0ad3-4d7b-a92c-3fc7270c4d6d",
+          "sequence": "78",
+          "stockVersionBefore": "77",
+          "version": "78",
+          "removed": "5112",
+          "remaining": "2404512",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "8b8b6d8e-2919-4c04-aa65-7699f01c0e39",
+          "sequence": "79",
+          "stockVersionBefore": "78",
+          "version": "79",
+          "removed": "5424",
+          "remaining": "2399088",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.599999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "8525308b-aaff-49e4-8c46-c10a6d3e625a",
+          "sequence": "80",
+          "stockVersionBefore": "79",
+          "version": "80",
+          "removed": "5472",
+          "remaining": "2393616",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "55849530-3428-46cf-8b01-390cd01dfb32",
+          "sequence": "81",
+          "stockVersionBefore": "80",
+          "version": "81",
+          "removed": "5328",
+          "remaining": "2388288",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "723931c5-543f-4ffc-b9f1-e4670c96f4d7",
+          "sequence": "82",
+          "stockVersionBefore": "81",
+          "version": "82",
+          "removed": "5472",
+          "remaining": "2382816",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.599999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "d6d34396-52bd-4c56-8e32-cddfc06eff0a",
+          "sequence": "83",
+          "stockVersionBefore": "82",
+          "version": "83",
+          "removed": "5472",
+          "remaining": "2377344",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.800000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "8d27034d-ed44-4b3c-9833-06d8687a3d00",
+          "sequence": "84",
+          "stockVersionBefore": "83",
+          "version": "84",
+          "removed": "5328",
+          "remaining": "2372016",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.900000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "1854f456-c208-4453-b439-fc0e32f707e2",
+          "sequence": "85",
+          "stockVersionBefore": "84",
+          "version": "85",
+          "removed": "5520",
+          "remaining": "2366496",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "34d3762d-06ac-4295-8784-2802eb6c9c37",
+          "sequence": "86",
+          "stockVersionBefore": "85",
+          "version": "86",
+          "removed": "5376",
+          "remaining": "2361120",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 10480,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "799412fd-a7ef-427a-8a67-b4fc26732440",
+          "sequence": "87",
+          "stockVersionBefore": "86",
+          "version": "87",
+          "removed": "5424",
+          "remaining": "2355696",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 13.400000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 9432,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "505c6190-a066-4f11-a85b-2fe075d4a354",
+          "sequence": "88",
+          "stockVersionBefore": "87",
+          "version": "88",
+          "removed": "5472",
+          "remaining": "2350224",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "cdbf7bde-90cd-4472-bebb-d62dcdc453e9",
+          "sequence": "89",
+          "stockVersionBefore": "88",
+          "version": "89",
+          "removed": "5424",
+          "remaining": "2344800",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 368,
+        "wallToResponseHeadersMs": 7.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 5240,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "83d83dfd-36be-4bc0-b217-854bdc867517",
+          "sequence": "90",
+          "stockVersionBefore": "89",
+          "version": "90",
+          "removed": "144",
+          "remaining": "2344656",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.800000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 4192,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "e732aa23-6cce-460a-bd3b-2f5fbacc3f04",
+          "sequence": "91",
+          "stockVersionBefore": "90",
+          "version": "91",
+          "removed": "3456",
+          "remaining": "2341200",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "bea1ffc7-e5e2-4139-8aaa-167716bc0b4b",
+          "sequence": "92",
+          "stockVersionBefore": "91",
+          "version": "92",
+          "removed": "4152",
+          "remaining": "2337048",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "f99dda3f-b611-498f-aa1a-12c32bbed501",
+          "sequence": "93",
+          "stockVersionBefore": "92",
+          "version": "93",
+          "removed": "4560",
+          "remaining": "2332488",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "423d115d-e9f9-4f70-8c80-41a08c206913",
+          "sequence": "94",
+          "stockVersionBefore": "93",
+          "version": "94",
+          "removed": "4632",
+          "remaining": "2327856",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "4b68f18e-9838-420d-a005-944dd3945541",
+          "sequence": "95",
+          "stockVersionBefore": "94",
+          "version": "95",
+          "removed": "4848",
+          "remaining": "2323008",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 5240,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "a596a3ee-2cdb-448a-9517-28e51eba21ff",
+          "sequence": "96",
+          "stockVersionBefore": "95",
+          "version": "96",
+          "removed": "4872",
+          "remaining": "2318136",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "192cf75a-e632-474a-91f7-f78a5cb6633b",
+          "sequence": "97",
+          "stockVersionBefore": "96",
+          "version": "97",
+          "removed": "4680",
+          "remaining": "2313456",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "4050abf9-bff3-48d2-9b14-a5cb6f16cf73",
+          "sequence": "98",
+          "stockVersionBefore": "97",
+          "version": "98",
+          "removed": "4848",
+          "remaining": "2308608",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.399999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "401f73ca-c2d2-4057-8eca-5c558934e4ac",
+          "sequence": "99",
+          "stockVersionBefore": "98",
+          "version": "99",
+          "removed": "4872",
+          "remaining": "2303736",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "9a8e539f-623b-4a70-b0ff-3427c3e97d90",
+          "sequence": "100",
+          "stockVersionBefore": "99",
+          "version": "100",
+          "removed": "4680",
+          "remaining": "2299056",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "3fac9350-9763-456c-b1a4-c336eb7c093d",
+          "sequence": "101",
+          "stockVersionBefore": "100",
+          "version": "101",
+          "removed": "4800",
+          "remaining": "2294256",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "66cb9b6c-7e0f-457a-8228-b72bfe845c46",
+          "sequence": "102",
+          "stockVersionBefore": "101",
+          "version": "102",
+          "removed": "4920",
+          "remaining": "2289336",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "9bc80e1c-e75b-484e-a021-ab795257a69f",
+          "sequence": "103",
+          "stockVersionBefore": "102",
+          "version": "103",
+          "removed": "4680",
+          "remaining": "2284656",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.600000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "161f807c-6e32-46a5-bc44-9b2399498db4",
+          "sequence": "104",
+          "stockVersionBefore": "103",
+          "version": "104",
+          "removed": "4800",
+          "remaining": "2279856",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.599999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "8d38c893-2f08-47bc-9840-1dd3b61a23b9",
+          "sequence": "105",
+          "stockVersionBefore": "104",
+          "version": "105",
+          "removed": "4920",
+          "remaining": "2274936",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "6a82f15f-96c0-4756-ab59-84dd39eb3896",
+          "sequence": "106",
+          "stockVersionBefore": "105",
+          "version": "106",
+          "removed": "4680",
+          "remaining": "2270256",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "4087ff81-84fe-4c45-a6a6-cfb5ab4bba30",
+          "sequence": "107",
+          "stockVersionBefore": "106",
+          "version": "107",
+          "removed": "4800",
+          "remaining": "2265456",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.799999952316284,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "480d1263-0020-47f0-b5bc-f9e2b7a7396f",
+          "sequence": "108",
+          "stockVersionBefore": "107",
+          "version": "108",
+          "removed": "4872",
+          "remaining": "2260584",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.399999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "e2fedf7a-ed22-4d13-a872-7b8a181bebe9",
+          "sequence": "109",
+          "stockVersionBefore": "108",
+          "version": "109",
+          "removed": "4728",
+          "remaining": "2255856",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.799999952316284,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 6288,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "dece336b-8a50-4c56-81bd-c92769d92fa3",
+          "sequence": "110",
+          "stockVersionBefore": "109",
+          "version": "110",
+          "removed": "4800",
+          "remaining": "2251056",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.799999952316284,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "90f0e73f-03d9-4816-97b3-d2f9763d58ca",
+          "sequence": "111",
+          "stockVersionBefore": "110",
+          "version": "111",
+          "removed": "4872",
+          "remaining": "2246184",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.200000047683716,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "63619550-c20e-47ce-ad01-321a6bec6a04",
+          "sequence": "112",
+          "stockVersionBefore": "111",
+          "version": "112",
+          "removed": "4680",
+          "remaining": "2241504",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.400000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "3aa87e4e-d38a-4f12-93f2-11ec0edb9ba4",
+          "sequence": "113",
+          "stockVersionBefore": "112",
+          "version": "113",
+          "removed": "4848",
+          "remaining": "2236656",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.100000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "116b82d8-9473-4d46-ada8-e21bacc8115b",
+          "sequence": "114",
+          "stockVersionBefore": "113",
+          "version": "114",
+          "removed": "4872",
+          "remaining": "2231784",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 5240,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "d245bf4a-8d5f-4b11-8cd9-98dfd139fc04",
+          "sequence": "115",
+          "stockVersionBefore": "114",
+          "version": "115",
+          "removed": "4728",
+          "remaining": "2227056",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "808cfae2-cb4c-4a06-8ba7-cfbbe1eb578f",
+          "sequence": "116",
+          "stockVersionBefore": "115",
+          "version": "116",
+          "removed": "4800",
+          "remaining": "2222256",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.899999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "c1e4e53f-cd82-447b-a428-255ba5d5de2e",
+          "sequence": "117",
+          "stockVersionBefore": "116",
+          "version": "117",
+          "removed": "4920",
+          "remaining": "2217336",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "4c4f6712-5546-4a8d-98b6-a8fb0d43862a",
+          "sequence": "118",
+          "stockVersionBefore": "117",
+          "version": "118",
+          "removed": "4680",
+          "remaining": "2212656",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "0633b95f-805c-4c5d-bab2-c735c38acbed",
+          "sequence": "119",
+          "stockVersionBefore": "118",
+          "version": "119",
+          "removed": "4800",
+          "remaining": "2207856",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.600000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 5240,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "f4953d99-335d-4331-9914-6b07e45c3def",
+          "sequence": "120",
+          "stockVersionBefore": "119",
+          "version": "120",
+          "removed": "4920",
+          "remaining": "2202936",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.100000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "9e798e57-33f2-40c0-b4e8-862840df6241",
+          "sequence": "121",
+          "stockVersionBefore": "120",
+          "version": "121",
+          "removed": "4680",
+          "remaining": "2198256",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "248d9694-8b50-4e94-9c9b-17cf0be87650",
+          "sequence": "122",
+          "stockVersionBefore": "121",
+          "version": "122",
+          "removed": "4800",
+          "remaining": "2193456",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.600000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "7f335e37-3f28-4a32-90c5-2e28b8b19fe9",
+          "sequence": "123",
+          "stockVersionBefore": "122",
+          "version": "123",
+          "removed": "4872",
+          "remaining": "2188584",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "7fb82d93-0150-44d7-a810-2a7fe72b61ae",
+          "sequence": "124",
+          "stockVersionBefore": "123",
+          "version": "124",
+          "removed": "4680",
+          "remaining": "2183904",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "6e91172f-92ef-4f78-8dda-57864a92fe61",
+          "sequence": "125",
+          "stockVersionBefore": "124",
+          "version": "125",
+          "removed": "4848",
+          "remaining": "2179056",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.800000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "013acfab-1019-4aea-915e-3b28f59626b1",
+          "sequence": "126",
+          "stockVersionBefore": "125",
+          "version": "126",
+          "removed": "4800",
+          "remaining": "2174256",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.600000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "2e115045-3c03-417d-9f75-03c3daddd181",
+          "sequence": "127",
+          "stockVersionBefore": "126",
+          "version": "127",
+          "removed": "4752",
+          "remaining": "2169504",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.400000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "39720855-5ff4-4f76-a621-2e41d6de5448",
+          "sequence": "128",
+          "stockVersionBefore": "127",
+          "version": "128",
+          "removed": "4896",
+          "remaining": "2164608",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "d9a6f6f2-9813-4a8e-b3d3-369b857aa692",
+          "sequence": "129",
+          "stockVersionBefore": "128",
+          "version": "129",
+          "removed": "4944",
+          "remaining": "2159664",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "505f7353-d05f-4161-8c0c-931ac02d0cda",
+          "sequence": "130",
+          "stockVersionBefore": "129",
+          "version": "130",
+          "removed": "4848",
+          "remaining": "2154816",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 8384,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "f8a3abe6-a7f8-407a-927b-0bf8f19feef3",
+          "sequence": "131",
+          "stockVersionBefore": "130",
+          "version": "131",
+          "removed": "5064",
+          "remaining": "2149752",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 11,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 7336,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "98233471-4ee8-4f78-92fd-11946b7c8ed5",
+          "sequence": "132",
+          "stockVersionBefore": "131",
+          "version": "132",
+          "removed": "4968",
+          "remaining": "2144784",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 368,
+        "wallToResponseHeadersMs": 7.900000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 6288,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "61c2b89b-c146-41b8-a7cb-cc8aaba531db",
+          "sequence": "133",
+          "stockVersionBefore": "132",
+          "version": "133",
+          "removed": "240",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 15.399999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "5dbd0b69-28ff-42bb-a269-2516ea193bff",
+          "sequence": "134",
+          "stockVersionBefore": "133",
+          "version": "134",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "5785b406-d63a-46ab-9d28-1b1447bb19a4",
+          "sequence": "135",
+          "stockVersionBefore": "134",
+          "version": "135",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "8e6ec73a-caa9-44df-9a4a-f11a7be9adf9",
+          "sequence": "136",
+          "stockVersionBefore": "135",
+          "version": "136",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 8.800000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "f7ae3393-8eca-4a84-871b-b7e68a4fe3e3",
+          "sequence": "137",
+          "stockVersionBefore": "136",
+          "version": "137",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 8.899999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "f62a54a0-64b9-42cd-9af7-d02d469b66d3",
+          "sequence": "138",
+          "stockVersionBefore": "137",
+          "version": "138",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.099999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "6d10bc33-c0f7-49e0-956d-3f15c1ba64ab",
+          "sequence": "139",
+          "stockVersionBefore": "138",
+          "version": "139",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "84720d12-658a-455f-a17c-d581b6c5ba42",
+          "sequence": "140",
+          "stockVersionBefore": "139",
+          "version": "140",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 8.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "ea36f7c1-0388-4e53-ad39-d261601db6ff",
+          "sequence": "141",
+          "stockVersionBefore": "140",
+          "version": "141",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 8.600000023841858,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "7c3c47e6-81f1-4867-b1bc-63c3e807450a",
+          "sequence": "142",
+          "stockVersionBefore": "141",
+          "version": "142",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "14b3bfd4-6e5a-4ab1-8f13-250d966a358e",
+          "sequence": "143",
+          "stockVersionBefore": "142",
+          "version": "143",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "72ed8a97-ad75-4a99-ac30-a32d8389a84d",
+          "sequence": "144",
+          "stockVersionBefore": "143",
+          "version": "144",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.699999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "ae0ad578-feb4-4472-b3d0-09e544c7c4cd",
+          "sequence": "145",
+          "stockVersionBefore": "144",
+          "version": "145",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "e5509fdd-ff90-443c-9dca-74af26b69b1b",
+          "sequence": "146",
+          "stockVersionBefore": "145",
+          "version": "146",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "3dedea91-9629-40a1-a4ad-8adae05c9cdc",
+          "sequence": "147",
+          "stockVersionBefore": "146",
+          "version": "147",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 8.800000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "33682a8a-2875-48fa-b1f7-13c38e17b813",
+          "sequence": "148",
+          "stockVersionBefore": "147",
+          "version": "148",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "a44281eb-6841-4eed-86f8-43925f49946c",
+          "sequence": "149",
+          "stockVersionBefore": "148",
+          "version": "149",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "741761a1-ebbd-4e55-9a74-ba38037a070c",
+          "sequence": "150",
+          "stockVersionBefore": "149",
+          "version": "150",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 8.299999952316284,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "8c701583-1bb3-4679-b56a-0dbefbca246b",
+          "sequence": "151",
+          "stockVersionBefore": "150",
+          "version": "151",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 8.899999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "bf5f740f-e4f5-4ab7-aba3-76d91f6b2aab",
+          "sequence": "152",
+          "stockVersionBefore": "151",
+          "version": "152",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 8.599999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "9960578b-c261-4d59-ad18-e267cc136cf0",
+          "sequence": "153",
+          "stockVersionBefore": "152",
+          "version": "153",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.799999952316284,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "30445798-c39d-47cf-bfb8-840a22aebfb4",
+          "sequence": "154",
+          "stockVersionBefore": "153",
+          "version": "154",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "9c5bb39d-62fc-4d9c-bd39-5f418827fb83",
+          "sequence": "155",
+          "stockVersionBefore": "154",
+          "version": "155",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "81c953d3-da41-4ca3-93d9-2ab12bf39baa",
+          "sequence": "156",
+          "stockVersionBefore": "155",
+          "version": "156",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.599999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "c39a1b13-e6bd-4a0e-9596-a2aa06989dbd",
+          "sequence": "157",
+          "stockVersionBefore": "156",
+          "version": "157",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "acf7fa01-7343-4b98-a117-fc14005d430b",
+          "sequence": "158",
+          "stockVersionBefore": "157",
+          "version": "158",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 12.800000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "f4653dd3-5fc5-464f-9cdc-5d9f8704e134",
+          "sequence": "159",
+          "stockVersionBefore": "158",
+          "version": "159",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.599999964237213,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "5f2fc25f-0f5c-4445-911a-378c38baf650",
+          "sequence": "160",
+          "stockVersionBefore": "159",
+          "version": "160",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 8.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "0b062b9e-b7fd-4992-916e-993471bb399c",
+          "sequence": "161",
+          "stockVersionBefore": "160",
+          "version": "161",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.799999952316284,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "db5c9bd8-96c9-48ce-85f6-05c7b4dc4cb6",
+          "sequence": "162",
+          "stockVersionBefore": "161",
+          "version": "162",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.899999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "5c7278f4-e115-4215-a06d-86b061e7f36f",
+          "sequence": "163",
+          "stockVersionBefore": "162",
+          "version": "163",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "b514a50e-d960-4415-8ab0-f139683ac24b",
+          "sequence": "164",
+          "stockVersionBefore": "163",
+          "version": "164",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "fc3ac789-fd9f-4b89-aaa1-cd3cb9488b97",
+          "sequence": "165",
+          "stockVersionBefore": "164",
+          "version": "165",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "ded83491-7a4f-481b-971a-3806b7231ff1",
+          "sequence": "166",
+          "stockVersionBefore": "165",
+          "version": "166",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 8.899999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "3aa172f4-fdd7-42b8-a135-1d38e339dced",
+          "sequence": "167",
+          "stockVersionBefore": "166",
+          "version": "167",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "338d0b75-cdbb-4cce-8b6c-ff60d259eeef",
+          "sequence": "168",
+          "stockVersionBefore": "167",
+          "version": "168",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.300000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "9b0c47b1-5eef-41f4-a51d-d938752432e1",
+          "sequence": "169",
+          "stockVersionBefore": "168",
+          "version": "169",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.399999976158142,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "1fa8f458-04e5-4294-8013-450ab4ce9668",
+          "sequence": "170",
+          "stockVersionBefore": "169",
+          "version": "170",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "087a6904-9d9e-475c-8f40-89d95913f9b6",
+          "sequence": "171",
+          "stockVersionBefore": "170",
+          "version": "171",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 8.900000035762787,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "fb0094f0-f222-4321-b5d2-26006256c32f",
+          "sequence": "172",
+          "stockVersionBefore": "171",
+          "version": "172",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 8.800000011920929,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "e523daf3-70f9-4663-8e3b-36012b031d4e",
+          "sequence": "173",
+          "stockVersionBefore": "172",
+          "version": "173",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 10.199999988079071,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "9640b28b-6b7f-4944-8422-66f58524cb9f",
+          "sequence": "174",
+          "stockVersionBefore": "173",
+          "version": "174",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      },
+      {
+        "requestBytes": 1328,
+        "wallToResponseHeadersMs": 9.5,
+        "status": 200,
+        "method": "POST",
+        "responseBytes": 0,
+        "result": {
+          "stockId": "e1007fb6-64de-42ed-98d1-8bb475dd8f31",
+          "runId": "1cc00da6-00d5-4e9d-a1f2-29bb39135009",
+          "jobId": "f45a573b-188b-49cc-b8e9-a212bf75a061",
+          "sequence": "175",
+          "stockVersionBefore": "174",
+          "version": "175",
+          "removed": "0",
+          "remaining": "2144544",
+          "backend": "native-cuda"
+        }
+      }
+    ]
+  },
+  "failure": "page.waitForFunction: Timeout 14000ms exceeded.\n    at sample (D:\\CNC1\\.codex\\native-hpc\\h0-ui-interactive.cjs:150:16)\n    at async D:\\CNC1\\.codex\\native-hpc\\h0-ui-interactive.cjs:221:15"
+}

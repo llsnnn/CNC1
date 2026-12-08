@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-23T14:15:48.457Z",
+  "errors": [],
+  "pass": true,
+  "rotated": {
+    "displacement": 61.001527528102656,
+    "restored": 0,
+    "contact": {
+      "component": "cutter",
+      "fixtureNumber": 1,
+      "tipPositionMm": [
+        12,
+        -1.0150610510858574e-14,
+        53.00000000000003
+      ],
+      "envelopeMarginMm": 0
+    }
+  },
+  "voxel": {
+    "alarm": "第 1 行：刀具切削刃包络与矩形夹具 1 有接触候选，刀尖工件坐标 9.00, 0.00, 50.00 mm",
+    "report": {
+      "sourceLine": 1,
+      "segmentIndex": 0,
+      "status": "collision",
+      "method": "sampled-pose-sweep",
+      "target": "fixture",
+      "fraction": 0.375,
+      "sampleIndex": 9,
+      "sampleCount": 24,
+      "voxelResolutionMm": null,
+      "contact": {
+        "component": "cutter",
+        "fixtureNumber": 1,
+        "tipPositionMm": [
+          9,
+          0,
+          50
+        ],
+        "envelopeMarginMm": 0.5
+      },
+      "reason": null
+    }
+  },
+  "pathOnly": {
+    "alarm": "第 1 行：刀具切削刃包络与矩形夹具 1 有接触候选，刀尖工件坐标 9.50, 0.00, 50.00 mm",
+    "report": {
+      "sourceLine": 1,
+      "segmentIndex": 0,
+      "status": "collision",
+      "method": "sampled-pose-sweep",
+      "target": "fixture",
+      "fraction": 0.3958333333333333,
+      "sampleIndex": 19,
+      "sampleCount": 48,
+      "voxelResolutionMm": null,
+      "contact": {
+        "component": "cutter",
+        "fixtureNumber": 1,
+        "tipPositionMm": [
+          9.5,
+          0,
+          50
+        ],
+        "envelopeMarginMm": 0.25
+      },
+      "reason": null
+    }
+  }
+}

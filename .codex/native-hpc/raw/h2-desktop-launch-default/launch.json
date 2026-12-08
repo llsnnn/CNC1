@@ -1,0 +1,16 @@
+{
+  "backend": null,
+  "ready": true,
+  "canvas": true,
+  "exitCode": 0,
+  "command": [
+    "D:\\CNC1\\desktop.py",
+    "--quit-after",
+    "30"
+  ],
+  "server": {
+    "url": "http://127.0.0.1:14949/",
+    "pid": 73396,
+    "mode": "desktop"
+  }
+}

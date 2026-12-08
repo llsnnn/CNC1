@@ -1,0 +1,163 @@
+{
+  "date": "2026-11-20T04:47:10.611Z",
+  "gpuStatus": {
+    "available": true,
+    "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "deviceIndex": 0,
+    "cupyVersion": "13.4.1"
+  },
+  "report": [
+    {
+      "chunkSize": 16,
+      "segmentsPerBatch": 12,
+      "rejected": 0,
+      "bodyBytes": 384224,
+      "maskBytes": 868268,
+      "cpuMs": 719.4784000000001,
+      "prepareMs": 7.7641000000012355,
+      "httpMs": 556.651799999999,
+      "commitMs": 4.039000000001579,
+      "gpuMs": 568.4549000000018,
+      "httpBatchMs": {
+        "min": 5.231600000000071,
+        "median": 7.559199999999919,
+        "p95": 34.69839999999999,
+        "max": 40.58289999999988
+      },
+      "removed": 73488
+    },
+    {
+      "chunkSize": 16,
+      "segmentsPerBatch": 24,
+      "rejected": 0,
+      "bodyBytes": 383072,
+      "maskBytes": 542864,
+      "cpuMs": 719.4784000000001,
+      "prepareMs": 3.1721000000006825,
+      "httpMs": 264.11919999999964,
+      "commitMs": 1.9405000000015207,
+      "gpuMs": 269.23180000000184,
+      "httpBatchMs": {
+        "min": 7.665799999999763,
+        "median": 10.796200000000226,
+        "p95": 13.036399999999958,
+        "max": 24.334400000000187
+      },
+      "removed": 73488
+    },
+    {
+      "chunkSize": 16,
+      "segmentsPerBatch": 48,
+      "rejected": 0,
+      "bodyBytes": 382496,
+      "maskBytes": 381472,
+      "cpuMs": 719.4784000000001,
+      "prepareMs": 1.6990000000005239,
+      "httpMs": 226.63410000000022,
+      "commitMs": 1.5244000000006963,
+      "gpuMs": 229.85750000000144,
+      "httpBatchMs": {
+        "min": 13.402600000000348,
+        "median": 17.743399999999838,
+        "p95": 30.046899999999823,
+        "max": 30.046899999999823
+      },
+      "removed": 73488
+    },
+    {
+      "chunkSize": 16,
+      "segmentsPerBatch": 96,
+      "rejected": 0,
+      "bodyBytes": 382208,
+      "maskBytes": 287676,
+      "cpuMs": 719.4784000000001,
+      "prepareMs": 1.2273999999993066,
+      "httpMs": 206.63130000000046,
+      "commitMs": 1.0927000000001499,
+      "gpuMs": 208.95139999999992,
+      "httpBatchMs": {
+        "min": 27.842999999999847,
+        "median": 33.91080000000011,
+        "p95": 42.407100000000355,
+        "max": 42.407100000000355
+      },
+      "removed": 73488
+    },
+    {
+      "chunkSize": 32,
+      "segmentsPerBatch": 12,
+      "rejected": 0,
+      "bodyBytes": 384224,
+      "maskBytes": 2242968,
+      "cpuMs": 1067.8447,
+      "prepareMs": 2.2880999999979394,
+      "httpMs": 332.185800000002,
+      "commitMs": 3.025299999994786,
+      "gpuMs": 337.49919999999474,
+      "httpBatchMs": {
+        "min": 4.776100000000042,
+        "median": 6.720800000000054,
+        "p95": 7.9812999999994645,
+        "max": 20.89599999999973
+      },
+      "removed": 73488
+    },
+    {
+      "chunkSize": 32,
+      "segmentsPerBatch": 24,
+      "rejected": 0,
+      "bodyBytes": 383072,
+      "maskBytes": 1322776,
+      "cpuMs": 1067.8447,
+      "prepareMs": 1.3856999999989057,
+      "httpMs": 261.73029999999835,
+      "commitMs": 1.9795000000012806,
+      "gpuMs": 265.09549999999854,
+      "httpBatchMs": {
+        "min": 7.603699999999662,
+        "median": 10.481799999999566,
+        "p95": 13.24200000000019,
+        "max": 24.880699999999706
+      },
+      "removed": 73488
+    },
+    {
+      "chunkSize": 32,
+      "segmentsPerBatch": 48,
+      "rejected": 0,
+      "bodyBytes": 382496,
+      "maskBytes": 924300,
+      "cpuMs": 1067.8447,
+      "prepareMs": 1.7510000000020227,
+      "httpMs": 226.61459999999806,
+      "commitMs": 1.4117000000005646,
+      "gpuMs": 229.77730000000065,
+      "httpBatchMs": {
+        "min": 13.555499999999483,
+        "median": 18.278699999999844,
+        "p95": 30.310499999999593,
+        "max": 30.310499999999593
+      },
+      "removed": 73488
+    },
+    {
+      "chunkSize": 32,
+      "segmentsPerBatch": 96,
+      "rejected": 0,
+      "bodyBytes": 382208,
+      "maskBytes": 636740,
+      "cpuMs": 1067.8447,
+      "prepareMs": 1.0052999999998065,
+      "httpMs": 206.89440000000013,
+      "commitMs": 1.1442000000015469,
+      "gpuMs": 209.04390000000149,
+      "httpBatchMs": {
+        "min": 27.1266999999998,
+        "median": 33.946500000000015,
+        "p95": 42.61819999999989,
+        "max": 42.61819999999989
+      },
+      "removed": 73488
+    }
+  ]
+}

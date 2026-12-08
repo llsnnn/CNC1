@@ -1,0 +1,82 @@
+
+D:\CNC1>setlocal
+
+D:\CNC1>call "D:\VisualStudio\VC\Auxiliary\Build\vcvarsall.bat" x64 
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.15
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+Preset CMake variables:
+
+  BO_BUILD_PYTHON:BOOL="TRUE"
+  BO_ENABLE_CUDA:BOOL="TRUE"
+  BUILD_TESTING:BOOL="TRUE"
+  CMAKE_BUILD_TYPE="Release"
+  CMAKE_CUDA_ARCHITECTURES="86"
+  CMAKE_EXPORT_COMPILE_COMMANDS:BOOL="TRUE"
+  pybind11_DIR="D:/CNC1/native/../.codex/native-hpc/deps/pybind11/pybind11/share/cmake/pybind11"
+
+Preset environment variables:
+
+  VSLANG="1033"
+
+-- Found pybind11: D:/CNC1/.codex/native-hpc/deps/pybind11/pybind11/include (found version "2.13.6")
+-- Configuring done (3.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/CNC1/.codex/native-hpc/h3/build/cuda-python-release
+[1/5] Building CUDA object CMakeFiles\bo_stock.dir\cuda\resident_stock.cu.obj
+ptxas info    : 9 bytes gmem, 72 bytes cmem[4]
+ptxas info    : Compiling entry function '_ZN2bo6detail50_GLOBAL__N__5c4845cc_17_resident_stock_cu_6964536a22prepare_masks_by_blockILi32EEEvNS1_10KernelGridEPKNS1_10KernelPoseEPKjS8_S8_PK5uint3S8_Pj' for 'sm_86'
+ptxas info    : Function properties for _ZN2bo6detail50_GLOBAL__N__5c4845cc_17_resident_stock_cu_6964536a22prepare_masks_by_blockILi32EEEvNS1_10KernelGridEPKNS1_10KernelPoseEPKjS8_S8_PK5uint3S8_Pj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 49 registers, used 0 barriers, 448 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN2bo6detail50_GLOBAL__N__5c4845cc_17_resident_stock_cu_6964536a22prepare_masks_by_blockILi16EEEvNS1_10KernelGridEPKNS1_10KernelPoseEPKjS8_S8_PK5uint3S8_Pj' for 'sm_86'
+ptxas info    : Function properties for _ZN2bo6detail50_GLOBAL__N__5c4845cc_17_resident_stock_cu_6964536a22prepare_masks_by_blockILi16EEEvNS1_10KernelGridEPKNS1_10KernelPoseEPKjS8_S8_PK5uint3S8_Pj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 49 registers, used 0 barriers, 448 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN2bo6detail50_GLOBAL__N__5c4845cc_17_resident_stock_cu_6964536a22prepare_masks_by_blockILi8EEEvNS1_10KernelGridEPKNS1_10KernelPoseEPKjS8_S8_PK5uint3S8_Pj' for 'sm_86'
+ptxas info    : Function properties for _ZN2bo6detail50_GLOBAL__N__5c4845cc_17_resident_stock_cu_6964536a22prepare_masks_by_blockILi8EEEvNS1_10KernelGridEPKNS1_10KernelPoseEPKjS8_S8_PK5uint3S8_Pj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 49 registers, used 0 barriers, 448 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN2bo6detail50_GLOBAL__N__5c4845cc_17_resident_stock_cu_6964536a11apply_masksEiPKjS3_Pj' for 'sm_86'
+ptxas info    : Function properties for _ZN2bo6detail50_GLOBAL__N__5c4845cc_17_resident_stock_cu_6964536a11apply_masksEiPKjS3_Pj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers, 384 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN2bo6detail50_GLOBAL__N__5c4845cc_17_resident_stock_cu_6964536a13compact_masksEiPKjS3_PjPNS1_8CountersE' for 'sm_86'
+ptxas info    : Function properties for _ZN2bo6detail50_GLOBAL__N__5c4845cc_17_resident_stock_cu_6964536a13compact_masksEiPKjS3_PjPNS1_8CountersE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 1 barriers, 28 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN2bo6detail50_GLOBAL__N__5c4845cc_17_resident_stock_cu_6964536a13prepare_masksENS1_10KernelGridEPKNS1_10KernelPoseEPKNS1_4PairEPKjPK5uint3SA_Pj' for 'sm_86'
+ptxas info    : Function properties for _ZN2bo6detail50_GLOBAL__N__5c4845cc_17_resident_stock_cu_6964536a13prepare_masksENS1_10KernelGridEPKNS1_10KernelPoseEPKNS1_4PairEPKjPK5uint3SA_Pj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 440 bytes cmem[0]
+
+ptxas info    : Compiling entry function 'cut_voxel_masks' for 'sm_86'
+
+ptxas info    : Function properties for cut_voxel_masks
+
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+
+ptxas info    : Used 38 registers, used 0 barriers, 432 bytes cmem[0]
+
+resident_stock.cu
+
+tmpxft_000037a8_00000000-10_resident_stock.cudafe1.cpp
+
+[2/5] Linking CXX static library bo_stock.lib
+[3/5] Linking CXX executable bo_replay.exe
+[4/5] Linking CXX executable bo_stock_test.exe
+[5/5] Linking CXX shared module bo_native_hpc.cp310-win_amd64.pyd
+Internal ctest changing into directory: D:/CNC1/.codex/native-hpc/h3/build/cuda-python-release
+Test project D:/CNC1/.codex/native-hpc/h3/build/cuda-python-release
+    Start 1: stock_transactions
+1/3 Test #1: stock_transactions ...............   Passed    0.02 sec
+    Start 2: stock_transactions_cuda
+2/3 Test #2: stock_transactions_cuda ..........   Passed    1.54 sec
+    Start 3: stock_transactions_cuda_block
+3/3 Test #3: stock_transactions_cuda_block ....   Passed    0.12 sec
+
+100% tests passed, 0 tests failed out of 3
+
+Total Test time (real) =   1.69 sec

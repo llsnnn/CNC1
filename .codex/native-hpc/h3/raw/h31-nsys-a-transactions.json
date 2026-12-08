@@ -1,0 +1,1189 @@
+{
+  "trace": "D:\\CNC1\\.codex\\native-hpc\\h3\\raw\\h31-nsys-a.sqlite",
+  "transactions": [
+    {
+      "transactionId": 1,
+      "prepareNvtxNs": 7655851,
+      "commitNvtxNs": 112441,
+      "kernels": [
+        {
+          "startNs": 1506990965,
+          "endNs": 1513274981,
+          "launchNs": 1506339583,
+          "gridX": 8179,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 6284016
+        },
+        {
+          "startNs": 1513335685,
+          "endNs": 1513338245,
+          "launchNs": 1506992808,
+          "gridX": 69,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2560
+        },
+        {
+          "startNs": 1514092899,
+          "endNs": 1514094851,
+          "launchNs": 1514010311,
+          "gridX": 69,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1952
+        }
+      ]
+    },
+    {
+      "transactionId": 2,
+      "prepareNvtxNs": 12852141,
+      "commitNvtxNs": 71854,
+      "kernels": [
+        {
+          "startNs": 1514881857,
+          "endNs": 1526861059,
+          "launchNs": 1514856578,
+          "gridX": 14665,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 11979202
+        },
+        {
+          "startNs": 1526870147,
+          "endNs": 1526872675,
+          "launchNs": 1514888568,
+          "gridX": 105,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2528
+        },
+        {
+          "startNs": 1527804193,
+          "endNs": 1527806177,
+          "launchNs": 1527770624,
+          "gridX": 105,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1984
+        }
+      ]
+    },
+    {
+      "transactionId": 3,
+      "prepareNvtxNs": 2677750,
+      "commitNvtxNs": 52298,
+      "kernels": [
+        {
+          "startNs": 1528300480,
+          "endNs": 1530427418,
+          "launchNs": 1528263568,
+          "gridX": 3806,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 2126938
+        },
+        {
+          "startNs": 1530435706,
+          "endNs": 1530438042,
+          "launchNs": 1528296039,
+          "gridX": 31,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2336
+        },
+        {
+          "startNs": 1530752249,
+          "endNs": 1530754170,
+          "launchNs": 1530724691,
+          "gridX": 31,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1921
+        }
+      ]
+    },
+    {
+      "transactionId": 4,
+      "prepareNvtxNs": 1629835,
+      "commitNvtxNs": 49794,
+      "kernels": [
+        {
+          "startNs": 1531033529,
+          "endNs": 1532308790,
+          "launchNs": 1531008674,
+          "gridX": 1612,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 1275261
+        },
+        {
+          "startNs": 1532317174,
+          "endNs": 1532319509,
+          "launchNs": 1531038219,
+          "gridX": 30,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2335
+        },
+        {
+          "startNs": 1532522325,
+          "endNs": 1532524213,
+          "launchNs": 1532492785,
+          "gridX": 30,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1888
+        }
+      ]
+    },
+    {
+      "transactionId": 5,
+      "prepareNvtxNs": 11671788,
+      "commitNvtxNs": 53881,
+      "kernels": [
+        {
+          "startNs": 1533067092,
+          "endNs": 1544104184,
+          "launchNs": 1532992973,
+          "gridX": 14482,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 11037092
+        },
+        {
+          "startNs": 1544112504,
+          "endNs": 1544114968,
+          "launchNs": 1533024111,
+          "gridX": 109,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2464
+        },
+        {
+          "startNs": 1544759286,
+          "endNs": 1544761238,
+          "launchNs": 1544731486,
+          "gridX": 109,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1952
+        }
+      ]
+    },
+    {
+      "transactionId": 6,
+      "prepareNvtxNs": 15391896,
+      "commitNvtxNs": 64270,
+      "kernels": [
+        {
+          "startNs": 1545422741,
+          "endNs": 1559957264,
+          "launchNs": 1545380693,
+          "gridX": 19090,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 14534523
+        },
+        {
+          "startNs": 1559965968,
+          "endNs": 1559968432,
+          "launchNs": 1545422772,
+          "gridX": 127,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2464
+        },
+        {
+          "startNs": 1560882926,
+          "endNs": 1560884942,
+          "launchNs": 1560845796,
+          "gridX": 127,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 2016
+        }
+      ]
+    },
+    {
+      "transactionId": 7,
+      "prepareNvtxNs": 3800042,
+      "commitNvtxNs": 51366,
+      "kernels": [
+        {
+          "startNs": 1561289709,
+          "endNs": 1564594724,
+          "launchNs": 1561262026,
+          "gridX": 6753,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 3305015
+        },
+        {
+          "startNs": 1564603332,
+          "endNs": 1564605700,
+          "launchNs": 1561292473,
+          "gridX": 39,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2368
+        },
+        {
+          "startNs": 1564933636,
+          "endNs": 1564935556,
+          "launchNs": 1564907189,
+          "gridX": 39,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1920
+        }
+      ]
+    },
+    {
+      "transactionId": 8,
+      "prepareNvtxNs": 11258894,
+      "commitNvtxNs": 51026,
+      "kernels": [
+        {
+          "startNs": 1565518818,
+          "endNs": 1576088936,
+          "launchNs": 1565478540,
+          "gridX": 17556,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 10570118
+        },
+        {
+          "startNs": 1576097992,
+          "endNs": 1576100456,
+          "launchNs": 1565518254,
+          "gridX": 125,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2464
+        },
+        {
+          "startNs": 1576472935,
+          "endNs": 1576474951,
+          "launchNs": 1576445566,
+          "gridX": 125,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 2016
+        }
+      ]
+    },
+    {
+      "transactionId": 9,
+      "prepareNvtxNs": 12252045,
+      "commitNvtxNs": 52117,
+      "kernels": [
+        {
+          "startNs": 1577041125,
+          "endNs": 1588621704,
+          "launchNs": 1577019001,
+          "gridX": 18221,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 11580579
+        },
+        {
+          "startNs": 1588630344,
+          "endNs": 1588632808,
+          "launchNs": 1577043347,
+          "gridX": 107,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2464
+        },
+        {
+          "startNs": 1589162023,
+          "endNs": 1589164007,
+          "launchNs": 1589133148,
+          "gridX": 107,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1984
+        }
+      ]
+    },
+    {
+      "transactionId": 10,
+      "prepareNvtxNs": 2756147,
+      "commitNvtxNs": 83457,
+      "kernels": [
+        {
+          "startNs": 1589456454,
+          "endNs": 1591817376,
+          "launchNs": 1589434153,
+          "gridX": 4476,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 2360922
+        },
+        {
+          "startNs": 1591825440,
+          "endNs": 1591827680,
+          "launchNs": 1589458879,
+          "gridX": 35,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2240
+        },
+        {
+          "startNs": 1592142239,
+          "endNs": 1592144031,
+          "launchNs": 1592099889,
+          "gridX": 35,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1792
+        }
+      ]
+    },
+    {
+      "transactionId": 11,
+      "prepareNvtxNs": 8688767,
+      "commitNvtxNs": 55324,
+      "kernels": [
+        {
+          "startNs": 1592697054,
+          "endNs": 1600737994,
+          "launchNs": 1592645582,
+          "gridX": 15286,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 8040940
+        },
+        {
+          "startNs": 1600746410,
+          "endNs": 1600748714,
+          "launchNs": 1592671170,
+          "gridX": 110,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2304
+        },
+        {
+          "startNs": 1601189289,
+          "endNs": 1601191145,
+          "launchNs": 1601159451,
+          "gridX": 110,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1856
+        }
+      ]
+    },
+    {
+      "transactionId": 12,
+      "prepareNvtxNs": 11574125,
+      "commitNvtxNs": 62327,
+      "kernels": [
+        {
+          "startNs": 1601791207,
+          "endNs": 1612620460,
+          "launchNs": 1601748575,
+          "gridX": 18836,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 10829253
+        },
+        {
+          "startNs": 1612629132,
+          "endNs": 1612631436,
+          "launchNs": 1601791315,
+          "gridX": 122,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2304
+        },
+        {
+          "startNs": 1613028459,
+          "endNs": 1613030347,
+          "launchNs": 1612992922,
+          "gridX": 122,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1888
+        }
+      ]
+    },
+    {
+      "transactionId": 13,
+      "prepareNvtxNs": 2466182,
+      "commitNvtxNs": 51547,
+      "kernels": [
+        {
+          "startNs": 1613492106,
+          "endNs": 1615416837,
+          "launchNs": 1613467471,
+          "gridX": 6185,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 1924731
+        },
+        {
+          "startNs": 1615425221,
+          "endNs": 1615427461,
+          "launchNs": 1613496205,
+          "gridX": 43,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2240
+        },
+        {
+          "startNs": 1615627525,
+          "endNs": 1615629316,
+          "launchNs": 1615599437,
+          "gridX": 43,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1791
+        }
+      ]
+    },
+    {
+      "transactionId": 14,
+      "prepareNvtxNs": 6721790,
+      "commitNvtxNs": 51437,
+      "kernels": [
+        {
+          "startNs": 1616138499,
+          "endNs": 1622248980,
+          "launchNs": 1616099675,
+          "gridX": 13141,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 6110481
+        },
+        {
+          "startNs": 1622258068,
+          "endNs": 1622260340,
+          "launchNs": 1616145731,
+          "gridX": 74,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2272
+        },
+        {
+          "startNs": 1622647091,
+          "endNs": 1622648947,
+          "launchNs": 1622620177,
+          "gridX": 74,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1856
+        }
+      ]
+    },
+    {
+      "transactionId": 15,
+      "prepareNvtxNs": 12338608,
+      "commitNvtxNs": 64681,
+      "kernels": [
+        {
+          "startNs": 1623334641,
+          "endNs": 1634842260,
+          "launchNs": 1623296435,
+          "gridX": 21676,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 11507619
+        },
+        {
+          "startNs": 1634850356,
+          "endNs": 1634852692,
+          "launchNs": 1623335378,
+          "gridX": 128,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2336
+        },
+        {
+          "startNs": 1635337907,
+          "endNs": 1635339763,
+          "launchNs": 1635302950,
+          "gridX": 128,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1856
+        }
+      ]
+    },
+    {
+      "transactionId": 16,
+      "prepareNvtxNs": 2728725,
+      "commitNvtxNs": 57558,
+      "kernels": [
+        {
+          "startNs": 1635615314,
+          "endNs": 1637928620,
+          "launchNs": 1635593154,
+          "gridX": 4421,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 2313306
+        },
+        {
+          "startNs": 1637936428,
+          "endNs": 1637938637,
+          "launchNs": 1635619253,
+          "gridX": 46,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2209
+        },
+        {
+          "startNs": 1638284396,
+          "endNs": 1638286188,
+          "launchNs": 1638252098,
+          "gridX": 46,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1792
+        }
+      ]
+    },
+    {
+      "transactionId": 17,
+      "prepareNvtxNs": 4868716,
+      "commitNvtxNs": 49152,
+      "kernels": [
+        {
+          "startNs": 1638720202,
+          "endNs": 1643100736,
+          "launchNs": 1638689969,
+          "gridX": 7330,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 4380534
+        },
+        {
+          "startNs": 1643108768,
+          "endNs": 1643111007,
+          "launchNs": 1638718442,
+          "gridX": 56,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2239
+        },
+        {
+          "startNs": 1643693150,
+          "endNs": 1643694942,
+          "launchNs": 1643667809,
+          "gridX": 56,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1792
+        }
+      ]
+    },
+    {
+      "transactionId": 18,
+      "prepareNvtxNs": 6837266,
+      "commitNvtxNs": 58009,
+      "kernels": [
+        {
+          "startNs": 1644282972,
+          "endNs": 1650412621,
+          "launchNs": 1644248267,
+          "gridX": 13928,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 6129649
+        },
+        {
+          "startNs": 1650420813,
+          "endNs": 1650423117,
+          "launchNs": 1644286840,
+          "gridX": 97,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2304
+        },
+        {
+          "startNs": 1651064363,
+          "endNs": 1651066220,
+          "launchNs": 1651033686,
+          "gridX": 97,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1857
+        }
+      ]
+    },
+    {
+      "transactionId": 19,
+      "prepareNvtxNs": 1525970,
+      "commitNvtxNs": 49512,
+      "kernels": [
+        {
+          "startNs": 1651497514,
+          "endNs": 1652474856,
+          "launchNs": 1651461187,
+          "gridX": 4179,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 977342
+        },
+        {
+          "startNs": 1652482920,
+          "endNs": 1652485128,
+          "launchNs": 1651493949,
+          "gridX": 33,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2208
+        },
+        {
+          "startNs": 1652755783,
+          "endNs": 1652757575,
+          "launchNs": 1652729906,
+          "gridX": 33,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1792
+        }
+      ]
+    },
+    {
+      "transactionId": 20,
+      "prepareNvtxNs": 959779,
+      "commitNvtxNs": 45285,
+      "kernels": [
+        {
+          "startNs": 1653141798,
+          "endNs": 1653682149,
+          "launchNs": 1653108305,
+          "gridX": 1219,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 540351
+        },
+        {
+          "startNs": 1653690213,
+          "endNs": 1653692421,
+          "launchNs": 1653137449,
+          "gridX": 23,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2208
+        },
+        {
+          "startNs": 1653849988,
+          "endNs": 1653851748,
+          "launchNs": 1653826922,
+          "gridX": 23,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1760
+        }
+      ]
+    },
+    {
+      "transactionId": 21,
+      "prepareNvtxNs": 9112871,
+      "commitNvtxNs": 46838,
+      "kernels": [
+        {
+          "startNs": 1654325763,
+          "endNs": 1662860846,
+          "launchNs": 1654269682,
+          "gridX": 12998,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 8535083
+        },
+        {
+          "startNs": 1662870702,
+          "endNs": 1662872974,
+          "launchNs": 1654293657,
+          "gridX": 78,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2272
+        },
+        {
+          "startNs": 1663496620,
+          "endNs": 1663498476,
+          "launchNs": 1663472552,
+          "gridX": 78,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1856
+        }
+      ]
+    },
+    {
+      "transactionId": 22,
+      "prepareNvtxNs": 9822852,
+      "commitNvtxNs": 56776,
+      "kernels": [
+        {
+          "startNs": 1664168555,
+          "endNs": 1673221556,
+          "launchNs": 1664132228,
+          "gridX": 21088,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 9053001
+        },
+        {
+          "startNs": 1673229940,
+          "endNs": 1673232276,
+          "launchNs": 1664180940,
+          "gridX": 127,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2336
+        },
+        {
+          "startNs": 1673790674,
+          "endNs": 1673792530,
+          "launchNs": 1673763902,
+          "gridX": 127,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1856
+        }
+      ]
+    },
+    {
+      "transactionId": 23,
+      "prepareNvtxNs": 2466163,
+      "commitNvtxNs": 43392,
+      "kernels": [
+        {
+          "startNs": 1674182705,
+          "endNs": 1676202764,
+          "launchNs": 1674146860,
+          "gridX": 5885,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 2020059
+        },
+        {
+          "startNs": 1676211756,
+          "endNs": 1676213996,
+          "launchNs": 1674178730,
+          "gridX": 42,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2240
+        },
+        {
+          "startNs": 1676443980,
+          "endNs": 1676445772,
+          "launchNs": 1676421604,
+          "gridX": 42,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1792
+        }
+      ]
+    },
+    {
+      "transactionId": 24,
+      "prepareNvtxNs": 6983470,
+      "commitNvtxNs": 49233,
+      "kernels": [
+        {
+          "startNs": 1676985802,
+          "endNs": 1683335642,
+          "launchNs": 1676965684,
+          "gridX": 17236,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 6349840
+        },
+        {
+          "startNs": 1683344154,
+          "endNs": 1683346490,
+          "launchNs": 1676988897,
+          "gridX": 116,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2336
+        },
+        {
+          "startNs": 1683743993,
+          "endNs": 1683745850,
+          "launchNs": 1683719112,
+          "gridX": 116,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1857
+        }
+      ]
+    },
+    {
+      "transactionId": 25,
+      "prepareNvtxNs": 9572173,
+      "commitNvtxNs": 51958,
+      "kernels": [
+        {
+          "startNs": 1684317080,
+          "endNs": 1693221442,
+          "launchNs": 1684265897,
+          "gridX": 19882,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 8904362
+        },
+        {
+          "startNs": 1693230242,
+          "endNs": 1693232546,
+          "launchNs": 1684323115,
+          "gridX": 110,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2304
+        },
+        {
+          "startNs": 1693739584,
+          "endNs": 1693741472,
+          "launchNs": 1693713296,
+          "gridX": 110,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1888
+        }
+      ]
+    },
+    {
+      "transactionId": 26,
+      "prepareNvtxNs": 1484672,
+      "commitNvtxNs": 44914,
+      "kernels": [
+        {
+          "startNs": 1694018336,
+          "endNs": 1695170205,
+          "launchNs": 1693998190,
+          "gridX": 3180,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 1151869
+        },
+        {
+          "startNs": 1695178813,
+          "endNs": 1695181053,
+          "launchNs": 1694028787,
+          "gridX": 27,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2240
+        },
+        {
+          "startNs": 1695402140,
+          "endNs": 1695403932,
+          "launchNs": 1695379749,
+          "gridX": 27,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1792
+        }
+      ]
+    },
+    {
+      "transactionId": 27,
+      "prepareNvtxNs": 7161775,
+      "commitNvtxNs": 57167,
+      "kernels": [
+        {
+          "startNs": 1695863579,
+          "endNs": 1702431595,
+          "launchNs": 1695825615,
+          "gridX": 13630,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 6568016
+        },
+        {
+          "startNs": 1702440202,
+          "endNs": 1702442475,
+          "launchNs": 1695864799,
+          "gridX": 95,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2273
+        },
+        {
+          "startNs": 1702909609,
+          "endNs": 1702911465,
+          "launchNs": 1702878946,
+          "gridX": 95,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1856
+        }
+      ]
+    },
+    {
+      "transactionId": 28,
+      "prepareNvtxNs": 7415299,
+      "commitNvtxNs": 47419,
+      "kernels": [
+        {
+          "startNs": 1703511688,
+          "endNs": 1710272119,
+          "launchNs": 1703480814,
+          "gridX": 19903,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 6760431
+        },
+        {
+          "startNs": 1710280695,
+          "endNs": 1710282999,
+          "launchNs": 1703514167,
+          "gridX": 122,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2304
+        },
+        {
+          "startNs": 1710501590,
+          "endNs": 1710503446,
+          "launchNs": 1710477679,
+          "gridX": 122,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1856
+        }
+      ]
+    },
+    {
+      "transactionId": 29,
+      "prepareNvtxNs": 1634083,
+      "commitNvtxNs": 43813,
+      "kernels": [
+        {
+          "startNs": 1710860309,
+          "endNs": 1712093138,
+          "launchNs": 1710840439,
+          "gridX": 5989,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 1232829
+        },
+        {
+          "startNs": 1712102258,
+          "endNs": 1712104466,
+          "launchNs": 1710864154,
+          "gridX": 52,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2208
+        },
+        {
+          "startNs": 1712223634,
+          "endNs": 1712225426,
+          "launchNs": 1712200739,
+          "gridX": 52,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1792
+        }
+      ]
+    },
+    {
+      "transactionId": 30,
+      "prepareNvtxNs": 5018617,
+      "commitNvtxNs": 55655,
+      "kernels": [
+        {
+          "startNs": 1712648849,
+          "endNs": 1717116134,
+          "launchNs": 1712629312,
+          "gridX": 11562,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 4467285
+        },
+        {
+          "startNs": 1717124710,
+          "endNs": 1717126982,
+          "launchNs": 1712652726,
+          "gridX": 73,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2272
+        },
+        {
+          "startNs": 1717587781,
+          "endNs": 1717589637,
+          "launchNs": 1717561237,
+          "gridX": 73,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1856
+        }
+      ]
+    },
+    {
+      "transactionId": 31,
+      "prepareNvtxNs": 9176781,
+      "commitNvtxNs": 46047,
+      "kernels": [
+        {
+          "startNs": 1718169091,
+          "endNs": 1726690478,
+          "launchNs": 1718135032,
+          "gridX": 18257,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 8521387
+        },
+        {
+          "startNs": 1726699022,
+          "endNs": 1726701358,
+          "launchNs": 1718165720,
+          "gridX": 104,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2336
+        },
+        {
+          "startNs": 1727121261,
+          "endNs": 1727123117,
+          "launchNs": 1727098323,
+          "gridX": 104,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1856
+        }
+      ]
+    },
+    {
+      "transactionId": 32,
+      "prepareNvtxNs": 1187716,
+      "commitNvtxNs": 46006,
+      "kernels": [
+        {
+          "startNs": 1727381740,
+          "endNs": 1728259306,
+          "launchNs": 1727350145,
+          "gridX": 1978,
+          "blockX": 128,
+          "registersPerThread": 40,
+          "name": "prepare_masks",
+          "deviceNs": 877566
+        },
+        {
+          "startNs": 1728267914,
+          "endNs": 1728270154,
+          "launchNs": 1727385452,
+          "gridX": 22,
+          "blockX": 128,
+          "registersPerThread": 28,
+          "name": "compact_masks",
+          "deviceNs": 2240
+        },
+        {
+          "startNs": 1728402921,
+          "endNs": 1728404681,
+          "launchNs": 1728378483,
+          "gridX": 22,
+          "blockX": 128,
+          "registersPerThread": 18,
+          "name": "apply_masks",
+          "deviceNs": 1760
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sourceSha256": "d7cd0dceeb8d341214a25c5a6bff5b6af87f6a63c22c23ecdd1a319c8b55ca01",
+  "requestSha256": "a0d6a2a659b1f33b9776fdc0f889de1bcabbc35fca63d1b1e29006965f556572",
+  "step": "id113080",
+  "resolution": 0.5,
+  "chunkSize": 16,
+  "width": 161,
+  "length": 161,
+  "depth": 92,
+  "cutSegments": 96,
+  "cutSamples": 497,
+  "candidateVoxels": 36270413,
+  "requestBytes": 57648
+}

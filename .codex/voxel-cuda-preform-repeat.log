@@ -1,0 +1,23 @@
+TAP version 13
+# Subtest: CUDA 与 CPU 对平底、球头、圆角、锥球和块边界的占用一致
+ok 1 - CUDA 与 CPU 对平底、球头、圆角、锥球和块边界的占用一致
+  ---
+  duration_ms: 311.6036
+  type: 'test'
+  ...
+# {"device":"NVIDIA GeForce RTX 3070 Laptop GPU","cutSegments":576,"report":[{"resolution":1,"cpuMs":137.20399999999995,"gpuMs":258.90269999999964,"speedup":0.5299442609134634,"removedVoxels":10611,"occupancySha256":"42ed5db9979478bacdb8baf262cd06d5fd4c7273b9510296adfbac5f7e73258c","measurements":[{"elapsedMs":57.12239999999997,"candidates":3922725,"responseBytes":12052},{"elapsedMs":53.30359999999996,"candidates":9193926,"responseBytes":14148},{"elapsedMs":59.90020000000004,"candidates":6601431,"responseBytes":21484},{"elapsedMs":34.91969999999992,"candidates":6270759,"responseBytes":11528},{"elapsedMs":30.834899999999834,"candidates":9511272,"responseBytes":12052},{"elapsedMs":22.821899999999914,"candidates":6496870,"responseBytes":12576}]},{"resolution":0.5,"cpuMs":650.6063999999999,"gpuMs":500.95349999999917,"speedup":1.2987361102377786,"removedVoxels":78839,"occupancySha256":"97b98ce69fb1dc7dfcbbeaf7c267eea6955ee3d245dc62e1a52a1851f37854f6","measurements":[{"elapsedMs":146.85240000000022,"candidates":36085708,"responseBytes":36680},{"elapsedMs":157.08639999999968,"candidates":80498189,"responseBytes":56068},{"elapsedMs":62.89300000000003,"candidates":66117417,"responseBytes":72312},{"elapsedMs":48.677999999999884,"candidates":50962695,"responseBytes":39824},{"elapsedMs":48.67769999999973,"candidates":76959900,"responseBytes":49780},{"elapsedMs":36.76599999999962,"candidates":55568650,"responseBytes":47160}]}]}
+# Subtest: AP238 叶轮 T7 实测占用、传输与计算耗时
+ok 2 - AP238 叶轮 T7 实测占用、传输与计算耗时
+  ---
+  duration_ms: 2371.5604
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2812.4296

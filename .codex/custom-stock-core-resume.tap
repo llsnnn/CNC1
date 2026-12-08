@@ -1,0 +1,272 @@
+TAP version 13
+# Subtest: 二进制与文本 STL 归一到毫米顶面原点，凹口保持空体素
+ok 1 - 二进制与文本 STL 归一到毫米顶面原点，凹口保持空体素
+  ---
+  duration_ms: 23.4928
+  type: 'test'
+  ...
+# Subtest: 拒绝开口、索引损坏、坐标错位、非法输入和超出体素容量
+ok 2 - 拒绝开口、索引损坏、坐标错位、非法输入和超出体素容量
+  ---
+  duration_ms: 2.743
+  type: 'test'
+  ...
+# Subtest: 带 BOM、前导空白和大写关键字的文本 STL 可以导入，尾部残缺时整件拒绝
+ok 3 - 带 BOM、前导空白和大写关键字的文本 STL 可以导入，尾部残缺时整件拒绝
+  ---
+  duration_ms: 2.0329
+  type: 'test'
+  ...
+# Subtest: 跨 Z 分块的密闭内腔保持空心，材料断点逐块还原且不能套用到不同原坯
+ok 4 - 跨 Z 分块的密闭内腔保持空心，材料断点逐块还原且不能套用到不同原坯
+  ---
+  duration_ms: 12.6188
+  type: 'test'
+  ...
+# Subtest: 叶轮源文件保持不变，检验工步与切削工步分离
+ok 5 - 叶轮源文件保持不变，检验工步与切削工步分离
+  ---
+  duration_ms: 25.2065
+  type: 'test'
+  ...
+# Subtest: 以 AP238 原毛坯初始化体积，顶部保留凸台与通孔，外圈空气不会被显示为余料
+ok 6 - 以 AP238 原毛坯初始化体积，顶部保留凸台与通孔，外圈空气不会被显示为余料
+  ---
+  duration_ms: 380.6719
+  type: 'test'
+  ...
+# Subtest: 三轴高度场不会冒用平底刀包络处理圆角刀和锥球刀
+ok 7 - 三轴高度场不会冒用平底刀包络处理圆角刀和锥球刀
+  ---
+  duration_ms: 0.4428
+  type: 'test'
+  ...
+# Subtest: 五轴控制器随刀路记录完整刀具几何，换刀和修改刀表不会串用参数
+ok 8 - 五轴控制器随刀路记录完整刀具几何，换刀和修改刀表不会串用参数
+  ---
+  duration_ms: 5.1077
+  type: 'test'
+  ...
+# Subtest: FULL MPF 保留所有源端点、工步、方向并在显示限位内展开
+ok 9 - FULL MPF 保留所有源端点、工步、方向并在显示限位内展开
+  ---
+  duration_ms: 1760.2255
+  type: 'test'
+  ...
+# Subtest: ROUGH MPF 保留所有源端点、工步、方向并在显示限位内展开
+ok 10 - ROUGH MPF 保留所有源端点、工步、方向并在显示限位内展开
+  ---
+  duration_ms: 305.8629
+  type: 'test'
+  ...
+# Subtest: SEMI MPF 保留所有源端点、工步、方向并在显示限位内展开
+ok 11 - SEMI MPF 保留所有源端点、工步、方向并在显示限位内展开
+  ---
+  duration_ms: 226.8756
+  type: 'test'
+  ...
+# Subtest: FINISH MPF 保留所有源端点、工步、方向并在显示限位内展开
+ok 12 - FINISH MPF 保留所有源端点、工步、方向并在显示限位内展开
+  ---
+  duration_ms: 638.0006
+  type: 'test'
+  ...
+# Subtest: 全量与三个阶段 MPF 均可由当前840D解释器编译并以M30结束
+ok 13 - 全量与三个阶段 MPF 均可由当前840D解释器编译并以M30结束
+  ---
+  duration_ms: 6034.4933
+  type: 'test'
+  ...
+# {"tool":"flat","exactVolumeMm3":157.6991118430775,"rows":[{"resolution":1,"removedVolumeMm3":156,"volumeErrorPercent":-1.077439069389463,"predicted":156,"missed":0,"extra":0,"maximumMissedPenetrationMm":0,"maximumWallEdgeErrorMm":0,"maximumCapEdgeErrorMm":0.06350832689629149},{"resolution":0.5,"removedVolumeMm3":159,"volumeErrorPercent":0.8249178715838079,"predicted":1272,"missed":0,"extra":0,"maximumMissedPenetrationMm":0,"maximumWallEdgeErrorMm":0,"maximumCapEdgeErrorMm":0.015686516701556963},{"resolution":0.25,"removedVolumeMm3":159,"volumeErrorPercent":0.8249178715838079,"predicted":10176,"missed":0,"extra":0,"maximumMissedPenetrationMm":0,"maximumWallEdgeErrorMm":0,"maximumCapEdgeErrorMm":0.003910072166086076}]}
+# {"tool":"ball","exactVolumeMm3":132.1533845053006,"rows":[{"resolution":1,"removedVolumeMm3":128,"volumeErrorPercent":-3.1428514077397773,"predicted":128,"missed":0,"extra":0,"maximumMissedPenetrationMm":0,"maximumWallEdgeErrorMm":0.32287565553229536,"maximumCapEdgeErrorMm":0.22474487139158916},{"resolution":0.5,"removedVolumeMm3":135.5,"volumeErrorPercent":2.5323721425879686,"predicted":1084,"missed":0,"extra":0,"maximumMissedPenetrationMm":0,"maximumWallEdgeErrorMm":0.14595037822608425,"maximumCapEdgeErrorMm":0.16288269291261637},{"resolution":0.25,"removedVolumeMm3":135,"volumeErrorPercent":2.1540239058994493,"predicted":8640,"missed":0,"extra":0,"maximumMissedPenetrationMm":0,"maximumWallEdgeErrorMm":0.10016448080366702,"maximumCapEdgeErrorMm":0.10428113898711233}]}
+# {"tool":"bull","exactVolumeMm3":151.01149445319498,"rows":[{"resolution":1,"removedVolumeMm3":156,"volumeErrorPercent":3.3033945958008903,"predicted":156,"missed":0,"extra":0,"maximumMissedPenetrationMm":0,"maximumWallEdgeErrorMm":0.1339745962155614,"maximumCapEdgeErrorMm":0.20220946504636506},{"resolution":0.5,"removedVolumeMm3":151.5,"volumeErrorPercent":0.32348898246048474,"predicted":1212,"missed":0,"extra":0,"maximumMissedPenetrationMm":0,"maximumWallEdgeErrorMm":0.16143782776614768,"maximumCapEdgeErrorMm":0.1425211278800329},{"resolution":0.25,"removedVolumeMm3":152.75,"volumeErrorPercent":1.1512405417217098,"predicted":9776,"missed":0,"extra":0,"maximumMissedPenetrationMm":0,"maximumWallEdgeErrorMm":0.07297518911304213,"maximumCapEdgeErrorMm":0.07703363997860957}]}
+# {"tool":"taper-ball","exactVolumeMm3":143.5730604007142,"rows":[{"resolution":1,"removedVolumeMm3":132,"volumeErrorPercent":-8.060746471805825,"predicted":132,"missed":0,"extra":0,"maximumMissedPenetrationMm":0,"maximumWallEdgeErrorMm":0.32287565553229536,"maximumCapEdgeErrorMm":0.2555872793760412},{"resolution":0.5,"removedVolumeMm3":144.5,"volumeErrorPercent":0.6456222335155859,"predicted":1156,"missed":0,"extra":0,"maximumMissedPenetrationMm":0,"maximumWallEdgeErrorMm":0.21934810351837486,"maximumCapEdgeErrorMm":0.20522243880081348},{"resolution":0.25,"removedVolumeMm3":145.375,"volumeErrorPercent":1.2550680428880856,"predicted":9304,"missed":0,"extra":0,"maximumMissedPenetrationMm":0,"maximumWallEdgeErrorMm":0.10583694136820077,"maximumCapEdgeErrorMm":0.10324025544341442}]}
+# Subtest: flat 连续直槽的解析体积与三档稀疏体素边界
+ok 14 - flat 连续直槽的解析体积与三档稀疏体素边界
+  ---
+  duration_ms: 48.6333
+  type: 'test'
+  ...
+# Subtest: ball 连续直槽的解析体积与三档稀疏体素边界
+ok 15 - ball 连续直槽的解析体积与三档稀疏体素边界
+  ---
+  duration_ms: 35.4056
+  type: 'test'
+  ...
+# Subtest: bull 连续直槽的解析体积与三档稀疏体素边界
+ok 16 - bull 连续直槽的解析体积与三档稀疏体素边界
+  ---
+  duration_ms: 31.8183
+  type: 'test'
+  ...
+# Subtest: taper-ball 连续直槽的解析体积与三档稀疏体素边界
+ok 17 - taper-ball 连续直槽的解析体积与三档稀疏体素边界
+  ---
+  duration_ms: 42.874
+  type: 'test'
+  ...
+# Subtest: 离线 OCCT 实体差集与四种连续直槽闭式体积一致
+ok 18 - 离线 OCCT 实体差集与四种连续直槽闭式体积一致 # SKIP
+  ---
+  duration_ms: 0.1194
+  type: 'test'
+  ...
+# Subtest: 两条长直槽沿全长去料，中间薄壁及槽底以下材料完整保留
+ok 19 - 两条长直槽沿全长去料，中间薄壁及槽底以下材料完整保留
+  ---
+  duration_ms: 28.2368
+  type: 'test'
+  ...
+# Subtest: 长切削刃绕固定刀尖转动时覆盖中间姿态并保留圆弧外材料
+ok 20 - 长切削刃绕固定刀尖转动时覆盖中间姿态并保留圆弧外材料
+  ---
+  duration_ms: 32.6869
+  type: 'test'
+  ...
+# Subtest: 稀疏 box 毛坯按平底刀扫掠去料并统计体积
+ok 21 - 稀疏 box 毛坯按平底刀扫掠去料并统计体积
+  ---
+  duration_ms: 0.6209
+  type: 'test'
+  ...
+# Subtest: cylinder 毛坯保留圆周外材料为空
+ok 22 - cylinder 毛坯保留圆周外材料为空
+  ---
+  duration_ms: 1.9266
+  type: 'test'
+  ...
+# Subtest: 分块初始化在非整数分辨率下与逐格毛坯定义一致
+ok 23 - 分块初始化在非整数分辨率下与逐格毛坯定义一致
+  ---
+  duration_ms: 0.6495
+  type: 'test'
+  ...
+# Subtest: 球刀、圆角刀和锥球刀均使用真实刀具截面
+ok 24 - 球刀、圆角刀和锥球刀均使用真实刀具截面
+  ---
+  duration_ms: 15.4079
+  type: 'test'
+  ...
+# Subtest: 球头刀只在刃长内切侧壁，显示刀杆不扩大去料体积
+ok 25 - 球头刀只在刃长内切侧壁，显示刀杆不扩大去料体积
+  ---
+  duration_ms: 2.0553
+  type: 'test'
+  ...
+# Subtest: 锥球刀以相切球冠和锥面共用一个毫米轮廓，保留零锥度
+ok 26 - 锥球刀以相切球冠和锥面共用一个毫米轮廓，保留零锥度
+  ---
+  duration_ms: 0.8285
+  type: 'test'
+  ...
+# Subtest: 五轴显示按有效刃长绘制刀刃，长度补偿只移动刀柄挂点
+ok 27 - 五轴显示按有效刃长绘制刀刃，长度补偿只移动刀柄挂点
+  ---
+  duration_ms: 13.3855
+  type: 'test'
+  ...
+# Subtest: A/C 姿态插值能扫掠，局部更新只触及邻近块
+ok 28 - A/C 姿态插值能扫掠，局部更新只触及邻近块
+  ---
+  duration_ms: 124.3417
+  type: 'test'
+  ...
+# Subtest: 同一段重放结果一致，reset 可恢复
+ok 29 - 同一段重放结果一致，reset 可恢复
+  ---
+  duration_ms: 17.0369
+  type: 'test'
+  ...
+# Subtest: 逐块取出脏网格不复制整个待处理集合，空块仍可提交删除
+ok 30 - 逐块取出脏网格不复制整个待处理集合，空块仍可提交删除
+  ---
+  duration_ms: 4.4307
+  type: 'test'
+  ...
+# Subtest: 单体素删除与模板复位保持材料计数一致
+ok 31 - 单体素删除与模板复位保持材料计数一致
+  ---
+  duration_ms: 0.298
+  type: 'test'
+  ...
+# Subtest: 完整实心块共享占用，CPU 和 CUDA 掩码首次切入只复制命中块，可重复恢复同一断点
+ok 32 - 完整实心块共享占用，CPU 和 CUDA 掩码首次切入只复制命中块，可重复恢复同一断点
+  ---
+  duration_ms: 2.2702
+  type: 'test'
+  ...
+# Subtest: 旧工作区逐字节计算的毛坯签名仍可校验与恢复
+ok 33 - 旧工作区逐字节计算的毛坯签名仍可校验与恢复
+  ---
+  duration_ms: 0.3148
+  type: 'test'
+  ...
+# Subtest: 边界切削按体素中心去料，刀刃与毛坯外表面相切时不扩大刀径
+ok 34 - 边界切削按体素中心去料，刀刃与毛坯外表面相切时不扩大刀径
+  ---
+  duration_ms: 2.4273
+  type: 'test'
+  ...
+# Subtest: 体素表面网格合并平面、保留外法线并跳过被实心包围的完整块
+ok 35 - 体素表面网格合并平面、保留外法线并跳过被实心包围的完整块
+  ---
+  duration_ms: 2.801
+  type: 'test'
+  ...
+# Subtest: 非整块 box 的分块网格只显示外边界，不重复内部块面
+ok 36 - 非整块 box 的分块网格只显示外边界，不重复内部块面
+  ---
+  duration_ms: 1.869
+  type: 'test'
+  ...
+# Subtest: 平滑法线在分块边界连续且保持单位长度
+ok 37 - 平滑法线在分块边界连续且保持单位长度
+  ---
+  duration_ms: 3.3723
+  type: 'test'
+  ...
+# Subtest: 曲面平滑细化轮廓，分块提取与全局一致且保留切削颜色
+ok 38 - 曲面平滑细化轮廓，分块提取与全局一致且保留切削颜色
+  ---
+  duration_ms: 63.1949
+  type: 'test'
+  ...
+# Subtest: CPU、CUDA 掩码、单体素删除与快照均仅刷新所需角邻块
+ok 39 - CPU、CUDA 掩码、单体素删除与快照均仅刷新所需角邻块
+  ---
+  duration_ms: 39.3918
+  type: 'test'
+  ...
+# Subtest: 侧向扫掠后，仅更新脏块的网格仍包围正确的剩余材料体积
+ok 40 - 侧向扫掠后，仅更新脏块的网格仍包围正确的剩余材料体积
+  ---
+  duration_ms: 3.0936
+  type: 'test'
+  ...
+# Subtest: 稀疏体素材料断点可往返恢复，且只标脏变化分块及邻块
+ok 41 - 稀疏体素材料断点可往返恢复，且只标脏变化分块及邻块
+  ---
+  duration_ms: 26.2407
+  type: 'test'
+  ...
+# Subtest: 体素材料断点拒绝错误几何、计数、坐标、位图和非毛坯删除且不部分修改
+ok 42 - 体素材料断点拒绝错误几何、计数、坐标、位图和非毛坯删除且不部分修改
+  ---
+  duration_ms: 5.6026
+  type: 'test'
+  ...
+# Subtest: 体素材料断点的预校验结果不可被原载荷后续改写，且不可跨毛坯实例应用
+ok 43 - 体素材料断点的预校验结果不可被原载荷后续改写，且不可跨毛坯实例应用
+  ---
+  duration_ms: 0.6414
+  type: 'test'
+  ...
+1..43
+# tests 43
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 11312.6533

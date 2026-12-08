@@ -1,0 +1,27 @@
+{
+  "format": "bo-cnc-workspace",
+  "version": 4,
+  "system": "five-axis",
+  "description": "原生指令回归，采用 DMU 75 仿真默认原点和本例刀具表。",
+  "program": {
+    "name": "FIVE_AXIS_NATIVE.MPF",
+    "text": "%_N_FIVE_AXIS_NATIVE_MPF\n; 五轴原生语法测试。配套工作区提供本例的仿真基准和刀具。\nN10 DEF REAL _TOL=0.025, _HOME=0, _HOLE=-5\nN20 G17 G90 G94 G710 G54 G40 G60 G601 FNORM\nN30 SUPA G0 Z=_HOME D0\nN40 T=\"点钻-6\" M6 D14\nN50 MSG(\"点钻：两个孔\")\nN60 TRAORI ORIWKS ORIAXES\nN70 G0 X-15 Y0 Z10 A0 C0 S1500 M3\nN80 F200\nN90 MCALL CYCLE82(4,0,2,_HOLE,,0.5)\nN100 X-15 Y0\nN110 X15 Y0\nN120 MCALL\nN130 G0 Z15\nN140 AROT Z30\nN150 G64\nN160 CYCLE832(_TOL,1,1)\nN170 G0 X0 Y0 Z10\nN180 G1 Z-2 F300\nN190 G1 X12 Y0\nN200 G1 X12 Y8\nN210 G0 Z15\nN220 TRANS X0 Y0 Z0\nN230 CYCLE832()\nN240 TRAFOOF\nN250 M5\nN260 SUPA G0 Z0 D0\nN270 MSG()\nN280 M30\n"
+  },
+  "settings": {
+    "stock": [80, 60, 30],
+    "stockShape": "box",
+    "voxelResolutionMm": 1,
+    "shadows": false
+  },
+  "controller": {
+    "setupTool": 1,
+    "machineOrigin": null,
+    "workOffsets": { "54": [0, 0, 0] },
+    "tools": {
+      "1": { "name": "仿真起始刀", "shape": "flat", "radius": 2, "length": 20, "physicalLength": 20 },
+      "2": { "name": "点钻-6", "shape": "flat", "radius": 3, "length": 30, "physicalLength": 30,
+        "edges": { "14": { "length": 30, "physicalLength": 30, "radius": 3, "cuttingLength": 12 } }
+      }
+    }
+  }
+}

@@ -1,0 +1,898 @@
+TAP version 13
+# Subtest: 叶轮源文件保持不变，检验工步与切削工步分离
+ok 1 - 叶轮源文件保持不变，检验工步与切削工步分离
+  ---
+  duration_ms: 10.4343
+  type: 'test'
+  ...
+# Subtest: 以 AP238 原毛坯初始化体积，顶部保留凸台与通孔，外圈空气不会被显示为余料
+ok 2 - 以 AP238 原毛坯初始化体积，顶部保留凸台与通孔，外圈空气不会被显示为余料
+  ---
+  duration_ms: 480.8672
+  type: 'test'
+  ...
+# Subtest: 三轴高度场不会冒用平底刀包络处理圆角刀和锥球刀
+ok 3 - 三轴高度场不会冒用平底刀包络处理圆角刀和锥球刀
+  ---
+  duration_ms: 2.3864
+  type: 'test'
+  ...
+# Subtest: 五轴控制器随刀路记录完整刀具几何，换刀和修改刀表不会串用参数
+ok 4 - 五轴控制器随刀路记录完整刀具几何，换刀和修改刀表不会串用参数
+  ---
+  duration_ms: 11.2016
+  type: 'test'
+  ...
+# Subtest: FULL MPF 保留所有源端点、工步、方向并在显示限位内展开
+ok 5 - FULL MPF 保留所有源端点、工步、方向并在显示限位内展开
+  ---
+  duration_ms: 4244.0185
+  type: 'test'
+  ...
+# Subtest: ROUGH MPF 保留所有源端点、工步、方向并在显示限位内展开
+ok 6 - ROUGH MPF 保留所有源端点、工步、方向并在显示限位内展开
+  ---
+  duration_ms: 1041.587
+  type: 'test'
+  ...
+# Subtest: SEMI MPF 保留所有源端点、工步、方向并在显示限位内展开
+ok 7 - SEMI MPF 保留所有源端点、工步、方向并在显示限位内展开
+  ---
+  duration_ms: 828.2093
+  type: 'test'
+  ...
+# Subtest: FINISH MPF 保留所有源端点、工步、方向并在显示限位内展开
+ok 8 - FINISH MPF 保留所有源端点、工步、方向并在显示限位内展开
+  ---
+  duration_ms: 1963.2151
+  type: 'test'
+  ...
+# Subtest: 全量与三个阶段 MPF 均可由当前840D解释器编译并以M30结束
+ok 9 - 全量与三个阶段 MPF 均可由当前840D解释器编译并以M30结束
+  ---
+  duration_ms: 4448.3708
+  type: 'test'
+  ...
+# Subtest: G15/G16 极坐标在当前平面将半径/角度转换为笛卡尔轨迹
+ok 10 - G15/G16 极坐标在当前平面将半径/角度转换为笛卡尔轨迹
+  ---
+  duration_ms: 70.2911
+  type: 'test'
+  ...
+# Subtest: G51.1/G50.1 对指定轴执行镜像与取消
+ok 11 - G51.1/G50.1 对指定轴执行镜像与取消
+  ---
+  duration_ms: 41.0334
+  type: 'test'
+  ...
+# Subtest: 0iM G73 固定循环生成有效钻孔/镗孔路径
+ok 12 - 0iM G73 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 44.4712
+  type: 'test'
+  ...
+# Subtest: 0iM G74 固定循环生成有效钻孔/镗孔路径
+ok 13 - 0iM G74 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 3.97
+  type: 'test'
+  ...
+# Subtest: 0iM G76 固定循环生成有效钻孔/镗孔路径
+ok 14 - 0iM G76 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 2.5543
+  type: 'test'
+  ...
+# Subtest: 0iM G77 固定循环生成有效钻孔/镗孔路径
+ok 15 - 0iM G77 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 2.0155
+  type: 'test'
+  ...
+# Subtest: 0iM G81 固定循环生成有效钻孔/镗孔路径
+ok 16 - 0iM G81 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 1.8816
+  type: 'test'
+  ...
+# Subtest: 0iM G82 固定循环生成有效钻孔/镗孔路径
+ok 17 - 0iM G82 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 2.5286
+  type: 'test'
+  ...
+# Subtest: 0iM G83 固定循环生成有效钻孔/镗孔路径
+ok 18 - 0iM G83 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 2.8047
+  type: 'test'
+  ...
+# Subtest: 0iM G84 固定循环生成有效钻孔/镗孔路径
+ok 19 - 0iM G84 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 3.6941
+  type: 'test'
+  ...
+# Subtest: 0iM G85 固定循环生成有效钻孔/镗孔路径
+ok 20 - 0iM G85 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 4.1598
+  type: 'test'
+  ...
+# Subtest: 0iM G86 固定循环生成有效钻孔/镗孔路径
+ok 21 - 0iM G86 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 2.9264
+  type: 'test'
+  ...
+# Subtest: 0iM G87 固定循环生成有效钻孔/镗孔路径
+ok 22 - 0iM G87 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 1.9224
+  type: 'test'
+  ...
+# Subtest: 0iM G88 固定循环生成有效钻孔/镗孔路径
+ok 23 - 0iM G88 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 4.1906
+  type: 'test'
+  ...
+# Subtest: 0iM G89 固定循环生成有效钻孔/镗孔路径
+ok 24 - 0iM G89 固定循环生成有效钻孔/镗孔路径
+  ---
+  duration_ms: 3.3648
+  type: 'test'
+  ...
+# Subtest: G71 II 型凹槽轮廓允许主切削方向回退并沿轮廓分段粗车
+ok 25 - G71 II 型凹槽轮廓允许主切削方向回退并沿轮廓分段粗车
+  ---
+  duration_ms: 11.3142
+  type: 'test'
+  ...
+# Subtest: G72 II 型端面凹槽轮廓允许 X 方向回退
+ok 26 - G72 II 型端面凹槽轮廓允许 X 方向回退
+  ---
+  duration_ms: 12.4369
+  type: 'test'
+  ...
+# Subtest: G76 使用刀尖角度斜向进刀、锥度和退尾倒角
+ok 27 - G76 使用刀尖角度斜向进刀、锥度和退尾倒角
+  ---
+  duration_ms: 69.8126
+  type: 'test'
+  ...
+# Subtest: G66 在 G28 参考点返回后触发一次宏
+ok 28 - G66 在 G28 参考点返回后触发一次宏
+  ---
+  duration_ms: 9.7074
+  type: 'test'
+  ...
+# Subtest: G66 在 G71 II 型复合车削完成后触发且宏内不递归
+ok 29 - G66 在 G71 II 型复合车削完成后触发且宏内不递归
+  ---
+  duration_ms: 53.9349
+  type: 'test'
+  ...
+# Subtest: 毫米/英寸与绝对/增量坐标
+ok 30 - 毫米/英寸与绝对/增量坐标
+  ---
+  duration_ms: 49.2961
+  type: 'test'
+  ...
+# Subtest: G17 圆弧方向/恒定半径
+ok 31 - G17 圆弧方向/恒定半径
+  ---
+  duration_ms: 44.1844
+  type: 'test'
+  ...
+# Subtest: G18 圆弧方向/恒定半径
+ok 32 - G18 圆弧方向/恒定半径
+  ---
+  duration_ms: 5.0593
+  type: 'test'
+  ...
+# Subtest: G19 圆弧方向/恒定半径
+ok 33 - G19 圆弧方向/恒定半径
+  ---
+  duration_ms: 4.9117
+  type: 'test'
+  ...
+# Subtest: R 正值短弧/负值长弧与顺时针
+ok 34 - R 正值短弧/负值长弧与顺时针
+  ---
+  duration_ms: 51.5123
+  type: 'test'
+  ...
+# Subtest: IJK 整圆和螺旋终点/高度
+ok 35 - IJK 整圆和螺旋终点/高度
+  ---
+  duration_ms: 3.2474
+  type: 'test'
+  ...
+# Subtest: 非法几何/模态诊断：G2X10Y0R1
+ok 36 - 非法几何/模态诊断：G2X10Y0R1
+  ---
+  duration_ms: 3.1913
+  type: 'test'
+  ...
+# Subtest: 非法几何/模态诊断：G2X10Y0I1
+ok 37 - 非法几何/模态诊断：G2X10Y0I1
+  ---
+  duration_ms: 0.9399
+  type: 'test'
+  ...
+# Subtest: 非法几何/模态诊断：G2I0J0
+ok 38 - 非法几何/模态诊断：G2I0J0
+  ---
+  duration_ms: 1.5342
+  type: 'test'
+  ...
+# Subtest: 非法几何/模态诊断：G2X0Y0R10
+ok 39 - 非法几何/模态诊断：G2X0Y0R10
+  ---
+  duration_ms: 3.3234
+  type: 'test'
+  ...
+# Subtest: 非法几何/模态诊断：G2X10I5R5
+ok 40 - 非法几何/模态诊断：G2X10I5R5
+  ---
+  duration_ms: 0.8691
+  type: 'test'
+  ...
+# Subtest: 非法几何/模态诊断：G0G1X1
+ok 41 - 非法几何/模态诊断：G0G1X1
+  ---
+  duration_ms: 0.6286
+  type: 'test'
+  ...
+# Subtest: 非法几何/模态诊断：G41G2X10I5
+ok 42 - 非法几何/模态诊断：G41G2X10I5
+  ---
+  duration_ms: 0.812
+  type: 'test'
+  ...
+# Subtest: 非法几何/模态诊断：G83Z-5R1Q0
+ok 43 - 非法几何/模态诊断：G83Z-5R1Q0
+  ---
+  duration_ms: 0.8671
+  type: 'test'
+  ...
+# Subtest: 车床直径X与半径I分开解释
+ok 44 - 车床直径X与半径I分开解释
+  ---
+  duration_ms: 20.6951
+  type: 'test'
+  ...
+# Subtest: 工件G54/G55/G53改变真实刀尖位置
+ok 45 - 工件G54/G55/G53改变真实刀尖位置
+  ---
+  duration_ms: 67.0746
+  type: 'test'
+  ...
+# Subtest: 刀长几何/磨损与实际刀长区分
+ok 46 - 刀长几何/磨损与实际刀长区分
+  ---
+  duration_ms: 7.081
+  type: 'test'
+  ...
+# Subtest: 车刀T0101几何/磨损实际驱动轴
+ok 47 - 车刀T0101几何/磨损实际驱动轴
+  ---
+  duration_ms: 3.3825
+  type: 'test'
+  ...
+# Subtest: G41/G42直线拐角求交且Z向移动维持补偿
+ok 48 - G41/G42直线拐角求交且Z向移动维持补偿
+  ---
+  duration_ms: 42.458
+  type: 'test'
+  ...
+# Subtest: 刀补圆弧半径及引入/取消
+ok 49 - 刀补圆弧半径及引入/取消
+  ---
+  duration_ms: 48.969
+  type: 'test'
+  ...
+# Subtest: 宏角度函数/舍入/间接变量/逻辑
+ok 50 - 宏角度函数/舍入/间接变量/逻辑
+  ---
+  duration_ms: 4.5704
+  type: 'test'
+  ...
+# Subtest: WHILE/IF/GOTO按执行次序保留同一源行的多次块
+ok 51 - WHILE/IF/GOTO按执行次序保留同一源行的多次块
+  ---
+  duration_ms: 4.1741
+  type: 'test'
+  ...
+# Subtest: M98重复与G65局部变量栈恢复
+ok 52 - M98重复与G65局部变量栈恢复
+  ---
+  duration_ms: 6.0033
+  type: 'test'
+  ...
+# Subtest: 宏错误、零除、未配对循环与执行步数超限不产生残缺轨迹
+ok 53 - 宏错误、零除、未配对循环与执行步数超限不产生残缺轨迹
+  ---
+  duration_ms: 8.6108
+  type: 'test'
+  ...
+# Subtest: G10 L2/L20与系统偏置变量写入
+ok 54 - G10 L2/L20与系统偏置变量写入
+  ---
+  duration_ms: 1.975
+  type: 'test'
+  ...
+# Subtest: G81/G82/G83的R平面、啄钻深度与G98/G99返回
+ok 55 - G81/G82/G83的R平面、啄钻深度与G98/G99返回
+  ---
+  duration_ms: 15.6674
+  type: 'test'
+  ...
+# Subtest: G51/G68组合圆弧保持旋转/缩放后的几何
+ok 56 - G51/G68组合圆弧保持旋转/缩放后的几何
+  ---
+  duration_ms: 85.5688
+  type: 'test'
+  ...
+# Subtest: 按长度/F生成时长，圆弧离散不改变总时间
+ok 57 - 按长度/F生成时长，圆弧离散不改变总时间
+  ---
+  duration_ms: 21.9727
+  type: 'test'
+  ...
+# Subtest: 跳段在宏/模态处理前应用
+ok 58 - 跳段在宏/模态处理前应用
+  ---
+  duration_ms: 2.5964
+  type: 'test'
+  ...
+# Subtest: 参考G41/G42/G81/G82/G83样例可解释
+ok 59 - 参考G41/G42/G81/G82/G83样例可解释
+  ---
+  duration_ms: 347.6666
+  type: 'test'
+  ...
+# Subtest: 参考O9012宏按1..10层展开
+ok 60 - 参考O9012宏按1..10层展开
+  ---
+  duration_ms: 80.6764
+  type: 'test'
+  ...
+# Subtest: 空变量与数值零不同，直接空地址忽略但表达式按零运算
+ok 61 - 空变量与数值零不同，直接空地址忽略但表达式按零运算
+  ---
+  duration_ms: 2.7607
+  type: 'test'
+  ...
+# Subtest: H/D补偿号400、G45–G48与补偿系统变量
+ok 62 - H/D补偿号400、G45–G48与补偿系统变量
+  ---
+  duration_ms: 2.3176
+  type: 'test'
+  ...
+# Subtest: G71 I型分层粗车与G70精车返回起点
+ok 63 - G71 I型分层粗车与G70精车返回起点
+  ---
+  duration_ms: 25.0293
+  type: 'test'
+  ...
+# Subtest: G76螺纹分层/精修按螺距同步进给并返回
+ok 64 - G76螺纹分层/精修按螺距同步进给并返回
+  ---
+  duration_ms: 65.2089
+  type: 'test'
+  ...
+# Subtest: G74/G75端面与径向啄进切槽
+ok 65 - G74/G75端面与径向啄进切槽
+  ---
+  duration_ms: 12.2787
+  type: 'test'
+  ...
+# Subtest: G65的F/S/T地址仅传给宏变量，不改变主程序模态
+ok 66 - G65的F/S/T地址仅传给宏变量，不改变主程序模态
+  ---
+  duration_ms: 3.1937
+  type: 'test'
+  ...
+# Subtest: 分别限定0iM/0iT指令组，不把异系统循环当成普通移动
+ok 67 - 分别限定0iM/0iT指令组，不把异系统循环当成普通移动
+  ---
+  duration_ms: 6.8195
+  type: 'test'
+  ...
+# Subtest: 参考G51调用O9000完成两次缩放轮廓
+ok 68 - 参考G51调用O9000完成两次缩放轮廓
+  ---
+  duration_ms: 34.0703
+  type: 'test'
+  ...
+# Subtest: G66定位后调用、G67取消且宏内移动不递归触发
+ok 69 - G66定位后调用、G67取消且宏内移动不递归触发
+  ---
+  duration_ms: 5.9024
+  type: 'test'
+  ...
+# Subtest: G66重复次数、跨MDI调用模态与取消
+ok 70 - G66重复次数、跨MDI调用模态与取消
+  ---
+  duration_ms: 5.3642
+  type: 'test'
+  ...
+# Subtest: G65/G66重复IJK按参数指定II映射至局部变量
+ok 71 - G65/G66重复IJK按参数指定II映射至局部变量
+  ---
+  duration_ms: 4.5847
+  type: 'test'
+  ...
+# Subtest: 预选刀具也校验刀位范围，避免M6后无对应装配
+ok 72 - 预选刀具也校验刀位范围，避免M6后无对应装配
+  ---
+  duration_ms: 3.9991
+  type: 'test'
+  ...
+# Subtest: G53单轴机械定位不改变其他轴且绕过工件缩放旋转
+ok 73 - G53单轴机械定位不改变其他轴且绕过工件缩放旋转
+  ---
+  duration_ms: 3.5336
+  type: 'test'
+  ...
+# Subtest: 原EX10的所有绝对坐标与提取记录一致
+ok 74 - 原EX10的所有绝对坐标与提取记录一致
+  ---
+  duration_ms: 4034.0739
+  type: 'test'
+  ...
+# Subtest: 省略轴沿用上一绝对位置，小数、紧凑词和注释可读取
+ok 75 - 省略轴沿用上一绝对位置，小数、紧凑词和注释可读取
+  ---
+  duration_ms: 5.85
+  type: 'test'
+  ...
+# Subtest: 程序结束后的坐标不进入轨迹
+ok 76 - 程序结束后的坐标不进入轨迹
+  ---
+  duration_ms: 1.147
+  type: 'test'
+  ...
+# Subtest: 遇到缺失子程序返回源行诊断
+ok 77 - 遇到缺失子程序返回源行诊断
+  ---
+  duration_ms: 1.1708
+  type: 'test'
+  ...
+# Subtest: 遇到增量U轴返回源行诊断
+ok 78 - 遇到增量U轴返回源行诊断
+  ---
+  duration_ms: 3.261
+  type: 'test'
+  ...
+# Subtest: 遇到旋转轴返回源行诊断
+ok 79 - 遇到旋转轴返回源行诊断
+  ---
+  duration_ms: 2.8952
+  type: 'test'
+  ...
+# Subtest: 遇到未闭合注释返回源行诊断
+ok 80 - 遇到未闭合注释返回源行诊断
+  ---
+  duration_ms: 0.743
+  type: 'test'
+  ...
+# Subtest: 遇到缺失行号返回源行诊断
+ok 81 - 遇到缺失行号返回源行诊断
+  ---
+  duration_ms: 4.1666
+  type: 'test'
+  ...
+# Subtest: 只有M指令的程序仍可执行状态事件
+ok 82 - 只有M指令的程序仍可执行状态事件
+  ---
+  duration_ms: 1.9065
+  type: 'test'
+  ...
+# Subtest: 斜线程序段保留跳段标记供操作面板切换
+ok 83 - 斜线程序段保留跳段标记供操作面板切换
+  ---
+  duration_ms: 3.7104
+  type: 'test'
+  ...
+# Subtest: 车削演示使用XZ绝对坐标
+ok 84 - 车削演示使用XZ绝对坐标
+  ---
+  duration_ms: 15.2224
+  type: 'test'
+  ...
+# Subtest: 铣削去料演示包含毛坯内部的多层进给轨迹
+ok 85 - 铣削去料演示包含毛坯内部的多层进给轨迹
+  ---
+  duration_ms: 8.6654
+  type: 'test'
+  ...
+# Subtest: 0iT的G90/G94执行返回起点的车削循环
+ok 86 - 0iT的G90/G94执行返回起点的车削循环
+  ---
+  duration_ms: 2.8936
+  type: 'test'
+  ...
+# Subtest: HTML转义保留程序原始文字
+ok 87 - HTML转义保留程序原始文字
+  ---
+  duration_ms: 0.5735
+  type: 'test'
+  ...
+# Subtest: 八份原始资产的SHA256与来源账本一致
+ok 88 - 八份原始资产的SHA256与来源账本一致
+  ---
+  duration_ms: 19.8164
+  type: 'test'
+  ...
+# Subtest: 点钻到绝对孔底，按秒停留后快退
+ok 89 - 点钻到绝对孔底，按秒停留后快退
+  ---
+  duration_ms: 20.6345
+  type: 'test'
+  ...
+# Subtest: 啄钻全退排屑后从前次深度以上快进，终点精确等于指定孔底
+ok 90 - 啄钻全退排屑后从前次深度以上快进，终点精确等于指定孔底
+  ---
+  duration_ms: 1.1368
+  type: 'test'
+  ...
+# Subtest: 攻丝保持程序螺距，孔底停转，反转同步退刀，最后恢复原进给
+ok 91 - 攻丝保持程序螺距，孔底停转，反转同步退刀，最后恢复原进给
+  ---
+  duration_ms: 2.4709
+  type: 'test'
+  ...
+# Subtest: 不同的退刀模式、非垂直孔或未设进给明确报错
+ok 92 - 不同的退刀模式、非垂直孔或未设进给明确报错
+  ---
+  duration_ms: 1.2659
+  type: 'test'
+  ...
+# Subtest: 桌面入口只托管本地页面
+ok 93 - 桌面入口只托管本地页面
+  ---
+  duration_ms: 7.4236
+  type: 'test'
+  ...
+# Subtest: 浏览器入口没有外部进程启动依赖
+ok 94 - 浏览器入口没有外部进程启动依赖
+  ---
+  duration_ms: 2.9747
+  type: 'test'
+  ...
+# Subtest: 独立停留块保留原进给，刀具不进给也不去料
+ok 95 - 独立停留块保留原进给，刀具不进给也不去料
+  ---
+  duration_ms: 8.7912
+  type: 'test'
+  ...
+# Subtest: 显式连续 C 保留多圈插补，普通程序仍使用原限位
+ok 96 - 显式连续 C 保留多圈插补，普通程序仍使用原限位
+  ---
+  duration_ms: 19.8897
+  type: 'test'
+  ...
+# Subtest: SINUMERIK 六刀程序产生六个实际 M6 事件并回到 T1
+ok 97 - SINUMERIK 六刀程序产生六个实际 M6 事件并回到 T1
+  ---
+  duration_ms: 111.1176
+  type: 'test'
+  ...
+# Subtest: G90/G91 与 A/C 联动保持姿态和刀轴向量
+ok 98 - G90/G91 与 A/C 联动保持姿态和刀轴向量
+  ---
+  duration_ms: 2.7692
+  type: 'test'
+  ...
+# Subtest: 840D 的三十二项逻辑刀表与 CAD 刀位个数独立
+ok 99 - 840D 的三十二项逻辑刀表与 CAD 刀位个数独立
+  ---
+  duration_ms: 2.2582
+  type: 'test'
+  ...
+# Subtest: 长刀 M6 保持主轴接口高度，后续增量 Z 从新刀尖位置开始
+ok 100 - 长刀 M6 保持主轴接口高度，后续增量 Z 从新刀尖位置开始
+  ---
+  duration_ms: 5.5382
+  type: 'test'
+  ...
+# Subtest: 原生 MPF 使用五轴联动并完成六次换刀，回到起点
+ok 101 - 原生 MPF 使用五轴联动并完成六次换刀，回到起点
+  ---
+  duration_ms: 29.0905
+  type: 'test'
+  ...
+# Subtest: MPF 单位、工件偏置和段末 M30 符合当前解释子集
+ok 102 - MPF 单位、工件偏置和段末 M30 符合当前解释子集
+  ---
+  duration_ms: 0.8759
+  type: 'test'
+  ...
+# Subtest: MDA 继承旋转轴和预选刀，显式整圈角度保留持续时间
+ok 103 - MDA 继承旋转轴和预选刀，显式整圈角度保留持续时间
+  ---
+  duration_ms: 3.761
+  type: 'test'
+  ...
+# Subtest: A 轴超出 DMG75 显示配置范围时返回源行诊断
+ok 104 - A 轴超出 DMG75 显示配置范围时返回源行诊断
+  ---
+  duration_ms: 2.9331
+  type: 'test'
+  ...
+# Subtest: 未配置的 B 轴不能被悄悄解析成五轴联动
+ok 105 - 未配置的 B 轴不能被悄悄解析成五轴联动
+  ---
+  duration_ms: 0.7645
+  type: 'test'
+  ...
+# Subtest: 枢轴正逆变换随毛坯高度闭环
+ok 106 - 枢轴正逆变换随毛坯高度闭环
+  ---
+  duration_ms: 0.5012
+  type: 'test'
+  ...
+# Subtest: TRAORI 与 ORIVECT 将 R50 原始方向向量换算为 DMU75 刀尖轨迹
+ok 107 - TRAORI 与 ORIVECT 将 R50 原始方向向量换算为 DMU75 刀尖轨迹
+  ---
+  duration_ms: 955.173
+  type: 'test'
+  ...
+# Subtest: TCP 插补在工件刀尖坐标中采样而非线性连接机床端点
+ok 108 - TCP 插补在工件刀尖坐标中采样而非线性连接机床端点
+  ---
+  duration_ms: 0.6963
+  type: 'test'
+  ...
+# Subtest: CYCLE800 倾斜框架定位 A/C、变换刀尖并支持框架取消
+ok 109 - CYCLE800 倾斜框架定位 A/C、变换刀尖并支持框架取消
+  ---
+  duration_ms: 2.5731
+  type: 'test'
+  ...
+# Subtest: 空间角与叠加框架可只计算坐标，保持转台原位
+ok 110 - 空间角与叠加框架可只计算坐标，保持转台原位
+  ---
+  duration_ms: 1.7519
+  type: 'test'
+  ...
+# Subtest: 既有直线轴程序保留原进给计时
+ok 111 - 既有直线轴程序保留原进给计时
+  ---
+  duration_ms: 5.663
+  type: 'test'
+  ...
+# Subtest: 方向插补和工作零点切换继承实际刀位
+ok 112 - 方向插补和工作零点切换继承实际刀位
+  ---
+  duration_ms: 7.7126
+  type: 'test'
+  ...
+# Subtest: 不支持的刀具变换组选项和退刀参数不会被忽略
+ok 113 - 不支持的刀具变换组选项和退刀参数不会被忽略
+  ---
+  duration_ms: 1.1176
+  type: 'test'
+  ...
+# Subtest: 标准 XYZAC 行沿用当前起点、进给与零点设置，并执行轴限制校验
+ok 114 - 标准 XYZAC 行沿用当前起点、进给与零点设置，并执行轴限制校验
+  ---
+  duration_ms: 0.9225
+  type: 'test'
+  ...
+# Subtest: 分批解释产生相同的轨迹、加工时间和跨批次诊断
+ok 115 - 分批解释产生相同的轨迹、加工时间和跨批次诊断
+  ---
+  duration_ms: 289.6275
+  type: 'test'
+  ...
+# Subtest: 分批解释可取消，连续注释和空行也会让出事件循环
+ok 116 - 分批解释可取消，连续注释和空行也会让出事件循环
+  ---
+  duration_ms: 8.5006
+  type: 'test'
+  ...
+# Subtest: 稀疏 box 毛坯按平底刀扫掠去料并统计体积
+ok 117 - 稀疏 box 毛坯按平底刀扫掠去料并统计体积
+  ---
+  duration_ms: 11.0361
+  type: 'test'
+  ...
+# Subtest: cylinder 毛坯保留圆周外材料为空
+ok 118 - cylinder 毛坯保留圆周外材料为空
+  ---
+  duration_ms: 9.8873
+  type: 'test'
+  ...
+# Subtest: 分块初始化在非整数分辨率下与逐格毛坯定义一致
+ok 119 - 分块初始化在非整数分辨率下与逐格毛坯定义一致
+  ---
+  duration_ms: 1.6742
+  type: 'test'
+  ...
+# Subtest: 球刀、圆角刀和锥球刀均使用真实刀具截面
+ok 120 - 球刀、圆角刀和锥球刀均使用真实刀具截面
+  ---
+  duration_ms: 90.4578
+  type: 'test'
+  ...
+# Subtest: 球头刀只在刃长内切侧壁，显示刀杆不扩大去料体积
+ok 121 - 球头刀只在刃长内切侧壁，显示刀杆不扩大去料体积
+  ---
+  duration_ms: 42.1512
+  type: 'test'
+  ...
+# Subtest: 锥球刀以相切球冠和锥面共用一个毫米轮廓，保留零锥度
+ok 122 - 锥球刀以相切球冠和锥面共用一个毫米轮廓，保留零锥度
+  ---
+  duration_ms: 1.4712
+  type: 'test'
+  ...
+# Subtest: 五轴显示按有效刃长绘制刀刃，长度补偿只移动刀柄挂点
+ok 123 - 五轴显示按有效刃长绘制刀刃，长度补偿只移动刀柄挂点
+  ---
+  duration_ms: 109.3306
+  type: 'test'
+  ...
+# Subtest: A/C 姿态插值能扫掠，局部更新只触及邻近块
+ok 124 - A/C 姿态插值能扫掠，局部更新只触及邻近块
+  ---
+  duration_ms: 925.1067
+  type: 'test'
+  ...
+# Subtest: 同一段重放结果一致，reset 可恢复
+ok 125 - 同一段重放结果一致，reset 可恢复
+  ---
+  duration_ms: 58.6528
+  type: 'test'
+  ...
+# Subtest: 逐块取出脏网格不复制整个待处理集合，空块仍可提交删除
+ok 126 - 逐块取出脏网格不复制整个待处理集合，空块仍可提交删除
+  ---
+  duration_ms: 22.2683
+  type: 'test'
+  ...
+# Subtest: 单体素删除与模板复位保持材料计数一致
+ok 127 - 单体素删除与模板复位保持材料计数一致
+  ---
+  duration_ms: 0.8542
+  type: 'test'
+  ...
+# Subtest: 边界切削按体素中心去料，刀刃与毛坯外表面相切时不扩大刀径
+ok 128 - 边界切削按体素中心去料，刀刃与毛坯外表面相切时不扩大刀径
+  ---
+  duration_ms: 39.9148
+  type: 'test'
+  ...
+# Subtest: 体素表面网格合并平面、保留外法线并跳过被实心包围的完整块
+ok 129 - 体素表面网格合并平面、保留外法线并跳过被实心包围的完整块
+  ---
+  duration_ms: 48.8562
+  type: 'test'
+  ...
+# Subtest: 非整块 box 的分块网格只显示外边界，不重复内部块面
+ok 130 - 非整块 box 的分块网格只显示外边界，不重复内部块面
+  ---
+  duration_ms: 9.1604
+  type: 'test'
+  ...
+# Subtest: 平滑法线在分块边界连续且保持单位长度
+ok 131 - 平滑法线在分块边界连续且保持单位长度
+  ---
+  duration_ms: 20.3275
+  type: 'test'
+  ...
+# Subtest: 曲面平滑细化轮廓，分块提取与全局一致且保留切削颜色
+ok 132 - 曲面平滑细化轮廓，分块提取与全局一致且保留切削颜色
+  ---
+  duration_ms: 344.2367
+  type: 'test'
+  ...
+# Subtest: CPU、CUDA 掩码、单体素删除与快照均仅刷新所需角邻块
+ok 133 - CPU、CUDA 掩码、单体素删除与快照均仅刷新所需角邻块
+  ---
+  duration_ms: 92.0782
+  type: 'test'
+  ...
+# Subtest: 侧向扫掠后，仅更新脏块的网格仍包围正确的剩余材料体积
+ok 134 - 侧向扫掠后，仅更新脏块的网格仍包围正确的剩余材料体积
+  ---
+  duration_ms: 50.2486
+  type: 'test'
+  ...
+# Subtest: 稀疏体素材料断点可往返恢复，且只标脏变化分块及邻块
+ok 135 - 稀疏体素材料断点可往返恢复，且只标脏变化分块及邻块
+  ---
+  duration_ms: 92.4448
+  type: 'test'
+  ...
+# Subtest: 体素材料断点拒绝错误几何、计数、坐标、位图和非毛坯删除且不部分修改
+ok 136 - 体素材料断点拒绝错误几何、计数、坐标、位图和非毛坯删除且不部分修改
+  ---
+  duration_ms: 14.304
+  type: 'test'
+  ...
+# Subtest: 体素材料断点的预校验结果不可被原载荷后续改写，且不可跨毛坯实例应用
+ok 137 - 体素材料断点的预校验结果不可被原载荷后续改写，且不可跨毛坯实例应用
+  ---
+  duration_ms: 4.3372
+  type: 'test'
+  ...
+# Subtest: 改刀型后 T2 可按平底去料，T12 可按球头去料
+ok 138 - 改刀型后 T2 可按平底去料，T12 可按球头去料
+  ---
+  duration_ms: 62.4116
+  type: 'test'
+  ...
+# Subtest: T 单独预选不改变当前刀具、刀位与主轴状态
+ok 139 - T 单独预选不改变当前刀具、刀位与主轴状态
+  ---
+  duration_ms: 80.8623
+  type: 'test'
+  ...
+# Subtest: 预选后 M6 应换到目标刀号并停止主轴
+ok 140 - 预选后 M6 应换到目标刀号并停止主轴
+  ---
+  duration_ms: 9.8293
+  type: 'test'
+  ...
+# Subtest: 不同实际刀长换刀保持主轴机械量，事件不形成虚假的进给时长
+ok 141 - 不同实际刀长换刀保持主轴机械量，事件不形成虚假的进给时长
+  ---
+  duration_ms: 2.2939
+  type: 'test'
+  ...
+# Subtest: 同刀 M6 不重复换刀，车床只在实际刀位改变时输出换刀任务
+ok 142 - 同刀 M6 不重复换刀，车床只在实际刀位改变时输出换刀任务
+  ---
+  duration_ms: 3.3902
+  type: 'test'
+  ...
+# Subtest: 五轴时间轴追赶批次扩大时仍按原刀路边界提交
+ok 143 - 五轴时间轴追赶批次扩大时仍按原刀路边界提交
+  ---
+  duration_ms: 157.5715
+  type: 'test'
+  ...
+# Subtest: 场景收到 429 后继续 CPU 去料，并在冷却结束后恢复 CUDA
+ok 144 - 场景收到 429 后继续 CPU 去料，并在冷却结束后恢复 CUDA
+  ---
+  duration_ms: 419.9582
+  type: 'test'
+  ...
+# Subtest: 取消 CUDA 批次后，即使传输延迟返回也不会推进游标或修改实体
+ok 145 - 取消 CUDA 批次后，即使传输延迟返回也不会推进游标或修改实体
+  ---
+  duration_ms: 116.6569
+  type: 'test'
+  ...
+# Subtest: CUDA 与 CPU 对平底、球头、圆角、锥球和块边界的占用一致
+ok 146 - CUDA 与 CPU 对平底、球头、圆角、锥球和块边界的占用一致 # SKIP
+  ---
+  duration_ms: 1.7176
+  type: 'test'
+  ...
+# Subtest: 本机 CUDA 忙时立即拒绝积压，完成后仍能处理同一批
+ok 147 - 本机 CUDA 忙时立即拒绝积压，完成后仍能处理同一批 # SKIP
+  ---
+  duration_ms: 0.2135
+  type: 'test'
+  ...
+# Subtest: AP238 叶轮 T7 实测占用、传输与计算耗时
+ok 148 - AP238 叶轮 T7 实测占用、传输与计算耗时 # SKIP
+  ---
+  duration_ms: 0.1316
+  type: 'test'
+  ...
+1..148
+# tests 148
+# suites 0
+# pass 145
+# fail 0
+# cancelled 0
+# skipped 3
+# todo 0
+# duration_ms 16044.6276

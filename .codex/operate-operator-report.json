@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-25T15:42:47.457Z",
+  "pass": true,
+  "proof": {
+    "layout": {
+      "horizontal": [
+        45,
+        126.625,
+        208.25,
+        289.875,
+        371.5,
+        453.125,
+        534.75,
+        616.375
+      ],
+      "vertical": [
+        311.828125,
+        350.578125,
+        389.328125,
+        428.078125,
+        466.828125,
+        505.578125,
+        544.328125,
+        583.078125
+      ],
+      "startY": 850.015625,
+      "viewport": 950
+    },
+    "continuousJog": {
+      "before": 0,
+      "after": 5.5860000002384185
+    },
+    "jogStops": {
+      "resetJog": {
+        "A": 0,
+        "B": 0,
+        "C": 7.437000000476837
+      },
+      "incrementJog": {
+        "A": 0,
+        "B": 0,
+        "C": 9.577000000476835
+      },
+      "axisJog": {
+        "A": 0,
+        "B": 0,
+        "C": 11.127000000476833
+      }
+    },
+    "jog": {
+      "A": 0.2,
+      "B": 0,
+      "C": 11.027000000476834
+    },
+    "overrides": {
+      "feed": 100,
+      "rapid": 100,
+      "spindle": 150
+    },
+    "feedHold": {
+      "zero": {
+        "running": true,
+        "progress": 0.33975,
+        "position": [
+          2.718,
+          0,
+          50
+        ]
+      },
+      "resumed": {
+        "progress": 0.40225,
+        "position": [
+          3.218,
+          0,
+          50
+        ]
+      }
+    },
+    "mda": {
+      "held": {
+        "running": false,
+        "p": [
+          4.218,
+          0,
+          50
+        ],
+        "progress": 0.52725
+      },
+      "done": {
+        "A": 4.2,
+        "B": 0,
+        "C": 9.027000000476834
+      }
+    },
+    "auto": {
+      "selected": {
+        "mode": "AUTO",
+        "name": "DMU75_DEMO.MPF",
+        "running": false
+      },
+      "activeLine": 2
+    },
+    "compact": {
+      "viewport": 460,
+      "left": 8,
+      "right": 452,
+      "scrollWidth": 460
+    }
+  },
+  "errors": []
+}

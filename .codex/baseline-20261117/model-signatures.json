@@ -1,0 +1,144 @@
+{
+  "mill": {
+    "system": "mill",
+    "modelId": null,
+    "machineMeshes": 161,
+    "totalVertices": 81715,
+    "names": [
+      "machine-roof"
+    ],
+    "positions": {
+      "table": [
+        0,
+        0,
+        0
+      ],
+      "spindle": [
+        0,
+        587,
+        0
+      ],
+      "rotor": [
+        0,
+        0,
+        0
+      ],
+      "doors": [
+        0,
+        0,
+        0
+      ]
+    },
+    "tool": [
+      0,
+      196,
+      0
+    ],
+    "stock": [
+      0,
+      0,
+      0
+    ],
+    "currentPoint": [
+      0,
+      0,
+      50
+    ],
+    "stockDimensions": [
+      120,
+      100,
+      30
+    ],
+    "machineMode": "solid",
+    "inspectMill": {
+      "spindleHousingIntersections": [],
+      "spindleRotorIntersections": [],
+      "spindleStockIntersections": [],
+      "spindleTableIntersections": [],
+      "toolMountGap": 0,
+      "spindleRoofClearance": 105,
+      "stockTableGap": -2.4868995751603507e-14,
+      "toolTableClearance": 168,
+      "toolTipY": 196,
+      "stockTopY": 91
+    },
+    "inspectTurn": null
+  },
+  "turn": {
+    "system": "turn",
+    "modelId": null,
+    "machineMeshes": 77,
+    "totalVertices": 72259,
+    "names": [
+      "lathe-carriage-base",
+      "lathe-cross-slide",
+      "lathe-indexing-turret",
+      "lathe-tool-seat",
+      "lathe-turret-fasteners",
+      "lathe-cutting-insert",
+      "lathe-tool-bar",
+      "lathe-tool-clamp",
+      "lathe-clamp-screw"
+    ],
+    "positions": {
+      "chuck": [
+        0,
+        62,
+        0
+      ],
+      "turret": [
+        310,
+        62,
+        105
+      ],
+      "doors": [
+        0,
+        0,
+        0
+      ]
+    },
+    "tool": [
+      0,
+      0,
+      0
+    ],
+    "stock": [
+      0,
+      62,
+      0
+    ],
+    "currentPoint": [
+      100,
+      0,
+      100
+    ],
+    "stockDimensions": [
+      80,
+      160
+    ],
+    "machineMode": "solid",
+    "inspectMill": null,
+    "inspectTurn": {
+      "toolTipError": 0,
+      "toolMountedToTurret": true,
+      "toolLocalMountError": 0,
+      "stockAxisOffset": 0,
+      "toolHolderStockIntersection": false,
+      "turretSeatStockIntersection": false,
+      "turretStockIntersections": [],
+      "turretPartsChecked": 5,
+      "millingResiduals": [],
+      "chuckAxisOffset": 0,
+      "toolSeatContactGap": 0,
+      "doorEnclosureIntersections": [],
+      "chuckGripLength": 54,
+      "chuckJawRadialClearance": -1.4210854715202004e-14
+    }
+  },
+  "errors": [],
+  "date": "2026-11-17T03:03:59.588Z",
+  "viewport": {
+    "width": 1600,
+    "height": 1000
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-23T10:07:13.967Z",
+  "executor": "Codex",
+  "url": "http://127.0.0.1:8914/",
+  "errors": [],
+  "passed": true,
+  "workspaceSha256": "8c0e2ddfcf307e8b15305e7a74d090e990f23a1c379278a923390e12873f0b80",
+  "loaded": {
+    "system": "five-axis",
+    "model": "dmg75-sinumerik-5x",
+    "issue": null,
+    "lines": 560117,
+    "size": 35387102,
+    "points": 560044,
+    "operations": 48,
+    "skipped": 7,
+    "simultaneous": 3644,
+    "finalBlock": "M30",
+    "stock": [
+      220,
+      200,
+      190
+    ],
+    "material": {
+      "shape": "box",
+      "sweepOnly": false,
+      "voxelMode": true,
+      "voxelResolutionMm": 2,
+      "voxelChunkSize": 16,
+      "stockFitsPath": false,
+      "removedVoxels": 0,
+      "removedVolumeMm3": 0,
+      "displayedRemovedVoxels": 0,
+      "displayedRemovedVolumeMm3": 0,
+      "displayedProgress": 0,
+      "meshPending": 0,
+      "dirtyChunks": 0,
+      "cutSegments": 0,
+      "cutSamples": 0,
+      "materialVoxels": 1045000,
+      "cutProgress": 0,
+      "targetProgress": 0,
+      "cutWorkMs": 0,
+      "meshWorkMs": 2.5,
+      "gpuAvailable": false,
+      "gpuError": null,
+      "gpuDevice": null,
+      "gpuPending": false,
+      "gpuBatches": 0,
+      "gpuMilliseconds": 0,
+      "pendingSegments": 0
+    },
+    "persistentBytes": 5862,
+    "webgl": true,
+    "wallMs": 7710
+  },
+  "preflight": {
+    "running": true,
+    "issue": null,
+    "alarm": "",
+    "prepared": true,
+    "blocks": 560043,
+    "finalPoint": 560115,
+    "wallMs": 7270
+  },
+  "replay": {
+    "firstSpot": 12,
+    "deepDrill": 69,
+    "firstTiltedCut": 38119,
+    "firstLinkedCut": 38129,
+    "pose": null,
+    "spot": {
+      "removed": 8,
+      "material": false,
+      "tool": 2,
+      "rpm": 1500
+    },
+    "drill": {
+      "removed": 68,
+      "material": false,
+      "neighbor": true,
+      "tool": 3
+    },
+    "frames": 171,
+    "phases": [
+      "retract",
+      "index",
+      "exchange",
+      "engage"
+    ],
+    "tools": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "alarm": "第 953 行体素碰撞筛查发现刀具shank与剩余毛坯的接触候选（2 mm 分辨率），工件坐标 49.00, 99.00, -3.00 mm",
+    "collisionStop": true,
+    "collisionReport": {
+      "sourceLine": 953,
+      "segmentIndex": 932,
+      "status": "collision",
+      "method": "sampled-pose-sweep",
+      "fraction": 0.9786223277909739,
+      "sampleIndex": 412,
+      "sampleCount": 421,
+      "voxelResolutionMm": 2,
+      "contact": {
+        "component": "shank",
+        "voxel": [
+          79,
+          99,
+          93
+        ],
+        "positionMm": [
+          49,
+          99,
+          -3
+        ],
+        "axialMm": 34.130071258907435,
+        "radialMm": 3.2963541116022483,
+        "componentRadiusMm": 2.7,
+        "componentAxialRangeMm": [
+          35,
+          87.61904761904762
+        ],
+        "centerToComponentDistanceMm": 1.0547105010398832,
+        "voxelSupportMm": 1.5470985482052964,
+        "clearanceAfterVoxelBoundMm": -0.4923880471654132
+      },
+      "reason": null
+    }
+  }
+}

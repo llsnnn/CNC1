@@ -1,0 +1,104 @@
+[
+  {
+    "case": "stl-cavity",
+    "command": [
+      ".codex\\native-hpc\\build\\cpu-release\\bo_replay.exe",
+      ".codex\\native-hpc\\raw\\h2-expanded-final\\stl-cavity",
+      "D:\\CNC1\\.codex\\native-hpc\\raw\\h2-expanded-replay\\stl-cavity.cpu.u32"
+    ],
+    "exitCode": 0,
+    "measurement": {
+      "backend": "native-cpu",
+      "batches": 3,
+      "stockVersion": 3,
+      "removedVoxels": 72,
+      "remainingVoxels": 33528,
+      "dirtyChunksReported": 1,
+      "removedBytes": 76,
+      "initializeMs": 0.0823,
+      "computeCommitMs": 0.0474,
+      "prepareMs": 0.0468,
+      "commitMs": 0.0004,
+      "snapshotMs": 0.002,
+      "matchesReference": true
+    },
+    "sha256": "18552EC140CB36B40EF1B94B1CC104B76C5C05AEB5B7C3561E4B617C92A56CAB"
+  },
+  {
+    "case": "stl-cavity",
+    "command": [
+      ".codex\\native-hpc\\build\\cuda-release\\bo_replay.exe",
+      "--cuda",
+      ".codex\\native-hpc\\raw\\h2-expanded-final\\stl-cavity",
+      "D:\\CNC1\\.codex\\native-hpc\\raw\\h2-expanded-replay\\stl-cavity.cuda.u32"
+    ],
+    "exitCode": 0,
+    "measurement": {
+      "backend": "native-cuda",
+      "batches": 3,
+      "stockVersion": 3,
+      "removedVoxels": 72,
+      "remainingVoxels": 33528,
+      "dirtyChunksReported": 1,
+      "removedBytes": 76,
+      "initializeMs": 890.512,
+      "computeCommitMs": 1.3146,
+      "prepareMs": 1.2549,
+      "commitMs": 0.0589,
+      "snapshotMs": 0.0227,
+      "matchesReference": true
+    },
+    "sha256": "18552EC140CB36B40EF1B94B1CC104B76C5C05AEB5B7C3561E4B617C92A56CAB"
+  },
+  {
+    "case": "t7-full-nc-step",
+    "command": [
+      ".codex\\native-hpc\\build\\cpu-release\\bo_replay.exe",
+      ".codex\\native-hpc\\raw\\h2-expanded-final\\t7-full-nc-step",
+      "D:\\CNC1\\.codex\\native-hpc\\raw\\h2-expanded-replay\\t7-full-nc-step.cpu.u32"
+    ],
+    "exitCode": 0,
+    "measurement": {
+      "backend": "native-cpu",
+      "batches": 32,
+      "stockVersion": 32,
+      "removedVoxels": 217648,
+      "remainingVoxels": 6284214,
+      "dirtyChunksReported": 762,
+      "removedBytes": 89604,
+      "initializeMs": 7.0974,
+      "computeCommitMs": 3266.086,
+      "prepareMs": 3265.9034,
+      "commitMs": 0.1774,
+      "snapshotMs": 0.4458,
+      "matchesReference": true
+    },
+    "sha256": "5885F6FE3F6783AF8D3032D517396BA02803294F060A73EE126B93F63983602F"
+  },
+  {
+    "case": "t7-full-nc-step",
+    "command": [
+      ".codex\\native-hpc\\build\\cuda-release\\bo_replay.exe",
+      "--cuda",
+      ".codex\\native-hpc\\raw\\h2-expanded-final\\t7-full-nc-step",
+      "D:\\CNC1\\.codex\\native-hpc\\raw\\h2-expanded-replay\\t7-full-nc-step.cuda.u32"
+    ],
+    "exitCode": 0,
+    "measurement": {
+      "backend": "native-cuda",
+      "batches": 32,
+      "stockVersion": 32,
+      "removedVoxels": 217648,
+      "remainingVoxels": 6284214,
+      "dirtyChunksReported": 762,
+      "removedBytes": 89604,
+      "initializeMs": 888.5108,
+      "computeCommitMs": 213.4171,
+      "prepareMs": 212.3841,
+      "commitMs": 1.0306,
+      "snapshotMs": 0.9218,
+      "matchesReference": true
+    },
+    "sha256": "5885F6FE3F6783AF8D3032D517396BA02803294F060A73EE126B93F63983602F"
+  }
+]

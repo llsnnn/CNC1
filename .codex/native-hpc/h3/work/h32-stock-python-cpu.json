@@ -1,0 +1,86 @@
+{
+  "native-cpu": [
+    {
+      "side": 8,
+      "shape": "flat",
+      "removed": 2,
+      "sha256": "6bcfb832028bb2fdbf04a48545a8caefd0a2599650684d39821506fc26563ccb"
+    },
+    {
+      "side": 8,
+      "shape": "ball",
+      "removed": 2,
+      "sha256": "6bcfb832028bb2fdbf04a48545a8caefd0a2599650684d39821506fc26563ccb"
+    },
+    {
+      "side": 8,
+      "shape": "bull",
+      "removed": 2,
+      "sha256": "6bcfb832028bb2fdbf04a48545a8caefd0a2599650684d39821506fc26563ccb"
+    },
+    {
+      "side": 8,
+      "shape": "taper_ball",
+      "removed": 2,
+      "sha256": "6bcfb832028bb2fdbf04a48545a8caefd0a2599650684d39821506fc26563ccb"
+    },
+    {
+      "side": 16,
+      "shape": "flat",
+      "removed": 2,
+      "sha256": "89f9115a4918061fcf99ed4d93824f28e1f6fcaf34f3c1077a9ff9eaa822da9d"
+    },
+    {
+      "side": 16,
+      "shape": "ball",
+      "removed": 2,
+      "sha256": "89f9115a4918061fcf99ed4d93824f28e1f6fcaf34f3c1077a9ff9eaa822da9d"
+    },
+    {
+      "side": 16,
+      "shape": "bull",
+      "removed": 2,
+      "sha256": "89f9115a4918061fcf99ed4d93824f28e1f6fcaf34f3c1077a9ff9eaa822da9d"
+    },
+    {
+      "side": 16,
+      "shape": "taper_ball",
+      "removed": 2,
+      "sha256": "89f9115a4918061fcf99ed4d93824f28e1f6fcaf34f3c1077a9ff9eaa822da9d"
+    },
+    {
+      "side": 32,
+      "shape": "flat",
+      "removed": 2,
+      "sha256": "cb392af8d791228833237fe2b39ca28dcb764684bb234782aa4df692eb876bf7"
+    },
+    {
+      "side": 32,
+      "shape": "ball",
+      "removed": 2,
+      "sha256": "cb392af8d791228833237fe2b39ca28dcb764684bb234782aa4df692eb876bf7"
+    },
+    {
+      "side": 32,
+      "shape": "bull",
+      "removed": 2,
+      "sha256": "cb392af8d791228833237fe2b39ca28dcb764684bb234782aa4df692eb876bf7"
+    },
+    {
+      "side": 32,
+      "shape": "taper_ball",
+      "removed": 2,
+      "sha256": "cb392af8d791228833237fe2b39ca28dcb764684bb234782aa4df692eb876bf7"
+    },
+    {
+      "case": "bridge-and-partition",
+      "removed": 3,
+      "endpointRemoved": 2,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "sha256": "082dc760b9213c4695076ba1aa7bd8ba16663c2bc907556da32f3502c4a90765"
+    }
+  ]
+}

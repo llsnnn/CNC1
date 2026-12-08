@@ -1,0 +1,224 @@
+{
+  "native-cpu": [
+    {
+      "mode": "machine_linear",
+      "side": 8,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "1f8dc4219fa3bdc844c35d048acf2f8de509474bcbe1311c843460fb4e787650"
+    },
+    {
+      "mode": "machine_linear",
+      "side": 16,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "ad18b7c78b9c5e368e1537f490a3e62885fa59dbaeadf2838f0cbf27eed96fd0"
+    },
+    {
+      "mode": "machine_linear",
+      "side": 32,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "7ba7b2d88d9c61ffbacbcd42fc68f9ac67236ea1d2965037e013a6e60a90a583"
+    },
+    {
+      "mode": "part_axis_linear",
+      "side": 8,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "897ed3ea9c8001d7a5eca8297ab2efebae018d6d1f5dfec482d7f74ad6979497"
+    },
+    {
+      "mode": "part_axis_linear",
+      "side": 16,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "e056684804cf4c833a29f4b60971a2b881131a269045f3d6fc35a5fc776dea1c"
+    },
+    {
+      "mode": "part_axis_linear",
+      "side": 32,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "a4e248d553775055edadd42e5ea2505d7210a2cfb6ebe8fe3f3038ffa56715ea"
+    }
+  ],
+  "native-cuda": [
+    {
+      "mode": "machine_linear",
+      "side": 8,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "1f8dc4219fa3bdc844c35d048acf2f8de509474bcbe1311c843460fb4e787650"
+    },
+    {
+      "mode": "machine_linear",
+      "side": 16,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "ad18b7c78b9c5e368e1537f490a3e62885fa59dbaeadf2838f0cbf27eed96fd0"
+    },
+    {
+      "mode": "machine_linear",
+      "side": 32,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "7ba7b2d88d9c61ffbacbcd42fc68f9ac67236ea1d2965037e013a6e60a90a583"
+    },
+    {
+      "mode": "part_axis_linear",
+      "side": 8,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "897ed3ea9c8001d7a5eca8297ab2efebae018d6d1f5dfec482d7f74ad6979497"
+    },
+    {
+      "mode": "part_axis_linear",
+      "side": 16,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "e056684804cf4c833a29f4b60971a2b881131a269045f3d6fc35a5fc776dea1c"
+    },
+    {
+      "mode": "part_axis_linear",
+      "side": 32,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "a4e248d553775055edadd42e5ea2505d7210a2cfb6ebe8fe3f3038ffa56715ea"
+    }
+  ],
+  "native-cuda-block": [
+    {
+      "mode": "machine_linear",
+      "side": 8,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "1f8dc4219fa3bdc844c35d048acf2f8de509474bcbe1311c843460fb4e787650"
+    },
+    {
+      "mode": "machine_linear",
+      "side": 16,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "ad18b7c78b9c5e368e1537f490a3e62885fa59dbaeadf2838f0cbf27eed96fd0"
+    },
+    {
+      "mode": "machine_linear",
+      "side": 32,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "7ba7b2d88d9c61ffbacbcd42fc68f9ac67236ea1d2965037e013a6e60a90a583"
+    },
+    {
+      "mode": "part_axis_linear",
+      "side": 8,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "897ed3ea9c8001d7a5eca8297ab2efebae018d6d1f5dfec482d7f74ad6979497"
+    },
+    {
+      "mode": "part_axis_linear",
+      "side": 16,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "e056684804cf4c833a29f4b60971a2b881131a269045f3d6fc35a5fc776dea1c"
+    },
+    {
+      "mode": "part_axis_linear",
+      "side": 32,
+      "fullRemoved": 3,
+      "splitRemoved": [
+        1,
+        2
+      ],
+      "endpointRemoved": 2,
+      "dwellRemoved": 1,
+      "sha256": "a4e248d553775055edadd42e5ea2505d7210a2cfb6ebe8fe3f3038ffa56715ea"
+    }
+  ]
+}

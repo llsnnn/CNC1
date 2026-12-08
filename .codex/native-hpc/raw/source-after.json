@@ -1,0 +1,36 @@
+{
+  "baseCount": 192,
+  "changed": {
+    "app.js": {
+      "before": "457e0855117e578adda36d7a4b9a99136322235f5f4d7c178a4d9a9aa87e308f",
+      "after": "426938607ff7161033716cf91cb608ffdacbcb7844fcffe8efbf31bbf0066cb8"
+    },
+    "desktop.py": {
+      "before": "68c93c56ebd6606864344da18057957098cda2a252b720c30daf7a8599e43dea",
+      "after": "3ef6a4e715821a372a0fd197d3013943b1c478728e205c0a8006e505c47b4f85"
+    },
+    "scene.js": {
+      "before": "5821e4123be710b4350ebd969b8f19c8e3e638702afffab8119bf534bdff2a32",
+      "after": "48d86e49f35360c7ed24a5666fab82ca74ff3b589e8a2cb1da93560c4597ff01"
+    },
+    "voxel-gpu.js": {
+      "before": "6e33791d4a257dcac102e18394ba0aa0d05e363400a07e0744a797aaa424a7b6",
+      "after": "2b6114d56eafa94a200c057a649035cc005c8fb047d67a87ab7a7d9a9df1b70a"
+    }
+  },
+  "new": {
+    "native-voxel.js": "452915e3c4eaa6db384ae23f7b130c5a4b9722a507f1e738a879572bbdc5f129",
+    "native/CMakeLists.txt": "6162ec2de89eee9a1e25ecd344ade5b681de5ec0741e594a44bc223fff9faf2b",
+    "native/CMakePresets.json": "5dabbd8c6e3fd7e18e09a4f769c9d21db78c7671c0ae69014898fbe4ffacd391",
+    "native/README.md": "894a6ce98dc3a24b5bada313175f5cc43720f2a93a7b6f23d3e8e0e51298b481",
+    "native/bindings/pybind.cpp": "d46f9d5eb83e397ef1aabe43e3bb50c029a451f9c2ad32b7b67fe53c0aaa9513",
+    "native/cli/replay.cpp": "5a850cec9aec7dff5b9dab1d815c63fe7769150ae9ce043cabf96f8287b23aec",
+    "native/cuda/resident_stock.cu": "74ff9f4e3fe58c5230e1badb86be2f20e43166ed6723f23a699a1da54d911148",
+    "native/include/bo/stock.hpp": "468567a73012c04a2615dc9a8a40a05181879225666e087c5881483bebdd99a8",
+    "native/src/cuda_stock.hpp": "1113717d3aef04dbd8e786cb81d9194a7c9c0281205e321a94a6148a463d363c",
+    "native/src/stock.cpp": "e9cddd22424054aed3634ab6b3aae955bac98ad461d1323025887b2836734e28",
+    "native/tests/stock_test.cpp": "0cc1514751346199c9fcfa24bbfece9e84a58d6549226ce5e29906f419b9c84b",
+    "native_voxel_service.py": "aa81f05571e794a2f06a167f6726b88ca8714f0a39008b6050033c0586fdc50f",
+    "tools/native-hpc-baseline.mjs": "3707ed9af3e46e0ba778d43e54c6d83345728bab14105b4e0433970ffd3325bc"
+  }
+}

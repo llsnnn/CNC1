@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-07",
+  "author": "Codex",
+  "checks": {
+    "utf8Documents": 9,
+    "frontmatterFiles": 2,
+    "localLinks": 24,
+    "sourceLineReferences": 153,
+    "manifestFiles": 43,
+    "manifestSymbols": 58,
+    "baselineFilesUnchanged": 188,
+    "absoluteInvocationExamples": 3
+  },
+  "errors": [],
+  "changedBaseline": [],
+  "links": [
+    {
+      "from": "agents/cnc-digital-twin/AGENT.md",
+      "to": "source-manifest.json",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/AGENT.md",
+      "to": "references/architecture.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/AGENT.md",
+      "to": "references/interfaces.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/AGENT.md",
+      "to": "references/material-removal.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/AGENT.md",
+      "to": "references/evidence-and-validation.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/AGENT.md",
+      "to": "references/collision-and-kinematics.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/AGENT.md",
+      "to": "references/predictive-platform.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/README.md",
+      "to": "AGENT.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/README.md",
+      "to": "../../.cursor/agents/cnc-digital-twin.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/README.md",
+      "to": "AGENT.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/README.md",
+      "to": "references/architecture.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/README.md",
+      "to": "references/interfaces.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/README.md",
+      "to": "references/material-removal.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/README.md",
+      "to": "references/collision-and-kinematics.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/README.md",
+      "to": "references/predictive-platform.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/README.md",
+      "to": "references/evidence-and-validation.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/README.md",
+      "to": "source-manifest.json",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/README.md",
+      "to": "../../.codex/agent-20261207/testing.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/references/architecture.md",
+      "to": "../source-manifest.json",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/references/architecture.md",
+      "to": "evidence-and-validation.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/references/evidence-and-validation.md",
+      "to": "../source-manifest.json",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/references/evidence-and-validation.md",
+      "to": "predictive-platform.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/references/interfaces.md",
+      "to": "material-removal.md",
+      "exists": true
+    },
+    {
+      "from": "agents/cnc-digital-twin/references/interfaces.md",
+      "to": "collision-and-kinematics.md",
+      "exists": true
+    }
+  ],
+  "documents": [
+    "agents/cnc-digital-twin/AGENT.md",
+    "agents/cnc-digital-twin/README.md",
+    "agents/cnc-digital-twin/references/architecture.md",
+    "agents/cnc-digital-twin/references/collision-and-kinematics.md",
+    "agents/cnc-digital-twin/references/evidence-and-validation.md",
+    "agents/cnc-digital-twin/references/interfaces.md",
+    "agents/cnc-digital-twin/references/material-removal.md",
+    "agents/cnc-digital-twin/references/predictive-platform.md",
+    ".cursor/agents/cnc-digital-twin.md"
+  ],
+  "independentTrial": "passed; incomplete example paths corrected",
+  "final": true
+}

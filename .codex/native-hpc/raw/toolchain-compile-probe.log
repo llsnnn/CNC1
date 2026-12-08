@@ -1,0 +1,16 @@
+
+D:\CNC1>setlocal
+
+D:\CNC1>call "D:\VisualStudio\VC\Auxiliary\Build\vcvarsall.bat" x64 
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.15
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+cpu-probe.cpp
+MSVC=194435217 C++=202002 bits=11
+cuda-probe.cu
+tmpxft_00011a5c_00000000-10_cuda-probe.cudafe1.cpp
+  正在创建库 D:\CNC1\.codex\native-hpc\work\toolchain\cuda-probe.lib 和对象 D:\CNC1\.codex\native-hpc\work\toolchain\cuda-probe.exp
+GPU=NVIDIA GeForce RTX 3070 Laptop GPU CC=8.6 runtime=12060 driverAPI=13030 C++=202002 FP64=3.000000
+EXIT 0

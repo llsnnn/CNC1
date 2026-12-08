@@ -1,0 +1,948 @@
+{
+  "date": "2026-12-07",
+  "author": "Codex",
+  "root": "D:\\CNC1",
+  "purpose": "文档任务前源码及测试基线",
+  "files": [
+    {
+      "path": "启动界面.cmd",
+      "bytes": 79,
+      "sha256": "e47a75eb35fc173b36d5775d2a4332daeb72f5f547502f4fad2e84a7f5020704"
+    },
+    {
+      "path": "app.js",
+      "bytes": 219145,
+      "sha256": "457e0855117e578adda36d7a4b9a99136322235f5f4d7c178a4d9a9aa87e308f"
+    },
+    {
+      "path": "cad-interference.js",
+      "bytes": 4547,
+      "sha256": "f3ff2e2e5941b1bcfd20cb89879f315b729889f9bc4b5005a69bb28debccea37"
+    },
+    {
+      "path": "custom-stock.js",
+      "bytes": 7110,
+      "sha256": "3d257aa03646d0e1d694c16684ddd3ab1f66df296a160967308103e9b6a5effa"
+    },
+    {
+      "path": "desktop.py",
+      "bytes": 8875,
+      "sha256": "68c93c56ebd6606864344da18057957098cda2a252b720c30daf7a8599e43dea"
+    },
+    {
+      "path": "dmg75-kinematics.js",
+      "bytes": 8755,
+      "sha256": "06491dd0086501327ec585391ecffc5e0b716901f4cb11af1f9104f274ce3491"
+    },
+    {
+      "path": "dmg75-model.js",
+      "bytes": 14077,
+      "sha256": "9da4e03ad64235268b87e6fefc525b4ebfa510e24d3d8458b0ccba52c7c9ba73"
+    },
+    {
+      "path": "fixture-collision.js",
+      "bytes": 6042,
+      "sha256": "a2340a1924ea53c03c2ae38b5ff3a61ecd82d975de9ca28db030596976e7b731"
+    },
+    {
+      "path": "haas-model.js",
+      "bytes": 16161,
+      "sha256": "455007474321118f438465317d5caa387c85a3f139a61f1906ebde66749070f5"
+    },
+    {
+      "path": "impeller-stock.js",
+      "bytes": 3194,
+      "sha256": "66c80cc98b3a429444744c86f345b7d214b44ae67a6ad1266cbfc6dc09b51de4"
+    },
+    {
+      "path": "index.html",
+      "bytes": 12893,
+      "sha256": "44bc4f12445b3a9fc97b2b7b3e05b04f5d74a7e4ee7ef8c26d86621741dfc1ff"
+    },
+    {
+      "path": "kinematics.js",
+      "bytes": 4158,
+      "sha256": "007c56e7a46cd439947a405c7d44de3ad3794a534a384357ed8c78eaea40e3a6"
+    },
+    {
+      "path": "machine-configurations.js",
+      "bytes": 9166,
+      "sha256": "a1634bddd4cf521188a8e4eb1dddeb47a788b9785fd8553661543c6b8e8e6cf3"
+    },
+    {
+      "path": "machine-models.js",
+      "bytes": 13185,
+      "sha256": "235e0ea985f9d753a863efb034e6cb21f06063f24f404904a9c36994da71eda6"
+    },
+    {
+      "path": "mill-cutter.js",
+      "bytes": 4363,
+      "sha256": "74b527f8ae10fae38df9984f1a9fb95cdf010ca25845a4f83ba3ee28b92d8f77"
+    },
+    {
+      "path": "nc-encoding.js",
+      "bytes": 1045,
+      "sha256": "b48e77b3b6a131f334eb9d6a8f96f7b10703c73122fd79589ed8bbdeb9d94207"
+    },
+    {
+      "path": "nc.js",
+      "bytes": 59226,
+      "sha256": "f32173bfa1f33e1e55490c5a0878bb551b2683d2179a2eb0de147846a789557b"
+    },
+    {
+      "path": "operate-data.js",
+      "bytes": 5376,
+      "sha256": "f41b3fded98a18cfa20598bd65ce00d0403868249acb09bafb4e520aa1bdd65f"
+    },
+    {
+      "path": "operate-keys.js",
+      "bytes": 5858,
+      "sha256": "36e80155255e43bf3e3ba9be22e9b54e32bde675b8bc30766f62ef2b19a5b0dc"
+    },
+    {
+      "path": "operate-machine.js",
+      "bytes": 6416,
+      "sha256": "624116945c559fd2914b34021af2846474f032f8ad56a6870a4ad2acf689f3cf"
+    },
+    {
+      "path": "operate-panel.js",
+      "bytes": 30207,
+      "sha256": "d026ea042fe64158093ce19b177143709ce0823a7f510ff85679f13d62128195"
+    },
+    {
+      "path": "operate.css",
+      "bytes": 18832,
+      "sha256": "49b145353383ab45ded63489e500bd9dc986b846332c1148dcc1815f63a45aa6"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 1634,
+      "sha256": "1f6ab072d9a103cc08c75b61c2b608a590a7864cfcdc47378501043ce329db4b"
+    },
+    {
+      "path": "package.json",
+      "bytes": 290,
+      "sha256": "44b9f8437484f4850adb0c3345a2a7f6af69c6943096f20934833d814faff558"
+    },
+    {
+      "path": "program.js",
+      "bytes": 711,
+      "sha256": "2ae4d618e326d04a16069c2be5efe18a1307a4cdef3faa816ce16c3f569e7778"
+    },
+    {
+      "path": "requirements-cuda.txt",
+      "bytes": 106,
+      "sha256": "80344936df846fab1d0d35f9596f5adf46b010b5b080a3eef91616ba91363e56"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 16,
+      "sha256": "385e039f43c455549f3e79039a7b68169284eac3f18a35e0db4fa5ebdec01e44"
+    },
+    {
+      "path": "scene.js",
+      "bytes": 142436,
+      "sha256": "5821e4123be710b4350ebd969b8f19c8e3e638702afffab8119bf534bdff2a32"
+    },
+    {
+      "path": "sinumerik-capabilities.js",
+      "bytes": 6638,
+      "sha256": "2b2f820c0a4616e77905c33246b81acfc0b9503a429b96c39a532a2132ba9c60"
+    },
+    {
+      "path": "sinumerik-cycles.js",
+      "bytes": 10974,
+      "sha256": "27e9fde0444b1c4cc3c876dae907b545a61fdb78133735ffbfd23056d064a4bd"
+    },
+    {
+      "path": "sinumerik-syntax.js",
+      "bytes": 15224,
+      "sha256": "2b0bb96555cf216e1e1ad4911fff8a4d4c3f69133559aa26637569ee1df1bf3b"
+    },
+    {
+      "path": "sinumerik.js",
+      "bytes": 56211,
+      "sha256": "12f672a163469076dec5d4f5b338835029b1f3fc64ad4dae9f74f9e6d301915a"
+    },
+    {
+      "path": "sparse-voxel.js",
+      "bytes": 49319,
+      "sha256": "b1f66909e6d348af61bfd83998b86c6c678fba3b1648706fb99442ee57adc4f1"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 79223,
+      "sha256": "a16e3a2476e21422fb96cd4b5d5149f9d0baf64131b8dabe1ec0a0ae46ffcaec"
+    },
+    {
+      "path": "tests/cad-interference-browser.cjs",
+      "bytes": 3779,
+      "sha256": "cdecef8d834cfe1dbc26cd1d60d6fe1e09c815b759ed8073ce019877c5c8dc4f"
+    },
+    {
+      "path": "tests/cad-interference.test.mjs",
+      "bytes": 1406,
+      "sha256": "1834d32f1c72f6dd1a8704cffe9066af4fa8bd30682184a429309b31203592e8"
+    },
+    {
+      "path": "tests/cnc_scroll_flicker_qt.py",
+      "bytes": 9585,
+      "sha256": "10fee9fbf440aff61c7fd10928d53fcf103c14c4c8008aa7acceb0e1c65e6861"
+    },
+    {
+      "path": "tests/cnc-scroll.cjs",
+      "bytes": 5025,
+      "sha256": "84d34524ab94d06a5b45b6fe44505f1ab175f6703d24700f30ff01313e1445d2"
+    },
+    {
+      "path": "tests/custom-stock-browser.cjs",
+      "bytes": 15225,
+      "sha256": "68548e6a879662bc48263be7c451b092160ea3ff1657d4fea38d821d5bffb2fc"
+    },
+    {
+      "path": "tests/custom-stock-fixture.mjs",
+      "bytes": 1378,
+      "sha256": "4032e37f55e174511546d65a9a9a9c539700c9830b225a1bba679ebdb1227858"
+    },
+    {
+      "path": "tests/custom-stock.test.mjs",
+      "bytes": 4880,
+      "sha256": "8f794708547871c8ac58854fcf1d0ed9e35142a9873a703efd09e42ad9b1c21e"
+    },
+    {
+      "path": "tests/dmu75_qt.py",
+      "bytes": 4747,
+      "sha256": "1485ab075a582eed5f03d193fcb1f98b466ff5baa76ac70208354263d8779080"
+    },
+    {
+      "path": "tests/dmu75-assembly.cjs",
+      "bytes": 6899,
+      "sha256": "030380bd22e0e1196d14b4001e3ec3bfac3a84f83cbbd4985b2e7dd60c6f71b9"
+    },
+    {
+      "path": "tests/five-axis-transforms.cjs",
+      "bytes": 11500,
+      "sha256": "e66bad768826cea569158d3d26d1df3bbe4aeeeab51cb748c1f9092333520803"
+    },
+    {
+      "path": "tests/fixture-collision-browser.cjs",
+      "bytes": 5123,
+      "sha256": "f4e98e2a20f9258b3116f01863a0c31bea9425a275116e21a30c0e11d545481f"
+    },
+    {
+      "path": "tests/fixture-collision.test.mjs",
+      "bytes": 4160,
+      "sha256": "b6002c0adf12794104e38589a9575e5b0134079a7161999f70258b35471759b2"
+    },
+    {
+      "path": "tests/fixtures/sinumerik-rabbit-native.test-only.mjs",
+      "bytes": 3110,
+      "sha256": "67db8747d426d0b7c58286ef90a23ca28c1701da9ffccb42ebae70a977abea74"
+    },
+    {
+      "path": "tests/impeller_qt.py",
+      "bytes": 3572,
+      "sha256": "2be935b124db0b1e92483338181bf565fa4c013ff64f0e23d8319c0122eaeaee"
+    },
+    {
+      "path": "tests/impeller-interface.cjs",
+      "bytes": 10638,
+      "sha256": "d1f581adbbde18c0013ff95d34d849de8fc0c5abd3ef84d07d86cacc49fbfdbf"
+    },
+    {
+      "path": "tests/impeller-simulation.cjs",
+      "bytes": 21881,
+      "sha256": "c0149c43f774c2d7163df481d7bb14955795212bbc6207af7e5778d91580cabd"
+    },
+    {
+      "path": "tests/impeller-workspace.cjs",
+      "bytes": 5481,
+      "sha256": "4be2af3119bc9955a4dd59501e1a8bde8bbd91c122fb2e5a4085d92fb3f95473"
+    },
+    {
+      "path": "tests/impeller.test.mjs",
+      "bytes": 13490,
+      "sha256": "0e81ac1c38f9f6e047261b703608a2340750f4cdfabcbffd2fa3b4fe0b98c303"
+    },
+    {
+      "path": "tests/independent-controls-smoke.cjs",
+      "bytes": 3000,
+      "sha256": "51fabcfdb3f50287aaf92e8e2475a3637bff7e49cb00550f9655eafdabd67f66"
+    },
+    {
+      "path": "tests/live_machining_qt.py",
+      "bytes": 9526,
+      "sha256": "c8cb156a40c09825a8cd835999f9af2cdf64a9e5f6454091e1eee1f3f6eb9574"
+    },
+    {
+      "path": "tests/live-machining.cjs",
+      "bytes": 17190,
+      "sha256": "55a33a39e073ef06f736ab4c12415f02e34d2c64d65538b7ff2782f679f248f5"
+    },
+    {
+      "path": "tests/machine-axis-limits.test.mjs",
+      "bytes": 4481,
+      "sha256": "0e30b76780a1adbcd920d1443ecdd9ce3337989a8e6f6cec3a94c48c390be23b"
+    },
+    {
+      "path": "tests/machine-definition.test.mjs",
+      "bytes": 9053,
+      "sha256": "599e2eda3fa0633194236d98571a21add956520c41947aaf4165fa8f6ce1cc62"
+    },
+    {
+      "path": "tests/machine-models.cjs",
+      "bytes": 9336,
+      "sha256": "435dc43e082ce4e09d1b6dff2022dab21765c42ed800931b5b998ef68189e58d"
+    },
+    {
+      "path": "tests/machine-setup-browser.cjs",
+      "bytes": 4943,
+      "sha256": "0a8b99104461d08febc78f215caa9af477f1d39f373b3beebcdc2caf5eb1b8eb"
+    },
+    {
+      "path": "tests/material_precision_ocp.py",
+      "bytes": 5276,
+      "sha256": "5665a1a16a413474beb2dbc6b4447c55dad4ab29a2e11c60f6b29c13a6064fde"
+    },
+    {
+      "path": "tests/material-precision.test.mjs",
+      "bytes": 7361,
+      "sha256": "ae2ba3b1e5ebf066506a260144d000febfc4ec5e5479126ed8c8474709845f42"
+    },
+    {
+      "path": "tests/mill-assembly-browser.cjs",
+      "bytes": 5729,
+      "sha256": "02ef85238525e7f277d92fbd1541eb3174273afd59b41c5b803bf6a3b26e381c"
+    },
+    {
+      "path": "tests/mill-assembly.test.mjs",
+      "bytes": 3891,
+      "sha256": "20662febf4bf8147a6b2ec76069b1e09883bc3c98ac09a8ebef43ded08093ae4"
+    },
+    {
+      "path": "tests/mill-fixture-browser.cjs",
+      "bytes": 5903,
+      "sha256": "ec2087232f825dcb591923a92dfb8c634c35aef84e8188ea1f2d81b34d9f67a7"
+    },
+    {
+      "path": "tests/mill-stock-clearance-browser.cjs",
+      "bytes": 11517,
+      "sha256": "ae0dd23aef1cb6500eb42e5b278c717cc2291bbe6930f14b6a449410f422ab43"
+    },
+    {
+      "path": "tests/model-resource-failure.cjs",
+      "bytes": 3999,
+      "sha256": "b5f463c9ba8a0c29049be66387eb8232e575cd9b1b34b85336f132295b889e3c"
+    },
+    {
+      "path": "tests/nc-encoding.test.mjs",
+      "bytes": 875,
+      "sha256": "c389e14ab57bc5b716603fd3232728a9f9562abee3256438e1459758a496968a"
+    },
+    {
+      "path": "tests/nc-extended.test.mjs",
+      "bytes": 3915,
+      "sha256": "8481d38d2c41218c1a441e14b54e287d9522d6c8f9a47cb116b978a41716c0a5"
+    },
+    {
+      "path": "tests/nc.test.mjs",
+      "bytes": 11764,
+      "sha256": "35dfd4a1a311855751c289f3af7b7fe7552c5eca42a52cc6b2541ae19408bd8c"
+    },
+    {
+      "path": "tests/operate-actions.cjs",
+      "bytes": 872,
+      "sha256": "74a66a1c12aa4cb35cefe64cb78f9361f18f185d156c636086c558f69c857008"
+    },
+    {
+      "path": "tests/operate-editor.cjs",
+      "bytes": 4512,
+      "sha256": "56cc0776bd91038a97c1890b26e6557a07a35b238150bc1752b3be682725861f"
+    },
+    {
+      "path": "tests/operate-guidance.cjs",
+      "bytes": 6610,
+      "sha256": "379e925dc673491f82bbca7d15875ff15575c64acf60595fb0123c67bea6e8a2"
+    },
+    {
+      "path": "tests/operate-program-memory.cjs",
+      "bytes": 4078,
+      "sha256": "9393d4a8314b72181da8afc4703ccbfcfd21983fcaf58dd056a98bb4b88251fa"
+    },
+    {
+      "path": "tests/program.test.mjs",
+      "bytes": 3802,
+      "sha256": "3f105e595ff63a32b3eb0f0c2a8aa00fa3d155d43d5109c02975378c196b0de1"
+    },
+    {
+      "path": "tests/project-menu.cjs",
+      "bytes": 2250,
+      "sha256": "175c195e95e40f9e24f35084f5e78b0915e497cf310e2d5387f4228f2f7ecccf"
+    },
+    {
+      "path": "tests/qt_files.py",
+      "bytes": 6587,
+      "sha256": "0d90d051d15df21716f160681b817ad633abc9a1ca8b8ec069c106d2f726419a"
+    },
+    {
+      "path": "tests/rabbit-collision-precision.cjs",
+      "bytes": 9675,
+      "sha256": "ed7e8f0202aece9726117a6df0d65d7b9c6494751bc3a2959f30125bd9fc936a"
+    },
+    {
+      "path": "tests/rabbit-cycles.test.mjs",
+      "bytes": 2307,
+      "sha256": "fd527db17bde463c061d23ead9750a80e9ba63fe0a2b65de1d803fa462213498"
+    },
+    {
+      "path": "tests/rabbit-workspace.cjs",
+      "bytes": 10206,
+      "sha256": "51fae25e7c266f58e28992adfea3fe855b38e92a3d63860c03db015b4d428fbf"
+    },
+    {
+      "path": "tests/runtime-boundary.test.mjs",
+      "bytes": 891,
+      "sha256": "35c340dc08e4894ecea8b6a4a974f7d21fb42fe10f14fcc2cc1235f22e0d6245"
+    },
+    {
+      "path": "tests/sinumerik-adis-import.cjs",
+      "bytes": 2989,
+      "sha256": "d039af1e128230479b490a3e3b5254e92c46af7e327292d2cbe67db85c85c3e0"
+    },
+    {
+      "path": "tests/sinumerik-arc-stock.cjs",
+      "bytes": 5128,
+      "sha256": "9b542baa5dcfe669392e6792307962bb89403f268ef6805e0a040487e97fa40a"
+    },
+    {
+      "path": "tests/sinumerik-arcs.test.mjs",
+      "bytes": 10314,
+      "sha256": "31185c9ac48830ce2bd0af784f1d790c4a53134318dc5b2dfd27c37761178fd0"
+    },
+    {
+      "path": "tests/sinumerik-capabilities.test.mjs",
+      "bytes": 3950,
+      "sha256": "d0674f4dc8564dcdb2eadc133623efe19b0facff93240150cbaeb9de7a582571"
+    },
+    {
+      "path": "tests/sinumerik-cycles.test.mjs",
+      "bytes": 5578,
+      "sha256": "e1011e037dc6360b676ce924a11742f3acd16ffa7f841552794f6af9ebcebbc9"
+    },
+    {
+      "path": "tests/sinumerik-five-axis.cjs",
+      "bytes": 11390,
+      "sha256": "07c635a22eb98ea3b50f0da569ae1a8b96f77991ce1d0bcf53f390ed0e837c68"
+    },
+    {
+      "path": "tests/sinumerik-machine-profile.test.mjs",
+      "bytes": 1696,
+      "sha256": "c87a05cbbe3fd9d40db8d96be0aa56eb08871533279d263ee07934d25cab778f"
+    },
+    {
+      "path": "tests/sinumerik-native-semantics.test.mjs",
+      "bytes": 9241,
+      "sha256": "2ae0df5b9a1bd81c82d5173ef7ddd60c44759c028e38809a6312af428ff16521"
+    },
+    {
+      "path": "tests/sinumerik-native-workspace.cjs",
+      "bytes": 7278,
+      "sha256": "0e7c9a4e24fe79cc9292a9efd21f2d7ba705754931131de28171850aebed4389"
+    },
+    {
+      "path": "tests/sinumerik-native.cjs",
+      "bytes": 9782,
+      "sha256": "1037240325145cc281e0c5ef280c015dfc0fd80ca3f880c3d7c33e5fe79ab1a1"
+    },
+    {
+      "path": "tests/sinumerik-operator.cjs",
+      "bytes": 19467,
+      "sha256": "e093bf5b85a6911f8f275cfdb59ca248879e180698ce43e831e95d1ce831659a"
+    },
+    {
+      "path": "tests/sinumerik-rabbit-native.test.mjs",
+      "bytes": 3759,
+      "sha256": "6caff959ad440e91cc04aa0f90ac457b743d91e399fd31d45d64ef447bffc6f5"
+    },
+    {
+      "path": "tests/sinumerik-syntax.test.mjs",
+      "bytes": 4048,
+      "sha256": "64128287202d11db90fe992dde05af175348dce84e4e2bf04ca7a024969be930"
+    },
+    {
+      "path": "tests/sinumerik-tool-edges.test.mjs",
+      "bytes": 1225,
+      "sha256": "bc807d71b68baa2aeadd479ef8c0ac75ec68b76d06fd4a4b6ae2724396349e30"
+    },
+    {
+      "path": "tests/sinumerik.test.mjs",
+      "bytes": 15565,
+      "sha256": "e81941c7d887bb3150402530f09fc03657d9e5f4fe66cb2fc80f730373dac860"
+    },
+    {
+      "path": "tests/sparse-voxel.bench.mjs",
+      "bytes": 2433,
+      "sha256": "cdac9d753da734d424c4a77b5adad46508691951ee9aa8be4709e99f57e17932"
+    },
+    {
+      "path": "tests/sparse-voxel.test.mjs",
+      "bytes": 28344,
+      "sha256": "f0f24767c1f18b8915c9303dd870dac867428762fdb97fd5b6196280bd91cf57"
+    },
+    {
+      "path": "tests/teaching.cjs",
+      "bytes": 15982,
+      "sha256": "5ccbba92b57d49cdac9807cedc7fa67c9aa69779856c9384454ba7edb5850a8c"
+    },
+    {
+      "path": "tests/tool-change.cjs",
+      "bytes": 12993,
+      "sha256": "9a34ab9747baffcf80782dd0a509dc11dcfac7e2655b2f4bc63445845a6d08d2"
+    },
+    {
+      "path": "tests/tool-change.test.mjs",
+      "bytes": 3309,
+      "sha256": "116f6b71a2d654f7dd423dcdc854ea0d4fa651de467485b83144ddf39a8aff85"
+    },
+    {
+      "path": "tests/tool-collision-browser.cjs",
+      "bytes": 7516,
+      "sha256": "460c125e2a025ad158f312aa6a61e0012a2ec5102d64b9193684f76be80d0c2f"
+    },
+    {
+      "path": "tests/tool-collision.test.mjs",
+      "bytes": 10352,
+      "sha256": "a00a0fe6b72624d6fa0250bfdf4c8c409c0991c8cb4289c1cdac344daf8513e9"
+    },
+    {
+      "path": "tests/tool-edge-layout.cjs",
+      "bytes": 2442,
+      "sha256": "37dbe10845e8d9dab128db7f6c7b438f3c20020935eb949316dbaf5cb50d9c04"
+    },
+    {
+      "path": "tests/tool-library-r50.cjs",
+      "bytes": 8736,
+      "sha256": "2c4b2b70760152c19c3f85b513bf775f681db4c9b040b78b8bfb69e8ba107a2a"
+    },
+    {
+      "path": "tests/turn-collision-browser.cjs",
+      "bytes": 3713,
+      "sha256": "f8fa73dfe6764e8e75610e36b27389e1706ee13523951c3e81c905c3962b9266"
+    },
+    {
+      "path": "tests/turn-collision.test.mjs",
+      "bytes": 1552,
+      "sha256": "984ee1bcf9662933e99799f69ec10469c9f25cc92e2458103d871ae21fce8964"
+    },
+    {
+      "path": "tests/ui_flicker_qt.py",
+      "bytes": 10572,
+      "sha256": "e50f9e7bcd425309d2bf2c2faf48fdf0c7e25591945e1d68361155e2d84bba12"
+    },
+    {
+      "path": "tests/ui-flicker.cjs",
+      "bytes": 9815,
+      "sha256": "70262c818bb9f9c52e22638cacb0c2906d45794e8df40ce78a75a64321c367cd"
+    },
+    {
+      "path": "tests/ui.cjs",
+      "bytes": 44791,
+      "sha256": "44e2b91c526aa07e64fb1ac7332e286c9b9eb0403aefca453695435c78106617"
+    },
+    {
+      "path": "tests/voxel_cuda_qt.py",
+      "bytes": 4016,
+      "sha256": "ba84bde431fcd936db9a2eb0df228560af180801171f2bd9b2b5b01a73a1b75a"
+    },
+    {
+      "path": "tests/voxel-cuda.test.mjs",
+      "bytes": 12217,
+      "sha256": "f373acb1c3fb41bbeb4c26237e421eb47e369940fde1deea9e22f5e9e8848c41"
+    },
+    {
+      "path": "tests/voxel-lifecycle.cjs",
+      "bytes": 22712,
+      "sha256": "c2bc1ba57c7293a079d13a075cac0f694ade15ab5ab65f504aa51811e1f4ae0c"
+    },
+    {
+      "path": "tests/voxel-realtime.cjs",
+      "bytes": 20616,
+      "sha256": "ec9b40c45f6a1b8c656462c7f91919d415154c5b979d53a1bbd3e2be50ec0c36"
+    },
+    {
+      "path": "tool-collision.js",
+      "bytes": 9335,
+      "sha256": "b622ea2a2b7c19740c5ed62ab6b1bc3ae852c3d9ea95715126fbcc60712fa908"
+    },
+    {
+      "path": "tools/cad_converter/build_dmu_assembly.py",
+      "bytes": 6797,
+      "sha256": "5099ca5b88ebe105e317b1c84240ab69030e8eea2d3ab1e93017d4c4e781f376"
+    },
+    {
+      "path": "tools/cad_converter/convert_step.py",
+      "bytes": 27311,
+      "sha256": "89bd71411656eb6b29072e998ed5910e3df2c391016c91cd341b6066c550fe00"
+    },
+    {
+      "path": "tools/cad_converter/export_glb_test.py",
+      "bytes": 1793,
+      "sha256": "19c0a283f224ccafec63a22f5a26d69f87e07b0b41c3a57dac8834dacf3e6a1b"
+    },
+    {
+      "path": "tools/cad_converter/extract_impeller_blank.py",
+      "bytes": 10411,
+      "sha256": "b6fc39ebf7fd77a69b6062c4a8b3b1c52ddd3ed9d521bbb641f86ad0ac312dab"
+    },
+    {
+      "path": "tools/cad_converter/inspect_dmu_nx.py",
+      "bytes": 5384,
+      "sha256": "1bf20578f6efba5626cf1188830decd7850a86851bf86814b9252694acdff650"
+    },
+    {
+      "path": "tools/cad_converter/inspect_step.py",
+      "bytes": 4246,
+      "sha256": "b8c73e005d74ea9e8bc23f40dd998a5fc9b4deca2da022c6d68f056543e0d682"
+    },
+    {
+      "path": "tools/cad_converter/render-entities.cjs",
+      "bytes": 3509,
+      "sha256": "27a54758f207d91678d3baf7c4435697b004e3db8bc97bcc8df20997af889e33"
+    },
+    {
+      "path": "tools/cad_converter/test_converter.py",
+      "bytes": 3805,
+      "sha256": "d914c0e5b7d6e7503163dcb2e63c674869136c34570e16bb982c93678993e68d"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtk.py",
+      "bytes": 7165,
+      "sha256": "af9d3213f3469bb79b0655fafbfe8fd5a4430ed9c778b753ef977cb15d1d5142"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/__init__.py",
+      "bytes": 9910,
+      "sha256": "a3a99515bd0a6f873c0f499c324079d212c662d331003d63c10b2e48080678b2"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/all.py",
+      "bytes": 5555,
+      "sha256": "7af5511a88fb7f9aeccd1aae8ead9bc034af61a161bc8f674c0be5df14199e79"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/generate_pyi.py",
+      "bytes": 22771,
+      "sha256": "a1b9f2395ec1f918178570e631f29b31cad047a08f10d0c04ee3a458831242c6"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/gtk/__init__.py",
+      "bytes": 174,
+      "sha256": "d7abe394cb00940da9aac892da7f0dd101176b06a8c482596828874bae73683e"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/gtk/GtkGLExtVTKRenderWindow.py",
+      "bytes": 18690,
+      "sha256": "4e73c526ea915c3091a504410663fddcafd4a0dd52db830511b5f4a172964e1b"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/gtk/GtkGLExtVTKRenderWindowInteractor.py",
+      "bytes": 10560,
+      "sha256": "e31393f161a403ad97cc4a0aa9ad9608ea2031b1bd0556aeafb6da02e947e82d"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/gtk/GtkVTKRenderWindow.py",
+      "bytes": 18486,
+      "sha256": "8b5a2cd4fdc7cfa171609977e08be26f4d7467d1cb90d91da171dbfdde918e1d"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/gtk/GtkVTKRenderWindowInteractor.py",
+      "bytes": 10511,
+      "sha256": "c2f1eadb6c01c1a2a2d4640df1149863d1dc76341d880c26b95d8147cd167de5"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/numpy_interface/__init__.py",
+      "bytes": 99,
+      "sha256": "8ef711391b56e94900510260c1b494fb8cbde65d6227c39a24ca3f1c82eab280"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/numpy_interface/algorithms.py",
+      "bytes": 43921,
+      "sha256": "a02116aee96193e6e8a76e77cfcbe2a546d5b3558c667b1f4ccd57edd08f9065"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/numpy_interface/dataset_adapter.py",
+      "bytes": 62367,
+      "sha256": "f0e2b20a95a0ab80ad3bdc56b696bb76e2c4efe16a48e62b2589339cf19f9433"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/numpy_interface/internal_algorithms.py",
+      "bytes": 22064,
+      "sha256": "bf923826288e904934d97dfd1209d42af05502f3faf33eef478b1e62ef5ff3c4"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/numpy_interface/numpy_algorithms.py",
+      "bytes": 20949,
+      "sha256": "db7ea41bc104453244abaaa7b9c6d18222d301f79d43e06c55d4d09127882b40"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/qt/__init__.py",
+      "bytes": 1339,
+      "sha256": "54b35b0a016146160a16ed6bb256487f4f672101480cc2f2eac4f04ba151a8c9"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/qt/QVTKRenderWindowInteractor.py",
+      "bytes": 28143,
+      "sha256": "4f1191426a2018ca6c51768107763a568d6aa3f536e0171e1a06f269f5a8dae5"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/test/__init__.py",
+      "bytes": 162,
+      "sha256": "ba44112e84fa6f4f9b3c1c1636ae112944fbf7e84071e0e0cea8b0f022844651"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/test/BlackBox.py",
+      "bytes": 3060,
+      "sha256": "4ea46beb207d172e509400545e00eb2dcc6cf7fe89aa40e05b2b7a83d38b3076"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/test/ErrorObserver.py",
+      "bytes": 1628,
+      "sha256": "ff3d1bc52b5ca28fd34fbf03290aa7c11e4975d33cc3660ed8bd92ea7743763e"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/test/rtImageTest.py",
+      "bytes": 5089,
+      "sha256": "2379432bce8bb2ef14013aed299ee47f9eb32d1e7cc71a61ce9edd7e7acb33e6"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/test/Testing.py",
+      "bytes": 21078,
+      "sha256": "dcf51a2fa0dc636090f3352d1ebd274045a914df97584eb2f10a42747e259511"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/tk/__init__.py",
+      "bytes": 155,
+      "sha256": "ed0fe4d339e06d0b4079c9ef14713e8d58332daa5535c931039836f7dd44d75f"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/tk/vtkLoadPythonTkWidgets.py",
+      "bytes": 3317,
+      "sha256": "1f6e0bdbffc61d78d732273779e77bed3bf8babc7f08dbc13d514d6f3542f259"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/tk/vtkTkImageViewerWidget.py",
+      "bytes": 11769,
+      "sha256": "2697e2d4781a9389c0a237b0a1d2a53810bd95fd431454b73525d38dfce638cd"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/tk/vtkTkPhotoImage.py",
+      "bytes": 844,
+      "sha256": "13049180339435684339a616cb8fade0a14f4767c1c8a76a5b4c59acaf4b7ec7"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/tk/vtkTkRenderWidget.py",
+      "bytes": 16901,
+      "sha256": "7c8d347268c221605d51e765dfff577d605515d0290dfbbac8a3567063d7c8d2"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/tk/vtkTkRenderWindowInteractor.py",
+      "bytes": 16836,
+      "sha256": "d6dc3a3e95be7499b2393d7d9948e3fc3cc7827928e33d7a3edf039b44e07c91"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/__init__.py",
+      "bytes": 244,
+      "sha256": "3b899829d8f62255e276184d06b8daa7c34feb59ff8936e2756ed251d1c6280d"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/colors.py",
+      "bytes": 7817,
+      "sha256": "ddf11bf365f6fc727de6b96e0196590952b8f8c416bdf391f962789517d77694"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/data_model.py",
+      "bytes": 27978,
+      "sha256": "8d408903aa26dbce4e5d499ab2fedf8b4d72ced66ae7d61e0c61649378e5478c"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/execution_model.py",
+      "bytes": 11032,
+      "sha256": "9332d2f73bda6907fcdeeb0fa8eddbe7b2409844940742c0401c92ca743cc706"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/keys.py",
+      "bytes": 2082,
+      "sha256": "b6c1dbe6ba2bd5fbf8fb88c8f72abc58e5d8040f8eb00754a9215ec2b113e985"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/misc.py",
+      "bytes": 4548,
+      "sha256": "79ce03e93c89d5c9b1533aff7ac5fac4903f496e99bcade5912b46bf3d5272f3"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/numpy_support.py",
+      "bytes": 9573,
+      "sha256": "7ca5285f7e47d61ce59ec64d02f0bb4c6267dc07a4cd2dfa39c5049cbb963548"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/pickle_support.py",
+      "bytes": 5135,
+      "sha256": "b5da13be9d5f31b4e64f563055924ac1f5bc7a9058de3e8939a836bdb481e43d"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/vtkAlgorithm.py",
+      "bytes": 9584,
+      "sha256": "1a5e3f269d46725f333c31c8ac257bb23230c09d82ee1f4ae7d5def93b17e695"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/vtkConstants.py",
+      "bytes": 6089,
+      "sha256": "00dba6ca308105cdecda4147ad5c63da984e212cafaf84bb70243e4602ce59eb"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/vtkImageExportToArray.py",
+      "bytes": 3818,
+      "sha256": "c2eedff11c7f45f50e3c2b32092a8a4b45a85774a2af0c74fe2a90bce4875d0a"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/vtkImageImportFromArray.py",
+      "bytes": 5065,
+      "sha256": "62600e06706f2327c5a5062fe047ba773b5d429587ace77f7244cc4b7007afd1"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/vtkMethodParser.py",
+      "bytes": 8081,
+      "sha256": "b13bd43699c7ee7a8c3f5608112956ff2bb3f8114f915f712a0487aae18ff1aa"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/vtkVariant.py",
+      "bytes": 6260,
+      "sha256": "ed9c40ab47d74324e7c7f86c0d2c6cac0d3f6677819b6c12626f1aa06fde88a0"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/util/xarray_support.py",
+      "bytes": 15731,
+      "sha256": "1542624b2acbdcbe6219f6f344f5c1b009adacb89b539e0a91725a150a99428b"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/web/__init__.py",
+      "bytes": 1629,
+      "sha256": "c59d0ae90e434046489f9643f8936c3165b729d83f81109eb0e4cc848ef44081"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/web/camera.py",
+      "bytes": 23399,
+      "sha256": "67545a333bd3650319317d5c2fc23946e91ea3bca896360eece82c5403577387"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/web/dataset_builder.py",
+      "bytes": 24600,
+      "sha256": "b31ae75e5d9dfbe1c8bcbdef60ca49f3288e124ee4388e4321121920a5fe963a"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/web/errors.py",
+      "bytes": 391,
+      "sha256": "25b24ddf85a81a27763bb32f93e61cf8f27e83575b8475a8186064fbad0c9a84"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/web/protocols.py",
+      "bytes": 31273,
+      "sha256": "4240d79c3acce2f951bdd05c12e7cc98337475c7cae634ed5fa4eb96628e1486"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/web/query_data_model.py",
+      "bytes": 5767,
+      "sha256": "f7b5cc570fd6f4e64d4babd29055697420c4cdfa27aa7a4c63d209d25969f2c1"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/web/render_window_serializer.py",
+      "bytes": 51438,
+      "sha256": "255353d0b3094fe03502cfdc38bdaadfdbd1fba71594c0cd7b07f1fe6365d3ff"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/web/testing.py",
+      "bytes": 31053,
+      "sha256": "262f2173136fccb4147b596ac6605a21198eb62de9136e08d8ad94fbb2e3dd1b"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/web/utils.py",
+      "bytes": 6398,
+      "sha256": "9f1a6c3ac8874386c0c3fd8f890f08b77eb4b90019197f30682bf8abcfc31222"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/web/venv.py",
+      "bytes": 1305,
+      "sha256": "710b173f57d012570a14f7844b86d1c182f955e299de85238ca0a6adb4a0a43f"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/web/vtkjs_helper.py",
+      "bytes": 11589,
+      "sha256": "4f7a91bbe5656a04cdf0c6edfaa9ece9b1aa30621fd547345559bdce17c1b017"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/web/wslink.py",
+      "bytes": 2130,
+      "sha256": "debeccfe7316d06dc89930148c90f5fe4a2f8ad63854a17f7c76e3bd85bc083a"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/wx/__init__.py",
+      "bytes": 99,
+      "sha256": "4769b914053d7fc6d06f07200aad758a59793e304d52b3835b22a6cbba6a493f"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/wx/wxVTKRenderWindow.py",
+      "bytes": 24572,
+      "sha256": "d06828249566f6c095992bb03f58ab9b4ffcccebce90b9ffd5b329fc6c877619"
+    },
+    {
+      "path": "tools/cad_converter/vendor_vtk/vtkmodules/wx/wxVTKRenderWindowInteractor.py",
+      "bytes": 25625,
+      "sha256": "2d90f25b8553647fc68d32dcb11fb56b725bc86830b6b9ed5c2f02b9a31ffdeb"
+    },
+    {
+      "path": "tools/extract_impeller_stepnc.py",
+      "bytes": 18211,
+      "sha256": "b8c567be5e75351b579416859bf64c7c9fa3e8a5da6959bd659f07e13db3e646"
+    },
+    {
+      "path": "tools/postprocess_impeller.py",
+      "bytes": 14042,
+      "sha256": "e7e652f665d64a5cb0ddbd57a852c40b81f67f60ca8275b402e770fd023de084"
+    },
+    {
+      "path": "tools/postprocess_r50.py",
+      "bytes": 3508,
+      "sha256": "7b5a4b800d91fb9011df864376bb68dd3f10f9d8eb4e1ed043b6bc9f7e5c6c75"
+    },
+    {
+      "path": "tools/postprocess_rabbit.mjs",
+      "bytes": 12561,
+      "sha256": "4f1e7bd820b13d4c431033613d6ffa6d551e59a4f2f913fff726623727c6bdea"
+    },
+    {
+      "path": "tools/rabbit_cycles.mjs",
+      "bytes": 4311,
+      "sha256": "490dc0ed27d583070502030acd22caaf5a8f2bcdea191a007996070e925279c3"
+    },
+    {
+      "path": "turn-collision.js",
+      "bytes": 3019,
+      "sha256": "7829d68dc13c8df746d9e810cd0fe2c42310cceeac3fbb37d465620f13224e04"
+    },
+    {
+      "path": "voxel_gpu.py",
+      "bytes": 5881,
+      "sha256": "3cca4331db1f5c391cc71bf30166afaa5c2df8563ac0ec158fb7ea33a217cf5f"
+    },
+    {
+      "path": "voxel_sweep.cu",
+      "bytes": 2962,
+      "sha256": "34ee7073b6f35c4ad72dde2c3f36b25929df1b7930e7ab36b12208ffb21fc424"
+    },
+    {
+      "path": "voxel-gpu.js",
+      "bytes": 4456,
+      "sha256": "6e33791d4a257dcac102e18394ba0aa0d05e363400a07e0744a797aaa424a7b6"
+    }
+  ]
+}

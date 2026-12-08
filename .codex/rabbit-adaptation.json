@@ -1,0 +1,796 @@
+{
+  "sha256": "5fb9ed4a345e53124772c9238cf0b269b6b70a1834787251e5b47aa47cb1d61f",
+  "sourceName": "NX2212版本玉兔呈祥摆件-NC.mpf",
+  "sourceLines": 608779,
+  "outputLines": 560116,
+  "motionCount": 559702,
+  "stock": [
+    220,
+    200,
+    190
+  ],
+  "retract": 280,
+  "frameSamples": 21,
+  "maxFrameError": 9.471434040916887e-8,
+  "bounds": {
+    "min": [
+      -94.89963,
+      -82.6,
+      -183.02456
+    ],
+    "max": [
+      94.89963,
+      82.6,
+      14.900000000000002
+    ]
+  },
+  "toolCount": 21,
+  "operations": [
+    {
+      "begin": 10,
+      "name": "点孔-1872",
+      "tool": 2,
+      "source": [
+        11,
+        58
+      ],
+      "outputLine": 8,
+      "saturation": [],
+      "points": 5,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 58,
+      "name": "钻孔-1872",
+      "tool": 3,
+      "source": [
+        59,
+        103
+      ],
+      "outputLine": 22,
+      "saturation": [],
+      "points": 38,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 103,
+      "name": "发那科转速乘F值",
+      "tool": 4,
+      "source": [
+        104,
+        148
+      ],
+      "outputLine": 80,
+      "saturation": [],
+      "points": 7,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 148,
+      "name": "三菱等于F值",
+      "tool": 4,
+      "source": [
+        149,
+        187
+      ],
+      "outputLine": 101,
+      "saturation": [],
+      "skipped": "同孔攻丝参数对照，螺距 0.002 mm/rev 与 M6×1 不符"
+    },
+    {
+      "begin": 187,
+      "name": "西门子等于F值",
+      "tool": 4,
+      "source": [
+        188,
+        226
+      ],
+      "outputLine": 102,
+      "saturation": [],
+      "skipped": "同孔攻丝参数对照，螺距 0.002 mm/rev 与 M6×1 不符"
+    },
+    {
+      "begin": 226,
+      "name": "三轴一键倒角6",
+      "tool": 5,
+      "source": [
+        227,
+        573
+      ],
+      "outputLine": 103,
+      "saturation": [],
+      "points": 291,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 573,
+      "name": "三轴一键倒角4",
+      "tool": 6,
+      "source": [
+        574,
+        932
+      ],
+      "outputLine": 404,
+      "saturation": [],
+      "points": 303,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 932,
+      "name": "登高一键倒角6",
+      "tool": 7,
+      "source": [
+        933,
+        1207
+      ],
+      "outputLine": 716,
+      "saturation": [],
+      "points": 219,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 1207,
+      "name": "倒角刀6-联动",
+      "tool": 5,
+      "source": [
+        1208,
+        1596
+      ],
+      "outputLine": 944,
+      "saturation": [],
+      "points": 338,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 1596,
+      "name": "倒角刀6",
+      "tool": 5,
+      "source": [
+        1597,
+        1716
+      ],
+      "outputLine": 1291,
+      "saturation": [],
+      "points": 80,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 1716,
+      "name": "倒角刀4",
+      "tool": 6,
+      "source": [
+        1717,
+        1842
+      ],
+      "outputLine": 1379,
+      "saturation": [],
+      "points": 80,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 1842,
+      "name": "2X光面",
+      "tool": 8,
+      "source": [
+        1843,
+        2074
+      ],
+      "outputLine": 1468,
+      "saturation": [],
+      "points": 186,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 2074,
+      "name": "2X一刀光面",
+      "tool": 8,
+      "source": [
+        2075,
+        2188
+      ],
+      "outputLine": 1662,
+      "saturation": [],
+      "points": 74,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 2188,
+      "name": "2X底壁铣",
+      "tool": 8,
+      "source": [
+        2189,
+        3062
+      ],
+      "outputLine": 1743,
+      "saturation": [],
+      "points": 834,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 3062,
+      "name": "2X可刀补铣孔",
+      "tool": 9,
+      "source": [
+        3063,
+        3240
+      ],
+      "outputLine": 2584,
+      "saturation": [],
+      "points": 130,
+      "departureFeed": 0,
+      "compensated": 126
+    },
+    {
+      "begin": 3240,
+      "name": "2X分层T倒扣",
+      "tool": 10,
+      "source": [
+        3241,
+        7841
+      ],
+      "outputLine": 2722,
+      "saturation": [],
+      "points": 4435,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 7841,
+      "name": "3X开粗-1872",
+      "tool": 11,
+      "source": [
+        7842,
+        13651
+      ],
+      "outputLine": 7166,
+      "saturation": [],
+      "points": 5699,
+      "departureFeed": 13,
+      "compensated": 0
+    },
+    {
+      "begin": 13651,
+      "name": "3X抬刀日钢",
+      "tool": 12,
+      "source": [
+        13652,
+        15580
+      ],
+      "outputLine": 12873,
+      "saturation": [],
+      "points": 1654,
+      "departureFeed": 56,
+      "compensated": 0
+    },
+    {
+      "begin": 15580,
+      "name": "3X二次开粗",
+      "tool": 13,
+      "source": [
+        15581,
+        18129
+      ],
+      "outputLine": 14535,
+      "saturation": [],
+      "points": 1904,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 18129,
+      "name": "3X登高环绕倒角",
+      "tool": 14,
+      "source": [
+        18130,
+        19775
+      ],
+      "outputLine": 16447,
+      "saturation": [],
+      "points": 1555,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 19775,
+      "name": "3X登高环绕开粗",
+      "tool": 11,
+      "source": [
+        19776,
+        24028
+      ],
+      "outputLine": 18010,
+      "saturation": [],
+      "points": 4207,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 24028,
+      "name": "3X环绕铣孔",
+      "tool": 15,
+      "source": [
+        24029,
+        27440
+      ],
+      "outputLine": 22225,
+      "saturation": [],
+      "points": 3368,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 27440,
+      "name": "3X曲面精加",
+      "tool": 16,
+      "source": [
+        27441,
+        28020
+      ],
+      "outputLine": 25601,
+      "saturation": [],
+      "points": 519,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 28020,
+      "name": "3X高速铣开粗",
+      "tool": 17,
+      "source": [
+        28021,
+        31985
+      ],
+      "outputLine": 26128,
+      "saturation": [],
+      "points": 3914,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 31985,
+      "name": "固定引导曲线",
+      "tool": 14,
+      "source": [
+        31986,
+        40122
+      ],
+      "outputLine": 30050,
+      "saturation": [],
+      "points": 8091,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 40122,
+      "name": "可变引导曲线",
+      "tool": 18,
+      "source": [
+        40123,
+        43837
+      ],
+      "outputLine": 38149,
+      "saturation": [],
+      "points": 3665,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 43837,
+      "name": "3X开粗",
+      "tool": 19,
+      "source": [
+        43838,
+        179127
+      ],
+      "outputLine": 41822,
+      "saturation": [],
+      "points": 133172,
+      "departureFeed": 414,
+      "compensated": 0
+    },
+    {
+      "begin": 179127,
+      "name": "3X开粗1",
+      "tool": 19,
+      "source": [
+        179128,
+        351217
+      ],
+      "outputLine": 175002,
+      "saturation": [],
+      "points": 170123,
+      "departureFeed": 385,
+      "compensated": 0
+    },
+    {
+      "begin": 351217,
+      "name": "3X开粗2",
+      "tool": 19,
+      "source": [
+        351218,
+        400212
+      ],
+      "outputLine": 345132,
+      "saturation": [],
+      "points": 47412,
+      "departureFeed": 277,
+      "compensated": 0
+    },
+    {
+      "begin": 400212,
+      "name": "3X二粗",
+      "tool": 11,
+      "source": [
+        400213,
+        430322
+      ],
+      "outputLine": 392551,
+      "saturation": [],
+      "points": 26767,
+      "departureFeed": 631,
+      "compensated": 0
+    },
+    {
+      "begin": 430322,
+      "name": "3X二粗1",
+      "tool": 11,
+      "source": [
+        430323,
+        460323
+      ],
+      "outputLine": 419326,
+      "saturation": [],
+      "points": 26709,
+      "departureFeed": 621,
+      "compensated": 0
+    },
+    {
+      "begin": 460323,
+      "name": "3X二粗2",
+      "tool": 11,
+      "source": [
+        460324,
+        469676
+      ],
+      "outputLine": 446042,
+      "saturation": [],
+      "points": 8340,
+      "departureFeed": 186,
+      "compensated": 0
+    },
+    {
+      "begin": 469676,
+      "name": "3X二粗3",
+      "tool": 11,
+      "source": [
+        469677,
+        488818
+      ],
+      "outputLine": 454389,
+      "saturation": [],
+      "points": 18564,
+      "departureFeed": 106,
+      "compensated": 0
+    },
+    {
+      "begin": 488818,
+      "name": "3X三粗",
+      "tool": 15,
+      "source": [
+        488819,
+        502584
+      ],
+      "outputLine": 472960,
+      "saturation": [],
+      "points": 13057,
+      "departureFeed": 130,
+      "compensated": 0
+    },
+    {
+      "begin": 502584,
+      "name": "3X三粗1",
+      "tool": 15,
+      "source": [
+        502585,
+        508575
+      ],
+      "outputLine": 486025,
+      "saturation": [],
+      "points": 5603,
+      "departureFeed": 63,
+      "compensated": 0
+    },
+    {
+      "begin": 508575,
+      "name": "3X四粗",
+      "tool": 12,
+      "source": [
+        508576,
+        515342
+      ],
+      "outputLine": 491635,
+      "saturation": [],
+      "points": 6183,
+      "departureFeed": 102,
+      "compensated": 0
+    },
+    {
+      "begin": 515342,
+      "name": "3X四粗1",
+      "tool": 12,
+      "source": [
+        515343,
+        520216
+      ],
+      "outputLine": 497826,
+      "saturation": [],
+      "points": 4476,
+      "departureFeed": 66,
+      "compensated": 0
+    },
+    {
+      "begin": 520216,
+      "name": "3X四粗2",
+      "tool": 12,
+      "source": [
+        520217,
+        523659
+      ],
+      "outputLine": 502309,
+      "saturation": [],
+      "points": 3229,
+      "departureFeed": 29,
+      "compensated": 0
+    },
+    {
+      "begin": 523659,
+      "name": "3X四粗3",
+      "tool": 12,
+      "source": [
+        523660,
+        527904
+      ],
+      "outputLine": 505545,
+      "saturation": [],
+      "points": 3986,
+      "departureFeed": 39,
+      "compensated": 0
+    },
+    {
+      "begin": 527904,
+      "name": "3X四粗4",
+      "tool": 12,
+      "source": [
+        527905,
+        553815
+      ],
+      "outputLine": 509538,
+      "saturation": [],
+      "points": 25114,
+      "departureFeed": 149,
+      "compensated": 0
+    },
+    {
+      "begin": 553815,
+      "name": "3X四粗5",
+      "tool": 12,
+      "source": [
+        553816,
+        576042
+      ],
+      "outputLine": 534659,
+      "saturation": [],
+      "points": 21525,
+      "departureFeed": 130,
+      "compensated": 0
+    },
+    {
+      "begin": 576042,
+      "name": "5X粗精",
+      "tool": 20,
+      "source": [
+        576043,
+        576134
+      ],
+      "outputLine": 556191,
+      "saturation": [],
+      "points": 41,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 576134,
+      "name": "5X粗精1",
+      "tool": 20,
+      "source": [
+        576135,
+        576223
+      ],
+      "outputLine": 556241,
+      "saturation": [],
+      "points": 44,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 576223,
+      "name": "5X粗精2",
+      "tool": 21,
+      "source": [
+        576224,
+        576994
+      ],
+      "outputLine": 556293,
+      "saturation": [
+        "N5766320"
+      ],
+      "skipped": "C 轴角度截断：N5766320"
+    },
+    {
+      "begin": 576994,
+      "name": "5X精铣",
+      "tool": 22,
+      "source": [
+        576995,
+        577144
+      ],
+      "outputLine": 556294,
+      "saturation": [],
+      "points": 99,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 577144,
+      "name": "5X精铣1",
+      "tool": 22,
+      "source": [
+        577145,
+        577288
+      ],
+      "outputLine": 556402,
+      "saturation": [],
+      "points": 99,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 577288,
+      "name": "5X精铣2",
+      "tool": 16,
+      "source": [
+        577289,
+        577415
+      ],
+      "outputLine": 556509,
+      "saturation": [
+        "N5773690"
+      ],
+      "skipped": "C 轴角度截断：N5773690"
+    },
+    {
+      "begin": 577415,
+      "name": "5X精铣3",
+      "tool": 16,
+      "source": [
+        577416,
+        577539
+      ],
+      "outputLine": 556510,
+      "saturation": [],
+      "points": 79,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 577539,
+      "name": "5X精铣4",
+      "tool": 16,
+      "source": [
+        577540,
+        595259
+      ],
+      "outputLine": 556597,
+      "saturation": [
+        "N5850480"
+      ],
+      "skipped": "C 轴角度截断：N5850480"
+    },
+    {
+      "begin": 595259,
+      "name": "5X精铣5",
+      "tool": 16,
+      "source": [
+        595260,
+        596584
+      ],
+      "outputLine": 556598,
+      "saturation": [],
+      "points": 1285,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 596584,
+      "name": "5X精铣6",
+      "tool": 16,
+      "source": [
+        596585,
+        597998
+      ],
+      "outputLine": 557890,
+      "saturation": [],
+      "points": 1374,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 597998,
+      "name": "5X精铣7",
+      "tool": 16,
+      "source": [
+        597999,
+        598479
+      ],
+      "outputLine": 559271,
+      "saturation": [],
+      "points": 441,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 598479,
+      "name": "5X精铣8",
+      "tool": 16,
+      "source": [
+        598480,
+        598903
+      ],
+      "outputLine": 559719,
+      "saturation": [],
+      "points": 384,
+      "departureFeed": 0,
+      "compensated": 0
+    },
+    {
+      "begin": 598903,
+      "name": "5X精铣9",
+      "tool": 16,
+      "source": [
+        598904,
+        599041
+      ],
+      "outputLine": 560110,
+      "saturation": [
+        "N5989830"
+      ],
+      "skipped": "C 轴角度截断：N5989830"
+    },
+    {
+      "begin": 599041,
+      "name": "5X精铣10",
+      "tool": 21,
+      "source": [
+        599042,
+        608779
+      ],
+      "outputLine": 560111,
+      "saturation": [
+        "N6064140"
+      ],
+      "skipped": "C 轴角度截断：N6064140"
+    }
+  ]
+}

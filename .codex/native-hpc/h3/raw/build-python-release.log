@@ -1,0 +1,51 @@
+
+D:\CNC1>setlocal
+
+D:\CNC1>call "D:\VisualStudio\VC\Auxiliary\Build\vcvarsall.bat" x64 
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.15
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+Preset CMake variables:
+
+  BO_BUILD_PYTHON:BOOL="TRUE"
+  BUILD_TESTING:BOOL="TRUE"
+  CMAKE_BUILD_TYPE="Release"
+  CMAKE_EXPORT_COMPILE_COMMANDS:BOOL="TRUE"
+  pybind11_DIR="D:/CNC1/native/../.codex/native-hpc/deps/pybind11/pybind11/share/cmake/pybind11"
+
+Preset environment variables:
+
+  VSLANG="1033"
+
+-- The CXX compiler identification is MSVC 19.44.35217.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: D:/VisualStudio/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Python: E:/Python3/python.exe (found suitable version "3.10.11", minimum required is "3.10") found components: Interpreter Development.Module
+-- Performing Test HAS_MSVC_GL_LTCG
+-- Performing Test HAS_MSVC_GL_LTCG - Success
+-- Found pybind11: D:/CNC1/.codex/native-hpc/deps/pybind11/pybind11/include (found version "2.13.6")
+-- Configuring done (2.9s)
+-- Generating done (0.1s)
+-- Build files have been written to: D:/CNC1/.codex/native-hpc/h3/build/python-release
+[1/8] Building CXX object CMakeFiles\bo_stock.dir\src\stock.cpp.obj
+[2/8] Linking CXX static library bo_stock.lib
+[3/8] Building CXX object CMakeFiles\bo_replay.dir\cli\replay.cpp.obj
+[4/8] Building CXX object CMakeFiles\bo_stock_test.dir\tests\stock_test.cpp.obj
+[5/8] Linking CXX executable bo_replay.exe
+[6/8] Linking CXX executable bo_stock_test.exe
+[7/8] Building CXX object CMakeFiles\bo_native_hpc.dir\bindings\pybind.cpp.obj
+[8/8] Linking CXX shared module bo_native_hpc.cp310-win_amd64.pyd
+Internal ctest changing into directory: D:/CNC1/.codex/native-hpc/h3/build/python-release
+Test project D:/CNC1/.codex/native-hpc/h3/build/python-release
+    Start 1: stock_transactions
+1/1 Test #1: stock_transactions ...............   Passed    0.06 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.06 sec
+EXIT 0

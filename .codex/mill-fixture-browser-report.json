@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-23T15:14:58.205Z",
+  "errors": [],
+  "alarms": [
+    {
+      "model": "mill-original",
+      "mode": "AUTO",
+      "report": {
+        "sourceLine": 1,
+        "segmentIndex": 0,
+        "status": "collision",
+        "method": "linear-cylindrical-fixture-sweep",
+        "target": "fixture",
+        "fraction": 0.40449999999999997,
+        "sampleIndex": null,
+        "sampleCount": null,
+        "voxelResolutionMm": null,
+        "surfaceResolutionMm": null,
+        "contact": {
+          "component": "cutter",
+          "fixtureNumber": 1,
+          "tipPositionMm": [
+            -3.8200000000000003,
+            0,
+            45.955
+          ],
+          "envelopeMarginMm": 0
+        },
+        "reason": null
+      },
+      "alarm": "第 1 行：刀具切削刃包络与矩形夹具 1 有接触候选，刀尖工件坐标 -3.82, 0.00, 45.95 mm",
+      "cuts": 0
+    },
+    {
+      "model": "haas-mill",
+      "mode": "MDI",
+      "report": {
+        "sourceLine": 1,
+        "segmentIndex": 0,
+        "status": "collision",
+        "method": "linear-cylindrical-fixture-sweep",
+        "target": "fixture",
+        "fraction": 0.4,
+        "sampleIndex": null,
+        "sampleCount": null,
+        "voxelResolutionMm": null,
+        "surfaceResolutionMm": null,
+        "contact": {
+          "component": "cutter",
+          "fixtureNumber": 1,
+          "tipPositionMm": [
+            -4,
+            0,
+            46
+          ],
+          "envelopeMarginMm": 0
+        },
+        "reason": null
+      },
+      "alarm": "第 1 行：刀具切削刃包络与矩形夹具 1 有接触候选，刀尖工件坐标 -4.00, 0.00, 46.00 mm",
+      "cuts": 0
+    }
+  ],
+  "pass": true,
+  "clearCut": {
+    "alarm": "",
+    "removedVertices": 412
+  }
+}
